@@ -8,14 +8,48 @@
 <header><div><strong>TNPSC CTS · Mechanical</strong><small>Paper II | Unit X – Industrial Engineering &amp; Management</small></div><div class="timer" id="timer">00:00</div></header>
 <main>
 <div class="toolbar"><div><div style="font-weight:750">Practice &amp; Mock Test</div><div class="muted" id="modeLabel">PYQ Practice · Immediate answer validation</div></div><div class="tabs"><button class="btn" id="topicMode">Topic practice</button><button class="btn primary" id="pyqMode">PYQ practice</button><button class="btn mobilepalette" id="showPalette">Question palette</button></div></div>
-<div class="layout">
+<div class="layout hidden">
 <section class="panel"><div class="panelhead"><strong id="sectionTitle">Previous-year questions · Unit X</strong><span class="muted" id="qcount">Question 1 of 10</span></div><div class="panelbody"><div class="qmeta"><span id="qtag">TNPSC Code 399 · PYQ-based</span><span id="status">Not answered</span></div><div class="question" id="question"></div><div id="options"></div><div class="feedback" id="feedback" aria-live="polite"></div></div><div class="actions"><button class="btn" id="clear">Clear response</button><button class="btn warn" id="mark">Mark for review</button><span class="spacer"></span><button class="btn" id="prev">Previous</button><button class="btn primary" id="next">Save &amp; Next</button></div></section>
 <aside class="panel sidepanel" id="palettePanel"><div class="panelhead"><strong>Question palette</strong><span class="muted" id="paletteCount">0 / 10 answered</span></div><div class="sidebody"><div class="stats"><div class="stat"><b id="answered">0</b><span class="muted">Answered</span></div><div class="stat"><b id="remaining">10</b><span class="muted">Not answered</span></div></div><div class="palette" id="palette"></div><div class="legend"><span><i class="dot a"></i>Answered</span><span><i class="dot"></i>Not answered</span><span><i class="dot r"></i>Review</span><span><i class="dot ar"></i>Answered + review</span></div><div class="sideactions"><button class="btn dark" id="submit">Submit test</button><button class="btn" id="reset">Reset this test</button></div><p class="muted">Your answers are saved on this device automatically.</p></div></aside>
 </div>
 <section class="panel result hidden" id="result"></section>
 </main>
 <script>
-const TOPIC=[
+
+const unitTopics=[
+["Work Study","Objectives; techniques; procedure; benefits"],
+["Method Study and Work Measurement","Questioning technique; charts; time study; work sampling; allowances; standard time; MTM; Therbligs"],
+["Machine Loading, Scheduling and Product Sequencing","Routing; loading; scheduling; dispatching; sequencing rules; Johnson’s rule"],
+["Inventory Control","Inventory costs; ABC analysis; EOQ; reorder level; safety stock; quantity discounts"],
+["Material Handling Systems","Principles; fixed-path and variable-path systems; cranes; trucks; conveyors; storage"],
+["Operations Research and Linear Programming","OR models; LP formulation; graphical method; simplex method"],
+["Transportation Model","Balanced and unbalanced problems; North-West Corner; Least Cost; VAM; MODI"],
+["Assignment Model","Assignment formulation; Hungarian method; unbalanced and special cases"],
+["Project Management – CPM and PERT","Network construction; forward/backward pass; critical path; float; PERT estimates; crashing"],
+["Queuing Models","Queue terminology; Kendall notation; M/M/1; performance measures; Little’s law"],
+["Management Theory and Practice","Management functions; planning; decision-making; organisation; staffing; motivation; leadership; coordination; control"],
+["Industrial Safety – Standards and OSHA","Safety standards; hazard and risk; PPE; hierarchy of controls; Four E’s; OSHA"]
+];
+function renderUnitTopics(){
+ const g=document.getElementById("topicGrid");
+ unitTopics.forEach((t,i)=>{
+  const card=document.createElement("article");card.className="panel";card.style.padding="14px";
+  const row=document.createElement("div");row.style.display="flex";row.style.gap="10px";
+  const num=document.createElement("div");num.textContent=String(i+1).padStart(2,"0");num.style.cssText="background:#eff6ff;color:#1d4ed8;border-radius:8px;padding:8px;font-weight:800;height:34px";
+  const body=document.createElement("div");body.style.flex="1";
+  const title=document.createElement("b");title.textContent=t[0];title.style.fontSize="14px";
+  const desc=document.createElement("p");desc.className="muted";desc.textContent=t[1];desc.style.lineHeight="1.5";
+  const status=document.createElement("div");status.className="muted";status.textContent=i===10?"Practice available":"Planned topic";
+  body.append(title,desc,status);
+  if(i===10){const b=document.createElement("button");b.className="btn primary";b.textContent="Open topic";b.style.marginTop="9px";b.onclick=()=>openUnitTest("topic");body.append(b)}
+  else{const b=document.createElement("button");b.className="btn";b.textContent="Coming next";b.disabled=true;b.style.marginTop="9px";body.append(b)}
+  row.append(num,body);card.append(row);g.append(card);
+ });
+}
+function openUnitTest(m){document.getElementById("unitHome").classList.add("hidden");document.getElementById("testToolbar").classList.remove("hidden");document.querySelector(".layout").classList.remove("hidden");setMode(m)}
+renderUnitTopics();
+document.getElementById("openPyq").onclick=()=>openUnitTest("pyq");
+\nconst TOPIC=[
 ["Management is best described as:",["A process of achieving objectives through people","Only supervision of workers","Only financial planning","A process of manufacturing"],0,"Management coordinates people and resources through planning, organising, staffing, directing and controlling to achieve objectives."],
 ["Which function is generally considered the primary function of management?",["Controlling","Planning","Staffing","Directing"],1,"Planning sets objectives and decides in advance what actions are required. Other management functions are based on these plans."],
 ["Who is widely known as the father of Scientific Management?",["Henri Fayol","F. W. Taylor","Elton Mayo","Max Weber"],1,"F. W. Taylor is widely known as the father of Scientific Management."],
