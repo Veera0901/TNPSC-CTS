@@ -1,0 +1,60 @@
+name: ChatGPT
+
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: Prompt to send to ChatGPT
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  ask-chatgpt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check API key
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ -z "$OPENAI_API_KEY" ]; then
+            echo "::error::Missing OPENAI_API_KEY repository secret"
+            exit 1
+          fi
+
+      - name: Ask ChatGPT
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PROMPT: ${{ inputs.prompt }}
+        run: |
+          python3 <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          payload = {
+              "model": "gpt-4o-mini",
+              "messages": [{"role": "user", "content": os.environ["PROMPT"]}],
+          }
+          request = urllib.request.Request(
+              "https://api.openai.com/v1/chat/completions",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={
+                  "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"],
+                  "Content-Type": "application/json",
+              },
+              method="POST",
+          )
+
+          with urllib.request.urlopen(request, timeout=120) as response:
+              result = json.load(response)
+
+          answer = result["choices"][0]["message"]["content"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("## ChatGPT response\n\n")
+              summary.write(answer)
+              summary.write("\n")
+          print(answer)
+          PY
