@@ -7,6 +7,12 @@
 </style></head><body>
 <header><div><strong>TNPSC CTS · Mechanical</strong><small>Paper II | Unit X – Industrial Engineering &amp; Management</small></div><div class="timer" id="timer">00:00</div></header>
 <main>
+<section id="unitHome">
+<div style="color:#64748b;font-size:12px;margin:8px 0">TNPSC CTS / Paper II / Mechanical Engineering</div>
+<div style="background:linear-gradient(125deg,#172554,#1e40af);color:white;border-radius:13px;padding:20px;margin:14px 0"><div style="font-size:12px;color:#bfdbfe">SUBJECT CATEGORY · UNIT X (10)</div><h1 style="font-size:24px;margin:6px 0">Industrial Engineering &amp; Management</h1><p style="color:#dbeafe;margin:0">12 syllabus topics · Topic-wise learning · PYQ practice · Mock tests</p></div>
+<h2 style="font-size:18px">Choose a topic</h2><div id="topicGrid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px"></div>
+<h2 style="font-size:18px;margin-top:22px">Unit-level practice</h2><article class="panel" style="padding:15px"><b>Previous-year question practice</b><p class="muted">Mixed Unit X PYQ-based questions with instant validation and explanations.</p><button class="btn primary" id="openPyq">Start PYQ practice</button></article>
+</section>
 <div class="toolbar"><div><div style="font-weight:750">Practice &amp; Mock Test</div><div class="muted" id="modeLabel">PYQ Practice · Immediate answer validation</div></div><div class="tabs"><button class="btn" id="topicMode">Topic practice</button><button class="btn primary" id="pyqMode">PYQ practice</button><button class="btn mobilepalette" id="showPalette">Question palette</button></div></div>
 <div class="layout hidden">
 <section class="panel"><div class="panelhead"><strong id="sectionTitle">Previous-year questions · Unit X</strong><span class="muted" id="qcount">Question 1 of 10</span></div><div class="panelbody"><div class="qmeta"><span id="qtag">TNPSC Code 399 · PYQ-based</span><span id="status">Not answered</span></div><div class="question" id="question"></div><div id="options"></div><div class="feedback" id="feedback" aria-live="polite"></div></div><div class="actions"><button class="btn" id="clear">Clear response</button><button class="btn warn" id="mark">Mark for review</button><span class="spacer"></span><button class="btn" id="prev">Previous</button><button class="btn primary" id="next">Save &amp; Next</button></div></section>
@@ -49,7 +55,7 @@ function renderUnitTopics(){
 function openUnitTest(m){document.getElementById("unitHome").classList.add("hidden");document.getElementById("testToolbar").classList.remove("hidden");document.querySelector(".layout").classList.remove("hidden");setMode(m)}
 renderUnitTopics();
 document.getElementById("openPyq").onclick=()=>openUnitTest("pyq");
-\nconst TOPIC=[
+const TOPIC=[
 ["Management is best described as:",["A process of achieving objectives through people","Only supervision of workers","Only financial planning","A process of manufacturing"],0,"Management coordinates people and resources through planning, organising, staffing, directing and controlling to achieve objectives."],
 ["Which function is generally considered the primary function of management?",["Controlling","Planning","Staffing","Directing"],1,"Planning sets objectives and decides in advance what actions are required. Other management functions are based on these plans."],
 ["Who is widely known as the father of Scientific Management?",["Henri Fayol","F. W. Taylor","Elton Mayo","Max Weber"],1,"F. W. Taylor is widely known as the father of Scientific Management."],
