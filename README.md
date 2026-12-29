@@ -28,6 +28,10 @@ Home, Back and clickable breadcrumbs are available throughout the learning flow.
 - Verified Previous-Year Questions are stored separately in `pyq_sets`. Newly authored practice questions must not be labelled as PYQs.
 - Unit-level and full-syllabus mock tests should only be exposed when curated mixed sets and their complete test flow are implemented.
 - Each question has four options and a zero-based correct-answer index (0–3). Explanations and source/year details should be provided when verified.
+- Distractors must be technically plausible and drawn from the same topic or neighbouring concepts. Avoid unrelated or obviously false choices.
+- Keep options parallel in grammar, specificity and approximate length; the correct answer must not stand out because it is longer or more detailed.
+- Calculation distractors should reflect realistic arithmetic or formula-selection errors and use consistent units.
+- Each stem must have one unambiguous best answer. The explanation must support the keyed answer; correct answer positions should be balanced across a set without a fixed visible pattern.
 
 ## Data layout
 
@@ -83,6 +87,7 @@ Example:
 - Progress and attempt snapshots saved locally in the browser using `localStorage`, scoped by both unit ID and subtopic ID. Existing Unit X progress stored under the earlier key format is read and migrated when a new attempt is saved.
 - Unit registry currently contains Unit X only.
 - All **24 Work Study subtopics in Chapter 1** now have one independent original 30-question Practice Set 1, for a total of **720 questions**. Every set includes four-option MCQs and explanations, and is stored in its own subtopic bank.
+- A chapter-wide MCQ option-quality revision has been applied to all 720 questions: distractors were rewritten to be topic-related and more plausible, answer positions were rebalanced, and ambiguous stems and a mismatched answer key found during review were corrected.
 - These 720 questions are original practice questions, not verified previous-year questions. The `pyq_sets` collection remains separate and empty for these subtopics until verified PYQs are added.
 - Question banks in the other Unit X chapters are not yet populated. Their empty states are intentional; the platform does not generate or mislabel questions as verified PYQs.
 - Unit mock tests are not shown until a curated, working unit mock flow is available.
