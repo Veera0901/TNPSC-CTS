@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-follow-up-and-expediting",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-followup-001",
+          "question": "Follow-up in production control mainly involves:",
+          "options": [
+            "Selecting the annual product range",
+            "Comparing actual progress with the plan and identifying deviations",
+            "Determining the original operation sequence only",
+            "Valuing finished goods"
+          ],
+          "answer": 1,
+          "explanation": "Follow-up monitors job progress against planned dates and quantities and identifies deviations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-002",
+          "question": "Expediting is best described as:",
+          "options": [
+            "Urgent action to remove delays and maintain production flow",
+            "A method of inventory valuation",
+            "A technique for preparing product drawings",
+            "A process for selecting employee grades"
+          ],
+          "answer": 0,
+          "explanation": "Expediting gives priority to resolving delays and coordinating actions to keep work moving.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-003",
+          "question": "A job has not reached a work centre by its scheduled date. The first follow-up action should be to:",
+          "options": [
+            "Increase the finished-goods price",
+            "Cancel all other jobs",
+            "Change the product specification",
+            "Find its current status and cause of delay"
+          ],
+          "answer": 3,
+          "explanation": "The controller should establish where the job is and why it is late before deciding corrective action.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-004",
+          "question": "Which information is most useful for follow-up?",
+          "options": [
+            "Only machine purchase invoices",
+            "Only annual sales revenue",
+            "Planned and actual start/finish dates and quantities",
+            "Only product catalogue codes"
+          ],
+          "answer": 2,
+          "explanation": "Progress reports compare planned and actual dates, quantities and operation status.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-005",
+          "question": "A machine breakdown delays a critical job. Which action is a typical expediting response?",
+          "options": [
+            "Arrange an approved alternative machine or revised capacity plan",
+            "Ignore the breakdown until the due date",
+            "Record the job as complete",
+            "Remove the operation from the route without review"
+          ],
+          "answer": 0,
+          "explanation": "Expediting coordinates alternatives such as alternate equipment, repair priority, overtime or revised sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-006",
+          "question": "Which measure directly expresses the delay relative to a planned completion date?",
+          "options": [
+            "Inventory turnover",
+            "Completion variance",
+            "Material yield",
+            "Machine rated capacity"
+          ],
+          "answer": 1,
+          "explanation": "Completion variance compares actual completion with the planned completion date.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-007",
+          "question": "A job was planned to finish on day 12 but actually finished on day 15. Its completion delay is:",
+          "options": [
+            "−3 days",
+            "0 days",
+            "+3 days",
+            "+27 days"
+          ],
+          "answer": 2,
+          "explanation": "Actual minus planned completion = 15 − 12 = 3 days late.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-008",
+          "question": "Which issue is most appropriately handled through follow-up rather than initial routing?",
+          "options": [
+            "The operation sequence has not yet been designed",
+            "The product drawing is being created",
+            "A new process route is being selected",
+            "A job is waiting for an unavailable component"
+          ],
+          "answer": 3,
+          "explanation": "Follow-up monitors an order already in execution and identifies problems such as missing components.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-009",
+          "question": "Why is it important to identify the cause of a delay rather than merely report that a job is late?",
+          "options": [
+            "A delay report automatically creates capacity",
+            "Corrective action depends on the underlying cause",
+            "The due date becomes irrelevant",
+            "It removes the need for production records"
+          ],
+          "answer": 1,
+          "explanation": "Material shortage, breakdown, quality rejection and labour absence require different corrective actions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-010",
+          "question": "A job is delayed because an earlier operation produced rejected parts. The most relevant response is to:",
+          "options": [
+            "Coordinate quality disposition and recovery or replacement work",
+            "Increase the job's priority without investigating",
+            "Dispatch the rejected parts to assembly",
+            "Close the production order as complete"
+          ],
+          "answer": 0,
+          "explanation": "The controller must coordinate with quality and production to determine whether rework, replacement or other action is required.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-011",
+          "question": "Which statement about follow-up is correct?",
+          "options": [
+            "It is performed only after all jobs are complete",
+            "It is identical to method study",
+            "It provides feedback for corrective control and future planning",
+            "It replaces dispatching"
+          ],
+          "answer": 2,
+          "explanation": "Follow-up provides current status information and supports timely correction of production deviations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-012",
+          "question": "A plant uses an exception report listing only orders beyond their planned dates. This is an example of:",
+          "options": [
+            "Routing",
+            "Finite loading",
+            "Inventory cycle counting",
+            "Exception-based follow-up"
+          ],
+          "answer": 3,
+          "explanation": "Exception reporting directs attention to jobs that have deviated from the plan.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-013",
+          "question": "When a supplier delay threatens production, expediting may involve:",
+          "options": [
+            "Changing the finished-product dimensions without approval",
+            "Ignoring the material requirement",
+            "Contacting the supplier and coordinating a revised delivery or approved substitute",
+            "Changing the ABC category"
+          ],
+          "answer": 2,
+          "explanation": "Expediting may involve urgent supplier coordination, shipment tracking or approved alternative sourcing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-014",
+          "question": "A work centre has accumulated a queue of urgent orders. Which information helps expediting prioritise recovery?",
+          "options": [
+            "Only the colour of each job card",
+            "Job priority, due dates, remaining work and resource availability",
+            "Only purchase price of raw material",
+            "Only the number of operators on payroll"
+          ],
+          "answer": 1,
+          "explanation": "Priority and due-date information combined with remaining work and capacity support a practical recovery plan.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-015",
+          "question": "A progress report shows actual output below the plan but all jobs are on schedule. What should the controller check?",
+          "options": [
+            "Whether planned completion quantities and resource assumptions remain valid",
+            "Only the supplier's tax details",
+            "Whether product design patents have expired",
+            "Whether the warehouse has changed its name"
+          ],
+          "answer": 0,
+          "explanation": "Output variance can arise from unrealistic plans, changed demand or resource performance and should be investigated.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-016",
+          "question": "Which is not a suitable expediting action?",
+          "options": [
+            "Arranging an approved alternative work centre",
+            "Prioritising repair of a critical machine",
+            "Coordinating urgent material delivery",
+            "Issuing unapproved drawing changes to avoid delay"
+          ],
+          "answer": 3,
+          "explanation": "Expediting must respect technical and quality controls; unauthorised drawing changes can create serious defects.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-017",
+          "question": "Follow-up is particularly important in a job shop because:",
+          "options": [
+            "Jobs have varied routes and progress can diverge across work centres",
+            "Every job follows the same line cycle",
+            "There are no queues",
+            "Machine availability is unlimited"
+          ],
+          "answer": 0,
+          "explanation": "Variable routes, processing times and shared resources make job-shop progress harder to predict.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-018",
+          "question": "A job is late because the next work centre has no capacity. The most direct issue is:",
+          "options": [
+            "Incorrect finished-goods valuation",
+            "Excess product variety in the catalogue",
+            "A downstream bottleneck or capacity constraint",
+            "A failure of the sales invoice"
+          ],
+          "answer": 2,
+          "explanation": "A constrained downstream resource prevents the job from progressing and may require rescheduling or capacity action.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-019",
+          "question": "Which distinction is most accurate?",
+          "options": [
+            "Follow-up sets product prices; expediting calculates wages",
+            "Follow-up detects and reports deviations; expediting coordinates urgent corrective action",
+            "Follow-up performs routing; expediting writes drawings",
+            "They are exactly the same activity"
+          ],
+          "answer": 1,
+          "explanation": "Follow-up monitors and identifies exceptions; expediting actively removes or reduces delays.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-020",
+          "question": "A job is delayed at a quality inspection point. What should be checked first?",
+          "options": [
+            "The annual machine depreciation rate",
+            "The finished-goods ABC classification",
+            "The employee's leave balance",
+            "Inspection status, defect findings and disposition requirements"
+          ],
+          "answer": 3,
+          "explanation": "The delay may be due to pending inspection, rejection or rework; the disposition determines the next step.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-021",
+          "question": "Why should the status of a job be updated after every major operation?",
+          "options": [
+            "To eliminate the need for route cards",
+            "To maintain reliable visibility of its location and remaining work",
+            "To change customer specifications automatically",
+            "To ensure all jobs have equal priority"
+          ],
+          "answer": 1,
+          "explanation": "Current progress records improve status visibility and help identify emerging delays.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-022",
+          "question": "A company expediting every job equally has no clear priority. What is the main weakness?",
+          "options": [
+            "All jobs will finish early",
+            "It removes excess capacity",
+            "Critical and due-date-sensitive jobs may not receive appropriate attention",
+            "It guarantees lowest WIP"
+          ],
+          "answer": 2,
+          "explanation": "Expediting resources should be focused according to urgency, impact and approved priorities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-023",
+          "question": "A component shortage affects only one model but several orders. Which response is most useful?",
+          "options": [
+            "Identify affected orders, available substitutes and revised production priorities",
+            "Stop all production without analysis",
+            "Change the component specification informally",
+            "Mark all affected orders as delivered"
+          ],
+          "answer": 0,
+          "explanation": "The controller should map the shortage's impact and coordinate approved alternatives and rescheduling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-024",
+          "question": "Which condition should trigger a review of the production plan?",
+          "options": [
+            "A routine formatting change to a report",
+            "A new office stationery order",
+            "A completed payroll cycle",
+            "A significant change in resource availability or expected delivery"
+          ],
+          "answer": 3,
+          "explanation": "Material, capacity or demand changes can make the existing plan infeasible and justify replanning.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-025",
+          "question": "What is a useful output of a follow-up meeting?",
+          "options": [
+            "A revised product colour palette only",
+            "A list of employee birthdays",
+            "Assigned corrective actions with owners and due times",
+            "A new financial year-end date"
+          ],
+          "answer": 2,
+          "explanation": "Effective follow-up converts identified exceptions into clear actions, responsibility and timing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-026",
+          "question": "An order has completed 80% of its operations but is already past its due date. Which measure alone is insufficient to judge recovery?",
+          "options": [
+            "Percentage of operations completed",
+            "Remaining processing time",
+            "Availability of downstream resources",
+            "Expected date of final inspection"
+          ],
+          "answer": 0,
+          "explanation": "A percentage completed does not show the duration or difficulty of the remaining work; recovery needs remaining-time and constraint information.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-027",
+          "question": "Why should expediting be coordinated with scheduling?",
+          "options": [
+            "Expediting eliminates all schedule conflicts",
+            "Scheduling is not affected by priority changes",
+            "The two functions use unrelated production data",
+            "Recovery actions can affect other jobs sharing the same resources"
+          ],
+          "answer": 3,
+          "explanation": "Giving one job priority may delay others, so the schedule should reflect the recovery decision and its wider impact.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-028",
+          "question": "Which of the following is a leading indicator that a job may become late?",
+          "options": [
+            "A completed final inspection",
+            "A growing queue before a constrained work centre",
+            "A closed production order",
+            "A posted customer payment"
+          ],
+          "answer": 1,
+          "explanation": "An increasing queue at a bottleneck warns of future delays before the due date is missed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-029",
+          "question": "Which is a key objective of effective follow-up and expediting?",
+          "options": [
+            "Restore or maintain the planned flow while controlling the effect on other jobs",
+            "Keep every machine loaded regardless of order priority",
+            "Eliminate all intermediate inspections",
+            "Increase WIP to its maximum"
+          ],
+          "answer": 0,
+          "explanation": "The aim is timely progress and corrective action without creating unnecessary disruption elsewhere.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-followup-030",
+          "question": "A follow-up report shows a job's actual start is 2 days later than planned, but its expected finish remains unchanged because spare capacity is available. This indicates:",
+          "options": [
+            "A guaranteed 2-day completion delay",
+            "A route sheet error",
+            "A start delay that has been recovered in the current forecast",
+            "A negative inventory balance"
+          ],
+          "answer": 2,
+          "explanation": "A delayed start need not delay completion if the remaining plan has enough flexibility or capacity to recover.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
