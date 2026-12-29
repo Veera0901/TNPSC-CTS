@@ -12,10 +12,10 @@
           "id": "ws-sampling-001",
           "question": "What is work sampling?",
           "options": [
-            "A stopwatch method for timing every work element",
-            "A statistical technique using observations at random times to estimate the proportion of time spent in activities",
-            "A chart of the two hands",
-            "A technique for tracing a route with string"
+            "A timing method that measures every element continuously with a stopwatch",
+            "A statistical method using random observations to estimate the proportion of time spent in activities",
+            "A motion-study method that analyses elemental hand movements frame by frame",
+            "A process-charting method that records operations and transport events"
           ],
           "answer": 1,
           "explanation": "Work sampling uses random observations to estimate the proportion of time spent in specified states or activities.",
@@ -25,9 +25,9 @@
           "id": "ws-sampling-002",
           "question": "Which is another name commonly associated with work sampling?",
           "options": [
-            "Two-handed charting",
-            "Synthetic rating",
-            "Method sheet",
+            "Time study",
+            "Performance rating",
+            "Method study",
             "Activity sampling"
           ],
           "answer": 3,
@@ -39,9 +39,9 @@
           "question": "What is the key feature of observations in work sampling?",
           "options": [
             "They are made at randomly selected times",
-            "They are made only at the start of each shift",
-            "They are taken continuously every second",
-            "They are selected only when the machine stops"
+            "They are made at fixed intervals known to the worker",
+            "They are taken only when the worker appears idle",
+            "They are taken continuously throughout every work cycle"
           ],
           "answer": 0,
           "explanation": "Random timing reduces bias and supports statistical estimation of activity proportions.",
@@ -51,10 +51,10 @@
           "id": "ws-sampling-004",
           "question": "Which quantity can work sampling estimate?",
           "options": [
-            "The exact time of every hand motion",
-            "The precise time for each individual operation element",
+            "The exact time required for every individual machine element",
+            "The distance travelled by each material load",
             "The proportion of time a machine is working or idle",
-            "The product's dimensional tolerance"
+            "The sequence of hand motions performed by an operator"
           ],
           "answer": 2,
           "explanation": "Work sampling estimates proportions of activity or state, such as working and idle.",
@@ -64,8 +64,8 @@
           "id": "ws-sampling-005",
           "question": "A worker is observed working in 120 out of 150 random observations. What is the estimated proportion of working time?",
           "options": [
-            "20%",
             "75%",
+            "85%",
             "80%",
             "90%"
           ],
@@ -78,9 +78,9 @@
           "question": "A machine is found idle in 30 out of 200 random observations. What is the estimated idle proportion?",
           "options": [
             "15%",
-            "30%",
-            "70%",
-            "85%"
+            "10%",
+            "20%",
+            "25%"
           ],
           "answer": 0,
           "explanation": "Idle proportion = 30 ÷ 200 × 100 = 15%.",
@@ -90,9 +90,9 @@
           "id": "ws-sampling-007",
           "question": "What is the main advantage of work sampling over continuous stopwatch observation for many machines?",
           "options": [
-            "It gives exact element times for every cycle",
-            "It requires no sampling plan",
-            "It measures motion paths directly",
+            "It provides exact times for every individual machine operation",
+            "It records the complete motion sequence of each operator",
+            "It establishes the standard time for every element directly",
             "It can estimate utilisation without continuously observing every machine"
           ],
           "answer": 3,
@@ -103,10 +103,10 @@
           "id": "ws-sampling-008",
           "question": "Which study is particularly suitable for work sampling?",
           "options": [
-            "Determining the exact time of a short repetitive hand movement",
+            "Determining the exact duration of a short repetitive hand motion",
             "Estimating the proportion of time a group of machines is operating",
-            "Recording the sequence of operations and inspections",
-            "Measuring the length of a worker's route"
+            "Establishing the standard time for each machining element",
+            "Recording the sequence of main operations and inspections"
           ],
           "answer": 1,
           "explanation": "Work sampling is effective for estimating activity proportions across machines or workers.",
@@ -116,12 +116,12 @@
           "id": "ws-sampling-009",
           "question": "What should be done before conducting a work-sampling study?",
           "options": [
-            "Define the activities or states to be classified",
-            "Start observing without deciding what counts as working",
-            "Choose only convenient observation times",
-            "Change the classification during the study"
+            "Select the fastest worker in the group",
+            "Choose observation times when the activity is most visible",
+            "Calculate the standard time before defining the categories",
+            "Define the activities or states to be classified"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Clear definitions are needed so observations are classified consistently.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-sampling-010",
           "question": "Why must observation times be random?",
           "options": [
-            "To make the sample size smaller automatically",
-            "To ensure the worker is always busy",
-            "To avoid systematic bias from predictable observation patterns",
-            "To replace the activity definitions"
+            "To ensure each observation records an equal duration of activity",
+            "To reduce systematic bias from predictable observation patterns",
+            "To guarantee that every worker is observed exactly the same number of times",
+            "To eliminate the need for a representative sample"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Random observation times help make the sample representative of the period being studied.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,12 +142,12 @@
           "id": "ws-sampling-011",
           "question": "Which formula estimates the proportion of an activity?",
           "options": [
-            "Total observations ÷ number of workers",
-            "Total shift time × number of machines",
-            "Observed time × performance rating",
-            "Number of observations in that activity ÷ total observations"
+            "Total observations divided by observations in the activity",
+            "Number of observations in the activity divided by total shift time",
+            "Number of observations in the activity divided by total observations",
+            "Total observation time divided by number of activity categories"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "The sample proportion is the count in the selected category divided by the total observations.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-sampling-012",
           "question": "A study records 45 working observations and 15 idle observations. What is the estimated working percentage?",
           "options": [
-            "25%",
             "75%",
             "60%",
-            "45%"
+            "70%",
+            "80%"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Working percentage = 45 ÷ (45 + 15) × 100 = 75%.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -170,10 +170,10 @@
           "options": [
             "It decreases",
             "It remains unchanged",
-            "It becomes zero",
-            "It increases"
+            "It increases",
+            "It becomes independent of the estimated proportion"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Greater precision requires more observations; sample size varies inversely with the square of the error margin.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -183,8 +183,8 @@
           "options": [
             "It increases",
             "It decreases",
-            "It remains the same",
-            "It becomes independent of the estimate"
+            "It remains unchanged",
+            "It is determined only by the number of activity categories"
           ],
           "answer": 0,
           "explanation": "Higher confidence generally requires a larger sample for the same margin of error.",
@@ -194,12 +194,12 @@
           "id": "ws-sampling-015",
           "question": "When the estimated activity proportion is unknown, which value is commonly used for planning a conservative sample size for a binary proportion?",
           "options": [
-            "0.1",
-            "0.9",
+            "0.25",
             "0.5",
-            "0.0"
+            "0.75",
+            "1.0"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "A proportion of 0.5 maximises p(1-p), giving the largest sample requirement for a fixed confidence and error.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-sampling-016",
           "question": "Which formula is commonly used for an approximate sample size for a proportion under simple random sampling?",
           "options": [
-            "n = z × p × e",
-            "n = z²p(1−p) ÷ e²",
-            "n = e² ÷ [z²p(1−p)]",
-            "n = p ÷ (z + e)"
+            "n = zp(1−p) ÷ e",
+            "n = e² ÷ z²p(1−p)",
+            "n = z²e² ÷ p(1−p)",
+            "n = z²p(1−p) ÷ e²"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "For a target confidence level and absolute error, the standard approximate formula is n = z²p(1−p)/e².",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,12 +220,12 @@
           "id": "ws-sampling-017",
           "question": "Using p = 0.5, z = 1.96 and absolute error e = 0.05, what is the approximate sample size?",
           "options": [
-            "96 observations",
-            "196 observations",
+            "384 observations",
             "385 observations",
-            "250 observations"
+            "196 observations",
+            "96 observations"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "n = 1.96² × 0.5 × 0.5 ÷ 0.05² = 384.16; round up to 385.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -233,12 +233,12 @@
           "id": "ws-sampling-018",
           "question": "Which is a limitation of work sampling?",
           "options": [
+            "It cannot estimate the proportion of time a machine is idle",
+            "It cannot be applied to groups of workers or machines",
             "It does not provide detailed times for each individual work element",
-            "It can only be used for manual workers",
-            "It cannot estimate machine utilisation",
-            "It requires the worker to stop after each observation"
+            "It requires continuous timing of every work cycle"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Work sampling estimates proportions, not detailed element times or exact cycle sequences.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,12 +246,12 @@
           "id": "ws-sampling-019",
           "question": "Why should the analyst spread observations over the full period of interest?",
           "options": [
-            "To observe only the busiest period",
-            "To represent variations across shifts, days or operating conditions",
-            "To avoid sampling at random",
-            "To ensure each worker is seen only once"
+            "To represent variations across shifts, days and operating conditions",
+            "To ensure all observations occur during the busiest period",
+            "To avoid observing changes in the work pattern",
+            "To keep the number of observations equal in every hour"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "A representative spread helps capture variation across the period under study.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,9 +259,9 @@
           "id": "ws-sampling-020",
           "question": "Which is not a proper work-sampling observation method?",
           "options": [
-            "Using randomly selected observation times",
-            "Classifying each observation using defined categories",
-            "Recording whether a machine is running or stopped",
+            "Using randomly selected observation times across the study period",
+            "Classifying every observation using defined activity categories",
+            "Recording whether a machine is running or stopped at each observation",
             "Observing only when the worker appears to be idle"
           ],
           "answer": 3,
@@ -274,8 +274,8 @@
           "options": [
             "80%",
             "20%",
-            "60%",
-            "160%"
+            "75%",
+            "85%"
           ],
           "answer": 0,
           "explanation": "Estimated utilisation = 160 ÷ 200 × 100 = 80%.",
@@ -285,12 +285,12 @@
           "id": "ws-sampling-022",
           "question": "A worker spends 70% of sampled observations on productive activity. What is the estimated non-productive proportion, assuming the categories cover all observations?",
           "options": [
+            "20%",
             "70%",
-            "170%",
-            "0%",
-            "30%"
+            "30%",
+            "130%"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "The complement is 100% − 70% = 30%.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-sampling-023",
           "question": "Which condition can make work-sampling results unreliable?",
           "options": [
-            "Randomly selecting times across the study period",
-            "Using a sufficiently large sample",
+            "Randomly selected observations spread over the study period",
             "Biased observation times or inconsistent activity classification",
-            "Defining activity categories before the study"
+            "Clearly defined activity categories used consistently",
+            "A sample size appropriate to the required precision"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Bias and inconsistent classification undermine the representativeness of the estimated proportions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,12 +311,12 @@
           "id": "ws-sampling-024",
           "question": "What is the purpose of recording the cause of machine stoppage during work sampling?",
           "options": [
-            "To increase the sample proportion",
-            "To distinguish different reasons for idle time and identify improvement opportunities",
-            "To change the machine's cycle automatically",
-            "To avoid recording idle states"
+            "To increase the number of working observations in the sample",
+            "To calculate the worker's performance rating",
+            "To determine the exact time for each machine element",
+            "To distinguish causes of idle time and identify improvement opportunities"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Cause information helps management identify whether stoppage is due to maintenance, material shortage, waiting or another reason.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -325,11 +325,11 @@
           "question": "Which technique is preferable when the exact duration of each short work element is required?",
           "options": [
             "Work sampling",
+            "Predetermined motion-time system",
             "Time study",
-            "Travel chart",
-            "From-to chart"
+            "Flow process charting"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Time study directly measures element times; work sampling estimates activity proportions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-sampling-026",
           "question": "A study has 300 random observations, of which 90 show waiting. What is the estimated waiting proportion?",
           "options": [
-            "70%",
-            "90%",
+            "20%",
             "30%",
-            "10%"
+            "25%",
+            "35%"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Waiting proportion = 90 ÷ 300 × 100 = 30%.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-sampling-027",
           "question": "Which statement about work sampling is correct?",
           "options": [
-            "It may be applied to workers, machines or groups of resources",
-            "It is restricted to a single manual task",
-            "It records only the distance travelled",
-            "It replaces all method study"
+            "It is restricted to one worker performing one repetitive task",
+            "It records only machine utilisation and excludes worker activity",
+            "It requires continuous observation of the complete work cycle",
+            "It may be applied to workers, machines or groups of resources"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Work sampling can estimate activity proportions for workers, machines and groups.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-sampling-028",
           "question": "What happens to the precision of an estimate as the number of independent random observations generally increases?",
           "options": [
-            "The estimate becomes automatically biased",
-            "The estimate always equals 100%",
-            "The estimate loses statistical meaning",
-            "The estimate becomes more precise"
+            "The estimate generally becomes more precise",
+            "The estimate becomes more biased",
+            "The estimate becomes independent of the true activity proportion",
+            "The estimate always approaches 100%"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "A larger sample generally reduces sampling variability and improves precision.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,12 +376,12 @@
           "id": "ws-sampling-029",
           "question": "Which step follows completion of work-sampling observations?",
           "options": [
-            "Change the observation times retrospectively",
-            "Discard the activity definitions",
-            "Analyse the proportions and investigate significant causes of delay or inactivity",
-            "Treat every observation as equal in duration regardless of sampling design"
+            "Change the observation times retrospectively to improve the result",
+            "Analyse the activity proportions and investigate significant causes of delay or inactivity",
+            "Discard the activity definitions and classify the observations again at random",
+            "Treat every observed state as having an identical standard time"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "The observed proportions are analysed and causes or improvement opportunities are investigated.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-sampling-030",
           "question": "Which statement best distinguishes work sampling from time study?",
           "options": [
-            "Work sampling estimates activity proportions from random snapshots; time study measures element times",
-            "Work sampling measures each element continuously",
-            "Time study uses only random observations",
-            "Both techniques are identical"
+            "Work sampling measures every element continuously; time study uses random snapshots",
+            "Work sampling establishes basic time; time study determines job value",
+            "Work sampling estimates activity proportions from random observations; time study measures defined element times",
+            "Work sampling records travel distance; time study records process symbols"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Work sampling is a statistical ratio method; time study is direct timing of defined work elements.",
           "source": "Original practice question; not a verified previous-year question."
         }
