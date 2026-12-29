@@ -12,12 +12,12 @@
           "id": "ws-question-001",
           "question": "What is the main purpose of the questioning technique in method study?",
           "options": [
-            "To conduct a systematic and progressive critical examination of each activity",
-            "To record worker attendance",
-            "To calculate depreciation",
-            "To determine the selling price"
+            "To establish the standard time for each work element",
+            "To examine each activity systematically and identify opportunities for improvement",
+            "To record the physical route followed by materials",
+            "To estimate the proportion of time spent in each activity"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "The questioning technique structures critical examination by challenging each activity systematically.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-question-002",
           "question": "Which four primary aspects are commonly questioned during critical examination?",
           "options": [
-            "Cost, wage, tax and profit",
-            "Quality, sales, demand and stock",
-            "Purpose, place, sequence and means",
-            "Age, skill, service and attendance"
+            "Purpose, person, rating and allowance",
+            "Place, time, cost and performance",
+            "Method, measurement, inspection and storage",
+            "Purpose, place, sequence and means"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "These categories ask why an activity is done, where, when and how.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-question-003",
           "question": "Which primary question examines purpose?",
           "options": [
-            "Where is it done?",
             "What is achieved by doing this activity?",
-            "When is it done?",
-            "How is it done?"
+            "Where should this activity be carried out?",
+            "When should this activity be performed?",
+            "How should this activity be performed?"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Purpose questioning challenges the need and objective of the activity.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-question-004",
           "question": "Which primary question examines place?",
           "options": [
-            "Why is it necessary?",
-            "When should it be done?",
-            "How should it be done?",
-            "Where should the activity be done?"
+            "What result does the activity achieve?",
+            "When should the activity be performed?",
+            "Where should the activity be carried out?",
+            "How should the activity be performed?"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Place questions challenge the location of the activity.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -64,12 +64,12 @@
           "id": "ws-question-005",
           "question": "Which primary question examines sequence?",
           "options": [
-            "Why is it necessary?",
-            "Where should it be done?",
-            "When should the activity be done?",
-            "How should it be done?"
+            "When should the activity be performed?",
+            "What result does the activity achieve?",
+            "Where should the activity be performed?",
+            "How should the activity be performed?"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Sequence questions challenge the timing and order of activities.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-question-006",
           "question": "Which primary question examines means?",
           "options": [
-            "How should the activity be done?",
-            "Why is it necessary?",
-            "Where should it be done?",
-            "When should it be done?"
+            "What result does the activity achieve?",
+            "Where should the activity be performed?",
+            "How should the activity be performed?",
+            "When should the activity be performed?"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Means questions challenge the method used to perform the activity.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,10 +90,10 @@
           "id": "ws-question-007",
           "question": "Why is a secondary question such as 'What else could be done?' asked?",
           "options": [
-            "To repeat the original method without thought",
-            "To calculate standard time",
-            "To avoid developing alternatives",
-            "To explore alternatives after the existing activity has been challenged"
+            "To confirm that the current method has no unnecessary work",
+            "To calculate the time required for the existing method",
+            "To assign responsibility for carrying out the current method",
+            "To explore alternative ways of achieving the required result"
           ],
           "answer": 3,
           "explanation": "Secondary questions help generate alternative ways of carrying out necessary work.",
@@ -103,10 +103,10 @@
           "id": "ws-question-008",
           "question": "Which sequence best describes the questioning technique?",
           "options": [
-            "Ask only who performs the task and stop",
-            "Ask primary questions to challenge the current method, then secondary questions to explore alternatives",
-            "Select a new method before recording facts",
-            "Calculate allowances before defining the job"
+            "Develop alternative methods first, then record the current facts",
+            "Challenge the existing facts with primary questions, then use secondary questions to explore alternatives",
+            "Evaluate the proposed method, then identify the purpose of each activity",
+            "Define the new method before questioning the existing sequence"
           ],
           "answer": 1,
           "explanation": "Critical examination first challenges existing facts and then explores possible alternatives.",
@@ -116,12 +116,12 @@
           "id": "ws-question-009",
           "question": "An analyst asks, 'Why is this component inspected here?' Which category is being examined?",
           "options": [
-            "Means",
-            "Sequence",
-            "Worker skill",
-            "Place"
+            "Why is the inspection required?",
+            "Where should the inspection be performed?",
+            "When should the inspection be performed?",
+            "How should the inspection be performed?"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "The question challenges the location at which inspection is carried out.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-question-010",
           "question": "An analyst asks, 'Why is this inspection required at all?' Which category is being examined?",
           "options": [
-            "Purpose",
-            "Place",
-            "Sequence",
-            "Means"
+            "Where should the inspection be performed?",
+            "When should the inspection take place?",
+            "How should the inspection be carried out?",
+            "Why is the inspection necessary?"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "The question challenges the reason for doing the inspection.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,10 +142,10 @@
           "id": "ws-question-011",
           "question": "An analyst asks, 'Why is the material moved before the drilling operation?' Which category is being examined?",
           "options": [
-            "Purpose",
-            "Place",
-            "Sequence",
-            "Means"
+            "Why is the material moved before drilling?",
+            "Where should the material be stored before drilling?",
+            "When should the material be moved relative to the drilling operation?",
+            "How should the material be moved to the drilling station?"
           ],
           "answer": 2,
           "explanation": "The question challenges the order in which activities are performed.",
@@ -155,12 +155,12 @@
           "id": "ws-question-012",
           "question": "An analyst asks, 'Why is this component carried by hand instead of using a trolley?' Which category is being examined?",
           "options": [
-            "Purpose",
-            "Means",
-            "Place",
-            "Sequence"
+            "How should the component be moved to the next operation?",
+            "Why is the component moved to the next operation?",
+            "Where should the component be transferred?",
+            "When should the component be transferred?"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "The question challenges the means or method used to move the component.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-question-013",
           "question": "After asking why a task is done, which secondary question explores a different purpose?",
           "options": [
-            "Where is the worker's home?",
+            "Where else could the activity be performed?",
+            "When else could the activity be scheduled?",
             "What else could achieve the required result?",
-            "How old is the machine?",
-            "When is the next holiday?"
+            "How else could the activity be carried out?"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The secondary question seeks an alternative way to achieve the same purpose.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-question-014",
           "question": "Which question is best for examining whether an activity can be combined with another?",
           "options": [
-            "Who has the longest service?",
-            "What is the equipment's colour?",
-            "How much tax was paid?",
-            "What else could be done at the same time or place?"
+            "What else could be done at the same time or place?",
+            "Why is the second activity required?",
+            "Who is responsible for the second activity?",
+            "When was the second activity introduced?"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Combining activities is explored by considering what other work can be carried out together.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,12 +194,12 @@
           "id": "ws-question-015",
           "question": "Which question is most useful for investigating a better location?",
           "options": [
+            "What else could achieve the same result?",
             "Where else could the activity be carried out?",
-            "Why is the product sold?",
-            "Who approved the payroll?",
-            "What is the worker's age?"
+            "When else could the activity be performed?",
+            "How else could the activity be carried out?"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "A secondary place question explores alternative locations.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-question-016",
           "question": "Which question is most useful for investigating a better order of operations?",
           "options": [
-            "How much did the machine cost?",
-            "Who designed the factory logo?",
-            "When else could the activity be performed?",
-            "Where is the finished product sold?"
+            "Where else could the activity be located?",
+            "What other result could the activity achieve?",
+            "How else could the activity be performed?",
+            "When else could the activity be performed in the sequence?"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "A secondary sequence question examines alternative timing and order.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,12 +220,12 @@
           "id": "ws-question-017",
           "question": "Which question is most useful for investigating an alternative method?",
           "options": [
-            "What is the annual demand?",
-            "Who owns the land?",
             "How else could the activity be performed?",
-            "When is the accounting year closed?"
+            "Where else could the activity be located?",
+            "When else could the activity be performed?",
+            "What other purpose could the activity serve?"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "A secondary means question prompts alternatives to the existing method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -233,12 +233,12 @@
           "id": "ws-question-018",
           "question": "A chart records a duplicate transfer between two adjacent workstations. Which conclusion should follow critical examination?",
           "options": [
-            "Assume every transfer is necessary",
-            "Determine whether the transfer can be eliminated or the layout changed",
-            "Increase the distance between stations",
-            "Ignore the chart and retain the method"
+            "Increase the transfer frequency to improve material flow",
+            "Retain both transfers and add an inspection between them",
+            "Determine whether the transfer is necessary and whether the layout can eliminate it",
+            "Measure the worker's performance rating during each transfer"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The transfer's purpose and necessity should be questioned before choosing an improvement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,12 +246,12 @@
           "id": "ws-question-019",
           "question": "Which of the following is the correct order of the primary question categories?",
           "options": [
-            "Means, purpose, cost and rating",
-            "Place, worker, machine and wage",
-            "Sequence, quality, finance and storage",
-            "Purpose, place, sequence and means"
+            "Purpose, sequence, place and means",
+            "Purpose, place, sequence and means",
+            "Place, purpose, means and sequence",
+            "Purpose, place, means and person"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "The four primary categories are purpose, place, sequence and means.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,12 +259,12 @@
           "id": "ws-question-020",
           "question": "Why should the analyst avoid accepting the existing method as necessary merely because it has been used for years?",
           "options": [
-            "Long-established practices may contain unnecessary or outdated activities",
-            "Age proves the method is optimal",
-            "A method cannot be changed after standardisation",
-            "The questioning technique applies only to new processes"
+            "Long-established methods should be retained to preserve consistency",
+            "A method used for years is already a standard method",
+            "A method should be changed only after the product design changes",
+            "Long-established methods may contain unnecessary or outdated activities"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Critical examination challenges established practice rather than treating it as automatically correct.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,12 +272,12 @@
           "id": "ws-question-021",
           "question": "Which improvement action follows when an activity is found unnecessary?",
           "options": [
-            "Relocate it without review",
-            "Eliminate it, provided required quality and safety are maintained",
-            "Repeat it twice",
-            "Increase its frequency"
+            "Combine the activity with another compatible operation",
+            "Rearrange the activity within the process sequence",
+            "Simplify the activity while retaining its necessary purpose",
+            "Eliminate the activity while maintaining required quality and safety"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "An unnecessary activity should be eliminated once its omission is shown to be acceptable.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,10 +285,10 @@
           "id": "ws-question-022",
           "question": "If two necessary activities can be carried out together without conflict, what improvement may be possible?",
           "options": [
-            "Eliminate both activities",
-            "Increase transport",
-            "Combine the activities",
-            "Add a waiting period"
+            "Eliminate both activities from the process",
+            "Rearrange the two activities without changing their methods",
+            "Combine the compatible activities into one coordinated operation",
+            "Simplify each activity while keeping them separate"
           ],
           "answer": 2,
           "explanation": "Combining compatible tasks can reduce separate handling or setup time.",
@@ -298,10 +298,10 @@
           "id": "ws-question-023",
           "question": "If activities must remain separate but their order is inefficient, which action is appropriate?",
           "options": [
-            "Rearrange the sequence",
-            "Eliminate all inspections",
-            "Increase storage",
-            "Ignore their dependency"
+            "Rearrange the sequence of the necessary activities",
+            "Eliminate one of the necessary activities",
+            "Combine the activities at the same workstation",
+            "Simplify the method used for each separate activity"
           ],
           "answer": 0,
           "explanation": "Rearranging the order can improve flow and reduce waiting or backtracking.",
@@ -311,12 +311,12 @@
           "id": "ws-question-024",
           "question": "If an activity is necessary but requires excessive effort, which improvement should be considered?",
           "options": [
-            "Repeat the activity",
-            "Add unnecessary movements",
-            "Move it farther away",
-            "Simplify the method"
+            "Eliminate the activity from the process",
+            "Simplify the method while retaining the required result",
+            "Combine it with an unrelated activity",
+            "Rearrange the entire production sequence"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Simplification reduces effort while retaining the required activity and result.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-question-025",
           "question": "Which statement best distinguishes primary and secondary questions?",
           "options": [
-            "Primary questions calculate time; secondary questions calculate wages",
-            "Primary questions apply only to people; secondary only to machines",
-            "They are identical questions asked twice",
-            "Primary questions challenge existing facts; secondary questions explore alternatives"
+            "Primary questions generate alternatives; secondary questions record existing facts",
+            "Primary questions establish time standards; secondary questions apply performance rating",
+            "Primary questions challenge existing facts; secondary questions explore alternatives",
+            "Primary questions select the job; secondary questions install the improved method"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "The two levels work together: challenge the current method, then develop alternative ways.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-question-026",
           "question": "Why should the questioning technique be applied to every recorded activity in turn?",
           "options": [
-            "To ensure all activities are eliminated",
-            "To increase chart length",
-            "To avoid overlooking unnecessary work and to make examination systematic",
-            "To avoid speaking to workers"
+            "To ensure every activity is eliminated from the method",
+            "To ensure each recorded activity is examined and unnecessary work is not overlooked",
+            "To replace the need for observing the current method",
+            "To apply the same improvement to every activity regardless of purpose"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Systematic questioning prevents selective analysis and helps examine the complete method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -351,11 +351,11 @@
           "question": "An analyst asks, 'Who is best placed to perform this task?' Which dimension is being explored?",
           "options": [
             "Purpose",
-            "Person",
             "Place",
-            "Sequence"
+            "Sequence",
+            "Person"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "The person dimension considers who should perform the activity and whether another person or role is more suitable.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,10 +363,10 @@
           "id": "ws-question-028",
           "question": "Which is a useful follow-up to 'Who does this activity now?'",
           "options": [
-            "Who else could do it, and with what training or responsibility?",
-            "What is the machine's purchase date?",
-            "Where is the company registered?",
-            "How many units are in the warehouse?"
+            "Who else could perform the task, and what skill or training would be required?",
+            "Where else could the task be located?",
+            "When else could the task be performed?",
+            "How else could the task be performed?"
           ],
           "answer": 0,
           "explanation": "The secondary person question explores alternative allocation while considering competence and responsibilities.",
@@ -376,12 +376,12 @@
           "id": "ws-question-029",
           "question": "The analyst finds the current method has unnecessary walking and awkward reaches. Which principles should guide the proposed alternative?",
           "options": [
-            "Higher material storage only",
-            "More frequent delays",
+            "Performance rating and allowance calculation",
             "Movement economy and suitable workplace arrangement",
-            "Larger production batches regardless of need"
+            "Work sampling and random observation",
+            "Production scheduling and inventory control"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "An improved method should simplify movement and arrange the workplace to support safe, efficient work.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-question-030",
           "question": "Which statement about critical examination is correct?",
           "options": [
-            "It is the final step after installing a new method",
-            "It is only a way to criticise worker performance",
-            "It replaces the need to record facts",
-            "It is a disciplined method of questioning, not merely collecting opinions"
+            "It is an informal discussion that replaces workplace observation",
+            "It is a time-measurement procedure based on random samples",
+            "It is a structured method of questioning facts, not merely collecting opinions",
+            "It is a way to assign responsibility without examining the method"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Critical examination uses the recorded facts as the basis for structured analysis and improvement.",
           "source": "Original practice question; not a verified previous-year question."
         }
