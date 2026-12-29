@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-stepping-stone-method",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-teppingstone-001",
+          "question": "The stepping-stone method evaluates an empty cell using:",
+          "options": [
+            "A closed loop through occupied cells",
+            "A shortest path between sources",
+            "A diagonal assignment",
+            "A dummy row"
+          ],
+          "answer": 0,
+          "explanation": "A closed path is formed by alternating horizontal and vertical moves.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-teppingstone-002",
+          "question": "The signs in a stepping-stone loop are assigned:",
+          "options": [
+            "Alternately plus and minus, starting plus at the entering cell",
+            "All plus",
+            "All minus",
+            "By row order"
+          ],
+          "answer": 0,
+          "explanation": "Alternating signs calculate the net cost change for a unit shift.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-teppingstone-003",
+          "question": "For minimisation, if every empty-cell improvement index is non-negative, the solution is:",
+          "options": [
+            "Infeasible",
+            "Optimal",
+            "Unbalanced",
+            "Degenerate"
+          ],
+          "answer": 1,
+          "explanation": "No loop offers a cost reduction.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
