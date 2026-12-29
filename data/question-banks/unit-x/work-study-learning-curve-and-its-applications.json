@@ -12,10 +12,10 @@
           "id": "ws-learn-001",
           "question": "What does a learning curve generally show in repetitive production?",
           "options": [
-            "The time per unit always increases with production",
-            "The time or effort required per unit tends to decrease as cumulative experience increases",
-            "The output must remain constant",
-            "The quality of every product declines"
+            "Time per unit increases as cumulative output increases",
+            "Time or effort per unit tends to decrease as cumulative experience increases",
+            "Time per unit remains constant after the first production cycle",
+            "Total production time decreases by the same amount for every additional unit"
           ],
           "answer": 1,
           "explanation": "Learning through repeated performance often reduces time per unit as experience accumulates.",
@@ -25,9 +25,9 @@
           "id": "ws-learn-002",
           "question": "Which axis is commonly used for cumulative experience on a learning-curve graph?",
           "options": [
-            "Worker's annual salary",
-            "Machine purchase price",
-            "Factory floor area",
+            "Number of units produced per shift",
+            "Elapsed production time per unit",
+            "Cumulative labour hours used",
             "Cumulative number of units produced"
           ],
           "answer": 3,
@@ -39,9 +39,9 @@
           "question": "Which variable is commonly plotted on the vertical axis of a time-based learning curve?",
           "options": [
             "Time per unit or cumulative average time per unit",
-            "Number of workers in the factory",
-            "Total building area",
-            "Product selling price"
+            "Cumulative number of units produced",
+            "Total labour hours for the complete batch",
+            "Percentage of machine utilisation"
           ],
           "answer": 0,
           "explanation": "A time-based learning curve depicts how time per unit or cumulative average time changes with experience.",
@@ -51,10 +51,10 @@
           "id": "ws-learn-004",
           "question": "What is the typical shape of a learning curve for a new repetitive task?",
           "options": [
-            "Time increases linearly without limit",
-            "Time remains exactly constant from the first unit",
+            "Time decreases by an equal amount after every additional unit",
+            "Time remains constant until the final production batch",
             "Time decreases rapidly at first and then the rate of improvement slows",
-            "Time falls to zero after two units"
+            "Time increases as operators become more familiar with the task"
           ],
           "answer": 2,
           "explanation": "Learning often produces rapid early improvement followed by progressively smaller gains.",
@@ -64,10 +64,10 @@
           "id": "ws-learn-005",
           "question": "What is meant by an 80% learning curve in the cumulative-average model?",
           "options": [
-            "Each additional unit reduces time by 80%",
-            "The first unit takes 80% of a minute",
-            "Each doubling of cumulative production reduces cumulative average time per unit to 80% of its previous value",
-            "Output increases by exactly 80 units"
+            "Each doubling reduces cumulative average time by 80% of its previous value",
+            "Each additional unit reduces time to 80% of the preceding unit",
+            "Each doubling reduces cumulative average time to 80% of its previous value",
+            "The first unit requires 80% of the time required for the second unit"
           ],
           "answer": 2,
           "explanation": "The learning percentage compares cumulative average time after a doubling with the prior cumulative average.",
@@ -78,9 +78,9 @@
           "question": "Under an 80% cumulative-average learning curve, the first-unit time is 100 minutes. What is the cumulative average time after two units?",
           "options": [
             "80 minutes",
-            "100 minutes",
             "20 minutes",
-            "120 minutes"
+            "100 minutes",
+            "64 minutes"
           ],
           "answer": 0,
           "explanation": "After the first doubling, cumulative average time becomes 100 × 0.80 = 80 minutes.",
@@ -91,8 +91,8 @@
           "question": "Under the same 80% curve, what is the cumulative average time after four units?",
           "options": [
             "80 minutes",
+            "51.2 minutes",
             "40 minutes",
-            "20 minutes",
             "64 minutes"
           ],
           "answer": 3,
@@ -105,8 +105,8 @@
           "options": [
             "64 minutes",
             "51.2 minutes",
-            "80 minutes",
-            "40 minutes"
+            "40.96 minutes",
+            "48 minutes"
           ],
           "answer": 1,
           "explanation": "The next doubling gives 64 × 0.80 = 51.2 minutes.",
@@ -116,12 +116,12 @@
           "id": "ws-learn-009",
           "question": "If the first unit takes 100 minutes and the 80% learning curve gives a cumulative average of 80 minutes after two units, what is the total time for the first two units?",
           "options": [
-            "160 minutes",
             "80 minutes",
-            "180 minutes",
-            "200 minutes"
+            "100 minutes",
+            "200 minutes",
+            "160 minutes"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Total time = cumulative average × cumulative units = 80 × 2 = 160 minutes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-learn-010",
           "question": "Under the same 80% curve, the cumulative average at four units is 64 minutes. What is the total time for the first four units?",
           "options": [
-            "64 minutes",
-            "200 minutes",
             "256 minutes",
+            "160 minutes",
+            "64 minutes",
             "320 minutes"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Total time = 64 × 4 = 256 minutes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,12 +142,12 @@
           "id": "ws-learn-011",
           "question": "Which is a major cause of learning-curve improvement?",
           "options": [
-            "Increasing the number of avoidable movements",
-            "Reducing all quality checks",
-            "Increasing material transport distance",
-            "Improved familiarity, coordination and skill through repetition"
+            "An increase in avoidable handling and unnecessary motions",
+            "A reduction in product quality requirements",
+            "Improved familiarity, coordination and skill through repetition",
+            "An increase in machine depreciation over the production run"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Practice improves familiarity and coordination, reducing the time required for repeated work.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,10 +155,10 @@
           "id": "ws-learn-012",
           "question": "Which factor can affect the steepness of a learning curve?",
           "options": [
-            "Product colour only",
+            "The colour and physical size of the finished product",
             "Task complexity and the amount of training or experience",
-            "Factory address",
-            "Worker uniform size"
+            "The selling price and annual demand",
+            "The building area occupied by the production department"
           ],
           "answer": 1,
           "explanation": "Complexity, training and the nature of the task influence the rate of learning.",
@@ -168,12 +168,12 @@
           "id": "ws-learn-013",
           "question": "Why does the rate of improvement often slow after initial production?",
           "options": [
-            "Workers necessarily become less skilled after two units",
-            "The task becomes unrelated to production",
-            "The curve is required to become vertical",
-            "The easiest learning gains have already been achieved and further improvements become smaller"
+            "Workers stop learning after the first doubling of production",
+            "The easiest learning gains have been achieved and later improvements become smaller",
+            "The standard time is reduced by the same number of minutes every day",
+            "The product design necessarily becomes more complex after initial production"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Early gains from familiarisation are often large; later refinements tend to be smaller.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-learn-014",
           "question": "Which application uses learning-curve information?",
           "options": [
-            "Estimating labour time and cost for future production quantities",
-            "Determining the chemical composition of raw material",
-            "Selecting the colour of equipment",
-            "Calculating factory land tax"
+            "Determining the chemical composition of the raw material",
+            "Selecting the inspection symbol for a process chart",
+            "Calculating the machine's rated power",
+            "Estimating labour time and cost for future production quantities"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Learning curves help forecast time, labour requirements and costs as cumulative output increases.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,12 +194,12 @@
           "id": "ws-learn-015",
           "question": "Which statement about learning curves is correct?",
           "options": [
-            "They guarantee the same improvement in every type of work",
-            "They apply only to non-repetitive one-off tasks",
             "They are useful for repetitive tasks where experience can improve performance",
-            "They mean that standard time must decrease every day"
+            "They apply equally to every non-repetitive activity",
+            "They guarantee the same learning rate for every worker",
+            "They are used only to estimate machine depreciation"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Learning curves are most relevant where repetition and experience influence performance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-learn-016",
           "question": "A company observes that cumulative average time decreases after each doubling of production. What does this indicate?",
           "options": [
-            "The product quality must be falling",
+            "The production method has necessarily become less efficient",
+            "The number of workers has increased in the same proportion",
             "A learning effect is occurring",
-            "The machine is necessarily underloaded",
-            "The workers are receiving fewer instructions"
+            "The unit time has become independent of cumulative experience"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Decreasing cumulative average time with experience is characteristic of learning-curve behaviour.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,8 +220,8 @@
           "id": "ws-learn-017",
           "question": "Which measure is used in the traditional learning-curve model to describe improvement after each doubling?",
           "options": [
-            "Performance rating only",
-            "Personal allowance",
+            "Performance rating",
+            "Allowance percentage",
             "Learning percentage",
             "Machine utilisation factor"
           ],
@@ -233,12 +233,12 @@
           "id": "ws-learn-018",
           "question": "A 90% learning curve has an average time of 50 minutes at a given cumulative production level. What is the expected average after the next doubling?",
           "options": [
-            "45 minutes",
-            "55 minutes",
             "40 minutes",
-            "90 minutes"
+            "45 minutes",
+            "50 minutes",
+            "55 minutes"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "After doubling, the cumulative average becomes 50 × 0.90 = 45 minutes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,12 +246,12 @@
           "id": "ws-learn-019",
           "question": "A 75% learning curve has a cumulative average of 40 minutes before a doubling. What is the expected average after doubling?",
           "options": [
+            "25 minutes",
             "35 minutes",
-            "30 minutes",
             "45 minutes",
-            "53.3 minutes"
+            "30 minutes"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "After doubling, average time = 40 × 0.75 = 30 minutes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,12 +259,12 @@
           "id": "ws-learn-020",
           "question": "Which statement describes the cumulative-average learning model?",
           "options": [
-            "Only the last unit's time is used",
-            "Total time is constant for all production quantities",
-            "The learning percentage is an allowance added to basic time",
-            "The average time per unit for all units produced to date follows the learning percentage after doublings"
+            "Cumulative average time for all units produced to date follows the learning percentage after doublings",
+            "Only the time for the latest unit is multiplied by the learning percentage",
+            "Total production time remains constant at every cumulative output level",
+            "The learning percentage is added to the basic time as an allowance"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "The cumulative-average model applies the learning percentage to the average time across all units produced so far.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,12 +272,12 @@
           "id": "ws-learn-021",
           "question": "If cumulative average time after four units is 64 minutes, what is the total time for those four units?",
           "options": [
-            "256 minutes",
             "64 minutes",
+            "256 minutes",
             "128 minutes",
             "320 minutes"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Total time equals cumulative average multiplied by cumulative quantity: 64 × 4 = 256 minutes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,12 +285,12 @@
           "id": "ws-learn-022",
           "question": "Which is a sensible use of learning-curve forecasts in project planning?",
           "options": [
-            "Assuming no training is needed",
-            "Determining the product's statutory tax rate",
-            "Predicting the colour of finished parts",
-            "Estimating how labour hours may change as a team gains experience"
+            "Determining the exact material quantity required for a finished unit",
+            "Establishing the performance rating of each worker without observation",
+            "Estimating how labour hours may change as a team gains experience",
+            "Calculating the annual depreciation of production equipment"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Learning-curve forecasts support labour and schedule estimates as experience accumulates.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-learn-023",
           "question": "Which condition may weaken the applicability of a historical learning curve to a new production run?",
           "options": [
-            "The same task and method are repeated",
-            "The same learning conditions continue",
             "A major change in product design, method or technology",
-            "The same unit definition is maintained"
+            "Repeating the same task under similar working conditions",
+            "Using the same unit definition and production sequence",
+            "Continuing the same training and supervision arrangements"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "A significant change in method or design can invalidate the earlier learning relationship.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,12 +311,12 @@
           "id": "ws-learn-024",
           "question": "Why should product quality be considered when applying a learning curve?",
           "options": [
-            "Quality is unrelated to learning",
-            "Reduced time is not a genuine improvement if it is achieved by sacrificing required quality",
-            "The learning percentage directly measures defects",
-            "A lower time always proves better quality"
+            "Quality can be ignored if cumulative average time decreases",
+            "The learning percentage directly measures the defect rate",
+            "A lower unit time always guarantees higher product quality",
+            "Reduced time is not a genuine improvement if required quality is sacrificed"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Performance improvements should be assessed alongside quality and other required standards.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-learn-025",
           "question": "Which factor can reduce the time needed to reach a stable performance level?",
           "options": [
-            "Frequent changes in method without training",
-            "Effective training and clear work instructions",
-            "Unclear tool locations",
-            "Repeated supply interruptions"
+            "Frequent changes in method without instruction",
+            "Unclear tool locations and inconsistent part presentation",
+            "Repeated interruptions in material supply",
+            "Effective training and clear work instructions"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Training and clear instructions can accelerate familiarisation and consistent performance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,10 +337,10 @@
           "id": "ws-learn-026",
           "question": "Which statement about learning and repetition is most accurate?",
           "options": [
-            "Every worker learns at exactly the same rate",
-            "Learning always continues at a constant percentage per day",
+            "Every worker improves by the same percentage on every production day",
+            "Learning continues at a constant number of minutes per unit",
             "Repeated practice can improve speed and consistency, but the rate of improvement varies",
-            "Practice removes the need for a defined method"
+            "Practice removes the need for a defined work method"
           ],
           "answer": 2,
           "explanation": "Learning effects vary by task and person; the model is an empirical planning aid.",
@@ -350,12 +350,12 @@
           "id": "ws-learn-027",
           "question": "A 85% learning curve means that after each doubling of cumulative output, cumulative average time becomes:",
           "options": [
-            "85% of its previous value",
             "15% of its previous value",
-            "115% of its previous value",
-            "The same as its previous value"
+            "85% of its previous value",
+            "100% of its previous value",
+            "115% of its previous value"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "The learning percentage is the retained proportion of average time after a doubling.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-learn-028",
           "question": "If the cumulative average after two units is 80 minutes under a 80% curve, what is the expected cumulative average after four units?",
           "options": [
+            "64 minutes",
             "80 minutes",
-            "100 minutes",
-            "40 minutes",
-            "64 minutes"
+            "51.2 minutes",
+            "40 minutes"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "A further doubling gives 80 × 0.80 = 64 minutes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,10 +376,10 @@
           "id": "ws-learn-029",
           "question": "What is a key limitation of using a learning curve without checking production conditions?",
           "options": [
-            "The curve cannot represent any time reduction",
-            "The curve always predicts exact time",
+            "A learning curve cannot represent any reduction in unit time",
+            "The learning percentage is independent of production conditions",
             "The estimate may be unreliable if the task, method, workforce or technology changes",
-            "The curve measures only material quantities"
+            "The curve always predicts the exact time for every future unit"
           ],
           "answer": 2,
           "explanation": "A learning curve is based on a particular production context; significant changes may alter the learning pattern.",
@@ -389,12 +389,12 @@
           "id": "ws-learn-030",
           "question": "Which statement best summarises the learning curve?",
           "options": [
-            "It models how cumulative average time or effort can fall as experience and repetition increase",
-            "It is a chart of random observations of machine idle time",
-            "It determines allowances for personal needs",
-            "It records only the sequence of process symbols"
+            "It estimates the proportion of machine time spent idle from random observations",
+            "It records the sequence of operations and inspections in a product",
+            "It determines the allowances added to basic time",
+            "It models how cumulative average time or effort can fall as experience and repetition increase"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "The curve represents improvement in performance with accumulated experience.",
           "source": "Original practice question; not a verified previous-year question."
         }
