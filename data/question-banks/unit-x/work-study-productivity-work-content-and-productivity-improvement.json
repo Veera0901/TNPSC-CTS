@@ -25,12 +25,12 @@
           "id": "ws-prod-002",
           "question": "A workshop increases production from 400 to 500 units. Labour input also rises from 10 to 12.5 labour-hours. What happens to labour productivity?",
           "options": [
-            "Remains at 40 units per labour-hour",
             "Rises from 40 to 50 units per labour-hour",
+            "Remains at 40 units per labour-hour",
             "Falls from 40 to 32 units per labour-hour",
             "Rises from 40 to 45 units per labour-hour"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Before the change, productivity = 400 ÷ 10 = 40 units per labour-hour. After the change, it = 500 ÷ 12.5 = 40 units per labour-hour. Production increased, but labour productivity remained the same.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -39,11 +39,11 @@
           "question": "A factory produces 720 acceptable components using 36 labour-hours. Calculate labour productivity.",
           "options": [
             "18 components per labour-hour",
-            "20 components per labour-hour",
             "21 components per labour-hour",
+            "20 components per labour-hour",
             "24 components per labour-hour"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Labour productivity = output ÷ labour-hours = 720 ÷ 36 = 20 acceptable components per labour-hour.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -53,10 +53,10 @@
           "options": [
             "1.20",
             "1.35",
-            "1.40",
-            "1.50"
+            "1.50",
+            "1.40"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Total input value = 18,000 + 28,000 + 6,000 + 8,000 = ₹60,000. Total productivity = output value ÷ total input value = 84,000 ÷ 60,000 = 1.40.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -78,11 +78,11 @@
           "question": "A company generates output worth ₹90,000 using labour costing ₹30,000 and materials costing ₹30,000. What is its multifactor productivity based on these two inputs?",
           "options": [
             "1.40",
-            "1.45",
             "1.50",
+            "1.45",
             "1.60"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "The selected combined input value is ₹30,000 + ₹30,000 = ₹60,000. Multifactor productivity = ₹90,000 ÷ ₹60,000 = 1.50. Only the labour and material inputs specified are included in this measure.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -104,11 +104,11 @@
           "question": "Which situation clearly represents an improvement in productivity, assuming the output quality is maintained?",
           "options": [
             "The same input produces more acceptable output",
-            "The same acceptable output is achieved with less input",
             "Output and input increase by the same proportion",
-            "The same input produces less acceptable output"
+            "The same input produces less acceptable output",
+            "The same acceptable output is achieved with less input"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Productivity improves when the same acceptable output is obtained with fewer resources, because the output-to-input ratio increases.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -130,11 +130,11 @@
           "question": "In work study, basic work content is best defined as:",
           "options": [
             "Observed time including all delays under current conditions",
-            "Standard time including personal and fatigue allowances",
             "The theoretical minimum time under ideal design and method conditions",
+            "Standard time including personal and fatigue allowances",
             "Normal time adjusted to the standard performance rating"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Basic work content is the theoretical minimum time required when product or service design and the method are ideal and no working time is lost, apart from legitimate rest pauses.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -143,11 +143,11 @@
           "question": "A component can theoretically be manufactured in 4 minutes with a perfect design, an ideal method and no avoidable time loss. This 4-minute value represents:",
           "options": [
             "Excess work content due to product design",
-            "Basic work content",
             "Ineffective time due to management",
+            "Basic work content",
             "Unavoidable delay allowance"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The stated conditions describe the ideal theoretical minimum. Therefore, the 4 minutes is the basic work content of the component.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-prod-012",
           "question": "A product is designed with many non-standard parts, so assembly requires frequent changes of tools and extra fitting operations. This mainly adds work content because of:",
           "options": [
-            "Excess work content due to product design or specification",
             "Excess work content due to the method of operation",
             "Ineffective time due to management",
-            "Ineffective time within the worker's control"
+            "Ineffective time within the worker's control",
+            "Excess work content due to product design or specification"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Non-standard parts and unnecessary product variety can make assembly more complicated and prevent efficient production methods. This is excess work content arising from product design or specification.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-prod-013",
           "question": "An operator makes repeated unnecessary movements because the workplace layout and operation sequence are poorly arranged. This mainly represents:",
           "options": [
+            "Excess work content due to an inefficient method",
             "Basic work content",
             "Excess work content due to product design",
-            "Ineffective time due to management",
-            "Excess work content due to an inefficient method"
+            "Ineffective time due to management"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Unnecessary movement caused by a poor layout or sequence is work added by an inefficient method of operation. Method improvement can reduce this excess work content.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -182,11 +182,11 @@
           "question": "An operator remains idle because raw materials were not delivered to the workstation due to poor production planning. This is an example of:",
           "options": [
             "Ineffective time within the worker's control",
-            "Excess work content due to the method",
             "Ineffective time due to management shortcomings",
+            "Excess work content due to the method",
             "Basic work content"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "The worker is ready to perform the task, but poor planning or material supply prevents work from proceeding. This is ineffective time attributable to management shortcomings.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -195,11 +195,11 @@
           "question": "Which situation is the clearest example of ineffective time within the worker's control?",
           "options": [
             "Ineffective time due to management shortcomings",
-            "Ineffective time within the worker's control",
             "Unavoidable delay inherent in the process",
+            "Ineffective time within the worker's control",
             "Excess work content due to method"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Repeated avoidable lateness by the worker, when it is not caused by work-system conditions, is an example of ineffective time within the worker's control.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-prod-016",
           "question": "A machine breaks down frequently because the organisation has neglected preventive maintenance. The resulting idle time is classified as:",
           "options": [
-            "Ineffective time due to management shortcomings",
             "Ineffective time within the worker's control",
             "Unavoidable delay allowance",
-            "Excess work content due to product design"
+            "Excess work content due to product design",
+            "Ineffective time due to management shortcomings"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Maintenance policy and equipment upkeep are management responsibilities. Downtime caused by neglected preventive maintenance is therefore ineffective time due to management shortcomings.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,12 +220,12 @@
           "id": "ws-prod-017",
           "question": "A drawing specifies unnecessarily tight tolerances, requiring extra machining even though the tighter limits are not functionally needed. This mainly causes:",
           "options": [
+            "Excess work content due to product specification",
             "Excess work content due to an inefficient method",
             "Ineffective time due to management",
-            "Ineffective time within the worker's control",
-            "Excess work content due to product specification"
+            "Ineffective time within the worker's control"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Unnecessarily tight tolerances can demand additional machining and inspection. This increases work content because of the product's design or specification.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -234,11 +234,11 @@
           "question": "Which expression represents the total time of an operation under existing conditions in the work-study model?",
           "options": [
             "Basic work content plus worker-controlled ineffective time only",
-            "Basic work content plus excess work content, excluding all ineffective time",
             "Basic work content, excess work content and ineffective time due to management and workers",
+            "Basic work content plus excess work content, excluding all ineffective time",
             "Excess work content plus ineffective time, excluding basic work content"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "The total time under existing conditions includes basic work content, work added by product design or specification, work added by inefficient methods, ineffective time due to management, and ineffective time within the worker's control.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -247,11 +247,11 @@
           "question": "Which statement correctly distinguishes total work content from total time of an operation under existing conditions?",
           "options": [
             "Total work content includes basic, excess and ineffective time; total operation time excludes allowances",
-            "Total work content includes basic and excess work content; existing operation time also includes ineffective time",
             "Total work content includes only basic time; existing operation time includes excess work only",
+            "Total work content includes basic and excess work content; existing operation time also includes ineffective time",
             "Total work content includes management delay; existing operation time excludes worker delay"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Total work content consists of basic work content plus excess work content added by design or methods. Total operation time under existing conditions also includes ineffective time due to management and workers.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,12 +259,12 @@
           "id": "ws-prod-020",
           "question": "Which technique is most directly used to examine and improve an inefficient sequence of operations and unnecessary movements?",
           "options": [
-            "Method study",
             "Time study",
             "Work sampling",
-            "Operation process charting"
+            "Operation process charting",
+            "Method study"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Method study records and critically examines how work is performed so that unnecessary activities and movements can be eliminated and a more effective method developed.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,12 +272,12 @@
           "id": "ws-prod-021",
           "question": "Which action is most directly aimed at reducing excess work content caused by non-standard product components?",
           "options": [
+            "Standardise components where functional requirements allow",
             "Introduce a new handling method without changing component variety",
             "Increase preventive maintenance frequency",
-            "Standardise components where functional requirements allow",
             "Increase inspection frequency at each assembly stage"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Standardisation reduces unnecessary variety and can support larger batches, simpler assembly and more economical production methods, provided the product's functional requirements are met.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -300,10 +300,10 @@
           "options": [
             "Increase final inspection frequency without changing the process",
             "Increase the production rate while accepting the same defect causes",
-            "Separate defective parts for repeated rework without correcting causes",
-            "Identify and eliminate the causes of defects and rework"
+            "Identify and eliminate the causes of defects and rework",
+            "Separate defective parts for repeated rework without correcting causes"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Defects and rework consume labour, materials and machine time without adding acceptable output. Correcting the root causes improves the ratio of acceptable output to input.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,12 +311,12 @@
           "id": "ws-prod-024",
           "question": "On an assembly line, one workstation consistently limits the output of the entire line. Which action is most appropriate for improving line productivity?",
           "options": [
-            "Study the constraint and balance work content across stations",
             "Increase buffer inventory ahead of the constraint without changing the process",
             "Increase the speed of non-bottleneck stations only",
-            "Assign the same workload to every station regardless of cycle time"
+            "Assign the same workload to every station regardless of cycle time",
+            "Study the constraint and balance work content across stations"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "The bottleneck constrains line output. Analysing task times and balancing work can reduce the constraint and unnecessary waiting at other stations.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-prod-025",
           "question": "An operator repeatedly reaches awkwardly for tools stored far from the point of use. Which improvement is most appropriate?",
           "options": [
+            "Reposition frequently used tools within the normal reach area",
             "Introduce a two-handed chart before changing the tool arrangement",
             "Rotate the operator between unrelated tasks",
-            "Reposition frequently used tools within the normal reach area",
             "Increase the distance between the tool rack and the workstation"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "An ergonomic layout reduces unnecessary movement and awkward postures. Frequently used tools should be positioned for safe, convenient access; legitimate rest requirements should not be removed.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-prod-027",
           "question": "A material travels a long distance between two consecutive operations because the machines are badly located. Which action directly addresses this source of waste?",
           "options": [
-            "Rearrange the workstation layout to shorten the material route",
             "Increase batch size so each transfer carries more material",
             "Add a separate inspection before every movement",
+            "Rearrange the workstation layout to shorten the material route",
             "Introduce a new performance-rating scale for material handlers"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "A better layout can shorten travel distance and reduce unnecessary material handling time. This improves the method and reduces avoidable work.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -364,11 +364,11 @@
           "question": "A department produces 800 units using 80 labour-hours. After improvement, it produces the same 800 units using 64 labour-hours. What is the percentage increase in labour productivity?",
           "options": [
             "20%",
-            "25%",
             "27.5%",
-            "30%"
+            "30%",
+            "25%"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Initial productivity = 800 ÷ 80 = 10 units per labour-hour. New productivity = 800 ÷ 64 = 12.5 units per labour-hour. Percentage increase = [(12.5 − 10) ÷ 10] × 100 = 25%.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -378,10 +378,10 @@
           "options": [
             "Total claims received per staff-hour",
             "Total claims closed per employee, irrespective of correctness",
-            "Staff-hours consumed per claim received",
-            "Correctly completed claims per staff-hour"
+            "Correctly completed claims per staff-hour",
+            "Staff-hours consumed per claim received"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "A suitable service productivity measure relates completed, acceptable output to an input such as staff-hours. Including correctness helps prevent a higher count of poorly completed claims from appearing as an improvement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -391,10 +391,10 @@
           "options": [
             "Compare total output only, even if the input boundary changes",
             "Compare labour-hours alone without considering output quality or mix",
-            "Use consistent output and input definitions and account for changes in mix and quality",
-            "Compare sales value before the change with employee count afterwards"
+            "Compare sales value before the change with employee count afterwards",
+            "Use consistent output and input definitions and account for changes in mix and quality"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "A valid comparison uses consistent measurement boundaries and definitions. Changes in product mix, acceptable quality, working hours or input categories should be accounted for so that the result reflects a genuine productivity change.",
           "source": "Original practice question; not a verified previous-year question."
         }
