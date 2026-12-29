@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-johnson-s-rule",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-johnson-001",
+          "question": "Johnson's rule is classically used to sequence jobs through:",
+          "options": [
+            "Two machines in the same order for every job",
+            "One machine with arbitrary release dates",
+            "Two unrelated machines with different job routes",
+            "Three machines with no restrictions"
+          ],
+          "answer": 0,
+          "explanation": "Johnson's rule applies to a two-machine flow-shop problem in which every job visits machine 1 then machine 2.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-002",
+          "question": "At each step of Johnson's rule, the smallest processing time among all unscheduled jobs on both machines is found. If it occurs on machine 1, the job is placed:",
+          "options": [
+            "In the latest available position",
+            "At the centre of the sequence",
+            "In the earliest available position",
+            "Immediately after the job with the largest time"
+          ],
+          "answer": 2,
+          "explanation": "A minimum on the first machine is placed in the earliest open position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-003",
+          "question": "If the smallest remaining processing time occurs on machine 2, Johnson's rule places that job:",
+          "options": [
+            "At the earliest open position",
+            "At the latest open position",
+            "At a random position",
+            "Immediately before the previous job"
+          ],
+          "answer": 1,
+          "explanation": "A minimum on the second machine is placed in the latest open position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-004",
+          "question": "Johnson's rule seeks to minimise the:",
+          "options": [
+            "Total setup cost of all machines",
+            "Average inventory value",
+            "Number of jobs in the system",
+            "Makespan for a two-machine flow shop under its assumptions"
+          ],
+          "answer": 3,
+          "explanation": "The rule obtains a sequence that minimises total elapsed time (makespan) for the classical two-machine flow shop.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-005",
+          "question": "Which condition is necessary for the standard Johnson two-machine formulation?",
+          "options": [
+            "Jobs can skip machine 1 at random",
+            "Each job is processed first on machine 1 and then on machine 2",
+            "Each job has a different machine order",
+            "Processing times are unknown"
+          ],
+          "answer": 1,
+          "explanation": "The standard model assumes a common route M1 followed by M2 for all jobs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-006",
+          "question": "For a job with processing times (M1=3, M2=9), which side is used if 3 is the smallest remaining time?",
+          "options": [
+            "Earliest open position",
+            "Latest open position",
+            "Middle position only",
+            "No position until M2 is free"
+          ],
+          "answer": 0,
+          "explanation": "The minimum is on M1, so the job is placed as early as possible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-007",
+          "question": "For a job with processing times (M1=8, M2=2), if 2 is the smallest remaining time, where is it placed?",
+          "options": [
+            "Earliest open position",
+            "After every M1 minimum",
+            "Latest open position",
+            "It is omitted"
+          ],
+          "answer": 2,
+          "explanation": "The minimum occurs on M2, so the job occupies the latest open position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-008",
+          "question": "Which situation violates the basic Johnson flow-shop assumption?",
+          "options": [
+            "All jobs use M1 then M2",
+            "Processing times are known",
+            "Jobs are available for sequencing",
+            "One job requires M2 before M1 while others use M1 before M2"
+          ],
+          "answer": 3,
+          "explanation": "The standard rule assumes the same machine order for every job.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-009",
+          "question": "Four jobs have times A(3,8), B(12,4), C(7,6), D(5,9). Which job is placed first by Johnson's rule?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 0,
+          "explanation": "The minimum processing time is 3 on M1 for job A, so A is placed in the earliest position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-010",
+          "question": "For the data A(3,8), B(12,4), C(7,6), D(5,9), which job is placed last after A is assigned first?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "explanation": "After A, the smallest remaining time is 4 on M2 for B; it is placed in the latest open position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-011",
+          "question": "For jobs A(3,8), B(12,4), C(7,6), D(5,9), after A is first and B last, which job is placed next?",
+          "options": [
+            "C",
+            "A",
+            "B",
+            "D"
+          ],
+          "answer": 3,
+          "explanation": "Among C and D the minimum is 5 on M1 for D, so D takes the earliest remaining position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-012",
+          "question": "For jobs A(3,8), B(12,4), C(7,6), D(5,9), the Johnson sequence is:",
+          "options": [
+            "A-C-D-B",
+            "B-D-C-A",
+            "A-D-C-B",
+            "D-A-B-C"
+          ],
+          "answer": 2,
+          "explanation": "A is placed first (M1 minimum 3), B last (M2 minimum 4), D next from the left (M1 minimum 5), leaving C: A-D-C-B.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-013",
+          "question": "Using the sequence A-D-C-B for times A(3,8), D(5,9), C(7,6), B(12,4), when does job A finish on M2?",
+          "options": [
+            "3",
+            "11",
+            "8",
+            "14"
+          ],
+          "answer": 1,
+          "explanation": "A finishes on M1 at 3, so M2 starts at 3 and completes after 8 units at time 11.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-014",
+          "question": "For the same sequence A-D-C-B, when does job D finish on M2?",
+          "options": [
+            "20",
+            "17",
+            "23",
+            "26"
+          ],
+          "answer": 0,
+          "explanation": "D completes M1 at 8; M2 becomes free at 11, then processes D for 9 units, finishing at 20.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-015",
+          "question": "For A-D-C-B with A(3,8), D(5,9), C(7,6), B(12,4), the final makespan is:",
+          "options": [
+            "26",
+            "29",
+            "35",
+            "31"
+          ],
+          "answer": 3,
+          "explanation": "M1 finishes B at 27; M2 starts B at max(26,27)=27 and finishes at 31.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-016",
+          "question": "What is the purpose of placing M2-minimum jobs at the right end?",
+          "options": [
+            "To make all M2 jobs run first",
+            "To minimise only machine 1 idle time",
+            "To avoid delaying early M1 work while leaving late positions for jobs with short M2 times",
+            "To ensure all jobs have equal processing times"
+          ],
+          "answer": 2,
+          "explanation": "This placement helps prevent short M2 jobs from being trapped behind jobs with longer M2 processing late in the sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-017",
+          "question": "If two jobs tie for the smallest processing time, Johnson's rule may require:",
+          "options": [
+            "A consistent tie-breaking choice that still respects the applicable placement rule",
+            "Ignoring both jobs",
+            "Changing their processing times",
+            "Placing both in the same slot"
+          ],
+          "answer": 0,
+          "explanation": "Ties can permit more than one sequence; a consistent valid placement can be used and the resulting makespan checked.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-018",
+          "question": "Which machine order is assumed for every job in the standard two-machine flow shop?",
+          "options": [
+            "M2 then M1",
+            "M1 then M2",
+            "Either order chosen separately",
+            "Only M1"
+          ],
+          "answer": 1,
+          "explanation": "The standard model has a common route: first machine 1, then machine 2.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-019",
+          "question": "A job has M1=4 and M2=11. If 4 is the smallest time in the remaining set, it should be:",
+          "options": [
+            "Placed at the rightmost open position",
+            "Placed only after all M2 operations",
+            "Placed at the leftmost open position",
+            "Removed from the set"
+          ],
+          "answer": 2,
+          "explanation": "The minimum is on machine 1 and is placed at the earliest available position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-020",
+          "question": "A job has M1=10 and M2=3. If 3 is the smallest time, it should be:",
+          "options": [
+            "Placed at the leftmost open position",
+            "Placed in the second position only",
+            "Placed before all M1 jobs",
+            "Placed at the rightmost open position"
+          ],
+          "answer": 3,
+          "explanation": "The minimum is on machine 2 and is placed in the latest available position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-021",
+          "question": "A four-job problem produces a sequence with two jobs assigned from the left and two from the right. This reflects:",
+          "options": [
+            "FCFS scheduling",
+            "A Gantt chart rule",
+            "Johnson's rule's earliest/latest position placement",
+            "An inventory reorder procedure"
+          ],
+          "answer": 2,
+          "explanation": "The algorithm fills the sequence from both ends according to which machine contains the smallest remaining processing time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-022",
+          "question": "Which quantity is minimised by a Johnson sequence in the classical model?",
+          "options": [
+            "Total elapsed time from first start to final completion",
+            "Sum of all individual processing times",
+            "Total number of machine operations",
+            "Total raw-material stock"
+          ],
+          "answer": 0,
+          "explanation": "The objective is minimum makespan, including machine idle time within the production schedule.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-023",
+          "question": "Which of the following is not a basic input to Johnson's rule?",
+          "options": [
+            "Processing time of every job on M1",
+            "A due date priority for each job",
+            "Processing time of every job on M2",
+            "A common M1-to-M2 job route"
+          ],
+          "answer": 1,
+          "explanation": "The basic Johnson rule uses the two machine processing times and the common route; due dates are not its sequencing criterion.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-024",
+          "question": "For two machines, a job sequence is A-B-C. On M1, times are 2, 5, 4. When does C finish on M1?",
+          "options": [
+            "7",
+            "9",
+            "13",
+            "11"
+          ],
+          "answer": 3,
+          "explanation": "M1 completes A at 2, B at 7 and C at 11.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-025",
+          "question": "For sequence A-B-C with M1 times 2,5,4 and M2 times 6,3,5, when does A finish on M2?",
+          "options": [
+            "6",
+            "9",
+            "8",
+            "11"
+          ],
+          "answer": 1,
+          "explanation": "A completes M1 at 2; M2 starts at 2 and processes A for 6, finishing at 8. The keyed correct value is 8.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-026",
+          "question": "For sequence A-B-C, M1 times 2,5,4 and M2 times 6,3,5, when does B finish on M2?",
+          "options": [
+            "9",
+            "12",
+            "11",
+            "14"
+          ],
+          "answer": 2,
+          "explanation": "B completes M1 at 7; M2 is free at 8, so it processes B from 8 to 11.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-027",
+          "question": "For sequence A-B-C with M1 times 2,5,4 and M2 times 6,3,5, the makespan is:",
+          "options": [
+            "17",
+            "15",
+            "16",
+            "18"
+          ],
+          "answer": 0,
+          "explanation": "M1 completion times are 2,7,11. M2: A 2–8, B 8–11, C 11–16, so makespan is 16.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-028",
+          "question": "Why is makespan not simply the sum of all M1 and M2 processing times?",
+          "options": [
+            "Because M2 is not included in the model",
+            "Because setup is always zero",
+            "Because job times are averaged",
+            "Because the two machines can process different jobs simultaneously, with idle time and precedence constraints"
+          ],
+          "answer": 3,
+          "explanation": "The machines overlap in time on different jobs, but M2 must wait for each job to finish M1 and for M2 to become free.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-029",
+          "question": "A Johnson sequence should be re-evaluated if:",
+          "options": [
+            "The company changes its logo",
+            "A new inventory account is created",
+            "The processing times or machine route change materially",
+            "The product's retail price changes but process data do not"
+          ],
+          "answer": 2,
+          "explanation": "The sequence depends on processing times and the common two-machine route; changed process data can invalidate it.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-johnson-030",
+          "question": "Which statement correctly describes the limitation of standard Johnson's rule?",
+          "options": [
+            "It is used only for one machine",
+            "It is not a general optimal rule for arbitrary multi-machine job-shop systems",
+            "It does not require processing times",
+            "It sequences inventory purchase orders"
+          ],
+          "answer": 1,
+          "explanation": "The classical optimality result is specific to a two-machine flow shop and its assumptions; extensions require additional conditions or methods.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
