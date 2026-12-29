@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "operations-research",
+  "subtopic_id": "operations-research-linear-programming-problem-formulation",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "or-lpp-001",
+          "question": "A linear programming problem consists of:",
+          "options": [
+            "A linear objective function, linear constraints and variable restrictions",
+            "Only a nonlinear objective",
+            "Only integer variables and no constraints",
+            "A probability distribution alone"
+          ],
+          "answer": 0,
+          "explanation": "An LP is defined by a linear objective, linear constraints and variable-domain restrictions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-002",
+          "question": "The objective function in an LP is:",
+          "options": [
+            "A nonlinear restriction",
+            "A list of resources only",
+            "A linear expression to be maximised or minimised",
+            "A variable-domain condition"
+          ],
+          "answer": 2,
+          "explanation": "The objective expresses the measure of performance to optimise.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-003",
+          "question": "A factory makes A and B with profits ₹50 and ₹40 per unit. The profit objective is:",
+          "options": [
+            "Minimise Z=50x−40y",
+            "Maximise Z=50x+40y",
+            "Maximise Z=x+y+90",
+            "Minimise Z=40x+50"
+          ],
+          "answer": 1,
+          "explanation": "Total profit equals the sum of unit contributions multiplied by quantities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-004",
+          "question": "Product A uses 2 kg of material and B uses 3 kg. With 60 kg available, the constraint is:",
+          "options": [
+            "2x+3y≥60",
+            "x+y≤60",
+            "3x−2y=60",
+            "2x+3y≤60"
+          ],
+          "answer": 3,
+          "explanation": "Material consumption cannot exceed the available 60 kg.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-005",
+          "question": "If machine time per unit is 4 hours for A and 2 hours for B, with 80 hours available:",
+          "options": [
+            "4x+2y≥80",
+            "x+y≥80",
+            "4x+2y≤80",
+            "2x−4y=80"
+          ],
+          "answer": 2,
+          "explanation": "Total machine hours used cannot exceed 80.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-006",
+          "question": "A requirement to produce at least 15 units of B is written as:",
+          "options": [
+            "y≥15",
+            "y≤15",
+            "y=0",
+            "x+y≤15"
+          ],
+          "answer": 0,
+          "explanation": "At least 15 requires y to be 15 or greater.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-007",
+          "question": "A maximum sales limit of 100 units of A is:",
+          "options": [
+            "x≥100",
+            "x=0",
+            "x+y≥100",
+            "x≤100"
+          ],
+          "answer": 3,
+          "explanation": "Maximum 100 means x cannot exceed 100.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-008",
+          "question": "Non-negativity restrictions in a production LP are:",
+          "options": [
+            "x≤0, y≤0",
+            "x≥0, y≥0",
+            "x+y=0",
+            "x and y must be negative"
+          ],
+          "answer": 1,
+          "explanation": "Production quantities cannot be negative.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-009",
+          "question": "Which assumption states that resource use per unit remains constant?",
+          "options": [
+            "Proportionality",
+            "Divisibility",
+            "Certainty",
+            "Additivity"
+          ],
+          "answer": 0,
+          "explanation": "Proportionality assumes each activity's contribution and resource use scale linearly with its level.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-010",
+          "question": "Which assumption permits fractional values of decision variables?",
+          "options": [
+            "Certainty",
+            "Additivity",
+            "Divisibility",
+            "Proportionality"
+          ],
+          "answer": 2,
+          "explanation": "Divisibility allows decision variables to take fractional values in basic LP.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-011",
+          "question": "The additivity assumption means:",
+          "options": [
+            "Resource use contains interaction products such as xy",
+            "Total resource use is the sum of each activity's resource use",
+            "Only one product can be made",
+            "All products use equal resources"
+          ],
+          "answer": 1,
+          "explanation": "Additivity excludes interaction terms and sums individual activity contributions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-012",
+          "question": "The certainty assumption means:",
+          "options": [
+            "All variables are random",
+            "All constraints are equalities",
+            "The objective is uncertain",
+            "All coefficients are known and constant"
+          ],
+          "answer": 3,
+          "explanation": "Basic LP assumes fixed, known coefficients during the analysis.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-013",
+          "question": "Which expression is not linear?",
+          "options": [
+            "3x+2y",
+            "3x+2y²",
+            "5x−y",
+            "x+y≤20"
+          ],
+          "answer": 1,
+          "explanation": "The squared decision variable makes the expression nonlinear.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-014",
+          "question": "Which is a feasible point for x≥0, y≥0 and x+y≤10?",
+          "options": [
+            "x=4, y=5",
+            "x=8, y=5",
+            "x=−1, y=4",
+            "x=6, y=6"
+          ],
+          "answer": 0,
+          "explanation": "The point (4,5) is non-negative and its sum is 9≤10.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-015",
+          "question": "For constraints 2x+y≤12 and x≥0, y≥0, the point (4,3) is:",
+          "options": [
+            "Infeasible because 2x+y=11 exceeds 12",
+            "Infeasible because x is negative",
+            "Feasible with respect to these constraints",
+            "Optimal by definition"
+          ],
+          "answer": 2,
+          "explanation": "2(4)+3=11≤12 and both variables are non-negative.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-016",
+          "question": "If a resource constraint is 5x+2y≤100, the slack at x=10, y=20 is:",
+          "options": [
+            "20",
+            "30",
+            "50",
+            "10"
+          ],
+          "answer": 3,
+          "explanation": "Used resource=50+40=90; slack=100−90=10.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-017",
+          "question": "A slack variable is added to a ≤ constraint to:",
+          "options": [
+            "Convert it into an equality representing unused resource",
+            "Make the constraint nonlinear",
+            "Remove non-negativity",
+            "Change maximisation into minimisation"
+          ],
+          "answer": 0,
+          "explanation": "Slack measures the unused portion of a resource.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-018",
+          "question": "A surplus variable is commonly subtracted from a:",
+          "options": [
+            "Less-than-or-equal constraint",
+            "Greater-than-or-equal constraint",
+            "Non-negativity restriction",
+            "Objective coefficient"
+          ],
+          "answer": 1,
+          "explanation": "A surplus variable converts a ≥ constraint into an equality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-019",
+          "question": "Which variable represents a controllable production quantity?",
+          "options": [
+            "Parameter",
+            "Right-hand-side constant",
+            "Slack coefficient only",
+            "Decision variable"
+          ],
+          "answer": 3,
+          "explanation": "Decision variables represent choices made by the decision maker.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-020",
+          "question": "A resource constraint with available capacity 0 is:",
+          "options": [
+            "An objective function",
+            "A guarantee of positive production",
+            "A restriction with zero right-hand-side availability",
+            "A nonlinear equation"
+          ],
+          "answer": 2,
+          "explanation": "A zero RHS means the model allows no use of that constrained resource.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-021",
+          "question": "A feasible region is the set of:",
+          "options": [
+            "Only points on the objective axis",
+            "All points satisfying every constraint and variable restriction",
+            "All points giving negative profit",
+            "Only the corner points"
+          ],
+          "answer": 1,
+          "explanation": "The feasible region contains all feasible decision-variable combinations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-022",
+          "question": "In a two-variable LP, a constraint boundary is generally:",
+          "options": [
+            "A straight line",
+            "A parabola",
+            "A circle",
+            "A random curve"
+          ],
+          "answer": 0,
+          "explanation": "Linear equations in two variables graph as straight lines.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-023",
+          "question": "A maximisation LP with an objective of profit should normally:",
+          "options": [
+            "Minimise every production variable",
+            "Ignore resource limits",
+            "Maximise total contribution subject to resource and demand constraints",
+            "Maximise the number of constraints"
+          ],
+          "answer": 2,
+          "explanation": "The objective is to maximise profit while meeting all model restrictions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-024",
+          "question": "A production variable x is required to be integer. This means:",
+          "options": [
+            "x may be any real number",
+            "x must be negative",
+            "x must be exactly 1",
+            "x∈{0,1,2,...}"
+          ],
+          "answer": 3,
+          "explanation": "Integer restrictions require whole-number values, usually non-negative for production.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-025",
+          "question": "A binary variable is appropriate for modelling:",
+          "options": [
+            "A continuously divisible amount of raw material",
+            "A temperature measurement",
+            "Whether a facility is opened or not",
+            "A time duration that can take any real value"
+          ],
+          "answer": 2,
+          "explanation": "Binary variables represent yes/no choices.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-026",
+          "question": "If a product's unit profit increases while all constraints remain unchanged, its objective coefficient:",
+          "options": [
+            "Decreases",
+            "Increases",
+            "Becomes zero",
+            "Becomes a constraint RHS"
+          ],
+          "answer": 1,
+          "explanation": "The unit contribution coefficient rises, while the constraint structure remains unchanged.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-027",
+          "question": "Which is a correct constraint for at most 30 total units of A and B?",
+          "options": [
+            "x+y≤30",
+            "x+y≥30",
+            "x−y≤30",
+            "2x+y=30"
+          ],
+          "answer": 0,
+          "explanation": "At most 30 means the combined production cannot exceed 30.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-028",
+          "question": "A model has x≥0, y≥0, x≤8 and y≤6. Which point is feasible?",
+          "options": [
+            "(9,5)",
+            "(7,7)",
+            "(−1,4)",
+            "(7,5)"
+          ],
+          "answer": 3,
+          "explanation": "(7,5) satisfies all four restrictions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-029",
+          "question": "Which is the correct sequence in formulating an LP?",
+          "options": [
+            "Solve first, then invent variables",
+            "Define variables, state objective, formulate constraints and specify domains",
+            "Choose software, then omit constraints",
+            "Set all variables to zero and stop"
+          ],
+          "answer": 1,
+          "explanation": "A structured formulation translates the decision into variables, objective, constraints and domains.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-lpp-030",
+          "question": "An LP model should be checked for:",
+          "options": [
+            "Only the number of equations",
+            "Only positive objective coefficients",
+            "Correct units, coefficient meaning, constraint direction and variable domains",
+            "Only software compatibility"
+          ],
+          "answer": 2,
+          "explanation": "Dimensional and logical checks help detect formulation errors.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
