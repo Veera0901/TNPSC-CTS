@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes operations research?",
           "options": [
             "scientific approach to decision-making using mathematical models",
-            "a replacement for engineering judgement in every case",
-            "only a method of financial accounting",
-            "a technique limited to inventory valuation"
+            "obtain a rational solution under stated objectives and constraints",
+            "considers interactions among parts of the system",
+            "checks whether model behaviour reasonably represents the real system"
           ],
           "answer": 0,
           "explanation": "Scientific approach to decision-making using mathematical models. This is the relevant OR concept for operations research.",
@@ -24,10 +24,10 @@
           "id": "or-intro-002",
           "question": "Which statement correctly describes interdisciplinary nature?",
           "options": [
-            "uses only mechanical drawing",
-            "avoids quantitative analysis",
+            "obtain a rational solution under stated objectives and constraints",
+            "considers interactions among parts of the system",
             "draws on mathematics, statistics, economics and engineering",
-            "depends only on legal rules"
+            "checks whether model behaviour reasonably represents the real system"
           ],
           "answer": 2,
           "explanation": "Draws on mathematics, statistics, economics and engineering. This is the relevant OR concept for interdisciplinary nature.",
@@ -37,10 +37,10 @@
           "id": "or-intro-003",
           "question": "Which statement correctly describes objective of OR?",
           "options": [
-            "maximise every variable simultaneously",
+            "considers interactions among parts of the system",
             "obtain a rational solution under stated objectives and constraints",
-            "remove all constraints from a system",
-            "replace all management decisions"
+            "checks whether model behaviour reasonably represents the real system",
+            "represents an unknown decision quantity in the model"
           ],
           "answer": 1,
           "explanation": "Obtain a rational solution under stated objectives and constraints. This is the relevant OR concept for objective of OR.",
@@ -50,9 +50,9 @@
           "id": "or-intro-004",
           "question": "Which statement correctly describes model in OR?",
           "options": [
-            "an exact physical duplicate in every case",
-            "a list of employee names",
-            "a financial statement only",
+            "considers interactions among parts of the system",
+            "checks whether model behaviour reasonably represents the real system",
+            "represents an unknown decision quantity in the model",
             "a simplified representation of a real system"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "or-intro-005",
           "question": "Which statement correctly describes systems approach?",
           "options": [
-            "optimises one isolated activity regardless of effects",
-            "ignores resource interactions",
+            "checks whether model behaviour reasonably represents the real system",
+            "represents an unknown decision quantity in the model",
             "considers interactions among parts of the system",
-            "treats constraints as irrelevant"
+            "represents a limitation or requirement on feasible decisions"
           ],
           "answer": 2,
           "explanation": "Considers interactions among parts of the system. This is the relevant OR concept for systems approach.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes OR methodology?",
           "options": [
             "define problem, construct model, solve, validate and implement",
-            "implement first and define the problem later",
-            "select a method before collecting data",
-            "ignore validation"
+            "checks whether model behaviour reasonably represents the real system",
+            "represents an unknown decision quantity in the model",
+            "represents a limitation or requirement on feasible decisions"
           ],
           "answer": 0,
           "explanation": "Define problem, construct model, solve, validate and implement. This is the relevant OR concept for OR methodology.",
@@ -89,9 +89,9 @@
           "id": "or-intro-007",
           "question": "Which statement correctly describes model validation?",
           "options": [
-            "proves that all assumptions are always true",
-            "removes the need for data",
-            "guarantees a global optimum in every real situation",
+            "represents an unknown decision quantity in the model",
+            "represents a limitation or requirement on feasible decisions",
+            "best feasible solution for the stated objective",
             "checks whether model behaviour reasonably represents the real system"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "or-intro-008",
           "question": "Which statement correctly describes sensitivity analysis?",
           "options": [
-            "calculates only the original objective value",
+            "represents an unknown decision quantity in the model",
             "examines how solution changes when input parameters vary",
-            "replaces the constraints",
-            "measures operator fatigue"
+            "represents a limitation or requirement on feasible decisions",
+            "best feasible solution for the stated objective"
           ],
           "answer": 1,
           "explanation": "Examines how solution changes when input parameters vary. This is the relevant OR concept for sensitivity analysis.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes decision variable?",
           "options": [
             "represents an unknown decision quantity in the model",
-            "is a fixed coefficient only",
-            "is always a slack variable",
-            "is the final report title"
+            "represents a limitation or requirement on feasible decisions",
+            "best feasible solution for the stated objective",
+            "results depend on assumptions, data quality and implementation"
           ],
           "answer": 0,
           "explanation": "Represents an unknown decision quantity in the model. This is the relevant OR concept for decision variable.",
@@ -128,10 +128,10 @@
           "id": "or-intro-010",
           "question": "Which statement correctly describes objective function?",
           "options": [
-            "a list of constraints only",
-            "a variable's unit label",
+            "represents a limitation or requirement on feasible decisions",
+            "best feasible solution for the stated objective",
             "mathematical expression of the goal to maximise or minimise",
-            "a model validation report"
+            "results depend on assumptions, data quality and implementation"
           ],
           "answer": 2,
           "explanation": "Mathematical expression of the goal to maximise or minimise. This is the relevant OR concept for objective function.",
@@ -141,10 +141,10 @@
           "id": "or-intro-011",
           "question": "Which statement correctly describes constraint?",
           "options": [
-            "the objective value alone",
+            "best feasible solution for the stated objective",
             "represents a limitation or requirement on feasible decisions",
-            "a decision variable's name",
-            "a random number"
+            "results depend on assumptions, data quality and implementation",
+            "draws on mathematics, statistics, economics and engineering"
           ],
           "answer": 1,
           "explanation": "Represents a limitation or requirement on feasible decisions. This is the relevant OR concept for constraint.",
@@ -154,9 +154,9 @@
           "id": "or-intro-012",
           "question": "Which statement correctly describes feasible solution?",
           "options": [
-            "maximises objective regardless of constraints",
-            "violates one resource limit",
-            "must always be unique",
+            "best feasible solution for the stated objective",
+            "results depend on assumptions, data quality and implementation",
+            "draws on mathematics, statistics, economics and engineering",
             "satisfies all model constraints"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "or-intro-013",
           "question": "Which statement correctly describes optimal solution?",
           "options": [
-            "any infeasible point",
+            "results depend on assumptions, data quality and implementation",
             "best feasible solution for the stated objective",
-            "the first solution found",
-            "a solution with all variables zero"
+            "draws on mathematics, statistics, economics and engineering",
+            "a simplified representation of a real system"
           ],
           "answer": 1,
           "explanation": "Best feasible solution for the stated objective. This is the relevant OR concept for optimal solution.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes implementation stage?",
           "options": [
             "translates the model solution into an operational decision",
-            "ends after algebraic solution without action",
-            "deletes model assumptions",
-            "avoids monitoring"
+            "results depend on assumptions, data quality and implementation",
+            "draws on mathematics, statistics, economics and engineering",
+            "a simplified representation of a real system"
           ],
           "answer": 0,
           "explanation": "Translates the model solution into an operational decision. This is the relevant OR concept for implementation stage.",
@@ -193,10 +193,10 @@
           "id": "or-intro-015",
           "question": "Which statement correctly describes limitation of OR?",
           "options": [
-            "models always capture every human factor",
-            "OR never needs data",
+            "draws on mathematics, statistics, economics and engineering",
+            "a simplified representation of a real system",
             "results depend on assumptions, data quality and implementation",
-            "all real systems are deterministic"
+            "define problem, construct model, solve, validate and implement"
           ],
           "answer": 2,
           "explanation": "Results depend on assumptions, data quality and implementation. This is the relevant OR concept for limitation of OR.",
@@ -206,9 +206,9 @@
           "id": "or-intro-016",
           "question": "In operations research, what is the correct interpretation of operations research?",
           "options": [
-            "a replacement for engineering judgement in every case",
-            "only a method of financial accounting",
-            "a technique limited to inventory valuation",
+            "draws on mathematics, statistics, economics and engineering",
+            "a simplified representation of a real system",
+            "define problem, construct model, solve, validate and implement",
             "scientific approach to decision-making using mathematical models"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In operations research, what is the correct interpretation of interdisciplinary nature?",
           "options": [
             "draws on mathematics, statistics, economics and engineering",
-            "uses only mechanical drawing",
-            "avoids quantitative analysis",
-            "depends only on legal rules"
+            "a simplified representation of a real system",
+            "define problem, construct model, solve, validate and implement",
+            "examines how solution changes when input parameters vary"
           ],
           "answer": 0,
           "explanation": "Draws on mathematics, statistics, economics and engineering. This is the relevant OR concept for interdisciplinary nature.",
@@ -232,10 +232,10 @@
           "id": "or-intro-018",
           "question": "In operations research, what is the correct interpretation of objective of OR?",
           "options": [
-            "maximise every variable simultaneously",
+            "a simplified representation of a real system",
             "obtain a rational solution under stated objectives and constraints",
-            "remove all constraints from a system",
-            "replace all management decisions"
+            "define problem, construct model, solve, validate and implement",
+            "examines how solution changes when input parameters vary"
           ],
           "answer": 1,
           "explanation": "Obtain a rational solution under stated objectives and constraints. This is the relevant OR concept for objective of OR.",
@@ -245,9 +245,9 @@
           "id": "or-intro-019",
           "question": "In operations research, what is the correct interpretation of model in OR?",
           "options": [
-            "an exact physical duplicate in every case",
-            "a list of employee names",
-            "a financial statement only",
+            "define problem, construct model, solve, validate and implement",
+            "examines how solution changes when input parameters vary",
+            "mathematical expression of the goal to maximise or minimise",
             "a simplified representation of a real system"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "or-intro-020",
           "question": "In operations research, what is the correct interpretation of systems approach?",
           "options": [
-            "optimises one isolated activity regardless of effects",
-            "ignores resource interactions",
+            "define problem, construct model, solve, validate and implement",
+            "examines how solution changes when input parameters vary",
             "considers interactions among parts of the system",
-            "treats constraints as irrelevant"
+            "mathematical expression of the goal to maximise or minimise"
           ],
           "answer": 2,
           "explanation": "Considers interactions among parts of the system. This is the relevant OR concept for systems approach.",
@@ -271,10 +271,10 @@
           "id": "or-intro-021",
           "question": "In operations research, what is the correct interpretation of OR methodology?",
           "options": [
-            "implement first and define the problem later",
+            "examines how solution changes when input parameters vary",
             "define problem, construct model, solve, validate and implement",
-            "select a method before collecting data",
-            "ignore validation"
+            "mathematical expression of the goal to maximise or minimise",
+            "satisfies all model constraints"
           ],
           "answer": 1,
           "explanation": "Define problem, construct model, solve, validate and implement. This is the relevant OR concept for OR methodology.",
@@ -285,9 +285,9 @@
           "question": "In operations research, what is the correct interpretation of model validation?",
           "options": [
             "checks whether model behaviour reasonably represents the real system",
-            "proves that all assumptions are always true",
-            "removes the need for data",
-            "guarantees a global optimum in every real situation"
+            "examines how solution changes when input parameters vary",
+            "mathematical expression of the goal to maximise or minimise",
+            "satisfies all model constraints"
           ],
           "answer": 0,
           "explanation": "Checks whether model behaviour reasonably represents the real system. This is the relevant OR concept for model validation.",
@@ -297,10 +297,10 @@
           "id": "or-intro-023",
           "question": "In operations research, what is the correct interpretation of sensitivity analysis?",
           "options": [
-            "calculates only the original objective value",
-            "replaces the constraints",
+            "mathematical expression of the goal to maximise or minimise",
+            "satisfies all model constraints",
             "examines how solution changes when input parameters vary",
-            "measures operator fatigue"
+            "translates the model solution into an operational decision"
           ],
           "answer": 2,
           "explanation": "Examines how solution changes when input parameters vary. This is the relevant OR concept for sensitivity analysis.",
@@ -310,9 +310,9 @@
           "id": "or-intro-024",
           "question": "In operations research, what is the correct interpretation of decision variable?",
           "options": [
-            "is a fixed coefficient only",
-            "is always a slack variable",
-            "is the final report title",
+            "mathematical expression of the goal to maximise or minimise",
+            "satisfies all model constraints",
+            "translates the model solution into an operational decision",
             "represents an unknown decision quantity in the model"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "or-intro-025",
           "question": "In operations research, what is the correct interpretation of objective function?",
           "options": [
-            "a list of constraints only",
-            "a variable's unit label",
+            "satisfies all model constraints",
+            "translates the model solution into an operational decision",
             "mathematical expression of the goal to maximise or minimise",
-            "a model validation report"
+            "scientific approach to decision-making using mathematical models"
           ],
           "answer": 2,
           "explanation": "Mathematical expression of the goal to maximise or minimise. This is the relevant OR concept for objective function.",
@@ -336,10 +336,10 @@
           "id": "or-intro-026",
           "question": "In operations research, what is the correct interpretation of constraint?",
           "options": [
-            "the objective value alone",
+            "satisfies all model constraints",
             "represents a limitation or requirement on feasible decisions",
-            "a decision variable's name",
-            "a random number"
+            "translates the model solution into an operational decision",
+            "scientific approach to decision-making using mathematical models"
           ],
           "answer": 1,
           "explanation": "Represents a limitation or requirement on feasible decisions. This is the relevant OR concept for constraint.",
@@ -350,9 +350,9 @@
           "question": "In operations research, what is the correct interpretation of feasible solution?",
           "options": [
             "satisfies all model constraints",
-            "maximises objective regardless of constraints",
-            "violates one resource limit",
-            "must always be unique"
+            "translates the model solution into an operational decision",
+            "scientific approach to decision-making using mathematical models",
+            "obtain a rational solution under stated objectives and constraints"
           ],
           "answer": 0,
           "explanation": "Satisfies all model constraints. This is the relevant OR concept for feasible solution.",
@@ -362,9 +362,9 @@
           "id": "or-intro-028",
           "question": "In operations research, what is the correct interpretation of optimal solution?",
           "options": [
-            "any infeasible point",
-            "the first solution found",
-            "a solution with all variables zero",
+            "translates the model solution into an operational decision",
+            "scientific approach to decision-making using mathematical models",
+            "obtain a rational solution under stated objectives and constraints",
             "best feasible solution for the stated objective"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "or-intro-029",
           "question": "In operations research, what is the correct interpretation of implementation stage?",
           "options": [
-            "ends after algebraic solution without action",
+            "scientific approach to decision-making using mathematical models",
             "translates the model solution into an operational decision",
-            "deletes model assumptions",
-            "avoids monitoring"
+            "obtain a rational solution under stated objectives and constraints",
+            "considers interactions among parts of the system"
           ],
           "answer": 1,
           "explanation": "Translates the model solution into an operational decision. This is the relevant OR concept for implementation stage.",
@@ -388,10 +388,10 @@
           "id": "or-intro-030",
           "question": "In operations research, what is the correct interpretation of limitation of OR?",
           "options": [
-            "models always capture every human factor",
-            "OR never needs data",
+            "scientific approach to decision-making using mathematical models",
+            "obtain a rational solution under stated objectives and constraints",
             "results depend on assumptions, data quality and implementation",
-            "all real systems are deterministic"
+            "considers interactions among parts of the system"
           ],
           "answer": 2,
           "explanation": "Results depend on assumptions, data quality and implementation. This is the relevant OR concept for limitation of OR.",
