@@ -12,12 +12,12 @@
           "id": "am-multipleoptimals-001",
           "question": "Multiple optimal assignments exist when:",
           "options": [
+            "The matrix is rectangular",
             "Distinct feasible matchings have the same optimal objective value",
             "Every matrix entry is zero",
-            "No complete matching exists",
-            "The matrix is rectangular"
+            "No complete matching exists"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Two or more different assignments can attain the same minimum total cost.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "am-multipleoptimals-003",
           "question": "How should multiple optima be reported?",
           "options": [
-            "State that distinct assignments share the same optimum",
             "Claim one is uniquely optimal",
             "Average the assignments into fractional choices",
-            "Alter a cost to break the tie"
+            "Alter a cost to break the tie",
+            "State that distinct assignments share the same optimum"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "The optimal objective is shared by more than one distinct matching.",
           "source": "Original practice question; not a verified previous-year question."
         }
