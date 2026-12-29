@@ -73,10 +73,11 @@ h4{font-size:14px;margin:0 0 6px}
 .progress-track span{display:block;height:100%;width:0;background:var(--blue);border-radius:20px}
 .chapter-list{display:grid;gap:10px}
 .chapter{overflow:hidden}
-.chapter summary{list-style:none;padding:16px 18px;display:flex;align-items:center;gap:12px;cursor:pointer}
-.chapter summary::-webkit-details-marker{display:none}
-.chapter summary:after{content:"+";margin-left:auto;color:var(--muted);font-size:20px;font-weight:400}
-.chapter[open] summary:after{content:"−"}
+.chapter-heading{padding:16px 18px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+.chapter-index{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#f0f3f8;color:#3d506d;font-weight:800;flex:none}
+.chapter-title{min-width:0}
+.chapter-title strong{display:block;font-size:16px}
+.chapter-title small{color:var(--muted);font-size:12px}
 .chapter-index{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#f0f3f8;color:#3d506d;font-weight:800;flex:none}
 .chapter-title{min-width:0}
 .chapter-title strong{display:block;font-size:14px}
@@ -531,12 +532,12 @@ function renderUnit(){
   const host = $("chapterList");
   host.innerHTML = "";
   topics.forEach(function(chapter,chapterIndex){
-    const details = document.createElement("details");
+    const details = document.createElement("section");
     details.className = "panel chapter";
     details.dataset.chapterId = chapter.id;
     details.dataset.chapterName = chapter.name.toLocaleLowerCase();
-    details.open = activeChapter ? activeChapter.id === chapter.id : chapterIndex === 0;
-    const summary = document.createElement("summary");
+    const summary = document.createElement("div");
+    summary.className = "chapter-heading";
     const index = document.createElement("span");
     index.className = "chapter-index";
     index.textContent = String(chapterIndex + 1).padStart(2,"0");
@@ -548,10 +549,6 @@ function renderUnit(){
     subcount.textContent = chapter.subtopics.length + " individual subtopics";
     titleWrap.append(title,subcount);
     summary.append(index,titleWrap);
-    summary.addEventListener("click",function(){
-      activeChapter = chapter;
-      chapterBreadcrumb();
-    });
     const list = document.createElement("div");
     list.className = "subtopic-list";
     chapter.subtopics.forEach(function(topic,topicIndex){
@@ -596,7 +593,6 @@ function filterTopics(){
       if(matches)chapterVisible++;
     });
     details.hidden = chapterVisible === 0;
-    if(query && chapterVisible)details.open = true;
     visible += chapterVisible;
   });
   $("topicSearchCount").textContent = query ? visible + " matching subtopics" : visible + " subtopics";
@@ -620,8 +616,6 @@ function openChapter(chapterId){
   if(!chapter)return;
   activeChapter = chapter;
   renderUnit();
-  const details = $("chapterList").querySelector('[data-chapter-id="' + chapterId + '"]');
-  if(details)details.open = true;
   chapterBreadcrumb();
   showScreen("unitView");
   window.scrollTo({top:0,behavior:"smooth"});
