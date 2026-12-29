@@ -350,12 +350,12 @@
           "id": "ws-prod-027",
           "question": "A material travels a long distance between two consecutive operations because the machines are badly located. Which action directly addresses this source of waste?",
           "options": [
+            "Rearrange the layout to shorten the material flow distance",
             "Increase the inspection frequency without reviewing the route",
             "Increase the batch size without considering handling",
-            "Rearrange the layout to shorten the material flow distance",
             "Add more documentation to the material requisition"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "A better layout can shorten travel distance and reduce unnecessary material handling time. This improves the method and reduces avoidable work.",
           "source": "Original practice question; not a verified previous-year question."
         },
