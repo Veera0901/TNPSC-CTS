@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-abc-analysis",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-abc-001",
+          "question": "ABC analysis classifies inventory primarily according to:",
+          "options": [
+            "Annual consumption value",
+            "Unit purchase price alone",
+            "Criticality to production",
+            "Issue frequency"
+          ],
+          "answer": 0,
+          "explanation": "ABC uses annual consumption value, commonly calculated as annual usage multiplied by unit price.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-002",
+          "question": "Annual consumption value of an item is:",
+          "options": [
+            "Average stock × lead time",
+            "Order quantity × ordering cost",
+            "Annual quantity used × unit price",
+            "Maximum usage × reorder period"
+          ],
+          "answer": 2,
+          "explanation": "Annual consumption value combines yearly usage volume and unit cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-003",
+          "question": "In a typical ABC pattern, A items represent:",
+          "options": [
+            "Most items but a very small share of value",
+            "A small proportion of items but a large share of annual consumption value",
+            "Only non-moving items",
+            "Items with the lowest unit price"
+          ],
+          "answer": 1,
+          "explanation": "A items usually account for a large share of annual usage value despite being relatively few in number.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-004",
+          "question": "Which group commonly contains the largest number of items but the smallest share of annual consumption value?",
+          "options": [
+            "A",
+            "B",
+            "All groups equally",
+            "C"
+          ],
+          "answer": 3,
+          "explanation": "C items are numerous but generally account for a relatively small cumulative value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-005",
+          "question": "Which control approach is most appropriate for A-class items?",
+          "options": [
+            "Minimal record accuracy and infrequent review",
+            "No physical verification",
+            "Close monitoring and frequent review of records and replenishment",
+            "Uniform control identical to every C item"
+          ],
+          "answer": 2,
+          "explanation": "High-value A items justify tighter control, accurate records and more frequent review.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-006",
+          "question": "Which item should receive the highest ABC priority if annual usage value is the criterion?",
+          "options": [
+            "2,000 units/year at ₹5 each",
+            "500 units/year at ₹20 each",
+            "100 units/year at ₹200 each",
+            "50 units/year at ₹100 each"
+          ],
+          "answer": 0,
+          "explanation": "Annual values are ₹10,000, ₹10,000, ₹20,000 and ₹5,000; the third item has the highest value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-007",
+          "question": "Item X has annual usage 600 units at ₹40 each. Its annual consumption value is:",
+          "options": [
+            "₹6,000",
+            "₹12,000",
+            "₹40,000",
+            "₹24,000"
+          ],
+          "answer": 3,
+          "explanation": "600×₹40=₹24,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-008",
+          "question": "A common approximate ABC value pattern is:",
+          "options": [
+            "A: 5%, B: 15%, C: 80% of annual value",
+            "A: 70–80%, B: 15–25%, C: 5–10% of annual value",
+            "A: 33%, B: 33%, C: 34% in every plant",
+            "A: 100%, B: 0%, C: 0%"
+          ],
+          "answer": 1,
+          "explanation": "Typical proportions are indicative, not fixed rules; A items often account for most annual value, B an intermediate share and C a small share.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-009",
+          "question": "Which statement about ABC percentages is correct?",
+          "options": [
+            "They are approximate guidelines and should be based on the organisation's data",
+            "They are mandatory identical limits for every industry",
+            "They are determined only by item weight",
+            "They must always divide items into equal groups"
+          ],
+          "answer": 0,
+          "explanation": "ABC boundaries are usually adapted to the distribution of annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-010",
+          "question": "Which data are required to calculate annual consumption value?",
+          "options": [
+            "Lead time and safety stock only",
+            "Supplier rating and inspection rate only",
+            "Annual usage and unit price",
+            "EOQ and reorder point only"
+          ],
+          "answer": 2,
+          "explanation": "Annual usage multiplied by unit cost gives annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-011",
+          "question": "A company has 100 stock items. After ranking by annual consumption value, the first 12 items account for 75% of total value. These items are most likely:",
+          "options": [
+            "B-class items",
+            "A-class items",
+            "C-class items",
+            "Non-moving items"
+          ],
+          "answer": 1,
+          "explanation": "A relatively small group accounting for most of the value is characteristic of A classification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-012",
+          "question": "ABC analysis is primarily a tool for:",
+          "options": [
+            "Measuring supplier lead-time variability",
+            "Determining production sequence",
+            "Calculating machine efficiency",
+            "Selective inventory control"
+          ],
+          "answer": 3,
+          "explanation": "ABC focuses control effort according to annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-013",
+          "question": "Which item may be C-class despite being used frequently?",
+          "options": [
+            "A costly control module with high annual consumption value",
+            "A low-cost washer with low annual consumption value",
+            "A high-value imported spindle",
+            "A precision sensor with high yearly usage value"
+          ],
+          "answer": 1,
+          "explanation": "ABC is based on annual value, not movement frequency; a frequently used but very cheap item may be C.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-014",
+          "question": "An item with annual demand 300 units and unit cost ₹150 has an annual consumption value of:",
+          "options": [
+            "₹45,000",
+            "₹15,000",
+            "₹30,000",
+            "₹60,000"
+          ],
+          "answer": 0,
+          "explanation": "300×₹150=₹45,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-015",
+          "question": "Which is a limitation of ABC analysis when used alone?",
+          "options": [
+            "It cannot use annual usage data",
+            "It classifies items only by movement frequency",
+            "It does not reflect criticality or procurement difficulty",
+            "It always gives the same class as VED"
+          ],
+          "answer": 2,
+          "explanation": "ABC measures annual consumption value but does not independently identify operational criticality or supply risk.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-016",
+          "question": "If the unit price doubles while annual usage is unchanged, annual consumption value:",
+          "options": [
+            "Halves",
+            "Remains unchanged",
+            "Increases fourfold",
+            "Doubles"
+          ],
+          "answer": 3,
+          "explanation": "Annual value is usage multiplied by unit price, so it changes in direct proportion to price.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-017",
+          "question": "If annual usage is halved and unit price is unchanged, annual consumption value:",
+          "options": [
+            "Halves",
+            "Doubles",
+            "Remains unchanged",
+            "Increases fourfold"
+          ],
+          "answer": 0,
+          "explanation": "Annual consumption value varies directly with annual quantity used.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-018",
+          "question": "Which item deserves close financial control under ABC?",
+          "options": [
+            "A cheap standard washer with very low annual usage value",
+            "An expensive imported bearing with high annual usage value",
+            "A low-value stationery item with negligible annual spend",
+            "A low-cost fastener held in large quantity but low total value"
+          ],
+          "answer": 1,
+          "explanation": "An expensive, high-usage-value bearing is likely to be in the A class and deserves close control.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-019",
+          "question": "ABC analysis commonly uses which cumulative measure?",
+          "options": [
+            "Cumulative percentage of physical weight",
+            "Cumulative percentage of supplier count",
+            "Cumulative percentage of lead time",
+            "Cumulative percentage of annual consumption value"
+          ],
+          "answer": 3,
+          "explanation": "Items are ranked by annual value and the cumulative value share is used to group classes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-020",
+          "question": "Which inventory characteristic is not the basis for ABC classification?",
+          "options": [
+            "Annual usage quantity",
+            "Unit price",
+            "Criticality of shortage",
+            "Annual consumption value"
+          ],
+          "answer": 2,
+          "explanation": "Criticality is the basis of VED, whereas ABC is based on annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-021",
+          "question": "A-class items are often reviewed more frequently because:",
+          "options": [
+            "They are always physically large",
+            "Small errors or excesses can have a larger financial impact",
+            "They are always non-moving",
+            "Their unit prices are always low"
+          ],
+          "answer": 1,
+          "explanation": "High annual value makes record accuracy, ordering policy and stock investment especially important.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-022",
+          "question": "Item A: 100 units × ₹500; Item B: 1,000 units × ₹40. Which has the higher annual value?",
+          "options": [
+            "Item A",
+            "Item B",
+            "Both equal",
+            "Cannot be compared"
+          ],
+          "answer": 0,
+          "explanation": "Item A=₹50,000; item B=₹40,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-023",
+          "question": "Why should ABC classification be recalculated periodically?",
+          "options": [
+            "ABC classes never change",
+            "It is based only on product dimensions",
+            "Usage and unit prices can change and alter annual value ranking",
+            "It removes the need for stock records"
+          ],
+          "answer": 2,
+          "explanation": "Changes in consumption or price can move items between value classes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-024",
+          "question": "A typical policy for C-class items is:",
+          "options": [
+            "The most intensive individual monitoring for every item",
+            "No records and no replenishment",
+            "Mandatory daily supplier audits",
+            "Simpler controls and possibly less frequent review while maintaining availability"
+          ],
+          "answer": 3,
+          "explanation": "Low-value items can often be controlled with simpler systems, though operational needs still matter.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-025",
+          "question": "Annual usage is 800 units at ₹25 each. Which annual value is correct?",
+          "options": [
+            "₹2,000",
+            "₹8,000",
+            "₹20,000",
+            "₹25,000"
+          ],
+          "answer": 2,
+          "explanation": "800×₹25=₹20,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-026",
+          "question": "Which sequence is required before assigning ABC categories?",
+          "options": [
+            "Classify by criticality, then check movement",
+            "Calculate annual consumption value, rank items and examine cumulative value",
+            "Rank by lead time, then compute EOQ",
+            "Sort by physical size, then calculate safety stock"
+          ],
+          "answer": 1,
+          "explanation": "ABC analysis begins with annual usage value, followed by descending ranking and cumulative analysis.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-027",
+          "question": "Two items have the same annual consumption value but very different unit prices. Under ABC alone they should:",
+          "options": [
+            "Have the same value-based ranking priority, subject to tie handling",
+            "Automatically be assigned different classes based only on unit price",
+            "Be classified by VED",
+            "Be classified by issue frequency"
+          ],
+          "answer": 0,
+          "explanation": "ABC ranks by annual value; unit price alone does not decide class once total annual value is known.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-028",
+          "question": "Which is a reasonable use of ABC analysis in stores management?",
+          "options": [
+            "Determine the exact safety factor for every item",
+            "Set every item's supplier lead time",
+            "Select the operation sequence",
+            "Focus cycle-counting and management review on high-value A items"
+          ],
+          "answer": 3,
+          "explanation": "ABC can guide count frequency, approval limits and managerial attention.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-029",
+          "question": "An item is low in annual value but its absence stops a critical safety system. ABC alone may classify it as:",
+          "options": [
+            "A because criticality automatically changes usage value",
+            "C, while a criticality method may separately flag it as vital",
+            "B because all spares are B items",
+            "Non-moving regardless of demand"
+          ],
+          "answer": 1,
+          "explanation": "ABC is value-based; operational criticality requires a separate measure such as VED.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abc-030",
+          "question": "Which policy is most appropriate for a mixed inventory portfolio?",
+          "options": [
+            "Use ABC as the only control for every operational risk",
+            "Ignore low-value items regardless of their function",
+            "Use ABC for value focus and supplement it with other classifications where needed",
+            "Apply identical ordering rules without segmentation"
+          ],
+          "answer": 2,
+          "explanation": "Combining value analysis with criticality, movement and procurement difficulty provides a fuller control policy.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
