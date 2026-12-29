@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes monorail?",
           "options": [
             "single overhead track carrying a trolley or suspended load",
-            "two floor rails for forklift",
-            "screw in trough",
-            "belt on idlers"
+            "repeated movement along a defined overhead route",
+            "moves parts through sequential stations without blocking floor",
+            "allows independent accumulation or routing of carriers"
           ],
           "answer": 0,
           "explanation": "Single overhead track carrying a trolley or suspended load. This is the relevant material-handling concept for monorail.",
@@ -24,10 +24,10 @@
           "id": "mh-overhead-002",
           "question": "Which statement correctly describes overhead system floor-space benefit?",
           "options": [
-            "stores all goods underground",
-            "eliminates structural supports",
+            "repeated movement along a defined overhead route",
+            "moves parts through sequential stations without blocking floor",
             "moves loads above floor while leaving work area available",
-            "requires no route"
+            "allows independent accumulation or routing of carriers"
           ],
           "answer": 2,
           "explanation": "Moves loads above floor while leaving work area available. This is the relevant material-handling concept for overhead system floor-space benefit.",
@@ -37,10 +37,10 @@
           "id": "mh-overhead-003",
           "question": "Which statement correctly describes monorail suitability?",
           "options": [
-            "random route changes throughout plant",
+            "moves parts through sequential stations without blocking floor",
             "repeated movement along a defined overhead route",
-            "liquid transfer only",
-            "floor-level bin storage"
+            "allows independent accumulation or routing of carriers",
+            "capacity, track geometry, duty and travel requirements"
           ],
           "answer": 1,
           "explanation": "Repeated movement along a defined overhead route. This is the relevant material-handling concept for monorail suitability.",
@@ -50,9 +50,9 @@
           "id": "mh-overhead-004",
           "question": "Which statement correctly describes fixed monorail limitation?",
           "options": [
-            "cannot carry suspended loads",
-            "occupies entire floor",
-            "needs no support",
+            "moves parts through sequential stations without blocking floor",
+            "allows independent accumulation or routing of carriers",
+            "capacity, track geometry, duty and travel requirements",
             "limited route flexibility after installation"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-overhead-005",
           "question": "Which statement correctly describes overhead conveyor use?",
           "options": [
-            "moves only powder through pipes",
-            "replaces lifting inspections",
+            "allows independent accumulation or routing of carriers",
+            "capacity, track geometry, duty and travel requirements",
             "moves parts through sequential stations without blocking floor",
-            "stores goods at floor level"
+            "monorail follows one track; bridge crane spans an area on runways"
           ],
           "answer": 2,
           "explanation": "Moves parts through sequential stations without blocking floor. This is the relevant material-handling concept for overhead conveyor use.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes overhead track design?",
           "options": [
             "building structure and support-load capacity",
-            "office furniture arrangement",
-            "advertising plan",
-            "uniform design"
+            "allows independent accumulation or routing of carriers",
+            "capacity, track geometry, duty and travel requirements",
+            "monorail follows one track; bridge crane spans an area on runways"
           ],
           "answer": 0,
           "explanation": "Building structure and support-load capacity. This is the relevant material-handling concept for overhead track design.",
@@ -89,9 +89,9 @@
           "id": "mh-overhead-007",
           "question": "Which statement correctly describes power-and-free conveyor?",
           "options": [
-            "gravity-only chute",
-            "manual pallet movement",
-            "fixed-speed belt without stops",
+            "capacity, track geometry, duty and travel requirements",
+            "monorail follows one track; bridge crane spans an area on runways",
+            "temporarily holds carriers without stopping the whole line",
             "allows independent accumulation or routing of carriers"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-overhead-008",
           "question": "Which statement correctly describes overhead safety?",
           "options": [
-            "floor paint shade",
+            "capacity, track geometry, duty and travel requirements",
             "suspended-load clearance and protection against falling objects",
-            "paper storage",
-            "desk height"
+            "monorail follows one track; bridge crane spans an area on runways",
+            "temporarily holds carriers without stopping the whole line"
           ],
           "answer": 1,
           "explanation": "Suspended-load clearance and protection against falling objects. This is the relevant material-handling concept for overhead safety.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes monorail hoist selection?",
           "options": [
             "capacity, track geometry, duty and travel requirements",
-            "trolley colour",
-            "floor friction alone",
-            "operator count alone"
+            "monorail follows one track; bridge crane spans an area on runways",
+            "temporarily holds carriers without stopping the whole line",
+            "suspends parts through cleaning, coating and curing stages"
           ],
           "answer": 0,
           "explanation": "Capacity, track geometry, duty and travel requirements. This is the relevant material-handling concept for monorail hoist selection.",
@@ -128,10 +128,10 @@
           "id": "mh-overhead-010",
           "question": "Which statement correctly describes assembly route?",
           "options": [
-            "hand pallet truck",
-            "floor-level chute",
+            "monorail follows one track; bridge crane spans an area on runways",
+            "temporarily holds carriers without stopping the whole line",
             "overhead conveyor",
-            "wheelbarrow"
+            "suspends parts through cleaning, coating and curing stages"
           ],
           "answer": 2,
           "explanation": "Overhead conveyor. This is the relevant material-handling concept for assembly route.",
@@ -141,10 +141,10 @@
           "id": "mh-overhead-011",
           "question": "Which statement correctly describes monorail versus bridge crane?",
           "options": [
-            "monorail carries people only",
+            "temporarily holds carriers without stopping the whole line",
             "monorail follows one track; bridge crane spans an area on runways",
-            "bridge crane has no hoist",
-            "identical structure"
+            "suspends parts through cleaning, coating and curing stages",
+            "moves loads above floor while leaving work area available"
           ],
           "answer": 1,
           "explanation": "Monorail follows one track; bridge crane spans an area on runways. This is the relevant material-handling concept for monorail versus bridge crane.",
@@ -154,9 +154,9 @@
           "id": "mh-overhead-012",
           "question": "Which statement correctly describes overhead system constraint?",
           "options": [
-            "need to free floor space",
-            "stable repetitive route",
-            "suitable load profile",
+            "temporarily holds carriers without stopping the whole line",
+            "suspends parts through cleaning, coating and curing stages",
+            "moves loads above floor while leaving work area available",
             "low roof clearance or inadequate structural capacity"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-overhead-013",
           "question": "Which statement correctly describes accumulation function?",
           "options": [
-            "increases product mass",
+            "suspends parts through cleaning, coating and curing stages",
             "temporarily holds carriers without stopping the whole line",
-            "replaces identification",
-            "eliminates maintenance"
+            "moves loads above floor while leaving work area available",
+            "limited route flexibility after installation"
           ],
           "answer": 1,
           "explanation": "Temporarily holds carriers without stopping the whole line. This is the relevant material-handling concept for accumulation function.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes track end safety?",
           "options": [
             "provide end stops and suitable retention devices",
-            "leave joints unsecured",
-            "remove trolley wheels",
-            "increase speed"
+            "suspends parts through cleaning, coating and curing stages",
+            "moves loads above floor while leaving work area available",
+            "limited route flexibility after installation"
           ],
           "answer": 0,
           "explanation": "Provide end stops and suitable retention devices. This is the relevant material-handling concept for track end safety.",
@@ -193,10 +193,10 @@
           "id": "mh-overhead-015",
           "question": "Which statement correctly describes paint-shop application?",
           "options": [
-            "requires manual carrying",
-            "eliminates ventilation",
+            "moves loads above floor while leaving work area available",
+            "limited route flexibility after installation",
             "suspends parts through cleaning, coating and curing stages",
-            "removes process sequence"
+            "building structure and support-load capacity"
           ],
           "answer": 2,
           "explanation": "Suspends parts through cleaning, coating and curing stages. This is the relevant material-handling concept for paint-shop application.",
@@ -206,9 +206,9 @@
           "id": "mh-overhead-016",
           "question": "In a material-handling system, what is the appropriate understanding of monorail?",
           "options": [
-            "two floor rails for forklift",
-            "screw in trough",
-            "belt on idlers",
+            "moves loads above floor while leaving work area available",
+            "limited route flexibility after installation",
+            "building structure and support-load capacity",
             "single overhead track carrying a trolley or suspended load"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of overhead system floor-space benefit?",
           "options": [
             "moves loads above floor while leaving work area available",
-            "stores all goods underground",
-            "eliminates structural supports",
-            "requires no route"
+            "limited route flexibility after installation",
+            "building structure and support-load capacity",
+            "suspended-load clearance and protection against falling objects"
           ],
           "answer": 0,
           "explanation": "Moves loads above floor while leaving work area available. This is the relevant material-handling concept for overhead system floor-space benefit.",
@@ -232,10 +232,10 @@
           "id": "mh-overhead-018",
           "question": "In a material-handling system, what is the appropriate understanding of monorail suitability?",
           "options": [
-            "random route changes throughout plant",
+            "limited route flexibility after installation",
             "repeated movement along a defined overhead route",
-            "liquid transfer only",
-            "floor-level bin storage"
+            "building structure and support-load capacity",
+            "suspended-load clearance and protection against falling objects"
           ],
           "answer": 1,
           "explanation": "Repeated movement along a defined overhead route. This is the relevant material-handling concept for monorail suitability.",
@@ -245,9 +245,9 @@
           "id": "mh-overhead-019",
           "question": "In a material-handling system, what is the appropriate understanding of fixed monorail limitation?",
           "options": [
-            "cannot carry suspended loads",
-            "occupies entire floor",
-            "needs no support",
+            "building structure and support-load capacity",
+            "suspended-load clearance and protection against falling objects",
+            "overhead conveyor",
             "limited route flexibility after installation"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-overhead-020",
           "question": "In a material-handling system, what is the appropriate understanding of overhead conveyor use?",
           "options": [
-            "moves only powder through pipes",
-            "replaces lifting inspections",
+            "building structure and support-load capacity",
+            "suspended-load clearance and protection against falling objects",
             "moves parts through sequential stations without blocking floor",
-            "stores goods at floor level"
+            "overhead conveyor"
           ],
           "answer": 2,
           "explanation": "Moves parts through sequential stations without blocking floor. This is the relevant material-handling concept for overhead conveyor use.",
@@ -271,10 +271,10 @@
           "id": "mh-overhead-021",
           "question": "In a material-handling system, what is the appropriate understanding of overhead track design?",
           "options": [
-            "office furniture arrangement",
+            "suspended-load clearance and protection against falling objects",
             "building structure and support-load capacity",
-            "advertising plan",
-            "uniform design"
+            "overhead conveyor",
+            "low roof clearance or inadequate structural capacity"
           ],
           "answer": 1,
           "explanation": "Building structure and support-load capacity. This is the relevant material-handling concept for overhead track design.",
@@ -285,9 +285,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of power-and-free conveyor?",
           "options": [
             "allows independent accumulation or routing of carriers",
-            "gravity-only chute",
-            "manual pallet movement",
-            "fixed-speed belt without stops"
+            "suspended-load clearance and protection against falling objects",
+            "overhead conveyor",
+            "low roof clearance or inadequate structural capacity"
           ],
           "answer": 0,
           "explanation": "Allows independent accumulation or routing of carriers. This is the relevant material-handling concept for power-and-free conveyor.",
@@ -297,10 +297,10 @@
           "id": "mh-overhead-023",
           "question": "In a material-handling system, what is the appropriate understanding of overhead safety?",
           "options": [
-            "floor paint shade",
-            "paper storage",
+            "overhead conveyor",
+            "low roof clearance or inadequate structural capacity",
             "suspended-load clearance and protection against falling objects",
-            "desk height"
+            "provide end stops and suitable retention devices"
           ],
           "answer": 2,
           "explanation": "Suspended-load clearance and protection against falling objects. This is the relevant material-handling concept for overhead safety.",
@@ -310,9 +310,9 @@
           "id": "mh-overhead-024",
           "question": "In a material-handling system, what is the appropriate understanding of monorail hoist selection?",
           "options": [
-            "trolley colour",
-            "floor friction alone",
-            "operator count alone",
+            "overhead conveyor",
+            "low roof clearance or inadequate structural capacity",
+            "provide end stops and suitable retention devices",
             "capacity, track geometry, duty and travel requirements"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-overhead-025",
           "question": "In a material-handling system, what is the appropriate understanding of assembly route?",
           "options": [
-            "hand pallet truck",
-            "floor-level chute",
+            "low roof clearance or inadequate structural capacity",
+            "provide end stops and suitable retention devices",
             "overhead conveyor",
-            "wheelbarrow"
+            "single overhead track carrying a trolley or suspended load"
           ],
           "answer": 2,
           "explanation": "Overhead conveyor. This is the relevant material-handling concept for assembly route.",
@@ -336,10 +336,10 @@
           "id": "mh-overhead-026",
           "question": "In a material-handling system, what is the appropriate understanding of monorail versus bridge crane?",
           "options": [
-            "monorail carries people only",
+            "low roof clearance or inadequate structural capacity",
             "monorail follows one track; bridge crane spans an area on runways",
-            "bridge crane has no hoist",
-            "identical structure"
+            "provide end stops and suitable retention devices",
+            "single overhead track carrying a trolley or suspended load"
           ],
           "answer": 1,
           "explanation": "Monorail follows one track; bridge crane spans an area on runways. This is the relevant material-handling concept for monorail versus bridge crane.",
@@ -350,9 +350,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of overhead system constraint?",
           "options": [
             "low roof clearance or inadequate structural capacity",
-            "need to free floor space",
-            "stable repetitive route",
-            "suitable load profile"
+            "provide end stops and suitable retention devices",
+            "single overhead track carrying a trolley or suspended load",
+            "repeated movement along a defined overhead route"
           ],
           "answer": 0,
           "explanation": "Low roof clearance or inadequate structural capacity. This is the relevant material-handling concept for overhead system constraint.",
@@ -362,9 +362,9 @@
           "id": "mh-overhead-028",
           "question": "In a material-handling system, what is the appropriate understanding of accumulation function?",
           "options": [
-            "increases product mass",
-            "replaces identification",
-            "eliminates maintenance",
+            "provide end stops and suitable retention devices",
+            "single overhead track carrying a trolley or suspended load",
+            "repeated movement along a defined overhead route",
             "temporarily holds carriers without stopping the whole line"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-overhead-029",
           "question": "In a material-handling system, what is the appropriate understanding of track end safety?",
           "options": [
-            "leave joints unsecured",
+            "single overhead track carrying a trolley or suspended load",
             "provide end stops and suitable retention devices",
-            "remove trolley wheels",
-            "increase speed"
+            "repeated movement along a defined overhead route",
+            "moves parts through sequential stations without blocking floor"
           ],
           "answer": 1,
           "explanation": "Provide end stops and suitable retention devices. This is the relevant material-handling concept for track end safety.",
@@ -388,10 +388,10 @@
           "id": "mh-overhead-030",
           "question": "In a material-handling system, what is the appropriate understanding of paint-shop application?",
           "options": [
-            "requires manual carrying",
-            "eliminates ventilation",
+            "single overhead track carrying a trolley or suspended load",
+            "repeated movement along a defined overhead route",
             "suspends parts through cleaning, coating and curing stages",
-            "removes process sequence"
+            "moves parts through sequential stations without blocking floor"
           ],
           "answer": 2,
           "explanation": "Suspends parts through cleaning, coating and curing stages. This is the relevant material-handling concept for paint-shop application.",
