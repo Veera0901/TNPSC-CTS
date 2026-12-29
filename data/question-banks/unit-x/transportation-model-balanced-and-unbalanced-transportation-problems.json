@@ -12,12 +12,12 @@
           "id": "tm-alancedandu-001",
           "question": "A transportation problem is balanced when:",
           "options": [
-            "Number of sources equals destinations",
             "Total supply equals total demand",
             "All supplies are equal",
-            "All route costs are equal"
+            "All route costs are equal",
+            "Number of sources equals destinations"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Balance requires equality of total supply and total demand.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-alancedandu-002",
           "question": "If total supply exceeds total demand, what is added?",
           "options": [
-            "Dummy destination",
-            "Dummy source",
             "Artificial demand at each destination",
-            "A new real source"
+            "A new real source",
+            "Dummy destination",
+            "Dummy source"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "A dummy destination absorbs excess supply.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "tm-alancedandu-003",
           "question": "If total demand exceeds total supply, what is added?",
           "options": [
+            "A slack variable to each route",
             "Dummy destination",
             "Dummy source",
-            "Extra real destination",
-            "A slack variable to each route"
+            "Extra real destination"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "A dummy source represents the supply shortfall.",
           "source": "Original practice question; not a verified previous-year question."
         }
