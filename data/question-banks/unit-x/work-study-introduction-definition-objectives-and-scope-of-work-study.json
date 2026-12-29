@@ -12,12 +12,12 @@
           "id": "ws-intro-001",
           "question": "Work study is primarily concerned with which of the following?",
           "options": [
-            "Increasing output only by making workers work faster",
-            "Replacing all manual operations with machines",
-            "Examining how work is performed and measuring the time required to perform it",
-            "Reducing the number of employees in every department"
+            "A systematic improvement of work methods and establishment of time standards",
+            "Coordination of production schedules and quality inspections",
+            "Selection of personnel and design of wage incentives",
+            "Evaluation of products and maintenance of equipment"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Work study combines method study (systematic examination of how work is done) and work measurement (establishing the time for a qualified worker to complete a specified task at a defined level of performance).",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-intro-002",
           "question": "The two principal components of work study are:",
           "options": [
+            "Method study and work sampling",
             "Method study and work measurement",
-            "Production planning and quality control",
-            "Plant layout and inventory control",
-            "Job evaluation and wage payment"
+            "Motion study and performance rating",
+            "Production planning and quality control"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Method study develops an improved way of doing a job; work measurement determines the time required for the job at a defined standard of performance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-intro-003",
           "question": "The broad objective of work study is to:",
           "options": [
-            "Maximise machine speed regardless of quality",
-            "Increase the length of each worker's shift",
-            "Eliminate all inspection activities",
-            "Make the best use of available resources"
+            "Maximise machine speed regardless of operating conditions",
+            "Reduce labour cost without examining the work method",
+            "Achieve effective use of people, equipment and materials",
+            "Increase output by extending the working period"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Work study aims at effective use of men, machines, materials and other resources while improving the way work is performed.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-intro-004",
           "question": "Which statement best describes method study?",
           "options": [
-            "Determining the wage rate for a job",
-            "Recording and critically examining existing and proposed ways of doing work",
-            "Measuring the hardness of a material",
-            "Calculating the depreciation of production equipment"
+            "Timing elements to establish a task's standard time",
+            "Checking products against specified quality requirements",
+            "Comparing jobs to establish relative wage grades",
+            "Recording and critically examining ways of doing work"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Method study systematically records and critically examines existing or proposed methods to develop easier, safer and more effective methods.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -64,10 +64,10 @@
           "id": "ws-intro-005",
           "question": "Work measurement is mainly used to determine:",
           "options": [
-            "The market demand for a product",
-            "The time required for a qualified worker to carry out a specified job at a defined level of performance",
-            "The annual depreciation of a machine",
-            "The selling price of a finished product"
+            "The best sequence for performing operations at a workstation",
+            "The time for a qualified worker to complete a specified task at a defined performance level",
+            "The proportion of a shift spent on productive and idle activities",
+            "The number of units a machine can produce at rated capacity"
           ],
           "answer": 1,
           "explanation": "Work measurement applies techniques to establish the time for a qualified worker to complete a specified task at a defined level of performance.",
@@ -77,12 +77,12 @@
           "id": "ws-intro-006",
           "question": "Which of the following is NOT a normal objective of work study?",
           "options": [
-            "Improving utilisation of resources",
-            "Reducing unnecessary work",
-            "Developing a more effective method",
-            "Increasing worker fatigue as a means of raising output"
+            "Eliminating unnecessary activities from the work sequence",
+            "Improving the arrangement of tools and materials",
+            "Increasing work pace without improving the method or working conditions",
+            "Establishing time standards for defined tasks"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "A sound work-study programme seeks better methods and resource use without imposing unnecessary fatigue or unsafe working conditions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,12 +90,12 @@
           "id": "ws-intro-007",
           "question": "In the context of work study, productivity is generally expressed as:",
           "options": [
-            "Output divided by input",
-            "Input divided by output",
-            "Output multiplied by input",
-            "Output minus input"
+            "Input divided by the output obtained from it",
+            "Output less the input consumed in production",
+            "Output multiplied by the input consumed in production",
+            "Output divided by the input used to produce it"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Productivity is the ratio of output produced to the resources (inputs) used to produce it.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -103,12 +103,12 @@
           "id": "ws-intro-008",
           "question": "Which pair correctly matches the work-study component with its main purpose?",
           "options": [
-            "Method study — setting time standards; Work measurement — redesigning methods",
-            "Method study — wage negotiation; Work measurement — product inspection",
-            "Method study — improving the way work is done; Work measurement — establishing time standards",
-            "Method study — demand forecasting; Work measurement — plant financing"
+            "Method study — improve the method; work measurement — establish time standards",
+            "Method study — establish time standards; work measurement — improve the method",
+            "Method study — estimate idle time; work measurement — design the layout",
+            "Method study — inspect quality; work measurement — set wage grades"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Method study improves the method of work, whereas work measurement establishes the time standard for a specified task.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -117,11 +117,11 @@
           "question": "A company wants to reduce unnecessary movements and simplify the sequence of operations. Which work-study component is most directly relevant?",
           "options": [
             "Work measurement",
-            "Financial accounting",
-            "Job evaluation",
-            "Method study"
+            "Work sampling",
+            "Method study",
+            "Performance rating"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Method study examines the sequence and content of work to eliminate unnecessary activities and develop a better method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,10 +129,10 @@
           "id": "ws-intro-010",
           "question": "A supervisor wants to establish a fair standard time for a repetitive operation. Which component should be applied?",
           "options": [
-            "Method study only",
+            "Method study",
             "Work measurement",
-            "Product design",
-            "Material inspection"
+            "Work sampling",
+            "Process charting"
           ],
           "answer": 1,
           "explanation": "Work measurement is used to establish the time required for a task under specified conditions and a defined performance standard.",
@@ -142,12 +142,12 @@
           "id": "ws-intro-011",
           "question": "Which sequence best represents the logical relationship between method study and work measurement?",
           "options": [
-            "Set a time standard first, then accept any method without review",
-            "Measure machine depreciation, then redesign the product",
-            "Improve and define the method, then measure the work under the defined method",
-            "Set wages, then decide what the job should contain"
+            "Measure the existing method, then select a new method from the recorded time",
+            "Rate the worker first, then decide which method should be installed",
+            "Establish allowances first, then examine the sequence of work",
+            "Improve and define the method, then measure the work performed by it"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "A sound standard time should relate to a defined method. The method is examined and improved before work measurement establishes the time for that method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,10 +155,10 @@
           "id": "ws-intro-012",
           "question": "Work study can be applied most appropriately to:",
           "options": [
-            "Both manufacturing and service activities",
-            "Manufacturing activities only",
-            "Office activities only",
-            "Only work performed by machines"
+            "Manufacturing, service and administrative activities",
+            "Manufacturing and transport activities only",
+            "Manufacturing and office activities only",
+            "Repetitive factory operations using machines only"
           ],
           "answer": 0,
           "explanation": "Work-study principles can be applied to manufacturing, maintenance, transport, healthcare, offices and many other service or administrative activities.",
@@ -168,10 +168,10 @@
           "id": "ws-intro-013",
           "question": "Which of the following is an example of an indirect benefit of work study?",
           "options": [
-            "A guaranteed increase in selling price",
+            "Higher market demand for the organisation's products",
             "Improved workflow and more reliable production planning",
-            "Automatic elimination of all breakdowns",
-            "Removal of the need for worker training"
+            "A higher wage rate for every employee",
+            "A larger inspection department for each process"
           ],
           "answer": 1,
           "explanation": "Improved methods and realistic time standards can support workflow, capacity planning, scheduling and better coordination.",
@@ -181,12 +181,12 @@
           "id": "ws-intro-014",
           "question": "Which resource combination is commonly considered when discussing effective utilisation through work study?",
           "options": [
-            "Only labour and wages",
-            "Only machines and buildings",
-            "Only finance and marketing",
-            "Men, machines, materials and methods"
+            "People, machines, money and markets",
+            "Materials, methods, markets and maintenance",
+            "People, machines, materials and methods",
+            "Machines, money, measurement and marketing"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Work study seeks effective use of human effort, equipment, materials and the methods by which work is organised.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,10 +194,10 @@
           "id": "ws-intro-015",
           "question": "Which statement about work study is correct?",
           "options": [
-            "It combines systematic examination of work methods with measurement of work",
-            "It is concerned only with measuring worker speed",
-            "It is a method of product costing only",
-            "It is limited to determining incentive wages"
+            "It combines method improvement with measurement of work time",
+            "It combines production scheduling with inspection planning",
+            "It combines job evaluation with incentive wage payment",
+            "It combines equipment maintenance with inventory control"
           ],
           "answer": 0,
           "explanation": "Work study is broader than timing an operation: it includes both improving the method and establishing the time required for the defined work.",
@@ -207,12 +207,12 @@
           "id": "ws-intro-016",
           "question": "Why should the method be standardised before a time standard is established?",
           "options": [
-            "To prevent any future improvement",
-            "To make all workers perform at identical physical speed",
-            "To ensure the measured time refers to a clearly defined way of performing the task",
-            "To remove the need to specify working conditions"
+            "To prevent any future revision of the approved method",
+            "To make every operator use the same physical working pace",
+            "To remove the need to measure the work elements",
+            "To ensure the time standard relates to a clearly specified method"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "A time standard is meaningful only when the method and relevant working conditions are defined. Otherwise, measured times may refer to different ways of doing the job.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,12 +220,12 @@
           "id": "ws-intro-017",
           "question": "Which factor is essential for successful implementation of a work-study programme?",
           "options": [
-            "Management support and appropriate worker involvement",
-            "Keeping workers unaware of the purpose",
-            "Changing the method every hour",
-            "Ignoring health and safety considerations"
+            "Management instruction without worker consultation",
+            "Worker participation without management support",
+            "Management commitment and involvement of affected workers",
+            "External supervision without workplace communication"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Management commitment, clear communication and worker cooperation help secure reliable information and acceptance of improvements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -233,10 +233,10 @@
           "id": "ws-intro-018",
           "question": "A work-study investigation should normally aim to:",
           "options": [
-            "Find fault with an individual worker",
-            "Improve the work system and the conditions in which the task is performed",
-            "Increase work intensity without examining the method",
-            "Replace supervision with timing devices"
+            "Increase individual work pace without changing the job",
+            "Improve the work system, resource use and working conditions",
+            "Reduce the number of operators assigned to each task",
+            "Increase equipment speed regardless of process constraints"
           ],
           "answer": 1,
           "explanation": "Work study examines the job and its system, not simply the individual. Its purpose is to improve the method, resource use and working conditions.",
@@ -246,12 +246,12 @@
           "id": "ws-intro-019",
           "question": "Which outcome is most consistent with a properly conducted work-study investigation?",
           "options": [
-            "Higher output obtained by ignoring defects",
-            "Lower cost obtained by removing all maintenance",
-            "Faster work obtained by eliminating rest allowances regardless of need",
-            "Higher productivity with appropriate quality and safe working conditions"
+            "Higher productivity with required quality and safe conditions",
+            "Higher output accompanied by increased rework and defects",
+            "Lower labour input obtained by transferring work to another stage",
+            "Higher machine utilisation obtained by removing necessary breaks"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Productivity improvements should be sustainable and compatible with quality, safety and reasonable working conditions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,10 +259,10 @@
           "id": "ws-intro-020",
           "question": "Which statement distinguishes work study from inspection?",
           "options": [
-            "Work study and inspection have exactly the same purpose",
-            "Inspection establishes all standard times",
-            "Work study is a systematic improvement approach; inspection primarily checks conformity to requirements",
-            "Work study is performed only after a product fails inspection"
+            "A time-setting technique; inspection determines the production sequence",
+            "A product-design method; inspection establishes the machine capacity",
+            "A systematic improvement approach; inspection checks conformity to requirements",
+            "A quality-control method; inspection improves the work method"
           ],
           "answer": 2,
           "explanation": "Inspection checks whether a product or process meets specified requirements. Work study analyses and improves how work is carried out and how long it should take.",
@@ -272,12 +272,12 @@
           "id": "ws-intro-021",
           "question": "Work study is most useful when an organisation wants to:",
           "options": [
-            "Increase inventory without analysing demand",
-            "Identify avoidable work and improve the use of resources",
-            "Choose a company logo",
-            "Determine the colour of a finished product"
+            "Forecast customer demand and set selling prices",
+            "Select employees and determine their wage grades",
+            "Inspect finished goods and calculate rejection rates",
+            "Identify avoidable work and improve the use of resources"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Work study helps identify unnecessary work, inefficient methods and poor resource utilisation, then supports systematic improvement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,12 +285,12 @@
           "id": "ws-intro-022",
           "question": "Which of the following is a suitable area for applying work-study principles?",
           "options": [
-            "Material handling between workstations",
-            "Only the selection of company directors",
-            "Only the preparation of annual financial statements",
-            "Only the advertising design of a product"
+            "Selection of the product's market price",
+            "Movement of material between workstations",
+            "Preparation of the annual financial statements",
+            "Determination of the company's tax liability"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Material handling is a work activity whose sequence, distance, effort and time can be examined for improvement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-intro-023",
           "question": "Which statement about the scope of work study is most accurate?",
           "options": [
-            "It applies only to repetitive assembly-line tasks",
-            "It applies only when new machinery is purchased",
-            "It excludes maintenance and material movement",
-            "It can examine direct and supporting activities where work methods and resource use can be improved"
+            "It can examine direct work and supporting activities where improvement is possible",
+            "It is restricted to direct production operations on the shop floor",
+            "It applies only to maintenance and material-handling activities",
+            "It is limited to repetitive office and clerical activities"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Work study can be applied to direct production and supporting activities, provided the work can be examined and improved.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,12 +311,12 @@
           "id": "ws-intro-024",
           "question": "A proposed work-study change reduces operation time but creates an unsafe posture. What is the best conclusion?",
           "options": [
-            "Adopt it because time reduction is the only objective",
-            "Adopt it only for experienced workers",
-            "Reject or modify it because safety and ergonomics must also be considered",
-            "Ignore the posture if output increases"
+            "Adopt the method and rely on workers to adjust their posture",
+            "Retain the method and compensate with a higher performance rating",
+            "Install the method and add the unsafe posture to the time allowance",
+            "Reject or modify the method to protect safety and ergonomic suitability"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "An improved method must consider safety, health and ergonomics. A faster but unsafe method is not a sound work-study improvement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-intro-025",
           "question": "Which statement about work-study standards is correct?",
           "options": [
-            "A time standard is a promise that every worker will take exactly the same time",
-            "A time standard is established for a specified task, method and defined performance level",
-            "A time standard is independent of the method used",
-            "A time standard is the same as the maximum possible machine speed"
+            "A worker's personal speed regardless of the method used",
+            "A machine's maximum capacity regardless of operating conditions",
+            "A task's observed time without reference to performance level",
+            "A defined task, method, working conditions and performance level"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "A standard time relates to a specified task and method under defined conditions and a stated level of performance; actual individual times can vary.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-intro-026",
           "question": "Which of the following best illustrates the relationship between work study and cost reduction?",
           "options": [
-            "Increasing inspection paperwork always lowers unit cost",
-            "Reducing product quality is the main purpose of work study",
-            "Work study affects wages only and cannot affect operating cost",
-            "Improving methods and reducing avoidable time or resource use can lower unit cost"
+            "Reduced inspection frequency can lower cost regardless of defects",
+            "Higher output can lower unit cost even when input rises faster",
+            "Improved methods and reduced avoidable resource use can lower unit cost",
+            "Lower labour cost can lower unit cost even when rework increases"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Better methods and effective resource utilisation can reduce unnecessary labour, machine time, movement and other operating costs while maintaining required quality.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-intro-027",
           "question": "Why is worker cooperation important during work-study investigations?",
           "options": [
-            "Workers can provide practical knowledge of the task and help implement improvements",
-            "Workers must select the correct answer in the time study",
-            "Cooperation removes the need for management support",
-            "It guarantees that every proposed change will be accepted"
+            "Workers determine the performance rating and standard time independently",
+            "Workers contribute practical knowledge and help implement improvements",
+            "Workers replace the need for method recording and evaluation",
+            "Workers approve the method after installation without further review"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "People who perform the work often understand practical constraints and variations. Their involvement improves the quality and acceptance of proposed changes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-intro-028",
           "question": "Which statement correctly describes the relationship between work study and productivity improvement?",
           "options": [
-            "Work study improves productivity only by increasing the number of workers",
-            "Work study always requires expensive automation",
-            "Work study can improve productivity by reducing avoidable input for a given required output",
-            "Work study improves productivity only when product demand increases"
+            "Reduce avoidable input for a given acceptable output",
+            "Increase input in the same proportion as acceptable output",
+            "Reduce labour input while increasing other inputs by a greater amount",
+            "Increase output only by extending the available working time"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Productivity can improve when the same required output is achieved with less avoidable input, or when more output is achieved with the same input.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,12 +376,12 @@
           "id": "ws-intro-029",
           "question": "Which of the following should be considered before applying work study to a job?",
           "options": [
-            "Only the age of the worker",
-            "The purpose of the investigation, the job conditions and the cooperation of those involved",
-            "Only the selling price of the final product",
-            "Only the number of machines in the factory"
+            "The fastest observed cycle and the worker's attendance record",
+            "The equipment purchase cost and the product selling price",
+            "The investigation purpose, job conditions and people affected",
+            "The annual production target and the department wage budget"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The investigator should understand the purpose, job context, operating conditions and people affected before selecting and analysing the work.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-intro-030",
           "question": "Which statement is the best overall summary of work study?",
           "options": [
-            "A systematic approach to improve how work is done and establish the time required for the improved method",
-            "A technique used exclusively to reduce labour cost",
-            "A process used only to inspect finished goods",
-            "A method of deciding employee salaries without analysing tasks"
+            "Inspect finished products and determine their conformity",
+            "Improve the method of work and establish the time required for it",
+            "Schedule production orders and control material inventories",
+            "Evaluate jobs and establish remuneration grades"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Work study integrates method study and work measurement to improve work methods and establish time standards, supporting productivity and effective resource utilisation.",
           "source": "Original practice question; not a verified previous-year question."
         }
