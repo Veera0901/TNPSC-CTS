@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes simplex method?",
           "options": [
             "moves between basic feasible solutions to improve the objective",
-            "searches every point in the feasible region continuously",
-            "uses graphical plotting for all variables",
-            "ignores constraints"
+            "has a column in the current basis and is determined by the equations",
+            "is selected to improve the objective according to the reduced-cost criterion",
+            "lies at intersection of entering column and leaving row"
           ],
           "answer": 0,
           "explanation": "Moves between basic feasible solutions to improve the objective. This is the relevant OR concept for simplex method.",
@@ -24,10 +24,10 @@
           "id": "or-simplex-002",
           "question": "Which statement correctly describes standard form for a ≤ constraint?",
           "options": [
-            "subtract a surplus variable only",
-            "add an artificial variable only",
+            "has a column in the current basis and is determined by the equations",
+            "is selected to improve the objective according to the reduced-cost criterion",
             "add a non-negative slack variable",
-            "remove the constraint"
+            "lies at intersection of entering column and leaving row"
           ],
           "answer": 2,
           "explanation": "Add a non-negative slack variable. This is the relevant OR concept for standard form for a ≤ constraint.",
@@ -37,10 +37,10 @@
           "id": "or-simplex-003",
           "question": "Which statement correctly describes basic variable?",
           "options": [
-            "must always be zero",
+            "is selected to improve the objective according to the reduced-cost criterion",
             "has a column in the current basis and is determined by the equations",
-            "is never part of a solution",
-            "is an objective coefficient"
+            "lies at intersection of entering column and leaving row",
+            "no eligible improving reduced cost remains under the chosen convention"
           ],
           "answer": 1,
           "explanation": "Has a column in the current basis and is determined by the equations. This is the relevant OR concept for basic variable.",
@@ -50,9 +50,9 @@
           "id": "or-simplex-004",
           "question": "Which statement correctly describes non-basic variable?",
           "options": [
-            "is always negative",
-            "is necessarily infeasible",
-            "must equal the RHS",
+            "is selected to improve the objective according to the reduced-cost criterion",
+            "lies at intersection of entering column and leaving row",
+            "no eligible improving reduced cost remains under the chosen convention",
             "is set to zero in the current basic solution"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "or-simplex-005",
           "question": "Which statement correctly describes entering variable?",
           "options": [
-            "is selected by largest RHS only",
-            "is always the first column",
+            "lies at intersection of entering column and leaving row",
+            "no eligible improving reduced cost remains under the chosen convention",
             "is selected to improve the objective according to the reduced-cost criterion",
-            "is selected by smallest coefficient regardless of sign convention"
+            "may be indicated by a non-basic variable with zero reduced cost at optimality"
           ],
           "answer": 2,
           "explanation": "Is selected to improve the objective according to the reduced-cost criterion. This is the relevant OR concept for entering variable.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes leaving variable?",
           "options": [
             "is identified using the minimum positive ratio test",
-            "is selected by maximum RHS",
-            "is always the slack variable",
-            "is selected by the objective value alone"
+            "lies at intersection of entering column and leaving row",
+            "no eligible improving reduced cost remains under the chosen convention",
+            "may be indicated by a non-basic variable with zero reduced cost at optimality"
           ],
           "answer": 0,
           "explanation": "Is identified using the minimum positive ratio test. This is the relevant OR concept for leaving variable.",
@@ -89,9 +89,9 @@
           "id": "or-simplex-007",
           "question": "Which statement correctly describes pivot element?",
           "options": [
-            "is the largest objective coefficient",
-            "is the RHS of the first constraint always",
-            "is a non-basic variable",
+            "no eligible improving reduced cost remains under the chosen convention",
+            "may be indicated by a non-basic variable with zero reduced cost at optimality",
+            "can be formed using slack variables for suitable ≤ constraints",
             "lies at intersection of entering column and leaving row"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "or-simplex-008",
           "question": "Which statement correctly describes minimum ratio test?",
           "options": [
-            "uses negative ratios only",
+            "no eligible improving reduced cost remains under the chosen convention",
             "uses non-negative ratios RHS divided by positive entering-column coefficients",
-            "divides objective coefficient by RHS",
-            "uses every row regardless of sign"
+            "may be indicated by a non-basic variable with zero reduced cost at optimality",
+            "can be formed using slack variables for suitable ≤ constraints"
           ],
           "answer": 1,
           "explanation": "Uses non-negative ratios RHS divided by positive entering-column coefficients. This is the relevant OR concept for minimum ratio test.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes optimality condition?",
           "options": [
             "no eligible improving reduced cost remains under the chosen convention",
-            "all RHS values are negative",
-            "all variables are non-basic",
-            "every slack variable is zero"
+            "may be indicated by a non-basic variable with zero reduced cost at optimality",
+            "can be formed using slack variables for suitable ≤ constraints",
+            "may require special procedures for artificial variables or degeneracy"
           ],
           "answer": 0,
           "explanation": "No eligible improving reduced cost remains under the chosen convention. This is the relevant OR concept for optimality condition.",
@@ -128,10 +128,10 @@
           "id": "or-simplex-010",
           "question": "Which statement correctly describes degeneracy?",
           "options": [
-            "means objective is unbounded",
-            "means no feasible solution",
+            "may be indicated by a non-basic variable with zero reduced cost at optimality",
+            "can be formed using slack variables for suitable ≤ constraints",
             "occurs when a basic variable has value zero",
-            "means all constraints are redundant"
+            "may require special procedures for artificial variables or degeneracy"
           ],
           "answer": 2,
           "explanation": "Occurs when a basic variable has value zero. This is the relevant OR concept for degeneracy.",
@@ -141,10 +141,10 @@
           "id": "or-simplex-011",
           "question": "Which statement correctly describes alternate optimum?",
           "options": [
-            "is caused only by negative RHS",
+            "can be formed using slack variables for suitable ≤ constraints",
             "may be indicated by a non-basic variable with zero reduced cost at optimality",
-            "means infeasible model",
-            "means no basic variables exist"
+            "may require special procedures for artificial variables or degeneracy",
+            "add a non-negative slack variable"
           ],
           "answer": 1,
           "explanation": "May be indicated by a non-basic variable with zero reduced cost at optimality. This is the relevant OR concept for alternate optimum.",
@@ -154,9 +154,9 @@
           "id": "or-simplex-012",
           "question": "Which statement correctly describes unboundedness in simplex?",
           "options": [
-            "all ratios are positive",
-            "all constraints are binding",
-            "objective coefficients are zero",
+            "can be formed using slack variables for suitable ≤ constraints",
+            "may require special procedures for artificial variables or degeneracy",
+            "add a non-negative slack variable",
             "no eligible leaving variable exists for an improving entering column"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "or-simplex-013",
           "question": "Which statement correctly describes initial basic feasible solution?",
           "options": [
-            "always exists without checking constraints",
+            "may require special procedures for artificial variables or degeneracy",
             "can be formed using slack variables for suitable ≤ constraints",
-            "requires no RHS values",
-            "is identical to the optimal solution"
+            "add a non-negative slack variable",
+            "is set to zero in the current basic solution"
           ],
           "answer": 1,
           "explanation": "Can be formed using slack variables for suitable ≤ constraints. This is the relevant OR concept for initial basic feasible solution.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes simplex iteration?",
           "options": [
             "performs a pivot to obtain an adjacent basic feasible solution",
-            "changes every variable randomly",
-            "removes the objective function",
-            "ignores feasibility"
+            "may require special procedures for artificial variables or degeneracy",
+            "add a non-negative slack variable",
+            "is set to zero in the current basic solution"
           ],
           "answer": 0,
           "explanation": "Performs a pivot to obtain an adjacent basic feasible solution. This is the relevant OR concept for simplex iteration.",
@@ -193,10 +193,10 @@
           "id": "or-simplex-015",
           "question": "Which statement correctly describes simplex limitation?",
           "options": [
-            "cannot solve linear programmes",
-            "works only with two variables",
+            "add a non-negative slack variable",
+            "is set to zero in the current basic solution",
             "may require special procedures for artificial variables or degeneracy",
-            "does not use algebra"
+            "is identified using the minimum positive ratio test"
           ],
           "answer": 2,
           "explanation": "May require special procedures for artificial variables or degeneracy. This is the relevant OR concept for simplex limitation.",
@@ -206,9 +206,9 @@
           "id": "or-simplex-016",
           "question": "In operations research, what is the correct interpretation of simplex method?",
           "options": [
-            "searches every point in the feasible region continuously",
-            "uses graphical plotting for all variables",
-            "ignores constraints",
+            "add a non-negative slack variable",
+            "is set to zero in the current basic solution",
+            "is identified using the minimum positive ratio test",
             "moves between basic feasible solutions to improve the objective"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In operations research, what is the correct interpretation of standard form for a ≤ constraint?",
           "options": [
             "add a non-negative slack variable",
-            "subtract a surplus variable only",
-            "add an artificial variable only",
-            "remove the constraint"
+            "is set to zero in the current basic solution",
+            "is identified using the minimum positive ratio test",
+            "uses non-negative ratios RHS divided by positive entering-column coefficients"
           ],
           "answer": 0,
           "explanation": "Add a non-negative slack variable. This is the relevant OR concept for standard form for a ≤ constraint.",
@@ -232,10 +232,10 @@
           "id": "or-simplex-018",
           "question": "In operations research, what is the correct interpretation of basic variable?",
           "options": [
-            "must always be zero",
+            "is set to zero in the current basic solution",
             "has a column in the current basis and is determined by the equations",
-            "is never part of a solution",
-            "is an objective coefficient"
+            "is identified using the minimum positive ratio test",
+            "uses non-negative ratios RHS divided by positive entering-column coefficients"
           ],
           "answer": 1,
           "explanation": "Has a column in the current basis and is determined by the equations. This is the relevant OR concept for basic variable.",
@@ -245,9 +245,9 @@
           "id": "or-simplex-019",
           "question": "In operations research, what is the correct interpretation of non-basic variable?",
           "options": [
-            "is always negative",
-            "is necessarily infeasible",
-            "must equal the RHS",
+            "is identified using the minimum positive ratio test",
+            "uses non-negative ratios RHS divided by positive entering-column coefficients",
+            "occurs when a basic variable has value zero",
             "is set to zero in the current basic solution"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "or-simplex-020",
           "question": "In operations research, what is the correct interpretation of entering variable?",
           "options": [
-            "is selected by largest RHS only",
-            "is always the first column",
+            "is identified using the minimum positive ratio test",
+            "uses non-negative ratios RHS divided by positive entering-column coefficients",
             "is selected to improve the objective according to the reduced-cost criterion",
-            "is selected by smallest coefficient regardless of sign convention"
+            "occurs when a basic variable has value zero"
           ],
           "answer": 2,
           "explanation": "Is selected to improve the objective according to the reduced-cost criterion. This is the relevant OR concept for entering variable.",
@@ -271,10 +271,10 @@
           "id": "or-simplex-021",
           "question": "In operations research, what is the correct interpretation of leaving variable?",
           "options": [
-            "is selected by maximum RHS",
+            "uses non-negative ratios RHS divided by positive entering-column coefficients",
             "is identified using the minimum positive ratio test",
-            "is always the slack variable",
-            "is selected by the objective value alone"
+            "occurs when a basic variable has value zero",
+            "no eligible leaving variable exists for an improving entering column"
           ],
           "answer": 1,
           "explanation": "Is identified using the minimum positive ratio test. This is the relevant OR concept for leaving variable.",
@@ -285,9 +285,9 @@
           "question": "In operations research, what is the correct interpretation of pivot element?",
           "options": [
             "lies at intersection of entering column and leaving row",
-            "is the largest objective coefficient",
-            "is the RHS of the first constraint always",
-            "is a non-basic variable"
+            "uses non-negative ratios RHS divided by positive entering-column coefficients",
+            "occurs when a basic variable has value zero",
+            "no eligible leaving variable exists for an improving entering column"
           ],
           "answer": 0,
           "explanation": "Lies at intersection of entering column and leaving row. This is the relevant OR concept for pivot element.",
@@ -297,10 +297,10 @@
           "id": "or-simplex-023",
           "question": "In operations research, what is the correct interpretation of minimum ratio test?",
           "options": [
-            "uses negative ratios only",
-            "divides objective coefficient by RHS",
+            "occurs when a basic variable has value zero",
+            "no eligible leaving variable exists for an improving entering column",
             "uses non-negative ratios RHS divided by positive entering-column coefficients",
-            "uses every row regardless of sign"
+            "performs a pivot to obtain an adjacent basic feasible solution"
           ],
           "answer": 2,
           "explanation": "Uses non-negative ratios RHS divided by positive entering-column coefficients. This is the relevant OR concept for minimum ratio test.",
@@ -310,9 +310,9 @@
           "id": "or-simplex-024",
           "question": "In operations research, what is the correct interpretation of optimality condition?",
           "options": [
-            "all RHS values are negative",
-            "all variables are non-basic",
-            "every slack variable is zero",
+            "occurs when a basic variable has value zero",
+            "no eligible leaving variable exists for an improving entering column",
+            "performs a pivot to obtain an adjacent basic feasible solution",
             "no eligible improving reduced cost remains under the chosen convention"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "or-simplex-025",
           "question": "In operations research, what is the correct interpretation of degeneracy?",
           "options": [
-            "means objective is unbounded",
-            "means no feasible solution",
+            "no eligible leaving variable exists for an improving entering column",
+            "performs a pivot to obtain an adjacent basic feasible solution",
             "occurs when a basic variable has value zero",
-            "means all constraints are redundant"
+            "moves between basic feasible solutions to improve the objective"
           ],
           "answer": 2,
           "explanation": "Occurs when a basic variable has value zero. This is the relevant OR concept for degeneracy.",
@@ -336,10 +336,10 @@
           "id": "or-simplex-026",
           "question": "In operations research, what is the correct interpretation of alternate optimum?",
           "options": [
-            "is caused only by negative RHS",
+            "no eligible leaving variable exists for an improving entering column",
             "may be indicated by a non-basic variable with zero reduced cost at optimality",
-            "means infeasible model",
-            "means no basic variables exist"
+            "performs a pivot to obtain an adjacent basic feasible solution",
+            "moves between basic feasible solutions to improve the objective"
           ],
           "answer": 1,
           "explanation": "May be indicated by a non-basic variable with zero reduced cost at optimality. This is the relevant OR concept for alternate optimum.",
@@ -350,9 +350,9 @@
           "question": "In operations research, what is the correct interpretation of unboundedness in simplex?",
           "options": [
             "no eligible leaving variable exists for an improving entering column",
-            "all ratios are positive",
-            "all constraints are binding",
-            "objective coefficients are zero"
+            "performs a pivot to obtain an adjacent basic feasible solution",
+            "moves between basic feasible solutions to improve the objective",
+            "has a column in the current basis and is determined by the equations"
           ],
           "answer": 0,
           "explanation": "No eligible leaving variable exists for an improving entering column. This is the relevant OR concept for unboundedness in simplex.",
@@ -362,9 +362,9 @@
           "id": "or-simplex-028",
           "question": "In operations research, what is the correct interpretation of initial basic feasible solution?",
           "options": [
-            "always exists without checking constraints",
-            "requires no RHS values",
-            "is identical to the optimal solution",
+            "performs a pivot to obtain an adjacent basic feasible solution",
+            "moves between basic feasible solutions to improve the objective",
+            "has a column in the current basis and is determined by the equations",
             "can be formed using slack variables for suitable ≤ constraints"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "or-simplex-029",
           "question": "In operations research, what is the correct interpretation of simplex iteration?",
           "options": [
-            "changes every variable randomly",
+            "moves between basic feasible solutions to improve the objective",
             "performs a pivot to obtain an adjacent basic feasible solution",
-            "removes the objective function",
-            "ignores feasibility"
+            "has a column in the current basis and is determined by the equations",
+            "is selected to improve the objective according to the reduced-cost criterion"
           ],
           "answer": 1,
           "explanation": "Performs a pivot to obtain an adjacent basic feasible solution. This is the relevant OR concept for simplex iteration.",
@@ -388,10 +388,10 @@
           "id": "or-simplex-030",
           "question": "In operations research, what is the correct interpretation of simplex limitation?",
           "options": [
-            "cannot solve linear programmes",
-            "works only with two variables",
+            "moves between basic feasible solutions to improve the objective",
+            "has a column in the current basis and is determined by the equations",
             "may require special procedures for artificial variables or degeneracy",
-            "does not use algebra"
+            "is selected to improve the objective according to the reduced-cost criterion"
           ],
           "answer": 2,
           "explanation": "May require special procedures for artificial variables or degeneracy. This is the relevant OR concept for simplex limitation.",
