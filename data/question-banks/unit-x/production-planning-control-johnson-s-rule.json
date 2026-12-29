@@ -328,7 +328,7 @@
             "8",
             "11"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "A completes M1 at 2; M2 starts at 2 and processes A for 6, finishing at 8. The keyed correct value is 8.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -354,7 +354,7 @@
             "16",
             "18"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "M1 completion times are 2,7,11. M2: A 2–8, B 8–11, C 11–16, so makespan is 16.",
           "source": "Original practice question; not a verified previous-year question."
         },
