@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-inventory-carrying-ordering-shortage-and-purchase-costs",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-costs-001",
+          "question": "Annual ordering cost is commonly calculated as:",
+          "options": [
+            "Orders per year × cost per order",
+            "Average inventory × annual holding cost",
+            "Annual demand × unit purchase price",
+            "Maximum stock × shortage cost"
+          ],
+          "answer": 0,
+          "explanation": "Annual ordering cost equals the number of orders multiplied by the cost incurred for each order.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-002",
+          "question": "Annual carrying cost is commonly based on:",
+          "options": [
+            "Orders per year × setup cost",
+            "Annual demand × ordering cost",
+            "Average inventory × holding cost per unit per year",
+            "Reorder point × purchase price"
+          ],
+          "answer": 2,
+          "explanation": "Carrying cost is based on the average quantity held and annual cost per unit.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-003",
+          "question": "Which item is normally included in inventory carrying cost?",
+          "options": [
+            "Purchase order processing only",
+            "Storage, insurance and capital cost",
+            "Machine setup labour only",
+            "Supplier quotation evaluation only"
+          ],
+          "answer": 1,
+          "explanation": "Carrying cost may include capital, storage, insurance, handling, deterioration and obsolescence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-004",
+          "question": "Which cost is incurred each time a purchase order is placed?",
+          "options": [
+            "Holding cost",
+            "Shortage cost",
+            "Unit purchase cost",
+            "Ordering cost"
+          ],
+          "answer": 3,
+          "explanation": "Ordering cost covers activities such as order preparation, supplier processing and receiving administration.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-005",
+          "question": "A stockout stops an assembly line. The lost production and delivery impact is:",
+          "options": [
+            "Carrying cost",
+            "Ordering cost",
+            "Shortage cost",
+            "Purchase discount"
+          ],
+          "answer": 2,
+          "explanation": "Shortage costs include lost production, emergency procurement, backorders and reduced customer service.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-006",
+          "question": "When unit price is constant, which annual cost is independent of order quantity?",
+          "options": [
+            "Purchase cost",
+            "Ordering cost",
+            "Cycle-stock holding cost",
+            "Number of orders"
+          ],
+          "answer": 0,
+          "explanation": "Annual purchase cost equals demand multiplied by unit price, so it is fixed when demand and unit price are fixed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-007",
+          "question": "A buyer places 24 orders a year at ₹500 per order. Annual ordering cost is:",
+          "options": [
+            "₹5,000",
+            "₹10,000",
+            "₹24,000",
+            "₹12,000"
+          ],
+          "answer": 3,
+          "explanation": "Annual ordering cost = 24 × ₹500 = ₹12,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-008",
+          "question": "Average inventory is 300 units and annual holding cost is ₹20 per unit. Annual carrying cost is:",
+          "options": [
+            "₹3,000",
+            "₹6,000",
+            "₹9,000",
+            "₹12,000"
+          ],
+          "answer": 1,
+          "explanation": "Annual carrying cost = 300 × ₹20 = ₹6,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-009",
+          "question": "Demand is 2,400 units a year and unit price is ₹50. Annual purchase cost is:",
+          "options": [
+            "₹1,20,000",
+            "₹12,000",
+            "₹48,000",
+            "₹2,40,000"
+          ],
+          "answer": 0,
+          "explanation": "Annual purchase cost = 2,400 × ₹50 = ₹1,20,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-010",
+          "question": "Which cost generally decreases when order quantity increases, with demand and cost per order fixed?",
+          "options": [
+            "Annual cycle-stock carrying cost",
+            "Average cycle inventory",
+            "Annual ordering cost",
+            "Storage space for cycle stock"
+          ],
+          "answer": 2,
+          "explanation": "Larger orders mean fewer orders per year, reducing annual ordering cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-011",
+          "question": "Which cost generally increases when order quantity increases?",
+          "options": [
+            "Ordering cost per order",
+            "Cycle-stock carrying cost",
+            "Annual demand at fixed market size",
+            "Unit price when there is no discount"
+          ],
+          "answer": 1,
+          "explanation": "Average cycle stock is approximately Q/2, so its carrying cost rises with order quantity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-012",
+          "question": "The basic EOQ balances:",
+          "options": [
+            "Purchase cost and selling price",
+            "Shortage cost and wage cost only",
+            "Inspection cost and depreciation",
+            "Annual ordering cost and cycle-stock holding cost"
+          ],
+          "answer": 3,
+          "explanation": "The basic EOQ minimises the sum of ordering and cycle-stock holding costs under its assumptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-013",
+          "question": "Which is a financial component of carrying cost?",
+          "options": [
+            "Purchase-order stationery",
+            "Interest or opportunity cost of capital invested in stock",
+            "Supplier quotation processing",
+            "Machine setup labour"
+          ],
+          "answer": 1,
+          "explanation": "Capital tied up in inventory has an opportunity or financing cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-014",
+          "question": "Obsolescence risk is most directly included in:",
+          "options": [
+            "Inventory carrying cost",
+            "Order placement cost",
+            "Machine setup cost",
+            "Product design cost"
+          ],
+          "answer": 0,
+          "explanation": "Stock that loses value because of design or technology changes creates a holding cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-015",
+          "question": "Which event is most likely to increase shortage cost?",
+          "options": [
+            "Stock records become more accurate",
+            "Storage space is used efficiently",
+            "A stockout of a critical part stops production",
+            "Orders are consolidated"
+          ],
+          "answer": 2,
+          "explanation": "A stockout of a critical item may cause downtime, missed deliveries and emergency procurement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-016",
+          "question": "A firm pays ₹800 per order and places 10 orders annually. Its ordering cost is:",
+          "options": [
+            "₹800",
+            "₹4,000",
+            "₹80,000",
+            "₹8,000"
+          ],
+          "answer": 3,
+          "explanation": "Annual ordering cost = 10 × ₹800 = ₹8,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-017",
+          "question": "Average inventory is 200 units; storage cost is ₹6 and capital cost is ₹4 per unit-year. Combined annual carrying cost is:",
+          "options": [
+            "₹2,000",
+            "₹800",
+            "₹1,200",
+            "₹4,000"
+          ],
+          "answer": 0,
+          "explanation": "Combined holding cost is ₹10 per unit-year; 200 × ₹10 = ₹2,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-018",
+          "question": "Which cost component is most directly affected by the average quantity stored?",
+          "options": [
+            "Ordering cost per purchase order",
+            "Carrying cost",
+            "Annual demand",
+            "Fixed supplier registration fee"
+          ],
+          "answer": 1,
+          "explanation": "Carrying cost varies with average inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-019",
+          "question": "Why should a quantity discount be evaluated separately from basic EOQ ordering and holding costs?",
+          "options": [
+            "It never affects total cost",
+            "It replaces demand data",
+            "It is identical to shortage cost",
+            "It changes unit purchase cost and may alter the total-cost optimum"
+          ],
+          "answer": 3,
+          "explanation": "Discounts change purchase expenditure; total-cost analysis must add purchase cost to ordering and carrying costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-020",
+          "question": "Which is a typical ordering-cost activity?",
+          "options": [
+            "Paying annual insurance on stored stock",
+            "Financing average inventory",
+            "Preparing and processing a purchase order",
+            "Disposing of obsolete stock"
+          ],
+          "answer": 2,
+          "explanation": "Ordering cost includes administrative and transactional work involved in placing and receiving an order.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-021",
+          "question": "Which is a typical shortage-cost consequence in a service organisation?",
+          "options": [
+            "Higher average stock",
+            "Unfilled customer demand and loss of goodwill",
+            "Additional warehouse rent",
+            "Capital tied up in slow-moving items"
+          ],
+          "answer": 1,
+          "explanation": "Stockouts can cause lost sales, backorders and reduced customer confidence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-022",
+          "question": "If average inventory decreases by 25% and unit holding cost is unchanged, the relevant carrying-cost component will:",
+          "options": [
+            "Decrease by 25%",
+            "Increase by 25%",
+            "Remain unchanged",
+            "Become zero"
+          ],
+          "answer": 0,
+          "explanation": "With constant unit holding cost, carrying cost varies directly with average inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-023",
+          "question": "If order quantity doubles under the basic EOQ assumptions, the number of orders per year will:",
+          "options": [
+            "Double",
+            "Remain unchanged",
+            "Halve",
+            "Become four times"
+          ],
+          "answer": 2,
+          "explanation": "Orders per year = annual demand / order quantity, so doubling Q halves order frequency.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-024",
+          "question": "Which group contains the main relevant inventory cost categories?",
+          "options": [
+            "Routing, loading, scheduling and dispatching",
+            "Wages, depreciation, advertising and tax only",
+            "Inspection, design, recruitment and sales commission",
+            "Ordering, carrying, shortage and purchase costs"
+          ],
+          "answer": 3,
+          "explanation": "Inventory decisions commonly consider ordering, holding, shortage and purchase costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-025",
+          "question": "Warehouse rent allocated to stock according to space occupied is generally treated as:",
+          "options": [
+            "A shortage cost",
+            "A purchase discount",
+            "A carrying cost",
+            "A per-order ordering cost"
+          ],
+          "answer": 2,
+          "explanation": "Storage and warehouse-space costs are components of inventory carrying cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-026",
+          "question": "A stockout causes a customer to cancel a future contract. Lost contribution is:",
+          "options": [
+            "A routine carrying cost",
+            "A shortage cost",
+            "A setup cost",
+            "A normal purchase cost"
+          ],
+          "answer": 1,
+          "explanation": "Lost future business and goodwill are economic consequences of shortages.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-027",
+          "question": "A company switches to fewer but larger orders. Which trade-off is expected, all else equal?",
+          "options": [
+            "Ordering cost falls while cycle-stock carrying cost rises",
+            "Both ordering and carrying cost fall",
+            "Ordering cost rises while carrying cost falls",
+            "Both costs remain constant"
+          ],
+          "answer": 0,
+          "explanation": "Fewer orders reduce ordering expense, while larger lots increase average cycle inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-028",
+          "question": "A purchase order requires ₹250 processing, ₹150 receiving and ₹100 inspection administration. Cost per order is:",
+          "options": [
+            "₹250",
+            "₹400",
+            "₹600",
+            "₹500"
+          ],
+          "answer": 3,
+          "explanation": "Per-order costs sum to ₹250 + ₹150 + ₹100 = ₹500.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-029",
+          "question": "A firm has annual demand of 6,000 units, Q=500 and holding cost ₹3/unit-year. Annual cycle-stock holding cost is:",
+          "options": [
+            "₹375",
+            "₹750",
+            "₹1,500",
+            "₹3,000"
+          ],
+          "answer": 1,
+          "explanation": "Average cycle stock = 250 units; annual holding cost = 250 × ₹3 = ₹750.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-costs-030",
+          "question": "An emergency purchase is made by air freight after an unexpected stockout. The premium freight is:",
+          "options": [
+            "A normal annual holding cost",
+            "A routine ordering cost only",
+            "A shortage-related cost",
+            "A depreciation cost"
+          ],
+          "answer": 2,
+          "explanation": "The extra expense caused by the stockout is part of shortage cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
