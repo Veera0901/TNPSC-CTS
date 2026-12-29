@@ -12,12 +12,12 @@
           "id": "tm-eastcostmet-001",
           "question": "Which cell is selected first by the Least Cost Method?",
           "options": [
-            "Top-left cell",
             "Eligible cell with minimum unit cost",
             "Cell with maximum supply",
-            "Cell with maximum demand"
+            "Cell with maximum demand",
+            "Top-left cell"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "The method allocates through the lowest-cost eligible route first.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-eastcostmet-002",
           "question": "After an allocation, what is updated?",
           "options": [
-            "Only the objective function",
-            "The corresponding supply and demand",
             "All route costs",
-            "The number of sources"
+            "The number of sources",
+            "Only the objective function",
+            "The corresponding supply and demand"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "The allocated amount is deducted from its row supply and column demand.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "tm-eastcostmet-003",
           "question": "Unlike the North-West Corner Rule, Least Cost Method:",
           "options": [
+            "Works only for maximisation",
             "Uses route costs to select allocations",
             "Guarantees optimality",
-            "Does not require balancing",
-            "Works only for maximisation"
+            "Does not require balancing"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "It uses unit costs to construct an initial feasible solution.",
           "source": "Original practice question; not a verified previous-year question."
         }
