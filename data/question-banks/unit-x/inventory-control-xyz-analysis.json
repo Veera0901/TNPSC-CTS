@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-xyz-analysis",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-xyz-001",
+          "question": "XYZ analysis commonly classifies inventory according to:",
+          "options": [
+            "Value of stock held at a particular point in time",
+            "Annual consumption value",
+            "Unit price",
+            "Movement frequency"
+          ],
+          "answer": 0,
+          "explanation": "XYZ is commonly based on the value of inventory on hand or closing stock value at the time of analysis.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-002",
+          "question": "In the common XYZ convention, X items represent:",
+          "options": [
+            "High issue frequency",
+            "High criticality",
+            "High stock value",
+            "High procurement difficulty"
+          ],
+          "answer": 2,
+          "explanation": "X items represent the largest share of current inventory value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-003",
+          "question": "Which is the principal use of XYZ analysis?",
+          "options": [
+            "Measure yearly consumption value only",
+            "Focus control on items representing high value in the current stockholding",
+            "Classify items by operational criticality",
+            "Measure supplier lead-time difficulty"
+          ],
+          "answer": 1,
+          "explanation": "XYZ draws attention to the value tied up in stock at a point in time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-004",
+          "question": "Which statement distinguishes XYZ from ABC?",
+          "options": [
+            "XYZ uses unit price; ABC uses movement",
+            "XYZ uses criticality; ABC uses lead time",
+            "Both use supplier availability",
+            "XYZ commonly uses current stock value; ABC uses annual consumption value"
+          ],
+          "answer": 3,
+          "explanation": "The usual distinction is current inventory value for XYZ versus annual usage value for ABC.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-005",
+          "question": "An item has a high annual usage value but very low stock on hand today. It may be:",
+          "options": [
+            "C under ABC and X under XYZ automatically",
+            "V under VED and H under HML",
+            "A under ABC but Z under XYZ",
+            "Non-moving under FSN"
+          ],
+          "answer": 2,
+          "explanation": "ABC reflects annual consumption value, whereas XYZ reflects current stock investment; the classifications can differ.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-006",
+          "question": "A stock item has 10 units at ₹50,000 each. Its current stock value is:",
+          "options": [
+            "₹5,00,000",
+            "₹50,000",
+            "₹1,00,000",
+            "₹50,00,000"
+          ],
+          "answer": 0,
+          "explanation": "Current stock value = 10×₹50,000=₹5,00,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-007",
+          "question": "Which input is required for XYZ classification by current stock value?",
+          "options": [
+            "Annual issue quantity and issue frequency",
+            "Criticality rating and downtime consequence",
+            "Supplier lead time and source count",
+            "Quantity on hand and unit value"
+          ],
+          "answer": 3,
+          "explanation": "Current stock value is calculated from the stock quantity and its valuation rate.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-008",
+          "question": "Why should XYZ analysis be dated clearly?",
+          "options": [
+            "It is based only on fixed product design",
+            "The on-hand quantities and values change over time",
+            "It is independent of stock balances",
+            "It applies only to annual demand"
+          ],
+          "answer": 1,
+          "explanation": "XYZ represents stock investment at a particular date, so the date and valuation basis matter.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-009",
+          "question": "Which item is most likely to be X when current stock value is the criterion?",
+          "options": [
+            "A large quantity of a high-value component held in stores",
+            "A low-cost washer with a small balance",
+            "A fast-moving consumable with negligible stock value",
+            "A non-stock service"
+          ],
+          "answer": 0,
+          "explanation": "A large and expensive stock balance contributes strongly to current inventory value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-010",
+          "question": "Which is a limitation of XYZ analysis when used alone?",
+          "options": [
+            "It cannot calculate stock value",
+            "It ignores current stock quantity",
+            "It does not directly measure annual consumption pattern or criticality",
+            "It is based exclusively on issue frequency"
+          ],
+          "answer": 2,
+          "explanation": "Current stock value alone does not reveal usage rate, shortage impact or supply difficulty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-011",
+          "question": "An item with a high stock value may be classed X under XYZ even if:",
+          "options": [
+            "Its current balance is zero",
+            "Its annual issue quantity is low",
+            "Its unit price is zero",
+            "It is not held in inventory"
+          ],
+          "answer": 1,
+          "explanation": "A high balance value can arise from holding a large quantity of a costly item even with low annual movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-012",
+          "question": "Which method is most appropriate for identifying items with high value in the warehouse at the date of stocktake?",
+          "options": [
+            "VED",
+            "SDE",
+            "FSN",
+            "XYZ"
+          ],
+          "answer": 3,
+          "explanation": "XYZ commonly analyses the value represented by current stockholding.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-013",
+          "question": "Which data issue can distort XYZ classification?",
+          "options": [
+            "A missing machine route sheet",
+            "Inaccurate stock balances or inconsistent valuation rates",
+            "An incorrect employee shift plan",
+            "The supplier's logo"
+          ],
+          "answer": 1,
+          "explanation": "Current quantity and valuation errors directly affect the calculated stock value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-014",
+          "question": "In an XYZ analysis, Z items usually represent:",
+          "options": [
+            "The lowest share of current stock value",
+            "The highest annual consumption value",
+            "The most critical items",
+            "The slowest procurement items"
+          ],
+          "answer": 0,
+          "explanation": "Z items are the lowest-value group under the current-stock-value convention.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-015",
+          "question": "An organisation wants to identify items tying up the most capital in inventory. Which method is relevant?",
+          "options": [
+            "VED analysis",
+            "FSN analysis",
+            "XYZ analysis",
+            "SDE analysis"
+          ],
+          "answer": 2,
+          "explanation": "XYZ highlights items with high value in the stock balance and hence high capital investment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-016",
+          "question": "Which item could be X under XYZ but C under ABC?",
+          "options": [
+            "A cheap consumable used in huge annual volume",
+            "A low-price item with low stock and high usage",
+            "An item with no current stock",
+            "A high-value spare held in a large quantity but with low annual usage"
+          ],
+          "answer": 3,
+          "explanation": "The current balance may be valuable even though annual consumption value is low.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-017",
+          "question": "If the quantity on hand doubles while unit price is unchanged, current stock value:",
+          "options": [
+            "Doubles",
+            "Halves",
+            "Remains unchanged",
+            "Increases fourfold"
+          ],
+          "answer": 0,
+          "explanation": "Stock value is quantity on hand multiplied by unit value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-018",
+          "question": "If an item's unit valuation falls by 20% and the quantity is unchanged, current stock value:",
+          "options": [
+            "Rises by 20%",
+            "Falls by 20%",
+            "Remains unchanged",
+            "Falls by 80%"
+          ],
+          "answer": 1,
+          "explanation": "With unchanged quantity, stock value changes in the same proportion as unit value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-019",
+          "question": "Which statement about X, Y and Z group limits is correct?",
+          "options": [
+            "Every organisation must use identical percentage limits",
+            "The classes are determined by item weight",
+            "The classes are fixed by supplier lead time",
+            "The value bands are organisation-specific and depend on the stock-value distribution"
+          ],
+          "answer": 3,
+          "explanation": "XYZ limits are normally set from the observed distribution of current inventory value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-020",
+          "question": "A company carries 5 units at ₹20,000 and 200 units at ₹200. Which has greater current stock value?",
+          "options": [
+            "The 200-unit item",
+            "Both are equal",
+            "The 5-unit item",
+            "Cannot be calculated"
+          ],
+          "answer": 2,
+          "explanation": "5×₹20,000=₹1,00,000, while 200×₹200=₹40,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-021",
+          "question": "Which is not a direct basis of XYZ classification?",
+          "options": [
+            "Current stock quantity",
+            "Criticality of non-availability",
+            "Current unit valuation",
+            "Current stock value"
+          ],
+          "answer": 1,
+          "explanation": "Criticality is assessed by VED rather than XYZ.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-022",
+          "question": "Why might an X-class item deserve frequent review?",
+          "options": [
+            "A large amount of capital is tied up in its current stock",
+            "It is necessarily non-moving",
+            "It is always a safety-critical spare",
+            "It always has low unit price"
+          ],
+          "answer": 0,
+          "explanation": "A high stock value can have significant working-capital and obsolescence implications.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-023",
+          "question": "Which is a sensible way to reduce excessive X-class stock?",
+          "options": [
+            "Stop all stock records",
+            "Ignore future demand",
+            "Review demand, replenishment quantities and obsolescence exposure",
+            "Classify it as low value without recalculating"
+          ],
+          "answer": 2,
+          "explanation": "High-value balances should be reviewed for over-ordering, excess quantity and changing requirements.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-024",
+          "question": "A store has closing inventory valued at ₹12 lakh. Items X, Y and Z account for ₹8 lakh, ₹3 lakh and ₹1 lakh respectively. What share of value is in X?",
+          "options": [
+            "50%",
+            "66.7%",
+            "75%",
+            "80%"
+          ],
+          "answer": 3,
+          "explanation": "X share=8/12=66.7%. Correct option is 66.7%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-025",
+          "question": "Which stock data are most suitable for an XYZ analysis at month-end?",
+          "options": [
+            "Annual demand forecasts alone",
+            "Last issue dates alone",
+            "Verified closing quantities and corresponding unit valuations",
+            "Supplier quotation prices without balances"
+          ],
+          "answer": 2,
+          "explanation": "A point-in-time value analysis needs the closing stock quantity and its valuation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-026",
+          "question": "An item has a high stock value but is also vital to plant safety. Which combined interpretation is appropriate?",
+          "options": [
+            "It must be X and desirable",
+            "It may be X under XYZ and V under VED",
+            "It must be Z because it is vital",
+            "XYZ automatically determines VED"
+          ],
+          "answer": 1,
+          "explanation": "XYZ and VED assess different dimensions and may both apply to the same item.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-027",
+          "question": "Which classification is best suited to monitoring how much capital is currently tied up in individual stock lines?",
+          "options": [
+            "XYZ",
+            "FSN",
+            "SDE",
+            "VED"
+          ],
+          "answer": 0,
+          "explanation": "XYZ analyses current stock value and highlights capital concentration.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-028",
+          "question": "What should be done before comparing XYZ reports from two different dates?",
+          "options": [
+            "Ignore valuation changes",
+            "Convert the balance to issue frequency",
+            "Apply one supplier's unit price to every item",
+            "Use consistent valuation rules and understand changes in stock quantities"
+          ],
+          "answer": 3,
+          "explanation": "Consistent valuation methods are required so changes reflect actual stock investment rather than accounting differences.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-029",
+          "question": "A low-value Z item is needed daily for routine production. Which conclusion is correct?",
+          "options": [
+            "It must be non-moving under FSN",
+            "It can be Z under XYZ and fast-moving under FSN",
+            "It must be low criticality under VED",
+            "It cannot be Z if issued daily"
+          ],
+          "answer": 1,
+          "explanation": "XYZ measures current stock value, while FSN measures movement; the same item can be Z and fast-moving.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-xyz-030",
+          "question": "Which distinction between X and A is most accurate?",
+          "options": [
+            "X is based on annual consumption value; A is based on current stock value",
+            "Both are based on unit price only",
+            "X is based on current stock value; A is based on annual consumption value",
+            "Both are based on procurement difficulty"
+          ],
+          "answer": 2,
+          "explanation": "The common XYZ method examines stock value at a point in time, whereas ABC uses annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
