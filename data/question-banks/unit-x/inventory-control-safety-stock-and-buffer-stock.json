@@ -172,8 +172,8 @@
             "130 units",
             "280 units"
           ],
-          "answer": 1,
-          "explanation": "Maximum demand=40×7=280; normal demand=30×5=150; safety stock=130 units. Correct option is 130.",
+          "answer": 2,
+          "explanation": "Maximum lead-time demand = 40×7=280; normal lead-time demand = 30×5=150; safety stock = 280−150=130 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
