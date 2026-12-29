@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-objectives-and-functions-of-ppc",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-functions-001",
+          "question": "The primary purpose of production planning and control is to:",
+          "options": [
+            "Coordinate resources and activities to meet production requirements",
+            "Maximise machine speed irrespective of demand",
+            "Replace quality control with inspection",
+            "Determine only the selling price"
+          ],
+          "answer": 0,
+          "explanation": "PPC plans and coordinates production resources and controls execution to meet quantity, quality and delivery requirements.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-002",
+          "question": "Which activity determines the sequence of operations through which a product must pass?",
+          "options": [
+            "Dispatching",
+            "Follow-up",
+            "Routing",
+            "Expediting"
+          ],
+          "answer": 2,
+          "explanation": "Routing specifies the path and operation sequence for production.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-003",
+          "question": "Which PPC function determines when each operation should start and finish?",
+          "options": [
+            "Inspection",
+            "Scheduling",
+            "Purchasing",
+            "Cost accounting"
+          ],
+          "answer": 1,
+          "explanation": "Scheduling allocates time to operations and establishes start/finish timing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-004",
+          "question": "Loading is primarily concerned with:",
+          "options": [
+            "Selecting the product design",
+            "Issuing customer invoices",
+            "Determining inspection standards",
+            "Assigning work to machines or work centres"
+          ],
+          "answer": 3,
+          "explanation": "Loading allocates jobs or work to available production resources, considering their capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-005",
+          "question": "Which function authorises the start of production and releases the necessary instructions?",
+          "options": [
+            "Routing",
+            "Dispatching",
+            "Forecasting",
+            "Capacity design"
+          ],
+          "answer": 1,
+          "explanation": "Dispatching puts plans into action by issuing orders, documents and instructions to begin work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-006",
+          "question": "Follow-up in PPC is intended to:",
+          "options": [
+            "Compare progress with the plan and identify deviations",
+            "Set the annual wage structure",
+            "Select the product material",
+            "Prepare the initial process route only"
+          ],
+          "answer": 0,
+          "explanation": "Follow-up monitors actual progress against planned progress and highlights delays or deviations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-007",
+          "question": "Which function is most directly associated with removing a delay that threatens a delivery date?",
+          "options": [
+            "Product design",
+            "Method study",
+            "Inventory valuation",
+            "Expediting"
+          ],
+          "answer": 3,
+          "explanation": "Expediting is the urgent follow-up and coordination action used to overcome delays and keep work moving.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-008",
+          "question": "Which sequence best represents the common operational flow of PPC functions?",
+          "options": [
+            "Dispatching, routing, forecasting, design",
+            "Inspection, costing, recruitment, dispatching",
+            "Routing, loading, scheduling, dispatching, follow-up",
+            "Purchasing, maintenance, budgeting, routing"
+          ],
+          "answer": 2,
+          "explanation": "A typical sequence establishes routes, assigns loads, schedules timing, releases work and monitors execution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-009",
+          "question": "A production planner has determined the required operation sequence but has not yet allocated machines. Which task is complete?",
+          "options": [
+            "Routing",
+            "Loading",
+            "Dispatching",
+            "Follow-up"
+          ],
+          "answer": 0,
+          "explanation": "Routing identifies where and in what order operations should be performed; machine assignment is loading.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-010",
+          "question": "A scheduler finds that a work centre is assigned more hours than it can supply. Which planning element needs review?",
+          "options": [
+            "Product advertising",
+            "Loading and capacity allocation",
+            "Finished-goods pricing",
+            "Employee appraisal"
+          ],
+          "answer": 1,
+          "explanation": "Overloading indicates that assigned work exceeds available capacity and requires rescheduling, reassignment or capacity action.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-011",
+          "question": "Which of the following is a production planning decision rather than a routine control action?",
+          "options": [
+            "Issuing a move ticket for a job",
+            "Checking why a job missed its operation date",
+            "Deciding the broad production quantities and periods",
+            "Expediting a delayed order"
+          ],
+          "answer": 2,
+          "explanation": "Planning establishes requirements and intended production quantities and timing before execution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-012",
+          "question": "Which information is most important for preparing a feasible production schedule?",
+          "options": [
+            "Only the product catalogue",
+            "Only the last month's sales revenue",
+            "Employee leave records alone",
+            "Available capacity, operation times and due dates"
+          ],
+          "answer": 3,
+          "explanation": "A feasible schedule must reflect work content, resource availability and required completion dates.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-013",
+          "question": "Which objective is most directly served by coordinating material availability with machine capacity?",
+          "options": [
+            "Increasing product variety without limit",
+            "Eliminating all work-in-process",
+            "Avoiding interruptions due to shortages",
+            "Removing the need for scheduling"
+          ],
+          "answer": 2,
+          "explanation": "PPC coordinates materials and capacity so planned work can proceed without avoidable shortages or resource conflicts.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-014",
+          "question": "A production order is released with drawings, route card and required quantity. This is an example of:",
+          "options": [
+            "Dispatching",
+            "Routing only",
+            "Capacity planning",
+            "Demand forecasting"
+          ],
+          "answer": 0,
+          "explanation": "Dispatching releases the order and relevant production documents to initiate the work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-015",
+          "question": "Which situation indicates a production-control problem?",
+          "options": [
+            "A plan is prepared before the period begins",
+            "Actual output repeatedly deviates from the schedule without corrective action",
+            "A route sheet identifies operation sequence",
+            "Machine capacity is estimated"
+          ],
+          "answer": 1,
+          "explanation": "Control requires monitoring actual results and taking corrective action when performance deviates from the plan.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-016",
+          "question": "The main difference between production planning and production control is that planning:",
+          "options": [
+            "Deals only with labour, while control deals only with machines",
+            "Occurs only after dispatching",
+            "Does not use production data",
+            "Is concerned with intended future activities, while control monitors and corrects execution"
+          ],
+          "answer": 3,
+          "explanation": "Planning establishes what should happen; control checks what is happening and responds to deviations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-017",
+          "question": "Which is a typical input to production planning?",
+          "options": [
+            "Machine breakdown report only",
+            "Demand forecast and confirmed orders",
+            "Final inspection tag only",
+            "Completed payroll register"
+          ],
+          "answer": 1,
+          "explanation": "Demand, orders, capacity, materials and process information are key inputs to production plans.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-018",
+          "question": "Which output is most directly produced by routing?",
+          "options": [
+            "Daily wage statement",
+            "Finished-goods sales invoice",
+            "Operation sequence and work centres",
+            "Maintenance budget"
+          ],
+          "answer": 2,
+          "explanation": "A route sheet or route plan records the operation sequence and the resources/work centres involved.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-019",
+          "question": "Which output is most directly produced by scheduling?",
+          "options": [
+            "Planned start and completion times",
+            "Sequence of physical operations only",
+            "Product drawing tolerances",
+            "Supplier credit terms"
+          ],
+          "answer": 0,
+          "explanation": "Scheduling assigns timing to operations and jobs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-020",
+          "question": "What is the role of coordination in PPC?",
+          "options": [
+            "To optimise each department independently",
+            "To replace detailed production records",
+            "To ensure every job uses identical machines",
+            "To align material, labour, machines and information across production stages"
+          ],
+          "answer": 3,
+          "explanation": "PPC integrates interdependent departments and resources so work flows toward common delivery targets.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-021",
+          "question": "Which measure is especially useful to control whether production is meeting its planned quantity?",
+          "options": [
+            "Number of products in the catalogue",
+            "Annual depreciation rate",
+            "Output achieved compared with scheduled output",
+            "Number of purchase orders raised"
+          ],
+          "answer": 2,
+          "explanation": "Comparing actual and planned output reveals production shortfalls or excesses.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-022",
+          "question": "A job is waiting because its raw material has not arrived. Which PPC activity should identify and coordinate action on this issue?",
+          "options": [
+            "Product layout design",
+            "Follow-up and expediting",
+            "Performance rating",
+            "Time study"
+          ],
+          "answer": 1,
+          "explanation": "Follow-up identifies the delay; expediting coordinates urgent action to secure material or an alternative plan.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-023",
+          "question": "Why should PPC plans be revised when a major machine becomes unavailable?",
+          "options": [
+            "A schedule is fixed permanently once issued",
+            "Routing is no longer required",
+            "The product specification automatically changes",
+            "Available capacity and feasible operation timing have changed"
+          ],
+          "answer": 3,
+          "explanation": "A capacity loss changes the feasibility of loads and schedules, so plans may need adjustment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-024",
+          "question": "Which of the following is not normally a core PPC function?",
+          "options": [
+            "Determining the company's share capital",
+            "Routing",
+            "Loading",
+            "Scheduling"
+          ],
+          "answer": 0,
+          "explanation": "Share-capital decisions are financial and corporate matters, not production planning and control functions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-025",
+          "question": "What is the main purpose of a production order?",
+          "options": [
+            "To establish the market selling price",
+            "To record only supplier performance",
+            "To authorise and define work to be performed",
+            "To certify finished-product conformity"
+          ],
+          "answer": 2,
+          "explanation": "A production order identifies the item, quantity and instructions and authorises its manufacture.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-026",
+          "question": "A control room compares planned completion dates with actual completion dates and flags late orders. This is:",
+          "options": [
+            "Method design",
+            "Production follow-up",
+            "Routing",
+            "Inventory classification"
+          ],
+          "answer": 1,
+          "explanation": "Comparing planned and actual progress is a follow-up/control activity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-027",
+          "question": "Which PPC objective is most directly linked to reducing work-in-process?",
+          "options": [
+            "Coordinating flow and avoiding premature release of work",
+            "Increasing batch size in every case",
+            "Keeping all machines fully loaded irrespective of demand",
+            "Extending every operation duration"
+          ],
+          "answer": 0,
+          "explanation": "Better coordination and controlled release can reduce queues and excess WIP.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-028",
+          "question": "When demand changes substantially, which PPC activity should first reassess the required production quantities and periods?",
+          "options": [
+            "Dispatching",
+            "Inspection",
+            "Follow-up only",
+            "Production planning"
+          ],
+          "answer": 3,
+          "explanation": "Planning converts demand requirements into production quantities and time periods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-029",
+          "question": "Which statement about PPC in a job shop is most accurate?",
+          "options": [
+            "It is unnecessary because each order is unique",
+            "It is important because routing and resource demands vary across jobs",
+            "It eliminates the need for priority rules",
+            "It guarantees identical lead times for all orders"
+          ],
+          "answer": 1,
+          "explanation": "High route and processing variability makes coordination, loading and scheduling especially important in job shops.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-functions-030",
+          "question": "A production manager asks why an order is behind schedule and which action can recover it. This combines:",
+          "options": [
+            "Routing with product design",
+            "Loading with wage fixation",
+            "Follow-up with corrective control/expediting",
+            "Inspection with inventory valuation"
+          ],
+          "answer": 2,
+          "explanation": "Follow-up diagnoses deviations; expediting or other corrective actions help restore progress.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
