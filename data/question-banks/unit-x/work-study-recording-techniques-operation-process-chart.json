@@ -1,0 +1,405 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "work-study",
+  "subtopic_id": "work-study-recording-techniques-operation-process-chart",
+  "sets": [
+    {
+      "title": "Practice Set 1 — Operation Process Chart",
+      "duration_minutes": 30,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "ws-opc-001",
+          "question": "What does an operation process chart mainly record?",
+          "options": [
+            "Every movement, delay and storage event in full detail",
+            "The principal operations and inspections in process sequence",
+            "Only the time spent by each worker",
+            "Only the distance travelled by material"
+          ],
+          "answer": 1,
+          "explanation": "An operation process chart records the main operations and inspections.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-002",
+          "question": "Which symbol represents an operation in a conventional process chart?",
+          "options": [
+            "Square",
+            "Arrow",
+            "Inverted triangle",
+            "Circle"
+          ],
+          "answer": 3,
+          "explanation": "The standard operation symbol is a circle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-003",
+          "question": "Which symbol represents inspection in a conventional process chart?",
+          "options": [
+            "Square",
+            "Circle",
+            "Arrow",
+            "D-shaped delay symbol"
+          ],
+          "answer": 0,
+          "explanation": "The standard inspection symbol is a square.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-004",
+          "question": "Which two activity types are normally shown in an operation process chart?",
+          "options": [
+            "Transport and delay",
+            "Storage and transport",
+            "Operation and inspection",
+            "Delay and operation only"
+          ],
+          "answer": 2,
+          "explanation": "The outline chart records principal operations and inspections, not all five event types.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-005",
+          "question": "An operation process chart is particularly useful for:",
+          "options": [
+            "Recording simultaneous movements of both hands",
+            "Measuring a travel path with thread",
+            "Showing the overall sequence of major operations and inspections",
+            "Recording machine utilisation at random times"
+          ],
+          "answer": 2,
+          "explanation": "It provides a concise overview of principal process stages and quality checks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-006",
+          "question": "Which event should be recorded as an inspection rather than an operation?",
+          "options": [
+            "Checking a machined diameter against its specified tolerance",
+            "Drilling a hole in a component",
+            "Joining two parts by welding",
+            "Turning a shaft to size"
+          ],
+          "answer": 0,
+          "explanation": "Inspection checks conformity without intentionally changing the workpiece.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-007",
+          "question": "Which event should be recorded as an operation?",
+          "options": [
+            "Checking a dimension with a micrometer",
+            "Waiting for a material issue",
+            "Moving a finished component to a store",
+            "Machining a surface to remove material"
+          ],
+          "answer": 3,
+          "explanation": "Machining changes the workpiece and is an operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-008",
+          "question": "When an assembly chart combines information about several components, which detail is important?",
+          "options": [
+            "The operator's personal preference",
+            "The sequence in which components enter the main assembly",
+            "The colour of storage bins only",
+            "The annual maintenance budget"
+          ],
+          "answer": 1,
+          "explanation": "The chart shows how component operations and inspections feed into the main assembly.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-009",
+          "question": "Where is an operation process chart normally started?",
+          "options": [
+            "At final dispatch regardless of sequence",
+            "At the maintenance office",
+            "At the payroll department",
+            "At the beginning of the process or component sequence being studied"
+          ],
+          "answer": 3,
+          "explanation": "The chart is constructed in process order to make sequence and assembly relationships clear.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-010",
+          "question": "What is the main difference between an operation process chart and a flow process chart?",
+          "options": [
+            "The operation process chart uses only arrows",
+            "The operation process chart shows main operations and inspections; a flow process chart records additional events such as transport, delay and storage",
+            "The flow process chart excludes inspection",
+            "The two charts are identical in scope"
+          ],
+          "answer": 1,
+          "explanation": "A flow process chart provides a more detailed record of all five standard event types.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-011",
+          "question": "Which would not normally appear as a separate event on an operation process chart?",
+          "options": [
+            "A drilling operation",
+            "A dimensional inspection",
+            "A component waiting in a queue for the next operation",
+            "A heat-treatment operation"
+          ],
+          "answer": 2,
+          "explanation": "Waiting is a delay event normally captured in a flow process chart.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-012",
+          "question": "A component is drilled and then its hole diameter is checked. How should these events be represented?",
+          "options": [
+            "Circle followed by square",
+            "Square followed by circle",
+            "Two arrows",
+            "Inverted triangle followed by circle"
+          ],
+          "answer": 0,
+          "explanation": "Drilling is an operation and checking the diameter is an inspection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-013",
+          "question": "Why are standard symbols used in process charting?",
+          "options": [
+            "They make the sequence concise and widely understandable",
+            "They eliminate the need to observe the job",
+            "They show the worker's wage rate",
+            "They automatically identify the best method"
+          ],
+          "answer": 0,
+          "explanation": "Standard symbols provide a common shorthand for recording and communicating process events.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-014",
+          "question": "Which chart is more suitable for an initial high-level view of a product's manufacturing sequence?",
+          "options": [
+            "Two-handed process chart",
+            "SIMO chart",
+            "Operation process chart",
+            "String diagram"
+          ],
+          "answer": 2,
+          "explanation": "An operation process chart gives a concise view of principal operations and inspections.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-015",
+          "question": "A product has several components prepared separately and joined at one assembly point. Which chart can show the main component flows into assembly?",
+          "options": [
+            "Attendance chart",
+            "Operation process chart",
+            "Control chart",
+            "Learning curve"
+          ],
+          "answer": 1,
+          "explanation": "The chart can show component operations and the point where components join the main assembly.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-016",
+          "question": "Which information should be recorded to make an operation process chart useful?",
+          "options": [
+            "Every worker's home address",
+            "Machine purchase date only",
+            "All payroll deductions",
+            "The description and order of main operations and inspections"
+          ],
+          "answer": 3,
+          "explanation": "The chart should identify principal process events and their sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-017",
+          "question": "An operation process chart shows repeated inspections between minor operations. What should the analyst investigate?",
+          "options": [
+            "Whether the chart needs a different paper colour",
+            "Whether inspections are necessary, correctly located or capable of being combined",
+            "Whether the selling price can be raised",
+            "Whether the operators should be replaced"
+          ],
+          "answer": 1,
+          "explanation": "The chart can reveal repeated inspections that should be critically examined.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-018",
+          "question": "Which statement about an operation process chart is correct?",
+          "options": [
+            "It can compare the original and improved process sequences",
+            "It records all operator movements on a time scale",
+            "It directly calculates standard time without measurement",
+            "It is designed only for service work"
+          ],
+          "answer": 0,
+          "explanation": "Comparing outline charts can show changes in the number and order of major events.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-019",
+          "question": "A process chart uses a circle for quality inspection and a square for machining. What is the issue?",
+          "options": [
+            "The chart has too many operations",
+            "The chart must include a string diagram",
+            "The symbols have been interchanged",
+            "The process cannot be analysed"
+          ],
+          "answer": 2,
+          "explanation": "The conventional symbols are circle for operation and square for inspection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-020",
+          "question": "Which is most likely to be included as an operation in an outline process chart?",
+          "options": [
+            "Measuring a shaft diameter",
+            "Waiting for a crane",
+            "Storing a batch in a warehouse",
+            "Assembling a bearing into a housing"
+          ],
+          "answer": 3,
+          "explanation": "Assembly changes the product by joining components and is an operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-021",
+          "question": "Which event is most appropriately classified as inspection?",
+          "options": [
+            "Cutting a thread on a lathe",
+            "Press-fitting a bush",
+            "Checking whether a finished thread meets the specified gauge limit",
+            "Welding two plates"
+          ],
+          "answer": 2,
+          "explanation": "The gauge check verifies conformity; thread cutting and joining are operations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-022",
+          "question": "A company wants to reduce the number of process stages for a product. Which chart provides a suitable starting summary?",
+          "options": [
+            "Man-machine chart",
+            "Operation process chart",
+            "SIMO chart",
+            "Work sampling sheet"
+          ],
+          "answer": 1,
+          "explanation": "The outline chart summarises major process operations and inspections.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-023",
+          "question": "What is the purpose of showing the sequence of component assembly?",
+          "options": [
+            "To calculate the assembly worker's salary",
+            "To show the inspector's walking path",
+            "To record exact duration of each hand movement",
+            "To make the relationship between component preparation and final assembly clear"
+          ],
+          "answer": 3,
+          "explanation": "The sequence indicates where components join and how the product is built up.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-024",
+          "question": "Which is not a proper use of the operation process chart?",
+          "options": [
+            "Recording the detailed simultaneous activity of an operator's left and right hands",
+            "Showing principal operations",
+            "Showing major inspections",
+            "Showing the sequence of assembly"
+          ],
+          "answer": 0,
+          "explanation": "The two-handed process chart records detailed activities of both hands.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-025",
+          "question": "When two alternative methods are compared, what can the operation process chart help reveal?",
+          "options": [
+            "Changes in the number and sequence of principal operations and inspections",
+            "Exact ergonomic posture angles",
+            "Statistical confidence intervals for work sampling",
+            "The full path length of an operator's walk"
+          ],
+          "answer": 0,
+          "explanation": "The outline chart allows principal process sequences to be compared.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-026",
+          "question": "What does a circle connected to a square in an outline chart normally indicate?",
+          "options": [
+            "An inspection followed by storage",
+            "A transport followed by a delay",
+            "Two simultaneous machine cycles",
+            "An operation followed by an inspection"
+          ],
+          "answer": 3,
+          "explanation": "The connecting line indicates sequence; circle means operation and square means inspection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-027",
+          "question": "Why should unnecessary inspections not simply be removed without evaluation?",
+          "options": [
+            "Inspections are always unnecessary",
+            "Required quality assurance must still be maintained",
+            "The outline chart cannot show inspections",
+            "Inspection never affects product quality"
+          ],
+          "answer": 1,
+          "explanation": "A review may combine or relocate checks, but required conformity checks must remain effective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-028",
+          "question": "A component is received, machined, inspected and stored before assembly. Which two events are represented in an operation process chart?",
+          "options": [
+            "Receiving and storage only",
+            "Storage and transport only",
+            "Machining and inspection",
+            "Waiting and movement only"
+          ],
+          "answer": 2,
+          "explanation": "Machining is an operation and inspection is a check; receiving and storage are not principal outline-chart events.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-029",
+          "question": "Which statement best describes the detail level of an operation process chart?",
+          "options": [
+            "It records every hand motion in fractions of a second",
+            "It records only machine breakdowns",
+            "It gives a complete random sample of worker activities",
+            "It gives a broad outline of main process operations and inspections"
+          ],
+          "answer": 3,
+          "explanation": "It is an overview chart; other charts record detailed movements, delays and time relationships.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-opc-030",
+          "question": "An engineer needs to record the sequence including movement, waiting, inspection, operation and storage. Which chart is more appropriate?",
+          "options": [
+            "Operation process chart only",
+            "Flow process chart",
+            "SIMO chart",
+            "Learning curve"
+          ],
+          "answer": 1,
+          "explanation": "A flow process chart includes all five standard event categories.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
