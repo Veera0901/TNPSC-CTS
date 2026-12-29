@@ -360,15 +360,15 @@
         },
         {
           "id": "or-twophase-028",
-          "question": "In operations research, what is the correct interpretation of surplus constraint?",
+          "question": "In Phase I of the two-phase method, how is an artificial variable introduced for a constraint of the form 2x₁ + x₂ ≥ 8?",
           "options": [
-            "can occur during either phase and needs careful pivoting",
-            "first finds a feasible basis, then optimises the original objective",
-            "zero sum of artificial variables indicates a feasible basis for the original constraints",
-            "may require an artificial variable after subtracting surplus"
+            "Add a slack variable with coefficient +1",
+            "Subtract a surplus variable and add an artificial variable",
+            "Add a slack variable and an artificial variable",
+            "Multiply the constraint by −1 and omit all auxiliary variables"
           ],
-          "answer": 3,
-          "explanation": "May require an artificial variable after subtracting surplus. This is the relevant OR concept for surplus constraint.",
+          "answer": 1,
+          "explanation": "A ≥ constraint is converted by subtracting a surplus variable; an artificial variable is then added to provide an initial basic variable for Phase I.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
