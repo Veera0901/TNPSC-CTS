@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-dispatching",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-dispatch-001",
+          "question": "Dispatching is the function that:",
+          "options": [
+            "Determines the market forecast",
+            "Authorises and initiates production work according to the plan",
+            "Selects the product design",
+            "Calculates the annual inventory value"
+          ],
+          "answer": 1,
+          "explanation": "Dispatching puts plans into operation by releasing orders and instructions to the shop floor.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-002",
+          "question": "Which document commonly accompanies a job to identify the operations and their sequence?",
+          "options": [
+            "Route card",
+            "Purchase ledger",
+            "Inspection summary",
+            "Cash voucher"
+          ],
+          "answer": 0,
+          "explanation": "The route card records the intended route and may accompany the job as it moves through production.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-003",
+          "question": "A material requisition issued to obtain components for a released production order is associated with:",
+          "options": [
+            "Forecasting",
+            "Capacity design",
+            "Product costing",
+            "Dispatching"
+          ],
+          "answer": 3,
+          "explanation": "Dispatching includes issuing the documents and authorisations needed to obtain materials and begin work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-004",
+          "question": "Which dispatch document gives instructions to move a job from one work centre to another?",
+          "options": [
+            "Pay slip",
+            "Sales invoice",
+            "Move order or move ticket",
+            "Bin card"
+          ],
+          "answer": 2,
+          "explanation": "A move ticket authorises or records the movement of a job between operations or work centres.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-005",
+          "question": "Which action is most directly associated with dispatching?",
+          "options": [
+            "Issuing a production order to the shop floor",
+            "Determining the annual demand forecast",
+            "Selecting the plant location",
+            "Calculating depreciation"
+          ],
+          "answer": 0,
+          "explanation": "Dispatching releases work through production orders and supporting instructions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-006",
+          "question": "The production order is ready, but the required material has not been issued. What is the immediate dispatching concern?",
+          "options": [
+            "Changing the product design",
+            "Ensuring material issue is authorised and coordinated",
+            "Revising the annual budget",
+            "Reclassifying the finished goods"
+          ],
+          "answer": 1,
+          "explanation": "Material issue is one of the practical actions coordinated at the point of releasing a job.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-007",
+          "question": "Which set of information is most likely to appear in a production order?",
+          "options": [
+            "Only the machine's purchase price",
+            "Only the operator's monthly salary",
+            "Item, quantity, order reference and required completion information",
+            "Supplier's bank account and tax number"
+          ],
+          "answer": 2,
+          "explanation": "A production order identifies what is to be made, the required quantity and relevant production/delivery instructions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-008",
+          "question": "A tool order is issued so that a required fixture is available before a job starts. This is:",
+          "options": [
+            "A finished-goods valuation",
+            "A demand forecast",
+            "A capacity index",
+            "A supporting dispatch document"
+          ],
+          "answer": 3,
+          "explanation": "Tool and fixture instructions may be issued as part of dispatching to ensure production resources are ready.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-009",
+          "question": "What is the relationship between scheduling and dispatching?",
+          "options": [
+            "Scheduling releases the physical job; dispatching determines its due date",
+            "Scheduling plans when work should occur; dispatching authorises its execution",
+            "They are unrelated functions",
+            "Dispatching is performed before any plan exists"
+          ],
+          "answer": 1,
+          "explanation": "Scheduling prepares the time plan; dispatching activates it by releasing the job and documents.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-010",
+          "question": "A dispatch list identifies jobs to be started at a work centre during a shift. It is used to:",
+          "options": [
+            "Communicate the authorised work sequence",
+            "Calculate the EOQ",
+            "Select a supplier's credit terms",
+            "Determine product dimensions"
+          ],
+          "answer": 0,
+          "explanation": "A dispatch list informs the work centre which jobs are released and in what priority or order.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-011",
+          "question": "Which of the following is not normally a dispatching document?",
+          "options": [
+            "Material requisition",
+            "Move ticket",
+            "Annual demand forecast",
+            "Tool order"
+          ],
+          "answer": 2,
+          "explanation": "Demand forecasts are planning inputs, not shop-floor dispatch documents.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-012",
+          "question": "A job has been routed and scheduled but is not released. Which PPC function is still pending before execution?",
+          "options": [
+            "Method study",
+            "Inventory classification",
+            "Capacity forecasting",
+            "Dispatching"
+          ],
+          "answer": 3,
+          "explanation": "Dispatching releases authorised work after routing, loading and scheduling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-013",
+          "question": "Which is the main reason dispatching instructions should be clear and complete?",
+          "options": [
+            "To avoid all future changes in demand",
+            "To eliminate inspection",
+            "To reduce ambiguity about quantity, operation and required resources",
+            "To replace route planning"
+          ],
+          "answer": 2,
+          "explanation": "Clear instructions prevent errors and delays by defining the job and its requirements.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-014",
+          "question": "A job card records the quantity completed and the quantity remaining at a work centre. Such feedback supports:",
+          "options": [
+            "Product design",
+            "Production control and follow-up",
+            "Supplier selection",
+            "Capital budgeting"
+          ],
+          "answer": 1,
+          "explanation": "Production records generated during dispatching and execution provide actual progress data for control.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-015",
+          "question": "When several jobs compete for a machine, dispatching should follow:",
+          "options": [
+            "The current schedule and approved priority rules",
+            "The order with the highest selling price in every case",
+            "The operator's personal preference",
+            "The largest inventory value"
+          ],
+          "answer": 0,
+          "explanation": "Dispatching should implement the schedule and authorised priorities rather than informal preferences.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-016",
+          "question": "A dispatch clerk releases an order even though a predecessor operation is incomplete. What is the likely issue?",
+          "options": [
+            "The job automatically becomes a continuous process",
+            "The route sheet becomes a purchase order",
+            "The machine capacity increases",
+            "The job may be unavailable or not ready for the next operation"
+          ],
+          "answer": 3,
+          "explanation": "Dispatching must respect process readiness and operation precedence; otherwise the next operation cannot proceed properly.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-017",
+          "question": "Which activity is generally performed before a production order is dispatched?",
+          "options": [
+            "Required route, materials and resource readiness are checked",
+            "The finished product is sold",
+            "The warranty period is closed",
+            "The job is entered into the payroll"
+          ],
+          "answer": 0,
+          "explanation": "Dispatching should be based on an approved route and a feasible plan, with necessary materials and tools available.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-018",
+          "question": "A job is released to the shop floor with a drawing revision that is no longer valid. The dispatching failure is:",
+          "options": [
+            "Incorrect inventory turnover calculation",
+            "An error in ABC analysis",
+            "Issuing incorrect or uncontrolled production information",
+            "A problem with machine depreciation"
+          ],
+          "answer": 2,
+          "explanation": "Dispatch control must ensure that current approved drawings and instructions accompany released work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-019",
+          "question": "Which document commonly authorises the withdrawal of raw material from stores for a production job?",
+          "options": [
+            "Gantt chart",
+            "Material requisition",
+            "Inspection report",
+            "Time card"
+          ],
+          "answer": 1,
+          "explanation": "A material requisition authorises stores to issue specified materials to production.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-020",
+          "question": "Which is the best distinction between a route card and a move ticket?",
+          "options": [
+            "Route card sets wages; move ticket calculates standard time",
+            "Both are used only for finished-goods sales",
+            "Move ticket defines the product design",
+            "Route card identifies the process route; move ticket authorises or records transfer between operations"
+          ],
+          "answer": 3,
+          "explanation": "The route card contains operation-path information; the move ticket relates to moving work between work centres.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-021",
+          "question": "Dispatching is most effective when:",
+          "options": [
+            "No production plan is available",
+            "The route and schedule are established and necessary inputs are ready",
+            "Each operator chooses a different priority",
+            "All jobs are released regardless of capacity"
+          ],
+          "answer": 1,
+          "explanation": "Dispatching translates a prepared and coordinated plan into shop-floor execution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-022",
+          "question": "A production order specifies 120 units, but the released material quantity supports only 90 units. What should dispatching ensure?",
+          "options": [
+            "Record 120 as completed",
+            "Change the customer order without authority",
+            "Resolve the material shortfall or issue a controlled partial release",
+            "Ignore the shortage until final inspection"
+          ],
+          "answer": 2,
+          "explanation": "The released quantity and material availability must be reconciled; partial release should be controlled and authorised.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-023",
+          "question": "Which information from dispatching is valuable to follow-up?",
+          "options": [
+            "Actual release and operation start/finish records",
+            "Only product advertising expenditure",
+            "Employee tax status",
+            "The company's share register"
+          ],
+          "answer": 0,
+          "explanation": "Dispatch and shop-floor records provide dates, quantities and status used to monitor progress.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-024",
+          "question": "Why should dispatching not release all jobs simultaneously merely to keep every machine busy?",
+          "options": [
+            "It always reduces lead time",
+            "It eliminates bottlenecks",
+            "It makes sequencing unnecessary",
+            "It can create excess queues and WIP beyond downstream capacity"
+          ],
+          "answer": 3,
+          "explanation": "Uncontrolled release can increase WIP and queueing; release should be coordinated with capacity and flow.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-025",
+          "question": "A dispatch list is revised because an urgent order is approved. What else may need revision?",
+          "options": [
+            "The material's chemical composition",
+            "The plant's ownership",
+            "The work-centre sequence and timing for affected jobs",
+            "The product's legal classification"
+          ],
+          "answer": 2,
+          "explanation": "A changed priority can affect resource schedules, dispatch order and downstream plans.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-026",
+          "question": "Which responsibility is most closely linked to a dispatching section?",
+          "options": [
+            "Issuing job orders and related shop instructions",
+            "Preparing the national economic survey",
+            "Setting corporate dividend policy",
+            "Approving product patents"
+          ],
+          "answer": 0,
+          "explanation": "Dispatching is an operational PPC responsibility concerned with initiating and documenting work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-027",
+          "question": "A move ticket shows that 25 units were sent to the next operation, while 5 remain at the previous one. This record helps:",
+          "options": [
+            "Calculate the annual sales forecast",
+            "Determine the machine's rated power",
+            "Set the inventory purchase price",
+            "Track work-in-process location and quantity"
+          ],
+          "answer": 3,
+          "explanation": "Movement records show where work is located and how much has progressed to the next operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-028",
+          "question": "A shop-floor instruction omits a critical inspection hold point. Which risk is most direct?",
+          "options": [
+            "The load chart will automatically rebalance",
+            "The job may proceed without the required quality verification",
+            "The reorder point will increase",
+            "The production route becomes a continuous process"
+          ],
+          "answer": 1,
+          "explanation": "Dispatch instructions should include inspection requirements or hold points so required verification is not bypassed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-029",
+          "question": "Which statement about dispatching authority is correct?",
+          "options": [
+            "It should release work in accordance with authorised production plans and controls",
+            "It may alter product specifications without approval",
+            "It independently sets annual demand",
+            "It replaces all quality approvals"
+          ],
+          "answer": 0,
+          "explanation": "Dispatching executes authorised plans and must not bypass engineering, quality or management controls.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-dispatch-030",
+          "question": "What is the principal result of effective dispatching?",
+          "options": [
+            "All equipment has zero downtime",
+            "Every product has identical processing time",
+            "Planned work is properly released with the necessary instructions and resources",
+            "No follow-up activity is required"
+          ],
+          "answer": 2,
+          "explanation": "Effective dispatching enables authorised and properly documented execution of the production plan.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
