@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-elevators-and-lifts",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-lift-001",
+          "question": "A goods lift is designed primarily to:",
+          "options": [
+            "Transport materials or goods between levels",
+            "Move bulk material horizontally on a belt",
+            "Store pallets in racks",
+            "Tow trailers"
+          ],
+          "answer": 0,
+          "explanation": "Goods lifts provide vertical transport of materials.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-002",
+          "question": "Which feature distinguishes a goods lift from an ordinary passenger lift?",
+          "options": [
+            "It has no rated capacity",
+            "It cannot have doors",
+            "Design and controls suited to goods loading and rated load conditions",
+            "It is always manually powered"
+          ],
+          "answer": 2,
+          "explanation": "Goods lifts are designed and protected for material transport and their specified duty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-003",
+          "question": "The rated load of a lift must include:",
+          "options": [
+            "Only the goods' net mass if pallet is lifted too",
+            "The goods and any permitted load carrier or pallet",
+            "Only the operator's mass",
+            "Only the empty platform"
+          ],
+          "answer": 1,
+          "explanation": "The platform carries the complete lifted load, including pallets or containers.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-004",
+          "question": "Which safety device prevents the lift car from moving beyond its permitted travel limits?",
+          "options": [
+            "Belt scraper",
+            "Pallet stop",
+            "Screw flight",
+            "Limit switch"
+          ],
+          "answer": 3,
+          "explanation": "Limit switches stop travel at defined upper and lower limits.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-005",
+          "question": "The primary purpose of an interlocked landing door is to:",
+          "options": [
+            "Increase lift speed",
+            "Increase platform capacity",
+            "Prevent access to the shaft when the car is not safely at the landing",
+            "Reduce motor power"
+          ],
+          "answer": 2,
+          "explanation": "Door interlocks prevent unsafe access to the lift shaft.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-006",
+          "question": "Which factor determines lift selection?",
+          "options": [
+            "Rated capacity, travel height, speed, duty and loading pattern",
+            "Only the building paint",
+            "Only the operator count",
+            "Only annual sales"
+          ],
+          "answer": 0,
+          "explanation": "Lift selection must match load, vertical travel and throughput requirements.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-007",
+          "question": "A hydraulic goods lift is commonly suited to:",
+          "options": [
+            "Very high-speed passenger transport in tall towers only",
+            "Continuous horizontal conveying",
+            "Moving loose powder in a pipe",
+            "Moderate travel heights and lifting duties where its characteristics fit"
+          ],
+          "answer": 3,
+          "explanation": "Hydraulic lifts are often used for goods platforms and moderate vertical travel.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-008",
+          "question": "Which component supports and guides a conventional lift car?",
+          "options": [
+            "Conveyor idlers",
+            "Guide rails",
+            "Fork carriage",
+            "Pallet collar"
+          ],
+          "answer": 1,
+          "explanation": "Guide rails constrain the car's vertical path.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-009",
+          "question": "A lift's overload protection is intended to:",
+          "options": [
+            "Prevent operation when the load exceeds the permitted limit",
+            "Increase speed with heavier loads",
+            "Replace landing-door interlocks",
+            "Measure material hardness"
+          ],
+          "answer": 0,
+          "explanation": "Overload devices prevent operation above the rated load.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-010",
+          "question": "Which practice is essential during goods-lift loading?",
+          "options": [
+            "Concentrate all mass at one edge",
+            "Block the doors with goods",
+            "Distribute the load within the platform and secure it against movement",
+            "Exceed rated capacity for short trips"
+          ],
+          "answer": 2,
+          "explanation": "Even loading and securing reduce instability and damage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-011",
+          "question": "A lift travels 12 m in 24 s. Its average vertical speed is:",
+          "options": [
+            "0.25 m/s",
+            "0.5 m/s",
+            "1.0 m/s",
+            "2.0 m/s"
+          ],
+          "answer": 1,
+          "explanation": "Speed=12/24=0.5 m/s.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-012",
+          "question": "Which is a common hazard around lift shafts?",
+          "options": [
+            "Low belt tension",
+            "Roller conveyor noise",
+            "Forklift load centre",
+            "Falling into an unprotected shaft opening"
+          ],
+          "answer": 3,
+          "explanation": "Unprotected shaft openings present a serious fall hazard.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-013",
+          "question": "Which maintenance activity is critical for a goods lift?",
+          "options": [
+            "Only cleaning the platform paint",
+            "Inspection of brakes, ropes or hydraulic system, doors and safety devices",
+            "Changing pallet dimensions",
+            "Checking the supplier's invoice"
+          ],
+          "answer": 1,
+          "explanation": "Lifting and safety components require scheduled inspection and maintenance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-014",
+          "question": "Which condition may require a dedicated goods lift instead of a shared passenger lift?",
+          "options": [
+            "Frequent heavy or bulky material movement",
+            "One small parcel per month",
+            "No vertical transport requirement",
+            "Only office staff movement"
+          ],
+          "answer": 0,
+          "explanation": "Frequent goods handling may need a lift designed for loading, protection and duty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-015",
+          "question": "Which statement about lift capacity is correct?",
+          "options": [
+            "It can be exceeded if the car is travelling downward",
+            "It applies only to the motor",
+            "It must not be exceeded even for a short journey",
+            "It excludes the load carrier"
+          ],
+          "answer": 2,
+          "explanation": "Rated capacity is a safety limit for every permitted operating condition.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-016",
+          "question": "A goods platform carries 900 kg and a pallet of 40 kg. The total load is:",
+          "options": [
+            "860 kg",
+            "900 kg",
+            "1,000 kg",
+            "940 kg"
+          ],
+          "answer": 3,
+          "explanation": "Total mass=900+40=940 kg.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-017",
+          "question": "Which system can be used to prevent a lift car from free-falling in a rope lift?",
+          "options": [
+            "Safety gear acting on guide rails",
+            "Belt take-up",
+            "Roller brake on a conveyor",
+            "Forklift counterweight"
+          ],
+          "answer": 0,
+          "explanation": "Safety gear can grip the guide rails if an overspeed or rope failure condition occurs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-018",
+          "question": "The counterweight in a traction lift primarily:",
+          "options": [
+            "Increases the platform floor area",
+            "Balances part of the car and load to reduce drive effort",
+            "Replaces guide rails",
+            "Controls the landing doors"
+          ],
+          "answer": 1,
+          "explanation": "The counterweight balances the car and a portion of its load.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-019",
+          "question": "Which is a suitable control for a goods lift landing?",
+          "options": [
+            "Unprotected open shaft",
+            "Storage in front of the doors",
+            "Uncontrolled access during travel",
+            "Clear loading zone and interlocked access"
+          ],
+          "answer": 3,
+          "explanation": "A clear, protected landing area reduces collision and fall hazards.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-020",
+          "question": "Why should a lift platform be level with the landing before loading?",
+          "options": [
+            "To increase motor temperature",
+            "To change the rated capacity",
+            "To reduce trip and load-transfer hazards",
+            "To reduce guide-rail strength"
+          ],
+          "answer": 2,
+          "explanation": "Level access makes loading and unloading safer.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-021",
+          "question": "Which factor affects the throughput of a goods lift?",
+          "options": [
+            "Only car colour",
+            "Load capacity, travel time, door time and loading/unloading time",
+            "Only building floor area",
+            "Only supplier payment terms"
+          ],
+          "answer": 1,
+          "explanation": "Cycle time includes travel and dwell time at landings.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-022",
+          "question": "A lift completes one full cycle in 90 seconds. Its theoretical cycles per hour are:",
+          "options": [
+            "30",
+            "20",
+            "40",
+            "60"
+          ],
+          "answer": 0,
+          "explanation": "3600/90=40 cycles per hour.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-023",
+          "question": "Which is a reason to interlock lift doors?",
+          "options": [
+            "Allow entry during movement",
+            "Increase platform speed",
+            "Prevent a door opening when the car is absent or not safely positioned",
+            "Reduce load stability"
+          ],
+          "answer": 2,
+          "explanation": "Interlocks prevent access to an unsafe shaft or moving car.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-024",
+          "question": "Which type of lift may be used for continuous vertical movement of bulk material?",
+          "options": [
+            "Goods passenger lift",
+            "Hydraulic scissor platform",
+            "Freight platform lift",
+            "Bucket elevator"
+          ],
+          "answer": 3,
+          "explanation": "Bucket elevators are continuous bulk-material lifting equipment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-025",
+          "question": "A scissor lift raises a work platform using:",
+          "options": [
+            "A bucket chain",
+            "A screw conveyor flight",
+            "A linked pantograph mechanism",
+            "An overhead monorail"
+          ],
+          "answer": 2,
+          "explanation": "Scissor lifts use linked arms that extend and fold to raise the platform.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-026",
+          "question": "Which is important when using a mobile elevating work platform?",
+          "options": [
+            "Only tyre colour",
+            "Ground stability, safe working load and fall protection as required",
+            "Only platform paint",
+            "Ignoring wind and overhead hazards"
+          ],
+          "answer": 1,
+          "explanation": "MEWP use requires stable ground, capacity compliance and hazard controls.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-027",
+          "question": "Which action should be taken if a goods lift shows abnormal noise or jerky movement?",
+          "options": [
+            "Stop use and report for competent inspection",
+            "Continue at reduced load without reporting",
+            "Disable the safety switch",
+            "Increase the load to stabilise it"
+          ],
+          "answer": 0,
+          "explanation": "Abnormal operation can indicate a safety-critical defect.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-028",
+          "question": "Which is the main distinction between a lift and a conveyor?",
+          "options": [
+            "A lift only moves horizontally",
+            "A conveyor cannot move materials",
+            "Both are identical devices",
+            "A lift moves loads vertically between levels; a conveyor provides guided continuous or indexed movement along a route"
+          ],
+          "answer": 3,
+          "explanation": "Lifts provide vertical transport, while conveyors move materials along a route.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-029",
+          "question": "A goods lift rated at 1,000 kg carries goods of 850 kg and a container of 100 kg. Remaining capacity is:",
+          "options": [
+            "25 kg",
+            "50 kg",
+            "100 kg",
+            "150 kg"
+          ],
+          "answer": 1,
+          "explanation": "Total load=950 kg; remaining capacity=1,000−950=50 kg.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-lift-030",
+          "question": "The purpose of a lift maintenance log is to:",
+          "options": [
+            "Calculate annual demand",
+            "Set production priorities",
+            "Record inspections, defects, repairs and statutory checks",
+            "Determine pallet size"
+          ],
+          "answer": 2,
+          "explanation": "A maintenance log provides traceability of inspections and repairs.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
