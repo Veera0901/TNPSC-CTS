@@ -12,12 +12,12 @@
           "id": "ws-therblig-001",
           "question": "What are therbligs?",
           "options": [
+            "Standard symbols used to record process events",
             "Basic elemental motions used to analyse manual work",
-            "Symbols for storage and transport in a plant layout",
-            "Types of machine maintenance",
-            "Allowances added to standard time"
+            "Predetermined times assigned to complete work cycles",
+            "Allowances added to basic time for personal needs and fatigue"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Therbligs are elemental motions used in detailed analysis of manual work, developed from Gilbreth motion study.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-therblig-002",
           "question": "Micromotion study is primarily concerned with:",
           "options": [
-            "Annual production planning",
-            "Monthly inventory valuation",
-            "Detailed analysis of short, repetitive movements within a work cycle",
-            "Measuring interdepartmental travel only"
+            "Random estimation of productive and idle time over a shift",
+            "Direct timing of long machine cycles without motion analysis",
+            "Critical examination of the overall production sequence",
+            "Detailed analysis of short, repetitive movements within a work cycle"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Micromotion study examines fine movements to reveal unnecessary elements and improve the method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-therblig-003",
           "question": "Which technique has traditionally been used to record and analyse very short movements in micromotion study?",
           "options": [
-            "Annual financial statement",
             "Motion-picture or video recording",
-            "Stock ledger",
-            "Organisation chart"
+            "Continuous stopwatch timing of the complete shift",
+            "Random observation of activity at selected times",
+            "Measurement of the distance between workstations"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Film or video permits repeated frame-by-frame examination of small movements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -52,11 +52,11 @@
           "question": "Which term describes a hand moving towards an object to obtain it?",
           "options": [
             "Transport loaded",
-            "Hold",
-            "Release load",
-            "Transport empty"
+            "Grasp",
+            "Transport empty",
+            "Hold"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Transport empty is movement of the hand without carrying an object.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -64,12 +64,12 @@
           "id": "ws-therblig-005",
           "question": "Which term describes carrying an object from one place to another?",
           "options": [
-            "Search",
-            "Find",
             "Transport loaded",
-            "Plan"
+            "Transport empty",
+            "Position",
+            "Release load"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Transport loaded represents movement while carrying an object.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-therblig-006",
           "question": "Which therblig represents taking control of an object with the hand?",
           "options": [
+            "Hold",
+            "Use",
             "Grasp",
-            "Release load",
-            "Inspect",
-            "Unavoidable delay"
+            "Select"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Grasp is the motion of taking hold of an object.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -91,8 +91,8 @@
           "question": "Which therblig represents letting go of an object after handling it?",
           "options": [
             "Grasp",
-            "Search",
-            "Position",
+            "Disassemble",
+            "Transport empty",
             "Release load"
           ],
           "answer": 3,
@@ -103,10 +103,10 @@
           "id": "ws-therblig-008",
           "question": "Which therblig represents keeping an object in the hand without moving it?",
           "options": [
-            "Transport empty",
+            "Position",
             "Hold",
-            "Search",
-            "Disassemble"
+            "Grasp",
+            "Delay"
           ],
           "answer": 1,
           "explanation": "Hold represents retaining an object in the hand.",
@@ -117,11 +117,11 @@
           "question": "Which therblig represents locating an object by looking or feeling for it?",
           "options": [
             "Find",
+            "Search",
             "Select",
-            "Use",
-            "Search"
+            "Plan"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Search is the attempt to locate an object.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-therblig-010",
           "question": "Which therblig represents recognising that the searched-for object has been located?",
           "options": [
-            "Find",
             "Search",
+            "Select",
             "Grasp",
-            "Release load"
+            "Find"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Find denotes locating or recognising the object after the search.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,10 +142,10 @@
           "id": "ws-therblig-011",
           "question": "Which therblig represents choosing one object from several available alternatives?",
           "options": [
+            "Search",
             "Find",
-            "Hold",
             "Select",
-            "Transport loaded"
+            "Position"
           ],
           "answer": 2,
           "explanation": "Select is the choice of one item from alternatives.",
@@ -155,12 +155,12 @@
           "id": "ws-therblig-012",
           "question": "Which therblig represents placing an object in a definite position or orientation?",
           "options": [
-            "Transport empty",
             "Position",
-            "Search",
-            "Rest"
+            "Pre-position",
+            "Transport loaded",
+            "Grasp"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Position is the action of placing or aligning an object in the required location or orientation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-therblig-013",
           "question": "Which therblig represents arranging an object in readiness for a later operation?",
           "options": [
-            "Disassemble",
+            "Position",
+            "Select",
             "Pre-position",
-            "Release load",
-            "Unavoidable delay"
+            "Plan"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Pre-position prepares an object or tool in a convenient orientation for the next use.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-therblig-014",
           "question": "Which therblig represents applying a tool or object to perform the intended action?",
           "options": [
-            "Find",
-            "Hold",
-            "Avoidable delay",
-            "Use"
+            "Use",
+            "Assemble",
+            "Position",
+            "Hold"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Use is the productive application of a tool or object to carry out an operation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,12 +194,12 @@
           "id": "ws-therblig-015",
           "question": "Which therblig represents joining two or more parts?",
           "options": [
-            "Assemble",
             "Disassemble",
-            "Search",
-            "Rest"
+            "Assemble",
+            "Use",
+            "Position"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Assemble is the motion of joining parts into a unit.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -208,11 +208,11 @@
           "question": "Which therblig represents separating joined parts?",
           "options": [
             "Assemble",
-            "Select",
-            "Disassemble",
-            "Inspect"
+            "Release load",
+            "Use",
+            "Disassemble"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Disassemble separates components that have been joined.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,12 +220,12 @@
           "id": "ws-therblig-017",
           "question": "Which therblig represents checking an object against a required standard?",
           "options": [
-            "Transport loaded",
-            "Grasp",
             "Inspect",
-            "Pre-position"
+            "Find",
+            "Search",
+            "Use"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Inspect is the act of comparing or checking an object for conformity.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -233,12 +233,12 @@
           "id": "ws-therblig-018",
           "question": "Which therblig represents deciding or thinking about the next action?",
           "options": [
-            "Hold",
+            "Search",
+            "Select",
             "Plan",
-            "Release load",
-            "Transport empty"
+            "Inspect"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Plan is the mental activity of deciding what action should be taken.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -247,11 +247,11 @@
           "question": "Which therblig represents a pause caused by factors outside the worker's control?",
           "options": [
             "Avoidable delay",
-            "Search",
-            "Select",
-            "Unavoidable delay"
+            "Unavoidable delay",
+            "Rest",
+            "Hold"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Unavoidable delay is caused by circumstances beyond the worker's control.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,12 +259,12 @@
           "id": "ws-therblig-020",
           "question": "Which therblig represents a pause that could be avoided by a better method or arrangement?",
           "options": [
-            "Avoidable delay",
             "Unavoidable delay",
             "Rest",
-            "Inspect"
+            "Plan",
+            "Avoidable delay"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Avoidable delay arises from preventable interruptions or poor work organisation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,12 +272,12 @@
           "id": "ws-therblig-021",
           "question": "Which therblig is associated with recovery from fatigue?",
           "options": [
-            "Use",
-            "Rest",
-            "Assemble",
-            "Find"
+            "Unavoidable delay",
+            "Avoidable delay",
+            "Hold",
+            "Rest"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Rest provides an opportunity to recover from fatigue.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,10 +285,10 @@
           "id": "ws-therblig-022",
           "question": "Why are therbligs useful in micromotion study?",
           "options": [
-            "They replace all need for work observation",
-            "They calculate material cost automatically",
-            "They provide a vocabulary for analysing and classifying elemental movements",
-            "They record only machine maintenance"
+            "They establish the standard time for a complete production shift",
+            "They record only the sequence of major operations and inspections",
+            "They provide a vocabulary for identifying and classifying elemental motions",
+            "They measure the distance travelled by workers between departments"
           ],
           "answer": 2,
           "explanation": "A motion vocabulary makes detailed analysis and comparison of hand movements more systematic.",
@@ -299,9 +299,9 @@
           "question": "Which activity is most likely to be eliminated by improving part presentation?",
           "options": [
             "Repeated search for a component",
-            "Necessary inspection of a safety-critical feature",
-            "Required joining of two parts",
-            "Required release of a completed assembly"
+            "A necessary grasp before assembly",
+            "A required inspection of the finished part",
+            "A controlled release of the completed component"
           ],
           "answer": 0,
           "explanation": "Improved presentation and fixed locations can reduce unnecessary search.",
@@ -311,12 +311,12 @@
           "id": "ws-therblig-024",
           "question": "A worker repeatedly searches for a spanner because tools are mixed in one box. Which improvement directly reduces this motion?",
           "options": [
-            "Increase the number of tools in the box",
-            "Move the box farther away",
-            "Require the worker to memorise the box contents",
-            "Provide fixed, clearly identified tool locations"
+            "Increase the number of tools kept in the common storage box",
+            "Provide fixed, clearly identified locations for frequently used tools",
+            "Move the tool box farther from the point of use",
+            "Change tool locations between cycles to prevent routine movements"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Fixed, identified locations reduce search and selection effort.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-therblig-025",
           "question": "What is one benefit of analysing the motions of both hands at a very detailed level?",
           "options": [
-            "It determines the product's selling price",
-            "It measures factory floor area",
-            "It replaces all process charts",
-            "It can reveal unnecessary motions and poor coordination that are hidden in the overall cycle time"
+            "It establishes product demand from the observed motion sequence",
+            "It calculates the exact machine capacity from worker activity",
+            "It can reveal unnecessary motions and poor coordination hidden in the overall cycle time",
+            "It replaces the need to define the work method"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Detailed analysis can uncover ineffective elemental motions and imbalances between hands.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-therblig-026",
           "question": "Which statement best describes the relationship between micromotion study and a two-handed process chart?",
           "options": [
-            "Both are charts of warehouse storage",
-            "A two-handed chart only measures machine temperature",
-            "Micromotion study examines very fine motions; a two-handed chart records the activities of both hands in relation to each other",
-            "Micromotion study does not involve movements"
+            "A two-handed chart records machine idle time; micromotion study records only transport distance",
+            "Micromotion study analyses fine elemental motions; a two-handed chart records the activities of both hands in relation to each other",
+            "Both techniques record only principal operations and inspections",
+            "Micromotion study estimates random activity proportions; a two-handed chart establishes allowances"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "The techniques are related but differ in level of detail and recording approach.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -351,11 +351,11 @@
           "question": "Which is an example of an ineffective motion that method improvement may reduce?",
           "options": [
             "Grasping a component required for assembly",
-            "Searching for a tool that should have a fixed location",
-            "Using a screwdriver to tighten a fastener",
-            "Positioning a part accurately before joining"
+            "Positioning a part accurately before joining",
+            "Releasing a tool after completing the operation",
+            "Searching for a tool that should have a fixed location"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Searching caused by poor arrangement adds no direct value and can often be reduced.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -364,9 +364,9 @@
           "question": "Why should a micromotion study use a representative work cycle?",
           "options": [
             "The recorded motions should reflect the actual recurring method being analysed",
-            "A single abnormal cycle proves the best method",
-            "The cycle duration is irrelevant",
-            "Only the first movement needs recording"
+            "The cycle should contain only the fastest observed motions",
+            "The analyst should use a different sequence for every observation",
+            "The cycle should exclude necessary handling and positioning"
           ],
           "answer": 0,
           "explanation": "A representative cycle gives a reliable basis for identifying recurring motions and opportunities.",
@@ -376,12 +376,12 @@
           "id": "ws-therblig-029",
           "question": "Which statement about therblig classification is most accurate?",
           "options": [
-            "Therbligs classify only quality defects",
-            "Therbligs are the five standard process chart symbols",
+            "Therbligs classify the five standard events in a flow process chart",
             "Therbligs classify elemental motions such as grasp, transport, position, use and hold",
-            "Therbligs are allowance percentages"
+            "Therbligs classify the performance rating of an operator",
+            "Therbligs classify the types of allowances added to standard time"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Therbligs are motion elements used in detailed manual-work analysis.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-therblig-030",
           "question": "A worker grasps a screw, moves it to a hole, positions it and tightens it with a driver. Which sequence best represents the major motion elements?",
           "options": [
-            "Search, inspect, rest, plan",
-            "Hold, delay, storage, transport empty",
-            "Disassemble, select, inspect, release load",
-            "Grasp, transport loaded, position, use"
+            "Search, find, inspect, hold, unavoidable delay",
+            "Transport empty, rest, plan, disassemble, select",
+            "Grasp, transport loaded, position, use, release load",
+            "Pre-position, avoidable delay, inspect, hold, search"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "The worker takes hold of the screw, carries it to the hole, aligns it and uses the driver to fasten it.",
           "source": "Original practice question; not a verified previous-year question."
         }
