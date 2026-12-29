@@ -12,12 +12,12 @@
           "id": "ws-travel-001",
           "question": "What does a travel chart primarily record?",
           "options": [
-            "The frequency or amount of movement between specified locations",
-            "The detailed activity of both hands",
-            "The performance rating of an operator",
-            "The time allowance for personal needs"
+            "The exact geometric route length between all work points",
+            "The time required for each individual operation",
+            "The frequency or quantity of movement between specified locations",
+            "The proportion of time each machine remains idle"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "A travel chart summarises movement between work points, often in a from-to table.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-travel-002",
           "question": "A travel chart is especially useful when the analyst wants to know:",
           "options": [
-            "The exact hand motion time in milliseconds",
-            "The sequence of every inspection only",
-            "How often materials or workers move between pairs of locations",
-            "The annual depreciation of each workstation"
+            "How often workers or materials move between pairs of locations",
+            "The exact route length travelled by each individual movement",
+            "The time relationship between an operator and a machine",
+            "The sequence of the principal operations in a product"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "The chart makes movement frequency or volume between locations comparable.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-travel-003",
           "question": "Which form is commonly used to present a travel chart?",
           "options": [
-            "Two-hand timeline",
-            "From-to matrix",
-            "Learning curve graph",
-            "Machine maintenance register"
+            "String diagram",
+            "Flow diagram",
+            "Operation process chart",
+            "From-to matrix"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "A from-to matrix shows the movement from each origin to each destination.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-travel-004",
           "question": "In a from-to chart, rows and columns usually represent:",
           "options": [
-            "Workers' age groups",
-            "Product grades only",
-            "Months of the financial year",
-            "Locations or departments"
+            "Operation symbols and inspection symbols",
+            "Locations or departments",
+            "Workers and their performance ratings",
+            "Machines and their rated capacities"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Each row and column is assigned to a location so inter-location movement can be recorded.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -64,12 +64,12 @@
           "id": "ws-travel-005",
           "question": "A cell in a travel chart contains 45 trips from department A to department B. What does the value represent?",
           "options": [
-            "The distance between A and B in metres",
-            "The time required for one trip",
-            "The recorded number of movements from A to B during the study period",
-            "The number of workers in department B"
+            "The total route distance between A and B in metres",
+            "The number of movements from A to B recorded during the study period",
+            "The average time required for one movement from A to B",
+            "The number of operators assigned to department B"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "The cell records movement frequency for that origin-destination pair.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-travel-006",
           "question": "Which information is needed to compare movements meaningfully in two travel charts?",
           "options": [
-            "The same study period, location definitions and counting basis",
-            "Different time periods and unrelated location names",
-            "Only the total factory area",
-            "Only the worker's salary grade"
+            "The same operator names and wage grades",
+            "The same product selling price and annual demand",
+            "The same machine serial numbers and purchase dates",
+            "The same study period, location definitions and counting basis"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Comparable periods and definitions are required for a valid before-and-after comparison.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,12 +90,12 @@
           "id": "ws-travel-007",
           "question": "How does a travel chart differ from a string diagram?",
           "options": [
-            "A travel chart records hand motions; a string diagram records wages",
-            "A travel chart uses only a stopwatch",
-            "They are identical forms of the same chart",
-            "A travel chart tabulates movement between locations; a string diagram traces spatial paths on a scale plan"
+            "A travel chart tabulates movement between locations; a string diagram traces paths on a scale plan",
+            "A travel chart measures the path with thread; a string diagram records trip frequencies",
+            "A travel chart records hand motions; a string diagram records machine idle time",
+            "A travel chart records process symbols; a string diagram sets time standards"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "The travel chart emphasises movement frequency or volume between pairs; the string diagram emphasises route geometry and distance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -103,12 +103,12 @@
           "id": "ws-travel-008",
           "question": "Which method is most suitable to identify the busiest pair of departments in terms of trips?",
           "options": [
-            "Two-handed process chart",
+            "String diagram",
+            "Flow diagram",
             "Travel chart",
-            "SIMO chart",
-            "Time study rating form"
+            "Man-machine chart"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The matrix allows movement counts between pairs of locations to be compared.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -116,12 +116,12 @@
           "id": "ws-travel-009",
           "question": "A travel chart shows 20 trips from A to B and 35 trips from B to A. What is the total two-way movement between the pair?",
           "options": [
+            "55 trips",
             "15 trips",
             "35 trips",
-            "700 trips",
-            "55 trips"
+            "700 trips"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Total two-way movement = 20 + 35 = 55 trips.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-travel-010",
           "question": "What layout decision can be supported by a travel chart?",
           "options": [
-            "Placing departments with frequent intermovement closer together, subject to other constraints",
-            "Moving unrelated departments together regardless of traffic",
-            "Removing all safety aisles",
-            "Choosing machine colour schemes"
+            "Placing departments with the greatest floor area next to each other",
+            "Grouping departments according to their machine purchase dates",
+            "Placing departments with frequent intermovement closer together, subject to constraints",
+            "Moving departments with the lowest movement frequency closer together"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "High interdepartmental movement may support adjacency decisions, while safety and process constraints must also be considered.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,12 +142,12 @@
           "id": "ws-travel-011",
           "question": "Why should a travel chart include the direction of movement?",
           "options": [
-            "Direction is always symmetrical",
-            "Direction determines the worker's rating",
+            "Movement frequency is necessarily equal in both directions",
             "Movement from A to B may differ from movement from B to A",
-            "Direction is needed only for quality inspection"
+            "The distance from A to B must equal the number of return trips",
+            "The direction of movement is determined by the department size"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Origin-destination direction preserves the true movement pattern.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-travel-012",
           "question": "A travel chart is prepared for material movement. What should be counted consistently?",
           "options": [
-            "Only the number of machines purchased",
-            "Trips or loads moved between each defined origin and destination",
-            "Only the number of workers employed",
-            "Only the total product selling price"
+            "The performance rating of each operator making the movement",
+            "The elapsed time for every operation along the route",
+            "The quantity of material stored at each destination",
+            "Trips or loads moved between each defined origin and destination"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "A consistent unit such as trips, loads or quantity moved is needed for meaningful totals.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-travel-013",
           "question": "Which statement about a travel chart is correct?",
           "options": [
-            "It directly records the detailed time of every operation",
-            "It can help identify frequent interdepartmental movement and support layout improvement",
-            "It replaces a scale drawing for all spatial analysis",
-            "It records only storage symbols"
+            "It gives the exact physical route length without a layout",
+            "It establishes the standard time for each handling element",
+            "It records the simultaneous utilisation of workers and machines",
+            "It identifies frequent interdepartmental movement and can support layout improvement"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "The chart summarises movement flows and helps prioritise layout relationships.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-travel-014",
           "question": "If movement between two departments is zero during the study period, what should the corresponding cell show?",
           "options": [
-            "The total factory output",
-            "The distance of the nearest aisle",
-            "A standard time value",
-            "Zero or blank according to the chart convention"
+            "The average movement value for all other locations",
+            "Zero or blank according to the chart convention",
+            "The maximum movement recorded for any pair of locations",
+            "The distance between the two departments"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "A zero or blank cell indicates that no movement was recorded for that pair during the period.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,12 +194,12 @@
           "id": "ws-travel-015",
           "question": "Which is a suitable basis for prioritising layout changes using a travel chart?",
           "options": [
-            "High movement frequency or volume combined with distance and handling impact",
-            "The alphabetical order of department names",
-            "The age of the department manager",
-            "The colour of floor markings"
+            "The greatest floor area occupied by either department",
+            "The lowest movement count regardless of travel distance",
+            "High movement frequency or volume considered with distance and handling impact",
+            "The age and replacement cost of the handling equipment"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Frequent movement is an indicator, but distance and handling effort help judge the overall impact.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-travel-016",
           "question": "Why should the movement-counting period be stated on a travel chart?",
           "options": [
-            "It proves the chart is an operation process chart",
-            "It replaces the origin and destination labels",
-            "Counts from different observation periods are not directly comparable without context",
-            "It identifies the machine's rated capacity"
+            "Counts from different observation periods require context before they are compared",
+            "Movement counts are independent of the length of the observation period",
+            "The observation period is needed only when measuring route distance",
+            "The study period determines the symbol used for each movement"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "A count over one shift cannot be directly compared with a count over a month without adjustment.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,10 +220,10 @@
           "id": "ws-travel-017",
           "question": "A travel chart shows frequent movement between A and C, while B lies between them geographically. What can the analyst investigate?",
           "options": [
-            "Whether B's wage rate should increase",
-            "Whether A should be removed immediately",
+            "Whether the performance rating for the two departments should be equalised",
+            "Whether the inspection frequency can be reduced in both departments",
             "Whether the route or layout can be redesigned to reduce backtracking or repeated travel",
-            "Whether the product specification should change"
+            "Whether the production schedule should be replaced by a travel chart"
           ],
           "answer": 2,
           "explanation": "The chart points to a movement relationship worth studying; a layout diagram can clarify the route.",
@@ -233,12 +233,12 @@
           "id": "ws-travel-018",
           "question": "Which pair of departments should be considered for closer location when other constraints are equal?",
           "options": [
-            "The pair with the fewest trips",
-            "The pair with the greatest significant interdepartmental movement",
-            "The pair with the longest names",
-            "The pair with no material flow"
+            "The pair with the largest floor area",
+            "The pair with the lowest recorded movement count",
+            "The pair with the oldest material-handling equipment",
+            "The pair with the greatest significant interdepartmental movement"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "High movement between a pair may justify closer adjacency if safety and process requirements permit.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,12 +246,12 @@
           "id": "ws-travel-019",
           "question": "Which detail cannot be determined from a travel chart alone without additional data?",
           "options": [
-            "The recorded number of trips",
-            "The origin and destination",
-            "The period over which trips were counted",
-            "Exact geometric route length between two locations"
+            "The number of recorded trips from one location to another",
+            "Exact geometric route length between two locations",
+            "The origin and destination of each recorded movement",
+            "The total movement volume during the stated period"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "The travel chart counts or tabulates movement; route geometry and distance require layout information or measurement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -260,9 +260,9 @@
           "question": "Why should a travel chart not be treated as a complete replacement for a flow diagram?",
           "options": [
             "The matrix shows movement quantities but not the precise spatial route",
-            "The travel chart cannot identify any locations",
-            "The flow diagram contains only wages",
-            "Both tools show the exact same information"
+            "The matrix cannot identify the origin and destination locations",
+            "The matrix records only the time required for each operation",
+            "The matrix excludes all movement between departments"
           ],
           "answer": 0,
           "explanation": "The tools complement each other: a matrix summarises flows while a diagram shows their physical paths.",
@@ -272,12 +272,12 @@
           "id": "ws-travel-021",
           "question": "A travel chart is used to compare material movement before and after a layout change. What should be held constant where possible?",
           "options": [
-            "Only the colour of the chart",
-            "Product mix, time period, counting unit and process boundary",
-            "The number of days in a year",
-            "The machine manufacturer's name"
+            "The colour of the chart and the names of the observers",
+            "The number of machines installed in the plant",
+            "The product's selling price and the annual wage budget",
+            "Product mix, time period, counting unit and process boundary"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Consistent measurement conditions make movement comparisons meaningful.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,10 +285,10 @@
           "id": "ws-travel-022",
           "question": "What is the total of movements in a from-to chart called in some contexts?",
           "options": [
-            "Machine rating factor",
-            "Normal time",
+            "Total operation time for the production sequence",
+            "Total machine utilisation for the department",
             "Total inter-location movement or traffic",
-            "Storage allowance"
+            "Total standard time for material handling"
           ],
           "answer": 2,
           "explanation": "The totals summarise the amount of movement captured across location pairs.",
@@ -311,12 +311,12 @@
           "id": "ws-travel-024",
           "question": "Which factor should be considered before moving two high-traffic departments next to each other?",
           "options": [
-            "Only their combined movement count",
-            "Only the floor colour",
-            "Only the department names",
-            "Safety, process sequence, space, utilities and material-handling constraints"
+            "Only the total number of movements between the two departments",
+            "Safety, process sequence, space, utilities and handling constraints",
+            "Only the distance between the two department entrances",
+            "Only the purchase cost of the handling equipment"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Adjacency decisions must also respect safety, process, space and service requirements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-travel-025",
           "question": "Which charting tool best complements a travel chart when the analyst needs to see the exact paths between locations?",
           "options": [
-            "Rating scale",
-            "Time study summary",
-            "SIMO chart",
-            "Flow diagram"
+            "String diagram",
+            "Flow diagram",
+            "Two-handed process chart",
+            "Operation process chart"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "A flow diagram plots the route on a layout and supplies the spatial detail missing from the matrix.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-travel-026",
           "question": "What is the primary benefit of identifying high-frequency movements?",
           "options": [
-            "It proves that every trip is unnecessary",
-            "It establishes standard time for each worker",
-            "It helps focus layout and material-flow improvements on significant traffic relationships",
-            "It automatically eliminates material handling"
+            "It focuses layout and material-flow studies on significant traffic relationships",
+            "It proves that every high-frequency movement can be eliminated",
+            "It establishes the exact standard time for each movement",
+            "It determines the performance rating of material handlers"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "High-frequency routes are useful priorities for further analysis, not proof that every movement can be eliminated.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-travel-027",
           "question": "A travel chart is made for workers rather than material. What does each movement count represent?",
           "options": [
-            "The amount of material stored",
+            "The quantity of material transported between locations",
+            "The time taken by a machine to complete an operation",
             "Worker travel between defined locations",
-            "The number of machine operations",
-            "The operator's performance rating"
+            "The frequency of inspections at each workstation"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The subject being followed can be workers, materials or equipment; the movement unit must be defined.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-travel-028",
           "question": "Which statement about a travel chart's scope is correct?",
           "options": [
-            "It can summarise movement between multiple locations in a plant or service area",
-            "It is restricted to two locations only",
-            "It records only movements performed by machines",
-            "It cannot be used for workplace layout"
+            "It is limited to recording movements between exactly two locations",
+            "It records only movements performed by powered equipment",
+            "It cannot be applied to worker movement",
+            "It can summarise movement relationships among multiple locations in a plant or service area"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "A travel chart can represent a network of locations and their movement relationships.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,12 +376,12 @@
           "id": "ws-travel-029",
           "question": "A study period doubles while daily movement remains unchanged. What adjustment is needed for comparison?",
           "options": [
-            "Use the unadjusted totals as if periods were equal",
-            "Multiply the new count by two again",
-            "Compare movements per equivalent time period or normalise the counts",
-            "Ignore the study period"
+            "Compare movement rates over equivalent time periods or normalise the counts",
+            "Double the newer count to compensate for the longer study period",
+            "Compare raw totals without reference to observation duration",
+            "Use only the busiest shift for both periods"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Normalising by time period prevents a longer observation window from appearing to have more traffic solely because it lasted longer.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-travel-030",
           "question": "Which is the best description of a travel chart?",
           "options": [
-            "A time chart of simultaneous hand therbligs",
-            "A diagram of machine idle periods",
-            "A chart of normal and standard time",
-            "A tabular record of movements between locations used to study traffic and layout relationships"
+            "A scale drawing that traces the exact route using a string",
+            "A time-scaled chart of worker and machine activity",
+            "A tabular record of movements between locations used to study traffic and layout relationships",
+            "A detailed chart of the operation and inspection sequence"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "A travel chart summarises origin-destination movement and supports layout and flow analysis.",
           "source": "Original practice question; not a verified previous-year question."
         }
