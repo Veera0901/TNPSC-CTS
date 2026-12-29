@@ -12,12 +12,12 @@
           "id": "ws-rating-001",
           "question": "What is the purpose of performance rating in time study?",
           "options": [
-            "To measure the machine's rated power",
-            "To calculate the product's selling price",
-            "To assess the observed pace relative to a defined standard performance",
-            "To determine the operator's attendance"
+            "Estimate the proportion of time spent in each activity",
+            "Assess the observed pace relative to a defined standard performance",
+            "Determine the allowance for personal needs and fatigue",
+            "Compare the relative value of two different jobs"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Rating adjusts observed time to a time corresponding to the defined standard rate of working.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-rating-002",
           "question": "What rating value is conventionally associated with standard performance on a 100-point scale?",
           "options": [
-            "100",
-            "50",
-            "75",
-            "150"
+            "80",
+            "120",
+            "150",
+            "100"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "On a percentage scale, 100 represents the defined standard rate of working.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-rating-003",
           "question": "An operator is assessed as working at 120% of standard performance. What does this indicate?",
           "options": [
-            "The operator has made 120% defects",
-            "The observed pace is 20% below standard",
-            "The job requires 120 workers",
-            "The observed pace is 20% above the standard rate"
+            "The observed pace is 20% above the defined standard rate",
+            "The observed pace is 20% below the defined standard rate",
+            "The observed time is 20% greater than the normal time",
+            "The worker has produced 20% more acceptable output"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "A rating of 120% indicates a pace assessed as 1.20 times the standard performance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-rating-004",
           "question": "Which formula is commonly used to calculate basic time from observed time and rating percentage?",
           "options": [
-            "Basic time = Observed time + Rating",
-            "Basic time = Observed time × Rating ÷ 100",
+            "Basic time = Observed time + Rating ÷ 100",
             "Basic time = Observed time × 100 ÷ Rating",
-            "Basic time = Rating ÷ Observed time"
+            "Basic time = Observed time × Rating ÷ 100",
+            "Basic time = Rating ÷ Observed time × 100"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Basic time adjusts observed time in proportion to the assessed performance rating.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,10 +77,10 @@
           "id": "ws-rating-006",
           "question": "An element takes 0.80 min at a rating of 90%. What is the basic time?",
           "options": [
-            "0.89 min",
+            "0.70 min",
             "0.80 min",
             "0.72 min",
-            "0.90 min"
+            "0.89 min"
           ],
           "answer": 2,
           "explanation": "Basic time = 0.80 × 90 ÷ 100 = 0.72 min.",
@@ -90,12 +90,12 @@
           "id": "ws-rating-007",
           "question": "If observed time is 0.60 min and rating is 125%, what is the basic time?",
           "options": [
-            "0.48 min",
-            "0.75 min",
+            "0.72 min",
             "0.60 min",
-            "1.25 min"
+            "0.80 min",
+            "0.75 min"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Basic time = 0.60 × 1.25 = 0.75 min.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -103,12 +103,12 @@
           "id": "ws-rating-008",
           "question": "Why is performance rating a subjective element of time study?",
           "options": [
-            "It is calculated only from machine speed",
-            "It is directly measured by the product's weight",
-            "It is independent of the observer",
-            "It involves the observer's judgement of working pace relative to standard performance"
+            "It is calculated directly from the product's measured weight",
+            "It involves the observer's judgement of pace relative to standard performance",
+            "It is determined only by the machine's automatic cycle",
+            "It is obtained from the number of random work-sampling observations"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Rating requires trained judgement when comparing the observed worker's performance with the defined standard.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -116,12 +116,12 @@
           "id": "ws-rating-009",
           "question": "Which is a factor commonly considered when assessing an operator's rate of working?",
           "options": [
-            "Worker's height only",
-            "Product colour",
-            "Annual salary",
-            "Pace and effectiveness of the observed performance"
+            "The worker's age and length of service",
+            "Pace and effectiveness of the observed performance",
+            "The number of machines in the department",
+            "The selling price and demand for the product"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Performance rating concerns the rate at which the work is carried out relative to standard performance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-rating-010",
           "question": "Which statement about the standard worker is most appropriate?",
           "options": [
-            "The standard is always the fastest worker in the factory",
-            "The standard is a defined reference level, not necessarily the fastest possible pace",
-            "The standard is the slowest worker in the department",
-            "The standard changes with the worker's age"
+            "The standard is the fastest pace recorded in the department",
+            "The standard is the average pace of all workers regardless of method",
+            "The standard is the minimum pace at which the task can be completed",
+            "The standard is a defined reference level, not necessarily the fastest possible pace"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "A standard performance level is a reference for rating, not an extreme speed.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,12 +142,12 @@
           "id": "ws-rating-011",
           "question": "What is the main idea of synthetic rating?",
           "options": [
+            "Compare the worker's output with the annual production target",
+            "Estimate activity proportions from random observations",
             "Compare observed element times with established basic times from standard data",
-            "Rate a worker only by visual impression",
-            "Use random observations to estimate idle time",
-            "Determine time by measuring travel distance"
+            "Determine allowances from the machine's idle period"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Synthetic rating uses predetermined or previously established basic times as a reference.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-rating-012",
           "question": "In synthetic rating, the rating factor for an element is commonly derived by comparing:",
           "options": [
-            "The product selling price with material cost",
-            "The machine's idle time with storage time",
             "The basic time from standard data with the observed time",
-            "The worker's attendance with annual leave"
+            "The total shift time with the number of units produced",
+            "The observed time with the allowance percentage",
+            "The worker's wage rate with the machine cycle time"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "The comparison between known basic times and observed element times provides the synthetic rating factor.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-rating-013",
           "question": "An element has an established basic time of 0.40 min and observed time of 0.50 min. What is the synthetic rating relative to standard?",
           "options": [
-            "125%",
-            "80%",
+            "75%",
             "100%",
-            "20%"
+            "80%",
+            "125%"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Synthetic rating = basic time ÷ observed time × 100 = 0.40 ÷ 0.50 × 100 = 80%.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-rating-014",
           "question": "An element's known basic time is 0.60 min and observed time is 0.50 min. What is the synthetic rating?",
           "options": [
+            "120%",
+            "80%",
             "83.3%",
-            "100%",
-            "60%",
-            "120%"
+            "100%"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Synthetic rating = 0.60 ÷ 0.50 × 100 = 120%.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,12 +194,12 @@
           "id": "ws-rating-015",
           "question": "Which is a major advantage of synthetic rating?",
           "options": [
-            "It eliminates the need for standard data",
-            "It can be used without observing the job",
-            "It can provide a reference based on established data rather than relying only on subjective judgement",
-            "It guarantees identical performance by all workers"
+            "It removes the need for reliable standard data",
+            "It provides a reference based on established data rather than only visual judgement",
+            "It can be applied without defining the task or work method",
+            "It guarantees identical ratings for all operators"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Synthetic rating uses known time data to support the rating assessment.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-rating-016",
           "question": "Which is a limitation of synthetic rating?",
           "options": [
-            "It depends on suitable and reliable established basic-time data for comparable elements",
-            "It cannot use any numerical data",
-            "It is based only on the worker's age",
-            "It always gives a 100% rating"
+            "It requires no reference time data for the selected elements",
+            "It is independent of the method used to perform the task",
+            "It can only be applied to machine-controlled elements",
+            "It depends on reliable basic-time data for comparable elements and conditions"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "If the standard data are unsuitable or inaccurate, the synthetic comparison will also be unreliable.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,12 +220,12 @@
           "id": "ws-rating-017",
           "question": "A rating of 80% is applied to an observed time of 1.00 min. What is the basic time?",
           "options": [
-            "1.25 min",
-            "1.00 min",
             "0.80 min",
-            "0.20 min"
+            "0.75 min",
+            "1.00 min",
+            "1.25 min"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Basic time = 1.00 × 80 ÷ 100 = 0.80 min.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -234,11 +234,11 @@
           "question": "A rating of 150% is applied to an observed time of 0.20 min. What is the basic time?",
           "options": [
             "0.13 min",
-            "0.30 min",
             "0.20 min",
+            "0.30 min",
             "0.50 min"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Basic time = 0.20 × 150 ÷ 100 = 0.30 min.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -247,11 +247,11 @@
           "question": "What would happen to basic time if observed time remains constant but the rating decreases?",
           "options": [
             "Basic time increases",
+            "Basic time decreases",
             "Basic time remains unchanged",
-            "Basic time becomes equal to allowance",
-            "Basic time decreases"
+            "Basic time becomes equal to the allowance"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Since basic time is observed time multiplied by rating factor, a lower rating produces a lower basic time.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,12 +259,12 @@
           "id": "ws-rating-020",
           "question": "Why should rating be performed only after the method and element boundaries are checked?",
           "options": [
-            "The pace judgement must relate to the correct task and defined element",
-            "The method can change without affecting rating",
-            "Rating replaces element definition",
-            "The observer should rate the worker before selecting the job"
+            "The rating should be selected before the task is observed",
+            "The element boundary should change between timing observations",
+            "The rating should be independent of the method used",
+            "The pace judgement must relate to the correct task and defined element"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "A valid rating must be linked to the correct work element and method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,12 +272,12 @@
           "id": "ws-rating-021",
           "question": "Which statement distinguishes rating from allowance?",
           "options": [
-            "Rating is a rest period; allowance is worker speed",
-            "Rating adjusts observed pace to standard performance; allowance adds time for permitted needs and delays",
-            "Both are identical percentages",
-            "Allowance is applied to the machine's rated power"
+            "Rating adds personal and fatigue time; allowance adjusts the observed pace",
+            "Rating and allowance both convert output into labour productivity",
+            "Rating measures machine utilisation; allowance measures operator attendance",
+            "Rating adjusts observed pace to standard performance; allowance adds justified time for needs and delays"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Rating normalises the pace; allowances account for specified personal, fatigue and delay needs.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,12 +285,12 @@
           "id": "ws-rating-022",
           "question": "Which is not a valid reason to increase a worker's rating?",
           "options": [
-            "The observed pace is assessed above standard",
-            "The rating scale has been applied consistently",
-            "The performance judgement is supported by observed evidence",
-            "The observer wants the resulting standard time to be shorter"
+            "The observed pace is assessed above the defined standard",
+            "The rating scale has been applied consistently to the observed work",
+            "The observer wants the resulting standard time to be shorter",
+            "The performance judgement is supported by the observed method and conditions"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Rating should represent observed performance, not be manipulated to force a desired time result.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-rating-023",
           "question": "Which condition is important when using synthetic rating data?",
           "options": [
-            "The reference data may come from any unrelated task",
-            "The observed method need not be defined",
-            "The reference elements should be sufficiently comparable in method and conditions",
-            "The data should be selected only because they give a preferred result"
+            "The reference elements are comparable in method, content and working conditions",
+            "The reference elements have a different method and unrelated work content",
+            "The observed method is not defined before the comparison",
+            "The data are selected only because they produce a preferred rating"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Synthetic comparisons are meaningful only when the element and conditions are appropriately comparable.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,12 +311,12 @@
           "id": "ws-rating-024",
           "question": "A basic time of 0.72 min is calculated from observed time 0.80 min. What rating was applied?",
           "options": [
+            "80%",
             "90%",
-            "110%",
-            "125%",
-            "80%"
+            "100%",
+            "110%"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Rating = basic time ÷ observed time × 100 = 0.72 ÷ 0.80 × 100 = 90%.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-rating-025",
           "question": "An observed time of 0.40 min is rated at 100%. What is the basic time?",
           "options": [
-            "0.40 min",
             "0.20 min",
             "0.60 min",
+            "0.40 min",
             "0.80 min"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "At 100% rating, basic time equals observed time.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-rating-026",
           "question": "Which statement about rating a qualified worker is correct?",
           "options": [
-            "Rating compares workers by seniority",
-            "Rating measures product quality only",
-            "Rating is always based on the fastest cycle",
-            "Rating compares the worker's observed performance with a defined standard level"
+            "Rating compares workers only by seniority and experience",
+            "Rating compares observed pace with a defined standard performance level",
+            "Rating measures product quality without considering the worker's pace",
+            "Rating establishes the allowance for machine breakdowns"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "A qualified worker's pace is assessed relative to a defined standard rate of working.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-rating-027",
           "question": "Which approach best reduces inconsistency in rating between observers?",
           "options": [
-            "Allow each observer to invent a personal scale",
-            "Training, clear rating scales and consistent application",
-            "Change the scale between elements",
-            "Use product output alone without checking conditions"
+            "Using a different rating scale for each element",
+            "Selecting ratings to obtain a preferred standard time",
+            "Avoiding comparison between observers",
+            "Training, a clear rating scale and consistent application"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Training and consistent use of a defined scale improve rating consistency.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-rating-028",
           "question": "Which is the key difference between observed time and basic time?",
           "options": [
-            "Observed time includes every allowance; basic time is always shorter",
-            "Observed time is a theoretical minimum; basic time is random",
-            "Observed time is measured at the worker's actual pace; basic time is adjusted to standard performance",
-            "There is no difference under any rating"
+            "Observed time is measured at the actual pace; basic time is adjusted to standard performance",
+            "Observed time includes all allowances; basic time excludes the work method",
+            "Observed time is theoretical; basic time is a random sample",
+            "Observed time is the fastest cycle; basic time is the total shift time"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Basic time normalises the observed time to the defined standard rate using the rating factor.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -377,11 +377,11 @@
           "question": "A job has observed time 2.0 min at 105% rating. What is its basic time?",
           "options": [
             "1.90 min",
+            "2.10 min",
             "2.00 min",
-            "2.50 min",
-            "2.10 min"
+            "2.50 min"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Basic time = 2.0 × 105 ÷ 100 = 2.10 min.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-rating-030",
           "question": "Which statement best summarises performance and synthetic rating?",
           "options": [
-            "Both are random sampling techniques",
-            "Both support conversion of observed times to standard-performance times, but synthetic rating relies on established elemental data",
-            "Synthetic rating never uses time values",
-            "Performance rating measures machine utilisation only"
+            "Both estimate activity proportions through random observations",
+            "Synthetic rating uses only visual judgement; performance rating uses standard data",
+            "Both support conversion to standard-performance time; synthetic rating uses established elemental data",
+            "Both determine the worker's allowance without measuring time"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Performance rating relies on observed pace assessment, while synthetic rating uses established basic-time data for comparison.",
           "source": "Original practice question; not a verified previous-year question."
         }
