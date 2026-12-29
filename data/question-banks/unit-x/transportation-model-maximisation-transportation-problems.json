@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-maximisation-transportation-problems",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-aximisationt-001",
+          "question": "A transportation maximisation model commonly seeks to maximise:",
+          "options": [
+            "Total shipment profit",
+            "Number of unused routes",
+            "Total unused supply",
+            "Number of destinations"
+          ],
+          "answer": 0,
+          "explanation": "Profit maximisation is a common transportation objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-aximisationt-002",
+          "question": "A profit matrix can be converted to an opportunity-loss matrix by:",
+          "options": [
+            "Subtracting each profit from the maximum profit",
+            "Adding total supply to each profit",
+            "Dividing profits by demand",
+            "Replacing all profits with zero"
+          ],
+          "answer": 0,
+          "explanation": "Maximum profit minus each cell profit gives an equivalent minimisation opportunity loss.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-aximisationt-003",
+          "question": "After solving the transformed problem, total profit is calculated from:",
+          "options": [
+            "Original profit coefficients and selected shipments",
+            "Transformed costs only",
+            "Number of occupied cells",
+            "Dummy allocations only"
+          ],
+          "answer": 0,
+          "explanation": "Evaluate the final allocation using the original profit matrix.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
