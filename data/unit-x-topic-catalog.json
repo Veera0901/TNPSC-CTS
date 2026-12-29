@@ -1147,7 +1147,97 @@
         "subtopics_are_independent": true,
         "default_questions_per_set": 30,
         "unlimited_question_bank": true
-      }
+      },
+      "practice_groups": [
+        {
+          "id": "transportation-foundations",
+          "name": "Transportation foundations and balancing",
+          "subtopic_ids": [
+            "transportation-model-transportation-problem-formulation-and-terminology",
+            "transportation-model-balanced-and-unbalanced-transportation-problems"
+          ],
+          "coverage": [
+            "Transportation problem formulation and terminology",
+            "Balanced and unbalanced transportation problems"
+          ],
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "sets": [
+              "data/question-banks/unit-x/transportation-foundations.json"
+            ],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-initial-solution-methods",
+          "name": "Initial feasible solution methods: North-West Corner, Least Cost and VAM",
+          "subtopic_ids": [
+            "transportation-model-north-west-corner-rule",
+            "transportation-model-least-cost-method",
+            "transportation-model-vogel-s-approximation-method-vam"
+          ],
+          "coverage": [
+            "North-West Corner Rule",
+            "Least Cost Method",
+            "Vogel's Approximation Method (VAM)"
+          ],
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "sets": [
+              "data/question-banks/unit-x/transportation-initial-solution-methods.json"
+            ],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-optimality-degeneracy",
+          "name": "Optimality tests and degeneracy: MODI and Stepping-stone",
+          "subtopic_ids": [
+            "transportation-model-optimality-test-modi-method",
+            "transportation-model-stepping-stone-method",
+            "transportation-model-degeneracy-and-its-resolution"
+          ],
+          "coverage": [
+            "Optimality test: MODI method",
+            "Stepping-stone method",
+            "Degeneracy and its resolution"
+          ],
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "sets": [
+              "data/question-banks/unit-x/transportation-optimality-degeneracy.json"
+            ],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-special-cases",
+          "name": "Maximisation and prohibited-route cases",
+          "subtopic_ids": [
+            "transportation-model-maximisation-transportation-problems",
+            "transportation-model-prohibited-routes-and-special-cases"
+          ],
+          "coverage": [
+            "Maximisation transportation problems",
+            "Prohibited routes and special cases"
+          ],
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "sets": [
+              "data/question-banks/unit-x/transportation-special-cases.json"
+            ],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ]
     },
     {
       "id": "assignment-model",
@@ -1242,7 +1332,74 @@
         "subtopics_are_independent": true,
         "default_questions_per_set": 30,
         "unlimited_question_bank": true
-      }
+      },
+      "practice_groups": [
+        {
+          "id": "assignment-foundations-and-tsp",
+          "name": "Assignment foundations, balancing and TSP basics",
+          "subtopic_ids": [
+            "assignment-model-assignment-problem-formulation",
+            "assignment-model-balanced-and-unbalanced-assignment-problems",
+            "assignment-model-travelling-salesman-problem-basics"
+          ],
+          "coverage": [
+            "Assignment problem formulation",
+            "Balanced and unbalanced assignment problems",
+            "Travelling Salesman Problem basics"
+          ],
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "sets": [
+              "data/question-banks/unit-x/assignment-foundations-and-tsp.json"
+            ],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "assignment-hungarian-methods",
+          "name": "Hungarian method: minimisation and maximisation",
+          "subtopic_ids": [
+            "assignment-model-hungarian-method-minimisation",
+            "assignment-model-hungarian-method-maximisation"
+          ],
+          "coverage": [
+            "Hungarian method: minimisation",
+            "Hungarian method: maximisation"
+          ],
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "sets": [
+              "data/question-banks/unit-x/assignment-hungarian-methods.json"
+            ],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "assignment-restrictions-and-multiple-optima",
+          "name": "Restricted assignments and multiple optimal solutions",
+          "subtopic_ids": [
+            "assignment-model-restricted-and-prohibited-assignments",
+            "assignment-model-multiple-optimal-solutions"
+          ],
+          "coverage": [
+            "Restricted and prohibited assignments",
+            "Multiple optimal solutions"
+          ],
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "sets": [
+              "data/question-banks/unit-x/assignment-restrictions-and-multiple-optima.json"
+            ],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ]
     },
     {
       "id": "project-management",
@@ -2037,14 +2194,14 @@
     "hierarchy": [
       "Unit",
       "Chapter",
-      "Subtopic",
+      "Practice Group (one or more related syllabus subtopics)",
       "MCQ Practice Set"
     ],
     "question_set_default_size": 30,
     "question_count_limit": null,
     "notes": "30 is the default number of questions in a practice set, not a maximum. Each subtopic can have multiple sets and an unlimited question bank. Reuse this exact hierarchy for every future TNPSC-CTS unit.",
     "future_units_supported": true,
-    "subtopic_rule": "Every subtopic is an independent selectable item with its own question bank, default 30-question practice set, separate PYQ collection and independent progress. Never combine multiple subtopics into one practice set."
+    "subtopic_rule": "Keep substantial syllabus subtopics as independent practice. Combine only small, closely related subtopics into clearly named practice groups; retain every original syllabus subtopic in coverage metadata. Never duplicate questions to reach a target."
   },
   "unit_number": 10,
   "unit_title": "Industrial Engineering and Management",
@@ -2056,7 +2213,8 @@
     "multiple_sets_per_subtopic": true,
     "separate_pyq_bank": true,
     "separate_full_unit_mock": true,
-    "topic_practice_must_not_mix_subtopics": true,
-    "subtopic_question_banks_are_separate": true
+    "topic_practice_must_not_mix_subtopics": false,
+    "subtopic_question_banks_are_separate": true,
+    "related_small_subtopics_may_be_grouped": true
   }
 }
