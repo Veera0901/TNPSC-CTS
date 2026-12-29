@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-layout-and-material-flow",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-layout-001",
+          "question": "The main purpose of material-flow analysis is to:",
+          "options": [
+            "Understand movement paths, quantities and relationships between work areas",
+            "Determine employee salaries",
+            "Calculate product selling price",
+            "Select machine cutting speed"
+          ],
+          "answer": 0,
+          "explanation": "Material-flow analysis identifies movement patterns and opportunities to reduce travel.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-002",
+          "question": "A straight-line flow layout is most suitable when:",
+          "options": [
+            "Many products require unrelated routes",
+            "Backtracking is unavoidable",
+            "Operations follow a simple sequential route",
+            "Departments have no sequence"
+          ],
+          "answer": 2,
+          "explanation": "Straight-line flow suits a stable sequence of operations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-003",
+          "question": "A U-shaped flow layout can provide:",
+          "options": [
+            "Maximum separation of input and output",
+            "Compact flow with receiving and dispatch near one another",
+            "No visibility between operations",
+            "Mandatory cross-traffic"
+          ],
+          "answer": 1,
+          "explanation": "U-shaped layouts can reduce travel and support flexible staffing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-004",
+          "question": "A from-to chart records:",
+          "options": [
+            "Machine breakdown duration only",
+            "Product quality defects only",
+            "Employee attendance",
+            "Movement quantities between pairs of departments or locations"
+          ],
+          "answer": 3,
+          "explanation": "From-to charts quantify interdepartmental movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-005",
+          "question": "A spaghetti diagram is used to:",
+          "options": [
+            "Calculate inventory value",
+            "Measure cutting forces",
+            "Trace actual movement paths and identify excessive travel",
+            "Schedule preventive maintenance"
+          ],
+          "answer": 2,
+          "explanation": "A spaghetti diagram visualises routes and backtracking.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-006",
+          "question": "Which layout pattern generally reduces material travel?",
+          "options": [
+            "Place frequently interacting operations close together",
+            "Separate every interacting operation",
+            "Locate stores far from point of use",
+            "Route material through the same aisle repeatedly"
+          ],
+          "answer": 0,
+          "explanation": "Adjacency based on flow intensity can reduce distance and handling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-007",
+          "question": "The load-distance method compares layouts using:",
+          "options": [
+            "Unit price multiplied by lead time",
+            "Machine speed divided by floor area",
+            "Inventory value plus labour cost",
+            "Flow quantity multiplied by travel distance"
+          ],
+          "answer": 3,
+          "explanation": "Load-distance combines flow volume with the distance travelled.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-008",
+          "question": "A department handles 100 loads per day over 20 m. Its daily load-distance is:",
+          "options": [
+            "200 load-m",
+            "2,000 load-m",
+            "1,000 load-m",
+            "20,000 load-m"
+          ],
+          "answer": 1,
+          "explanation": "100×20=2,000 load-m per day.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-009",
+          "question": "Which is a symptom of poor material flow?",
+          "options": [
+            "Backtracking, crossing routes and excess work-in-process",
+            "Clear one-way routes",
+            "Short point-of-use supply distance",
+            "Balanced transfer capacity"
+          ],
+          "answer": 0,
+          "explanation": "Poor flow often creates unnecessary travel, congestion and queues.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-010",
+          "question": "A process layout is generally appropriate when:",
+          "options": [
+            "Every product follows one identical sequence",
+            "A single continuous flow is required",
+            "Similar machines are grouped and product routes vary",
+            "All operations are performed at one station"
+          ],
+          "answer": 2,
+          "explanation": "Process layouts group similar functions and suit varied routing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-011",
+          "question": "A product layout is generally appropriate when:",
+          "options": [
+            "Each job has a unique route",
+            "High-volume products follow a standard operation sequence",
+            "Equipment must be shared across unrelated products",
+            "Production is highly intermittent"
+          ],
+          "answer": 1,
+          "explanation": "Product layouts arrange resources in operation sequence for repetitive flow.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-012",
+          "question": "Which layout is commonly associated with large, stationary products?",
+          "options": [
+            "Product layout",
+            "Cellular layout only",
+            "Straight-line conveyor layout",
+            "Fixed-position layout"
+          ],
+          "answer": 3,
+          "explanation": "In fixed-position layout the product remains in place while resources move to it.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-013",
+          "question": "Cellular layout groups machines according to:",
+          "options": [
+            "Supplier payment terms",
+            "Families of parts with similar processing requirements",
+            "Employee seniority",
+            "Machine paint colour"
+          ],
+          "answer": 1,
+          "explanation": "Cellular manufacturing groups equipment to process part families.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-014",
+          "question": "Which is an advantage of a well-designed aisle network?",
+          "options": [
+            "Safer traffic and more predictable movement",
+            "More crossing conflicts",
+            "Reduced emergency access",
+            "Greater searching time"
+          ],
+          "answer": 0,
+          "explanation": "Clear aisle design improves vehicle movement, pedestrian safety and access.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-015",
+          "question": "Which factor should determine aisle width?",
+          "options": [
+            "Only warehouse ceiling height",
+            "Only product selling price",
+            "Vehicle dimensions, turning radius, load size and safety clearance",
+            "Only rack colour"
+          ],
+          "answer": 2,
+          "explanation": "Aisles must accommodate equipment and loads with safe manoeuvring clearance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-016",
+          "question": "A layout has high flow between departments A and B but they are far apart. The likely improvement is:",
+          "options": [
+            "Increase the distance further",
+            "Move both to separate buildings",
+            "Add unnecessary intermediate transfers",
+            "Evaluate placing them closer or creating a direct route"
+          ],
+          "answer": 3,
+          "explanation": "High-flow pairs are candidates for adjacency or direct connection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-017",
+          "question": "Which flow pattern is usually preferred for simple sequential operations?",
+          "options": [
+            "Continuous forward flow",
+            "Repeated reverse flow",
+            "Random crossing flow",
+            "Circular backtracking"
+          ],
+          "answer": 0,
+          "explanation": "Forward flow avoids unnecessary return movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-018",
+          "question": "Which tool can help identify the intensity of relationships between departments beyond movement quantity?",
+          "options": [
+            "Histogram of wages",
+            "Activity relationship chart",
+            "Control chart of dimensions",
+            "EOQ calculation"
+          ],
+          "answer": 1,
+          "explanation": "An activity relationship chart records closeness requirements such as workflow, communication and service.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-019",
+          "question": "A layout alternative has 500 load-m/day at 10 m average distance and another has 400 load-m/day at 8 m. Which has lower load-distance?",
+          "options": [
+            "First: 5,000 load-m",
+            "Both equal",
+            "Cannot be compared",
+            "Second: 3,200 load-m"
+          ],
+          "answer": 3,
+          "explanation": "Second layout load-distance=400×8=3,200, lower than 500×10=5,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-020",
+          "question": "Which is a limitation of load-distance analysis alone?",
+          "options": [
+            "It cannot compare travel distances",
+            "It does not use movement quantities",
+            "It may not include safety, congestion, equipment cost or qualitative relationships",
+            "It automatically finds the optimum layout"
+          ],
+          "answer": 2,
+          "explanation": "Load-distance is useful but does not capture every operational and safety factor.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-021",
+          "question": "A receiving area should generally be located to:",
+          "options": [
+            "Force inbound materials through finished-goods dispatch",
+            "Support efficient inbound flow and avoid crossing major outbound routes",
+            "Block the main aisle",
+            "Increase unloading distance"
+          ],
+          "answer": 1,
+          "explanation": "Receiving location should support safe, direct inbound movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-022",
+          "question": "Which arrangement reduces unnecessary handling between stores and production?",
+          "options": [
+            "Point-of-use storage for suitable frequently used items",
+            "Central storage at the farthest point",
+            "Repeated transfer through multiple stores",
+            "Unlabelled floor stacking"
+          ],
+          "answer": 0,
+          "explanation": "Point-of-use storage reduces travel for suitable materials.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-023",
+          "question": "Which material-flow feature helps prevent congestion?",
+          "options": [
+            "Mix pedestrians and forklifts in narrow aisles",
+            "Store pallets in intersections",
+            "Separate pedestrian and vehicle paths where practicable",
+            "Use blind corners without warning"
+          ],
+          "answer": 2,
+          "explanation": "Traffic separation and clear intersections reduce congestion and collision risks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-024",
+          "question": "A layout's flow efficiency can be improved by:",
+          "options": [
+            "Increasing crossing paths",
+            "Adding storage between every operation",
+            "Moving high-flow departments apart",
+            "Reducing backtracking and unnecessary transfers"
+          ],
+          "answer": 3,
+          "explanation": "Simpler routes reduce travel and handling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-025",
+          "question": "Which is the best basis for evaluating a proposed layout change?",
+          "options": [
+            "Travel distance only",
+            "Purchase cost of one machine only",
+            "Combined flow, distance, safety, capacity and operating cost",
+            "Aesthetic appearance only"
+          ],
+          "answer": 2,
+          "explanation": "Layout decisions should balance movement, safety and total system performance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-026",
+          "question": "A flow process chart differs from a from-to chart because it:",
+          "options": [
+            "Only measures department-to-department distance",
+            "Records sequence of activities and delays for a process rather than only inter-location flow quantities",
+            "Lists annual stock values",
+            "Shows only machine capacities"
+          ],
+          "answer": 1,
+          "explanation": "A flow process chart records process events such as operation, transport, inspection, delay and storage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-027",
+          "question": "Which is a benefit of cross-docking in a suitable distribution operation?",
+          "options": [
+            "Reduce storage dwell time by transferring inbound goods toward outbound dispatch",
+            "Increase long-term storage",
+            "Require all goods to be reprocessed",
+            "Eliminate scheduling"
+          ],
+          "answer": 0,
+          "explanation": "Cross-docking moves suitable inbound goods toward outbound shipments with limited storage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-028",
+          "question": "A plant layout should provide access for:",
+          "options": [
+            "Only normal production flow",
+            "Only senior management",
+            "Only finished-goods storage",
+            "Maintenance, emergency response and material movement"
+          ],
+          "answer": 3,
+          "explanation": "Access and safety provisions must be included in layout planning.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-029",
+          "question": "Which is an appropriate way to validate a proposed flow improvement?",
+          "options": [
+            "Rely only on visual preference",
+            "Measure travel distance, handling count, throughput and congestion before and after",
+            "Ignore production volume changes",
+            "Compare unrelated departments"
+          ],
+          "answer": 1,
+          "explanation": "Before-and-after operational measures show whether the improvement works.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-layout-030",
+          "question": "The main objective of good material-flow layout is to:",
+          "options": [
+            "Maximise distance travelled",
+            "Maximise work-in-process",
+            "Move materials safely and efficiently with minimum unnecessary travel and delay",
+            "Separate every process"
+          ],
+          "answer": 2,
+          "explanation": "A good layout supports orderly flow and reduces avoidable handling.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
