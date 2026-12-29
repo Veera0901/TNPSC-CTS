@@ -86,10 +86,12 @@ Example:
 - Incorrect-response review and detailed saved attempt history.
 - Progress and attempt snapshots saved locally in the browser using `localStorage`, scoped by both unit ID and subtopic ID. Existing Unit X progress stored under the earlier key format is read and migrated when a new attempt is saved.
 - Unit registry currently contains Unit X only.
-- All **24 Work Study subtopics in Chapter 1** now have one independent original 30-question Practice Set 1, for a total of **720 questions**. Every set includes four-option MCQs and explanations, and is stored in its own subtopic bank.
-- A chapter-wide MCQ option-quality revision has been applied to all 720 questions: distractors were rewritten to be topic-related and more plausible, answer positions were rebalanced, and ambiguous stems and a mismatched answer key found during review were corrected.
-- These 720 questions are original practice questions, not verified previous-year questions. The `pyq_sets` collection remains separate and empty for these subtopics until verified PYQs are added.
-- Question banks in the other Unit X chapters are not yet populated. Their empty states are intentional; the platform does not generate or mislabel questions as verified PYQs.
+- **Chapter 1 — Work Study:** all 24 subtopics have one independent original 30-question Practice Set 1, for **720 questions**. A chapter-wide quality revision improved topic relevance and plausibility of distractors, balanced answer positions, and corrected ambiguous stems and a mismatched key.
+- **Chapter 2 — Production Planning and Control:** all 11 subtopics have one independent 30-question Practice Set 1, for **330 questions**.
+- **Chapter 3 — Inventory Control:** all 20 subtopics have one independent 30-question Practice Set 1, for **600 questions**. Calculation-focused topics include formula-based questions and worked explanations.
+- Chapters 1–3 therefore contain **55 independent subtopic banks and 1,650 original practice questions**. Structural validation checked question counts, four unique options, answer-index ranges, explanations, source labels, bank ownership and empty PYQ collections. Answer positions are balanced across A–D within each set; selected numerical key issues found during review were corrected.
+- All questions in Chapters 1–3 are original practice questions, not verified previous-year questions. Their `pyq_sets` collections remain separate and empty until genuine PYQs are verified and added.
+- Newly added Chapter 2 and Chapter 3 content is a first practice-bank release. Structural and targeted calculation checks have been performed, but this is not a substitute for a complete independent subject-expert review of every item. Continue reviewing technical accuracy and distractor quality as the banks are used and expanded.
 - Unit mock tests are not shown until a curated, working unit mock flow is available.
 
 ## GitHub Pages
