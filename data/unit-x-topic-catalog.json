@@ -1,0 +1,243 @@
+{
+  "exam": "TNPSC Combined Technical Services Examination",
+  "paper": "Paper II",
+  "unit": "Unit X - Industrial Engineering and Management",
+  "policy": {
+    "questionCount": "unlimited",
+    "organization": "topic-and-subtopic",
+    "separateSubtopicBanks": true,
+    "modes": [
+      "Topic Practice",
+      "Subtopic Practice",
+      "Previous Year Questions",
+      "Unit Mock Test"
+    ],
+    "noMixedQuestionsInTopicPractice": true
+  },
+  "topics": [
+    {
+      "id": "work-study",
+      "name": "Work Study",
+      "subtopics": [
+        "Introduction, definition, objectives and scope of work study",
+        "Productivity, work content and productivity improvement",
+        "Procedure and steps of work study",
+        "Method study: definition, objectives and procedure",
+        "Select, record, examine, develop, define, install and maintain",
+        "Recording techniques: operation process chart",
+        "Flow process chart",
+        "Two-handed process chart",
+        "Man-machine chart",
+        "Multiple activity chart",
+        "Flow diagram and string diagram",
+        "Travel chart",
+        "Critical examination and questioning technique",
+        "Principles of motion economy",
+        "Therbligs and micro-motion study",
+        "SIMO chart",
+        "Work measurement: definition, objectives and techniques",
+        "Time study: equipment, steps and procedure",
+        "Rating: performance and synthetic rating",
+        "Allowances: personal, fatigue and unavoidable delay",
+        "Normal time and standard time",
+        "Work sampling",
+        "Predetermined motion time systems (PMTS) and MTM",
+        "Learning curve and its applications"
+      ]
+    },
+    {
+      "id": "production-planning-control",
+      "name": "Production Planning and Control",
+      "subtopics": [
+        "Production systems and types of production",
+        "Objectives and functions of PPC",
+        "Routing and route sheets",
+        "Loading and machine loading",
+        "Scheduling and sequencing",
+        "Dispatching",
+        "Follow-up and expediting",
+        "Gantt charts",
+        "Priority sequencing rules",
+        "Johnson's rule",
+        "Capacity planning and production control"
+      ]
+    },
+    {
+      "id": "inventory-control",
+      "name": "Inventory Control",
+      "subtopics": [
+        "Inventory concepts, functions and objectives",
+        "Types and classification of inventory",
+        "Inventory carrying, ordering, shortage and purchase costs",
+        "Economic Order Quantity (EOQ)",
+        "EOQ with quantity discounts",
+        "Production Order Quantity / Economic Production Quantity",
+        "Reorder level and reorder point",
+        "Minimum, maximum and average stock levels",
+        "Safety stock and buffer stock",
+        "Lead time and demand during lead time",
+        "ABC analysis",
+        "VED analysis",
+        "HML analysis",
+        "FSN analysis",
+        "SDE analysis",
+        "XYZ analysis",
+        "ABC-VED matrix",
+        "Perpetual inventory system and cycle counting",
+        "Two-bin system",
+        "Selective inventory control and inventory turnover"
+      ]
+    },
+    {
+      "id": "material-handling",
+      "name": "Material Handling Systems",
+      "subtopics": [
+        "Objectives, functions and principles of material handling",
+        "Material handling system selection and analysis",
+        "Unit load concept and palletisation",
+        "Conveyors: belt, roller, chain, screw and bucket",
+        "Cranes and hoists",
+        "Industrial trucks and forklifts",
+        "Monorails and overhead handling systems",
+        "Elevators and lifts",
+        "Chutes and gravity systems",
+        "Automated guided vehicles (AGVs)",
+        "Automated storage and retrieval systems (AS/RS)",
+        "Layout and material flow",
+        "Material handling cost and safety"
+      ]
+    },
+    {
+      "id": "operations-research",
+      "name": "Operations Research",
+      "subtopics": [
+        "Introduction, scope and methodology of OR",
+        "Model formulation and types of OR models",
+        "Linear programming problem formulation",
+        "Graphical solution method",
+        "Simplex method: standard form and iterations",
+        "Big-M method",
+        "Two-phase method",
+        "Duality and dual simplex concepts",
+        "Sensitivity analysis",
+        "Integer programming basics",
+        "Dynamic programming basics"
+      ]
+    },
+    {
+      "id": "transportation-model",
+      "name": "Transportation Model",
+      "subtopics": [
+        "Transportation problem formulation and terminology",
+        "Balanced and unbalanced transportation problems",
+        "North-West Corner Rule",
+        "Least Cost Method",
+        "Vogel's Approximation Method (VAM)",
+        "Optimality test: MODI method",
+        "Stepping-stone method",
+        "Degeneracy and its resolution",
+        "Maximisation transportation problems",
+        "Prohibited routes and special cases"
+      ]
+    },
+    {
+      "id": "assignment-model",
+      "name": "Assignment Model",
+      "subtopics": [
+        "Assignment problem formulation",
+        "Balanced and unbalanced assignment problems",
+        "Hungarian method: minimisation",
+        "Hungarian method: maximisation",
+        "Restricted and prohibited assignments",
+        "Multiple optimal solutions",
+        "Travelling Salesman Problem basics"
+      ]
+    },
+    {
+      "id": "project-management",
+      "name": "Project Management – CPM and PERT",
+      "subtopics": [
+        "Project planning and project life cycle",
+        "Network terminology and conventions",
+        "Activity-on-arrow and activity-on-node diagrams",
+        "Network construction and precedence relationships",
+        "Forward pass and earliest event time",
+        "Backward pass and latest event time",
+        "Critical path identification",
+        "Total float, free float and independent float",
+        "PERT three-time estimates",
+        "Expected project duration and variance",
+        "Probability of completing a project by a target date",
+        "CPM versus PERT",
+        "Crashing and time-cost trade-off",
+        "Resource allocation and levelling"
+      ]
+    },
+    {
+      "id": "queuing-theory",
+      "name": "Queuing Models",
+      "subtopics": [
+        "Queuing system elements and characteristics",
+        "Arrival rate and service rate",
+        "Kendall notation",
+        "Poisson arrivals and exponential service",
+        "Single-server M/M/1 model",
+        "Multi-server M/M/c model",
+        "Queue discipline and operating characteristics",
+        "Little's law",
+        "Finite and infinite calling populations"
+      ]
+    },
+    {
+      "id": "management-theory",
+      "name": "Management Theory and Practice",
+      "subtopics": [
+        "Nature, scope and levels of management",
+        "Management functions: planning, organising, staffing, directing and controlling",
+        "Fayol's 14 principles of management",
+        "Taylor's scientific management",
+        "Management thinkers and contributors",
+        "Planning: types, steps and objectives",
+        "Decision-making and decision theory",
+        "Organisation structure: line, functional, line-and-staff and matrix",
+        "Authority, responsibility and accountability",
+        "Delegation and decentralisation",
+        "Span of control",
+        "Staffing: manpower planning, recruitment, selection and training",
+        "Leadership styles and theories",
+        "Motivation: Maslow, Herzberg, McGregor and Vroom",
+        "Communication: process, types and barriers",
+        "Coordination and supervision",
+        "Controlling: process and techniques",
+        "Budgetary and non-budgetary control",
+        "Break-even analysis and CVP analysis",
+        "Make-or-buy decisions",
+        "Management by Objectives (MBO)",
+        "Quality management and continuous improvement"
+      ]
+    },
+    {
+      "id": "industrial-safety",
+      "name": "Industrial Safety – Standards and OSHA",
+      "subtopics": [
+        "Industrial safety: concepts, objectives and importance",
+        "Accident causation theories and accident prevention",
+        "Hazard identification and risk assessment",
+        "Unsafe acts and unsafe conditions",
+        "Safety organisation and safety committees",
+        "Personal protective equipment (PPE)",
+        "Fire triangle, fire classes and extinguishers",
+        "Fire prevention and emergency response",
+        "Electrical and machine safety",
+        "Material handling safety",
+        "Occupational health and industrial hygiene",
+        "Ergonomics and workplace safety",
+        "Safety signs, colours and signals",
+        "Safety audits, inspection and investigation",
+        "Hierarchy of controls",
+        "OSHA: purpose, standards and general principles",
+        "Relevant Indian industrial safety legislation and standards"
+      ]
+    }
+  ]
+}
