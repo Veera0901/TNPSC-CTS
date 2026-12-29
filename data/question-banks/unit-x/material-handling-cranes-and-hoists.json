@@ -8,393 +8,393 @@
       "duration_minutes": 30,
       "questions": [
         {
-          "id": "mh-crane-001",
-          "question": "A hoist is primarily used to:",
+          "id": "mh-cranes-001",
+          "question": "Which statement correctly describes hoist function?",
           "options": [
-            "Raise and lower a suspended load",
-            "Move bulk powder through a trough",
-            "Transport cartons on rollers",
-            "Store pallets in racks"
+            "raise and lower a load",
+            "continuous bulk conveying",
+            "rack storage",
+            "roller package transport"
           ],
           "answer": 0,
-          "explanation": "A hoist provides vertical lifting and lowering.",
+          "explanation": "Raise and lower a load. This is the relevant material-handling concept for hoist function.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-002",
-          "question": "A crane differs from a simple hoist because it generally:",
+          "id": "mh-cranes-002",
+          "question": "Which statement correctly describes crane function?",
           "options": [
-            "Only changes the load's unit price",
-            "Cannot lift vertically",
-            "Provides lifting plus horizontal movement of the load",
-            "Is used only for bulk powders"
+            "vertical-only movement without positioning",
+            "bulk feeding only",
+            "lift and move a suspended load horizontally",
+            "inventory counting"
           ],
           "answer": 2,
-          "explanation": "Cranes combine hoisting with movement along a bridge, jib or runway.",
+          "explanation": "Lift and move a suspended load horizontally. This is the relevant material-handling concept for crane function.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-003",
-          "question": "The rated capacity of a crane is:",
+          "id": "mh-cranes-003",
+          "question": "Which statement correctly describes overhead travelling crane?",
           "options": [
-            "The average load lifted in a shift",
-            "The maximum permitted load under specified conditions",
-            "The mass of the crane itself",
-            "The maximum travel distance"
+            "floor-level aisle",
+            "bridge moving along elevated runway rails",
+            "screw trough",
+            "vertical lift shaft"
           ],
           "answer": 1,
-          "explanation": "Rated capacity is the permitted lifting load stated by the manufacturer.",
+          "explanation": "Bridge moving along elevated runway rails. This is the relevant material-handling concept for overhead travelling crane.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-004",
-          "question": "An overhead travelling crane commonly moves along:",
+          "id": "mh-cranes-004",
+          "question": "Which statement correctly describes crane trolley?",
           "options": [
-            "A floor-level conveyor belt",
-            "A screw trough",
-            "A pallet rack beam",
-            "Runway rails supported by the building structure"
+            "supports building foundation",
+            "forms runway column",
+            "acts as storage rack",
+            "carries hoisting mechanism and traverses the bridge"
           ],
           "answer": 3,
-          "explanation": "The bridge travels along elevated runway rails.",
+          "explanation": "Carries hoisting mechanism and traverses the bridge. This is the relevant material-handling concept for crane trolley.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-005",
-          "question": "A jib crane is especially useful for:",
+          "id": "mh-cranes-005",
+          "question": "Which statement correctly describes jib crane use?",
           "options": [
-            "Long-distance bulk transport between buildings",
-            "Vertical grain elevation",
-            "Serving a local work area with a rotating boom",
-            "Continuous movement of cartons"
+            "kilometre-scale bulk transport",
+            "passenger movement between floors",
+            "local lifting around a fixed support",
+            "deep-rack storage"
           ],
           "answer": 2,
-          "explanation": "A jib crane provides local lifting coverage around a column or wall-mounted pivot.",
+          "explanation": "Local lifting around a fixed support. This is the relevant material-handling concept for jib crane use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-006",
-          "question": "A gantry crane is commonly supported by:",
+          "id": "mh-cranes-006",
+          "question": "Which statement correctly describes safe working load?",
           "options": [
-            "Legs that travel on floor rails or wheels",
-            "A single overhead chain only",
-            "A screw conveyor casing",
-            "A forklift mast"
+            "must never be exceeded",
+            "may be exceeded for short lifts",
+            "estimated by appearance",
+            "determined only by speed"
           ],
           "answer": 0,
-          "explanation": "Gantry cranes have legs supporting the bridge structure.",
+          "explanation": "Must never be exceeded. This is the relevant material-handling concept for safe working load.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-007",
-          "question": "The hoisting mechanism commonly uses:",
+          "id": "mh-cranes-007",
+          "question": "Which statement correctly describes hoist brake?",
           "options": [
-            "A belt conveyor idler",
-            "A screw flight",
-            "A roller bed",
-            "Wire rope or chain with a lifting drum or wheel"
+            "supports conveyor belt",
+            "stops pallet roll",
+            "measures load mass",
+            "holds or controls a suspended load"
           ],
           "answer": 3,
-          "explanation": "Hoists use rope or chain to lift loads through a drum or chain wheel.",
+          "explanation": "Holds or controls a suspended load. This is the relevant material-handling concept for hoist brake.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-008",
-          "question": "A crane's safe working load should not be exceeded because:",
+          "id": "mh-cranes-008",
+          "question": "Which statement correctly describes crane capacity factors?",
           "options": [
-            "It improves lifting speed",
-            "Structural and mechanical limits may be exceeded",
-            "It reduces the load moment",
-            "It prevents the need for inspection"
+            "operator colour preference",
+            "load radius, configuration and duty conditions",
+            "invoice date",
+            "stock code"
           ],
           "answer": 1,
-          "explanation": "Overloading can cause structural failure, instability or brake and hoist failure.",
+          "explanation": "Load radius, configuration and duty conditions. This is the relevant material-handling concept for crane capacity factors.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-009",
-          "question": "Which device helps prevent the load from falling if power is removed?",
+          "id": "mh-cranes-009",
+          "question": "Which statement correctly describes pre-lift inspection?",
           "options": [
-            "A suitable fail-safe brake",
-            "A belt scraper",
-            "A conveyor take-up",
-            "A pallet collar"
+            "check hooks, slings, brakes and accessories",
+            "check paint colour only",
+            "remove safety latches",
+            "assume prior shift inspection"
           ],
           "answer": 0,
-          "explanation": "Hoists and cranes use brakes designed to hold the suspended load.",
+          "explanation": "Check hooks, slings, brakes and accessories. This is the relevant material-handling concept for pre-lift inspection.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-010",
-          "question": "The purpose of a limit switch in a hoist is to:",
+          "id": "mh-cranes-010",
+          "question": "Which statement correctly describes travelling crane suitability?",
           "options": [
-            "Increase rated capacity",
-            "Measure material density",
-            "Stop travel at a preset upper or lower limit",
-            "Control pallet dimensions"
+            "tiny cartons on packing line",
+            "powder through pipe",
+            "heavy loads across a defined bay or production area",
+            "floor-level pallets only"
           ],
           "answer": 2,
-          "explanation": "Limit switches prevent over-travel beyond safe positions.",
+          "explanation": "Heavy loads across a defined bay or production area. This is the relevant material-handling concept for travelling crane suitability.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-011",
-          "question": "Which inspection is important before lifting?",
+          "id": "mh-cranes-011",
+          "question": "Which statement correctly describes sling angle?",
           "options": [
-            "Check only the paint finish",
-            "Check hooks, slings, brakes, wire ropes and controls",
-            "Check only the operator's footwear size",
-            "Ignore rigging condition"
+            "larger angle always increases tension",
+            "smaller angle from horizontal increases leg tension",
+            "angle has no effect",
+            "vertical sling has maximum tension"
           ],
           "answer": 1,
-          "explanation": "Lifting accessories and mechanisms must be inspected for defects and suitability.",
+          "explanation": "Smaller angle from horizontal increases leg tension. This is the relevant material-handling concept for sling angle.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-012",
-          "question": "A sling's angle affects:",
+          "id": "mh-cranes-012",
+          "question": "Which statement correctly describes test lift?",
           "options": [
-            "The crane's colour",
-            "The load's annual value",
-            "The hook's catalogue number",
-            "The tension in each sling leg"
+            "lift at maximum speed immediately",
+            "allow people beneath load",
+            "skip load-weight confirmation",
+            "raise slightly to check balance and rigging"
           ],
           "answer": 3,
-          "explanation": "As sling angle decreases from horizontal, leg tension increases for the same load.",
+          "explanation": "Raise slightly to check balance and rigging. This is the relevant material-handling concept for test lift.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-013",
-          "question": "Two vertical sling legs share a 2,000 N load equally. Tension in each leg is:",
+          "id": "mh-cranes-013",
+          "question": "Which statement correctly describes unsafe lifting condition?",
           "options": [
-            "500 N",
-            "1,000 N",
-            "1,500 N",
-            "2,000 N"
+            "clear travel path",
+            "uncontrolled load swing or unsafe rigging",
+            "load within rating",
+            "inspected accessories"
           ],
           "answer": 1,
-          "explanation": "With equal vertical sharing, each leg carries 2,000/2=1,000 N.",
+          "explanation": "Uncontrolled load swing or unsafe rigging. This is the relevant material-handling concept for unsafe lifting condition.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-014",
-          "question": "Which practice is unsafe during crane operation?",
+          "id": "mh-cranes-014",
+          "question": "Which statement correctly describes chain block?",
           "options": [
-            "Standing beneath a suspended load",
-            "Using a certified lifting accessory",
-            "Checking load balance",
-            "Following a signal person's instructions"
+            "manually operated hoist",
+            "continuous conveyor",
+            "forklift attachment only",
+            "gravity chute"
           ],
           "answer": 0,
-          "explanation": "Personnel must never stand or pass under a suspended load.",
+          "explanation": "Manually operated hoist. This is the relevant material-handling concept for chain block.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-015",
-          "question": "A spreader beam is used to:",
+          "id": "mh-cranes-015",
+          "question": "Which statement correctly describes side pulling?",
           "options": [
-            "Increase the crane's motor speed",
-            "Measure the load's temperature",
-            "Control sling geometry and distribute lifting forces",
-            "Replace the hoist brake"
+            "reduces all structural loads to zero",
+            "increases rated capacity",
+            "can impose unintended lateral forces and damage hoist",
+            "eliminates load swing"
           ],
           "answer": 2,
-          "explanation": "A spreader beam helps maintain sling angles and can reduce inward compression.",
+          "explanation": "Can impose unintended lateral forces and damage hoist. This is the relevant material-handling concept for side pulling.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-016",
-          "question": "Which crane is suited to a large outdoor yard handling heavy components?",
+          "id": "mh-cranes-016",
+          "question": "In a material-handling system, what is the appropriate understanding of hoist function?",
           "options": [
-            "Small wall jib crane",
-            "Manual chain block only",
-            "Gravity roller conveyor",
-            "Gantry crane"
+            "continuous bulk conveying",
+            "rack storage",
+            "roller package transport",
+            "raise and lower a load"
           ],
           "answer": 3,
-          "explanation": "Gantry cranes can span open yards and handle heavy loads.",
+          "explanation": "Raise and lower a load. This is the relevant material-handling concept for hoist function.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-017",
-          "question": "The function of a crane runway is to:",
+          "id": "mh-cranes-017",
+          "question": "In a material-handling system, what is the appropriate understanding of crane function?",
           "options": [
-            "Support and guide the travelling bridge",
-            "Store the lifting slings",
-            "Increase hoist rope diameter",
-            "Control material moisture"
+            "lift and move a suspended load horizontally",
+            "vertical-only movement without positioning",
+            "bulk feeding only",
+            "inventory counting"
           ],
           "answer": 0,
-          "explanation": "Runway rails carry and guide the crane bridge.",
+          "explanation": "Lift and move a suspended load horizontally. This is the relevant material-handling concept for crane function.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-018",
-          "question": "Which is a common lifting accessory?",
+          "id": "mh-cranes-018",
+          "question": "In a material-handling system, what is the appropriate understanding of overhead travelling crane?",
           "options": [
-            "Screw conveyor flight",
-            "Shackle",
-            "Pallet roller",
-            "Belt scraper"
+            "floor-level aisle",
+            "bridge moving along elevated runway rails",
+            "screw trough",
+            "vertical lift shaft"
           ],
           "answer": 1,
-          "explanation": "Shackles connect slings, hooks and lifting points.",
+          "explanation": "Bridge moving along elevated runway rails. This is the relevant material-handling concept for overhead travelling crane.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-019",
-          "question": "A load weighs 3 kN and is lifted vertically at constant speed. The required ideal lifting force is:",
+          "id": "mh-cranes-019",
+          "question": "In a material-handling system, what is the appropriate understanding of crane trolley?",
           "options": [
-            "1 kN",
-            "2 kN",
-            "6 kN",
-            "3 kN"
+            "supports building foundation",
+            "forms runway column",
+            "acts as storage rack",
+            "carries hoisting mechanism and traverses the bridge"
           ],
           "answer": 3,
-          "explanation": "At constant speed, acceleration is zero; ideal lifting force equals the load weight.",
+          "explanation": "Carries hoisting mechanism and traverses the bridge. This is the relevant material-handling concept for crane trolley.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-020",
-          "question": "Which factor must be considered when selecting a crane?",
+          "id": "mh-cranes-020",
+          "question": "In a material-handling system, what is the appropriate understanding of jib crane use?",
           "options": [
-            "Only initial paint colour",
-            "Only operator shift pattern",
-            "Load capacity, span, lift height, duty and travel coverage",
-            "Only the number of departments"
+            "kilometre-scale bulk transport",
+            "passenger movement between floors",
+            "local lifting around a fixed support",
+            "deep-rack storage"
           ],
           "answer": 2,
-          "explanation": "Crane selection depends on load, geometry, duty cycle and coverage.",
+          "explanation": "Local lifting around a fixed support. This is the relevant material-handling concept for jib crane use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-021",
-          "question": "A chain hoist is often selected when:",
+          "id": "mh-cranes-021",
+          "question": "In a material-handling system, what is the appropriate understanding of safe working load?",
           "options": [
-            "Continuous high-speed bulk flow is needed",
-            "Compact lifting with moderate speeds is required",
-            "Loads must move on a fixed roller path",
-            "No vertical lifting is required"
+            "may be exceeded for short lifts",
+            "must never be exceeded",
+            "estimated by appearance",
+            "determined only by speed"
           ],
           "answer": 1,
-          "explanation": "Chain hoists provide compact vertical lifting for workshop and maintenance applications.",
+          "explanation": "Must never be exceeded. This is the relevant material-handling concept for safe working load.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-022",
-          "question": "Which component connects the load to the hoist hook?",
+          "id": "mh-cranes-022",
+          "question": "In a material-handling system, what is the appropriate understanding of hoist brake?",
           "options": [
-            "Lifting sling or attachment",
-            "Runway beam",
-            "Bridge girder",
-            "Crane end carriage"
+            "holds or controls a suspended load",
+            "supports conveyor belt",
+            "stops pallet roll",
+            "measures load mass"
           ],
           "answer": 0,
-          "explanation": "Slings and attachments provide the connection between hook and load.",
+          "explanation": "Holds or controls a suspended load. This is the relevant material-handling concept for hoist brake.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-023",
-          "question": "What is the main purpose of a load test after installation or major repair?",
+          "id": "mh-cranes-023",
+          "question": "In a material-handling system, what is the appropriate understanding of crane capacity factors?",
           "options": [
-            "Determine annual production demand",
-            "Measure the load's selling price",
-            "Verify safe lifting performance under prescribed test conditions",
-            "Set the conveyor gradient"
+            "operator colour preference",
+            "invoice date",
+            "load radius, configuration and duty conditions",
+            "stock code"
           ],
           "answer": 2,
-          "explanation": "Load testing verifies structural and functional performance under approved procedures.",
+          "explanation": "Load radius, configuration and duty conditions. This is the relevant material-handling concept for crane capacity factors.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-024",
-          "question": "Which movement is provided by the cross-travel mechanism of an overhead crane?",
+          "id": "mh-cranes-024",
+          "question": "In a material-handling system, what is the appropriate understanding of pre-lift inspection?",
           "options": [
-            "Bridge movement along the runway",
-            "Vertical movement of the hook",
-            "Rotation of the building",
-            "Trolley movement across the bridge"
+            "check paint colour only",
+            "remove safety latches",
+            "assume prior shift inspection",
+            "check hooks, slings, brakes and accessories"
           ],
           "answer": 3,
-          "explanation": "Cross travel moves the trolley along the bridge span.",
+          "explanation": "Check hooks, slings, brakes and accessories. This is the relevant material-handling concept for pre-lift inspection.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-025",
-          "question": "Which movement is provided by long travel?",
+          "id": "mh-cranes-025",
+          "question": "In a material-handling system, what is the appropriate understanding of travelling crane suitability?",
           "options": [
-            "Vertical lifting of the load",
-            "Movement of the hook block only",
-            "Movement of the bridge along the runway",
-            "Rotation of a jib"
+            "tiny cartons on packing line",
+            "powder through pipe",
+            "heavy loads across a defined bay or production area",
+            "floor-level pallets only"
           ],
           "answer": 2,
-          "explanation": "Long travel moves the bridge along the runway length.",
+          "explanation": "Heavy loads across a defined bay or production area. This is the relevant material-handling concept for travelling crane suitability.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-026",
-          "question": "A crane lifts 1,500 kg through 4 m. Ignoring losses, work done against gravity is approximately:",
+          "id": "mh-cranes-026",
+          "question": "In a material-handling system, what is the appropriate understanding of sling angle?",
           "options": [
-            "5.9 kJ",
-            "58.9 kJ",
-            "14.7 kJ",
-            "600 kJ"
+            "larger angle always increases tension",
+            "smaller angle from horizontal increases leg tension",
+            "angle has no effect",
+            "vertical sling has maximum tension"
           ],
           "answer": 1,
-          "explanation": "Work=mgh=1500×9.81×4≈58,860 J=58.9 kJ.",
+          "explanation": "Smaller angle from horizontal increases leg tension. This is the relevant material-handling concept for sling angle.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-027",
-          "question": "Which is an essential control for crane operation in a busy shop?",
+          "id": "mh-cranes-027",
+          "question": "In a material-handling system, what is the appropriate understanding of test lift?",
           "options": [
-            "Clear signalling and exclusion of people from the lifting zone",
-            "Allowing multiple conflicting signals",
-            "Lifting over occupied workstations",
-            "Ignoring load visibility"
+            "raise slightly to check balance and rigging",
+            "lift at maximum speed immediately",
+            "allow people beneath load",
+            "skip load-weight confirmation"
           ],
           "answer": 0,
-          "explanation": "Communication and an exclusion zone reduce collision and struck-by risks.",
+          "explanation": "Raise slightly to check balance and rigging. This is the relevant material-handling concept for test lift.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-028",
-          "question": "A crane has a rated capacity of 5 tonnes. A 4.6-tonne load is lifted using 0.3-tonne rigging. The total lifted mass is:",
+          "id": "mh-cranes-028",
+          "question": "In a material-handling system, what is the appropriate understanding of unsafe lifting condition?",
           "options": [
-            "4.3 tonnes",
-            "4.6 tonnes",
-            "5.3 tonnes",
-            "4.9 tonnes"
+            "clear travel path",
+            "load within rating",
+            "inspected accessories",
+            "uncontrolled load swing or unsafe rigging"
           ],
           "answer": 3,
-          "explanation": "Total suspended mass includes rigging: 4.6+0.3=4.9 tonnes.",
+          "explanation": "Uncontrolled load swing or unsafe rigging. This is the relevant material-handling concept for unsafe lifting condition.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-029",
-          "question": "Which condition can reduce a crane's safe capacity in a particular configuration?",
+          "id": "mh-cranes-029",
+          "question": "In a material-handling system, what is the appropriate understanding of chain block?",
           "options": [
-            "A clean hook",
-            "Increased load radius or an unfavourable boom configuration",
-            "A current inspection certificate",
-            "A trained operator"
+            "continuous conveyor",
+            "manually operated hoist",
+            "forklift attachment only",
+            "gravity chute"
           ],
           "answer": 1,
-          "explanation": "For cranes with load-moment limits, increased radius can reduce allowable capacity.",
+          "explanation": "Manually operated hoist. This is the relevant material-handling concept for chain block.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-crane-030",
-          "question": "The safest response when a load begins to swing excessively is to:",
+          "id": "mh-cranes-030",
+          "question": "In a material-handling system, what is the appropriate understanding of side pulling?",
           "options": [
-            "Increase travel speed sharply",
-            "Allow workers to restrain it by hand beneath the load",
-            "Stop and stabilise the operation using the approved procedure",
-            "Continue over people"
+            "reduces all structural loads to zero",
+            "increases rated capacity",
+            "can impose unintended lateral forces and damage hoist",
+            "eliminates load swing"
           ],
           "answer": 2,
-          "explanation": "The lift should be stopped and the load controlled without exposing workers to the suspended load.",
+          "explanation": "Can impose unintended lateral forces and damage hoist. This is the relevant material-handling concept for side pulling.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
