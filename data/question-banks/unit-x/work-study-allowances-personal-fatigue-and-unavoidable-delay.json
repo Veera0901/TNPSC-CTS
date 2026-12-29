@@ -12,12 +12,12 @@
           "id": "ws-allow-001",
           "question": "Why are allowances added to basic time when determining standard time?",
           "options": [
-            "To compensate for avoidable poor performance",
+            "To compensate for every delay observed during the work cycle",
+            "To adjust the observed time to the worker's standard performance",
             "To provide for legitimate personal needs, fatigue and specified unavoidable delays",
-            "To include all abnormal breakdowns automatically",
-            "To make every standard time identical"
+            "To include all excess work content caused by product design"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Allowances provide additional time for specified needs and delays not included in basic time.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-allow-002",
           "question": "Which is an example of a personal-needs allowance?",
           "options": [
-            "Time lost because a worker deliberately avoids the task",
-            "Time spent correcting a defective product",
-            "Time spent searching for a misplaced tool",
-            "Time for attending to personal needs during the working period"
+            "Time for attending to personal needs during the working period",
+            "Time for recovery from physical and mental fatigue",
+            "Time spent waiting because of a preventable material shortage",
+            "Time spent correcting a method-related defect"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Personal-needs allowance provides reasonable time for personal requirements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-allow-003",
           "question": "Which allowance compensates for physical and mental strain arising from the work?",
           "options": [
-            "Fatigue allowance",
-            "Personal-needs allowance only",
+            "Personal-needs allowance",
             "Contingency allowance",
-            "Policy allowance"
+            "Unavoidable-delay allowance",
+            "Fatigue allowance"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Fatigue allowance provides recovery time for fatigue associated with the work and conditions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-allow-004",
           "question": "Which situation is most directly associated with unavoidable delay allowance?",
           "options": [
-            "A worker repeatedly arriving late without reason",
-            "A worker searching for a tool due to poor housekeeping",
+            "A worker taking longer because tools are misplaced",
             "A short unavoidable interruption caused by factors outside the worker's control",
-            "A worker choosing to stop work early"
+            "A delay caused by insufficient preventive maintenance",
+            "A worker repeatedly arriving late without a work-related cause"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Unavoidable delays are interruptions beyond the worker's control that cannot reasonably be eliminated.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -64,12 +64,12 @@
           "id": "ws-allow-005",
           "question": "Which delay should not normally be compensated by a standard allowance?",
           "options": [
-            "Necessary personal needs",
-            "Expected fatigue",
+            "A necessary personal-needs interruption",
             "Avoidable delay caused by poor personal work discipline",
-            "A small unavoidable process interruption"
+            "Fatigue arising from sustained physical effort",
+            "A brief unavoidable process interruption"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Avoidable delays should be reduced through management or method improvement rather than built into the standard.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-allow-006",
           "question": "Which allowance is intended to cover small, irregular work elements that are not practical to measure separately?",
           "options": [
-            "Contingency allowance",
             "Personal-needs allowance",
-            "Machine utilisation allowance",
-            "Quality rejection allowance"
+            "Fatigue allowance",
+            "Special allowance",
+            "Contingency allowance"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "A contingency allowance may cover small, irregular and infrequent elements not otherwise accounted for.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,12 +90,12 @@
           "id": "ws-allow-007",
           "question": "Which is an example of fatigue that may justify a relaxation allowance?",
           "options": [
-            "Time spent waiting for an avoidable material shortage",
-            "Time spent searching for a lost drawing",
-            "An unnecessary second inspection",
-            "Physical strain from repetitive heavy handling"
+            "Physical strain from repetitive heavy handling",
+            "A worker's personal requirement during the shift",
+            "A delay caused by poor stores organisation",
+            "A repeated search for an incorrectly stored tool"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Physical demands and repetitive work can contribute to fatigue and may justify suitable relaxation time.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -103,12 +103,12 @@
           "id": "ws-allow-008",
           "question": "Which workplace condition may increase fatigue and affect the relaxation allowance?",
           "options": [
-            "A clearly arranged tool board",
+            "A well-arranged workstation with suitable lighting",
+            "A gravity-feed system reducing manual effort",
             "Excessive heat, noise or awkward posture",
-            "Suitable lighting and ventilation",
-            "An ergonomic workstation height"
+            "A clearly defined method with convenient tool locations"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Adverse working conditions can increase fatigue and may need consideration in relaxation allowances.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -118,8 +118,8 @@
           "options": [
             "Unavoidable-delay allowance",
             "Personal-needs allowance",
-            "Performance-rating allowance",
-            "Learning allowance"
+            "Fatigue allowance",
+            "Contingency allowance"
           ],
           "answer": 0,
           "explanation": "Unavoidable-delay allowance recognises interruptions that cannot reasonably be prevented.",
@@ -129,10 +129,10 @@
           "id": "ws-allow-010",
           "question": "A worker waits because the stores department failed to issue material on time. Should this normally be treated as an unavoidable-delay allowance?",
           "options": [
-            "Yes; every delay is unavoidable",
-            "Yes; all material shortages are personal needs",
-            "No; the supply problem should be investigated and corrected as a management inefficiency",
-            "No; it is a fatigue allowance"
+            "Yes; every material shortage is an unavoidable-delay allowance",
+            "Yes; the worker's waiting time is always a personal-needs allowance",
+            "No; the supply problem should be investigated as a management inefficiency",
+            "No; the time should be added as a performance-rating factor"
           ],
           "answer": 2,
           "explanation": "A preventable supply failure is a management issue and should not automatically be built into the standard allowance.",
@@ -142,12 +142,12 @@
           "id": "ws-allow-011",
           "question": "Which statement best distinguishes a personal-needs allowance from a fatigue allowance?",
           "options": [
-            "Personal needs cover machine breakdown; fatigue covers worker lateness",
-            "Both refer only to annual leave",
-            "Personal needs are part of observed machine time",
-            "Personal needs cover personal requirements; fatigue allowance covers recovery from work-related fatigue"
+            "Personal needs cover machine delays; fatigue allowance covers worker attendance",
+            "Personal needs cover personal requirements; fatigue allowance provides recovery from work-related strain",
+            "Personal needs cover process variation; fatigue allowance covers product inspection",
+            "Personal needs cover material shortages; fatigue allowance covers method changes"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "The two allowances address different legitimate reasons for time away from direct productive work.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-allow-012",
           "question": "What is the purpose of a relaxation allowance?",
           "options": [
-            "To include all avoidable production delays",
-            "To provide time for personal needs and recovery from fatigue under specified conditions",
-            "To increase the observed rating",
-            "To compensate for a poor product design"
+            "To include all preventable delays in the production schedule",
+            "To adjust the observed pace to standard performance",
+            "To compensate for excess work caused by product design",
+            "To provide time for personal needs and recovery from fatigue under specified conditions"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Relaxation allowance accounts for personal needs and fatigue-related recovery.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,9 +168,9 @@
           "id": "ws-allow-013",
           "question": "Which factor should be considered when determining a fatigue allowance?",
           "options": [
-            "The product's selling price only",
-            "The worker's department name",
-            "The annual advertising budget",
+            "Product selling price, demand and annual production volume",
+            "Worker's age, wage grade and years of service only",
+            "Machine purchase cost and depreciation rate",
             "Physical effort, posture, environmental conditions and work intensity"
           ],
           "answer": 3,
@@ -181,12 +181,12 @@
           "id": "ws-allow-014",
           "question": "Which type of allowance may be appropriate when an exceptional but authorised task is required occasionally?",
           "options": [
+            "Fatigue allowance",
             "Special allowance",
             "Personal-needs allowance",
-            "Machine idle allowance",
-            "Performance rating"
+            "Unavoidable-delay allowance"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Special allowances may be provided for particular duties or conditions not covered by regular allowances.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,10 +194,10 @@
           "id": "ws-allow-015",
           "question": "Why should allowances be determined carefully rather than added arbitrarily?",
           "options": [
-            "They must be the same for every task",
-            "They are unrelated to work conditions",
-            "They affect the standard time and should reflect justified needs or unavoidable conditions",
-            "They should be chosen to obtain a desired incentive result"
+            "They should be selected to produce a preferred incentive rate",
+            "They should be the same percentage for every task",
+            "They affect standard time and should reflect justified needs or unavoidable conditions",
+            "They replace the need to study working conditions"
           ],
           "answer": 2,
           "explanation": "Allowances influence the standard and need a defensible basis related to the task and conditions.",
@@ -207,12 +207,12 @@
           "id": "ws-allow-016",
           "question": "Assume an allowance is 10% of basic time. If basic time is 5.0 minutes, what is the allowance time?",
           "options": [
-            "5.5 min",
             "0.5 min",
-            "0.05 min",
+            "0.4 min",
+            "0.6 min",
             "1.0 min"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Allowance = 5.0 × 10 ÷ 100 = 0.5 min.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,10 +220,10 @@
           "id": "ws-allow-017",
           "question": "Assume an allowance is 15% of basic time. If basic time is 4.0 minutes, what is the standard time?",
           "options": [
+            "4.4 min",
             "4.0 min",
-            "4.15 min",
             "4.6 min",
-            "5.0 min"
+            "4.8 min"
           ],
           "answer": 2,
           "explanation": "Allowance = 4.0 × 0.15 = 0.6 min; standard time = 4.0 + 0.6 = 4.6 min.",
@@ -233,12 +233,12 @@
           "id": "ws-allow-018",
           "question": "Which is the best way to treat a delay caused by a recurring machine breakdown due to neglected maintenance?",
           "options": [
-            "Improve maintenance rather than include the preventable breakdown time as a normal allowance",
-            "Add the full breakdown time to every unit's standard",
-            "Treat it as personal-needs time",
-            "Increase the worker's performance rating"
+            "Add the full breakdown time to every unit's standard time",
+            "Treat the breakdown as a personal-needs allowance",
+            "Increase the performance rating to compensate for machine stoppage",
+            "Improve maintenance rather than include preventable breakdown time as a normal allowance"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "A preventable breakdown is a management problem; maintenance improvement should address it.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -248,8 +248,8 @@
           "options": [
             "Personal-needs allowance",
             "Fatigue allowance",
-            "Contingency allowance only",
-            "Special inspection allowance"
+            "Contingency allowance",
+            "Special allowance"
           ],
           "answer": 1,
           "explanation": "Recovery from work-related fatigue is the purpose of fatigue or relaxation allowance.",
@@ -259,12 +259,12 @@
           "id": "ws-allow-020",
           "question": "Which statement about allowances is correct?",
           "options": [
-            "They replace the need for rating",
-            "They are always equal to observed idle time",
-            "They include every abnormal event without review",
-            "They are added to basic time to derive standard time when justified by the conditions"
+            "They are added to basic time to derive standard time when justified by the conditions",
+            "They are used to convert observed time into normal time",
+            "They replace the performance-rating adjustment",
+            "They include every abnormal occurrence without review"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Allowances are justified additions to basic time for defined needs and conditions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,12 +272,12 @@
           "id": "ws-allow-021",
           "question": "If an allowance is specified as 12% of basic time, which formula is appropriate?",
           "options": [
-            "Standard time = Basic time × 1.12",
+            "Standard time = Basic time × 0.88",
+            "Standard time = Basic time + 12 minutes",
             "Standard time = Basic time ÷ 1.12",
-            "Standard time = Basic time − 12",
-            "Standard time = Basic time × 0.12 only"
+            "Standard time = Basic time × 1.12"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "When allowance is expressed as a percentage of basic time, add 12% of basic time.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,12 +285,12 @@
           "id": "ws-allow-022",
           "question": "Which of the following is most likely to require an environmental fatigue allowance?",
           "options": [
-            "A task with an efficient gravity-feed arrangement",
-            "A job with suitable lighting",
-            "A workstation with comfortable posture",
-            "Work performed under excessive heat"
+            "Work performed with convenient tool placement",
+            "Work performed with a gravity-feed material system",
+            "Work performed under excessive heat",
+            "Work performed with a suitable ergonomic posture"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "High heat can increase physiological strain and contribute to fatigue.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-allow-023",
           "question": "Why should avoidable delay be analysed separately from unavoidable delay?",
           "options": [
-            "Avoidable delay always requires a personal-needs allowance",
-            "Unavoidable delay is never recorded",
-            "Avoidable delay indicates opportunities for improvement and should not be accepted as normal",
-            "The two categories have identical causes"
+            "Avoidable delay indicates an improvement opportunity and should not be accepted as normal",
+            "Avoidable and unavoidable delays should always receive the same allowance",
+            "Unavoidable delay should be removed from the study without recording",
+            "Avoidable delay is included in basic work content"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "The causes differ: preventable delay should be eliminated, while unavoidable interruptions may require allowance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,10 +311,10 @@
           "id": "ws-allow-024",
           "question": "Which is an example of an unavoidable delay in a properly organised process?",
           "options": [
-            "A worker searching for tools that are misplaced",
+            "A recurring stoppage caused by neglected preventive maintenance",
             "A brief, inherent interruption required by the process and outside the worker's control",
-            "A worker arriving late without a valid reason",
-            "A repeated material shortage due to poor stores control"
+            "Waiting caused by late issue of material from stores",
+            "Time lost because the operator repeatedly searches for tools"
           ],
           "answer": 1,
           "explanation": "Some process interruptions cannot be eliminated even when the method is properly organised.",
@@ -324,10 +324,10 @@
           "id": "ws-allow-025",
           "question": "Which allowance should not be confused with performance rating?",
           "options": [
-            "Normal time factor",
+            "Performance rating",
             "Relaxation allowance",
-            "Observed pace",
-            "Rating percentage"
+            "Work content allowance",
+            "Machine utilisation factor"
           ],
           "answer": 1,
           "explanation": "Allowance adds time for needs or delays; rating adjusts observed pace to standard performance.",
@@ -337,12 +337,12 @@
           "id": "ws-allow-026",
           "question": "A task requires sustained standing and repetitive manual effort. Which allowance consideration is most relevant?",
           "options": [
-            "A selling-price allowance",
-            "A transport symbol",
             "Fatigue or relaxation allowance",
-            "A product design premium"
+            "Personal-needs allowance only",
+            "Special allowance for occasional duties",
+            "Contingency allowance for irregular work elements"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Sustained posture and repetitive effort can contribute to fatigue.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-allow-027",
           "question": "Which information provides a sound basis for deciding an allowance?",
           "options": [
-            "Task characteristics and working conditions",
             "The manager's preferred standard time",
-            "A competitor's selling price",
-            "The number of drawings in the office"
+            "The operator's wage grade alone",
+            "Task characteristics and working conditions",
+            "The product's selling price and market demand"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Allowances should be based on the demands and conditions of the job.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,8 +363,8 @@
           "id": "ws-allow-028",
           "question": "Assume a 20% allowance is expressed as a percentage of basic time. If basic time is 2.5 minutes, what is the standard time?",
           "options": [
-            "2.7 min",
-            "2.5 min",
+            "2.8 min",
+            "3.2 min",
             "3.5 min",
             "3.0 min"
           ],
@@ -376,12 +376,12 @@
           "id": "ws-allow-029",
           "question": "A worker takes a personal break within the allowance but also spends extra time on avoidable conversation. How should the extra conversation be treated?",
           "options": [
-            "As a fatigue allowance automatically",
-            "As basic work content",
             "As avoidable delay to be controlled, not as personal-needs allowance",
-            "As a machine allowance"
+            "As additional fatigue allowance for the operator",
+            "As basic work content required by the method",
+            "As unavoidable delay caused by the work system"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Reasonable personal needs and avoidable non-work interruptions are distinct.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-allow-030",
           "question": "Which statement best summarises the role of allowances?",
           "options": [
+            "They compensate for all observed idle time regardless of its cause",
+            "They replace method study and performance rating",
             "They recognise legitimate personal needs, fatigue and unavoidable delays when converting basic time to standard time",
-            "They are a way to hide poor work methods",
-            "They replace method study",
-            "They are added only to machine running time"
+            "They are added before basic time is adjusted for performance"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Allowances complete the time standard by accounting for justified time beyond basic work content.",
           "source": "Original practice question; not a verified previous-year question."
         }
