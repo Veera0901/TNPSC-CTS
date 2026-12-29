@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-balanced-and-unbalanced-transportation-problems",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-alancedandu-001",
+          "question": "A transportation problem is balanced when:",
+          "options": [
+            "Number of sources equals destinations",
+            "Total supply equals total demand",
+            "All supplies are equal",
+            "All route costs are equal"
+          ],
+          "answer": 1,
+          "explanation": "Balance requires equality of total supply and total demand.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-alancedandu-002",
+          "question": "If total supply exceeds total demand, what is added?",
+          "options": [
+            "Dummy destination",
+            "Dummy source",
+            "Artificial demand at each destination",
+            "A new real source"
+          ],
+          "answer": 0,
+          "explanation": "A dummy destination absorbs excess supply.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-alancedandu-003",
+          "question": "If total demand exceeds total supply, what is added?",
+          "options": [
+            "Dummy destination",
+            "Dummy source",
+            "Extra real destination",
+            "A slack variable to each route"
+          ],
+          "answer": 1,
+          "explanation": "A dummy source represents the supply shortfall.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
