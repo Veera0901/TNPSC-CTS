@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-two-bin-system",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-two-bin-001",
+          "question": "In a basic two-bin system, the first bin normally contains:",
+          "options": [
+            "Working stock for routine issues",
+            "Only obsolete stock",
+            "All safety stock and no cycle stock",
+            "Supplier-owned goods"
+          ],
+          "answer": 0,
+          "explanation": "The first bin contains the stock intended for normal use during the replenishment cycle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-002",
+          "question": "When the first bin is exhausted, the storekeeper normally:",
+          "options": [
+            "Discards the reserve bin",
+            "Waits until both bins are empty before ordering",
+            "Uses the reserve bin and initiates replenishment",
+            "Changes the item's ABC class"
+          ],
+          "answer": 2,
+          "explanation": "The empty first bin acts as a visual signal to start replenishment while the reserve supports demand.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-003",
+          "question": "The second or reserve bin is intended primarily to:",
+          "options": [
+            "Replace the annual purchase budget",
+            "Cover demand during replenishment lead time",
+            "Store only non-moving stock",
+            "Determine the unit purchase price"
+          ],
+          "answer": 1,
+          "explanation": "The reserve quantity provides supply while the replenishment order is outstanding.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-004",
+          "question": "A basic two-bin system is most suitable for:",
+          "options": [
+            "Unique capital equipment",
+            "Highly customised project assemblies",
+            "Every high-criticality item regardless of risk",
+            "Relatively low-value, standard items with steady usage"
+          ],
+          "answer": 3,
+          "explanation": "Two-bin systems are simple and often suited to routine, standard consumables with predictable use.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-005",
+          "question": "Which event commonly signals that a replenishment order should be placed in a two-bin system?",
+          "options": [
+            "The reserve bin becomes empty",
+            "The item reaches maximum stock after receipt",
+            "The working bin becomes empty",
+            "The annual stocktake is completed"
+          ],
+          "answer": 2,
+          "explanation": "The empty working bin signals that the reserve is now supporting consumption and replenishment must be triggered.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-006",
+          "question": "The reserve bin should normally contain enough stock to cover:",
+          "options": [
+            "Expected demand during lead time, with any required safety allowance",
+            "The full annual demand",
+            "Only one day's usage in every case",
+            "The supplier's minimum order quantity"
+          ],
+          "answer": 0,
+          "explanation": "Reserve stock must protect demand while the next replenishment is being delivered.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-007",
+          "question": "A component is consumed at 10 units/day and replenishment lead time is 6 days. Ignoring extra safety stock, a suitable reserve quantity is:",
+          "options": [
+            "16 units",
+            "40 units",
+            "100 units",
+            "60 units"
+          ],
+          "answer": 3,
+          "explanation": "Lead-time demand = 10×6=60 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-008",
+          "question": "Which is a major advantage of a two-bin system?",
+          "options": [
+            "Precise real-time valuation for every transaction",
+            "Simple visual control and a clear reorder signal",
+            "Automatic optimisation of EOQ",
+            "Complete elimination of physical stock records"
+          ],
+          "answer": 1,
+          "explanation": "The two-bin arrangement is easy to operate and makes the reorder trigger visible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-009",
+          "question": "Which is a limitation of a basic two-bin arrangement?",
+          "options": [
+            "It may be less suitable for expensive, critical or highly variable-demand items",
+            "It cannot be used for standard consumables",
+            "It requires no reserve stock",
+            "It automatically calculates demand forecasts"
+          ],
+          "answer": 0,
+          "explanation": "Simple two-bin control may not provide sufficient precision or risk management for high-value or highly variable items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-010",
+          "question": "If the second bin is sized too small, what may happen?",
+          "options": [
+            "The order is always placed too early",
+            "Average stock becomes infinite",
+            "The reserve can be exhausted before replenishment arrives",
+            "Unit purchase cost falls"
+          ],
+          "answer": 2,
+          "explanation": "An undersized reserve fails to cover demand over the replenishment lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-011",
+          "question": "If the second bin is unnecessarily large, the likely consequence is:",
+          "options": [
+            "More stockouts in every period",
+            "Excess inventory and higher carrying cost",
+            "Lower stock investment",
+            "Shorter supplier lead time"
+          ],
+          "answer": 1,
+          "explanation": "An oversized reserve ties up capital and consumes storage space.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-012",
+          "question": "A two-bin system is an example of:",
+          "options": [
+            "A product layout",
+            "A production sequencing rule",
+            "A stock valuation method",
+            "A visual replenishment control method"
+          ],
+          "answer": 3,
+          "explanation": "The physical state of the bins signals when replenishment should be initiated.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-013",
+          "question": "Which stock should be used after the working bin becomes empty while a new order is awaited?",
+          "options": [
+            "A new unapproved supplier shipment",
+            "Reserve-bin stock",
+            "Finished-goods stock",
+            "Obsolete stock"
+          ],
+          "answer": 1,
+          "explanation": "Reserve stock bridges the period between order placement and receipt.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-014",
+          "question": "When a new replenishment arrives, the correct operating practice is generally to:",
+          "options": [
+            "Restore the working and reserve quantities according to the defined bin policy",
+            "Place all new stock into the reserve without checking quantity",
+            "Discard unused reserve stock",
+            "Change the reorder point to zero"
+          ],
+          "answer": 0,
+          "explanation": "The bins should be replenished in a controlled manner so the working/reserve arrangement is restored.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-015",
+          "question": "Which condition is most important when deciding the reserve-bin quantity?",
+          "options": [
+            "The product's catalogue number",
+            "The item's unit weight alone",
+            "Lead-time demand and uncertainty",
+            "The number of storekeepers"
+          ],
+          "answer": 2,
+          "explanation": "The reserve must cover expected consumption while replenishment is in transit, with allowance for variability as required.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-016",
+          "question": "A two-bin arrangement has 80 units in the working bin and 50 in reserve. When the working bin empties, the order signal is generated. If daily use is 10 units, reserve covers:",
+          "options": [
+            "3 days",
+            "8 days",
+            "13 days",
+            "5 days"
+          ],
+          "answer": 3,
+          "explanation": "Reserve coverage = 50/10 = 5 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-017",
+          "question": "If supplier lead time rises from 5 to 8 days with unchanged daily usage, the reserve quantity should generally:",
+          "options": [
+            "Increase",
+            "Decrease",
+            "Remain unchanged",
+            "Become equal to EOQ"
+          ],
+          "answer": 0,
+          "explanation": "Longer lead time requires more units to cover consumption while replenishment is awaited.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-018",
+          "question": "Which statement about the two-bin system is correct?",
+          "options": [
+            "The first bin is used only for annual audits",
+            "The first bin is the normal working supply and the second is the reserve",
+            "Both bins must be emptied simultaneously",
+            "The reserve bin is never issued"
+          ],
+          "answer": 1,
+          "explanation": "The system uses a working bin and a reserve bin to provide a visible reorder signal.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-019",
+          "question": "A two-bin system has a reserve of 120 units and lead time of 4 days. Maximum implied daily usage covered is:",
+          "options": [
+            "20 units/day",
+            "25 units/day",
+            "40 units/day",
+            "30 units/day"
+          ],
+          "answer": 3,
+          "explanation": "120/4=30 units per day, before any additional safety allowance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-020",
+          "question": "Which stock record is still useful even when a two-bin visual method is used?",
+          "options": [
+            "No record is required under any circumstances",
+            "Only a supplier invoice",
+            "A basic record of receipts, issues and replenishment",
+            "Only a product drawing"
+          ],
+          "answer": 2,
+          "explanation": "Visual control simplifies the signal but does not remove the need for reliable records and accountability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-021",
+          "question": "A standard washer has stable usage and low unit value. Which control method may be practical?",
+          "options": [
+            "Johnson's rule",
+            "Two-bin system",
+            "VED matrix alone",
+            "Gantt chart"
+          ],
+          "answer": 1,
+          "explanation": "A simple two-bin method is often economical for stable, routine consumables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-022",
+          "question": "A critical imported servo drive has uncertain demand and a long lead time. A simple two-bin policy alone may be inadequate because:",
+          "options": [
+            "Its value, criticality and supply uncertainty need more detailed control",
+            "It is always low value",
+            "It has no replenishment lead time",
+            "The reserve bin cannot hold a physical item"
+          ],
+          "answer": 0,
+          "explanation": "High criticality, cost or supply uncertainty may require individual risk-based policies beyond a simple visual bin signal.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-023",
+          "question": "Which action should be taken when the reserve bin is being consumed faster than expected?",
+          "options": [
+            "Ignore the change until the next annual stocktake",
+            "Reduce the reorder quantity without analysis",
+            "Review actual demand and lead-time assumptions and expedite replenishment if needed",
+            "Reclassify it as finished goods"
+          ],
+          "answer": 2,
+          "explanation": "Faster-than-expected reserve depletion indicates demand or lead-time assumptions may have changed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-024",
+          "question": "If the working bin is refilled from the reserve before an order is triggered, what risk arises?",
+          "options": [
+            "EOQ becomes zero",
+            "The supplier lead time is shortened",
+            "The item automatically becomes non-moving",
+            "The visual reorder signal may be lost or delayed"
+          ],
+          "answer": 3,
+          "explanation": "Moving reserve stock into the working bin without triggering replenishment can conceal the need to reorder.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-025",
+          "question": "Which is a common weakness of relying only on visual two-bin signals?",
+          "options": [
+            "It requires complex software at every bin",
+            "It cannot show that one bin is empty",
+            "The signal depends on disciplined handling and correct bin quantities",
+            "It automatically detects all recording errors"
+          ],
+          "answer": 2,
+          "explanation": "Improper transfers or incorrect bin sizing can obscure the reorder trigger.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-026",
+          "question": "A two-bin system is generally more effective when:",
+          "options": [
+            "Demand is highly irregular and stockouts are extremely costly",
+            "Consumption is reasonably predictable and replenishment lead time is stable",
+            "Every item is unique and project-specific",
+            "Supplier delivery has no known pattern"
+          ],
+          "answer": 1,
+          "explanation": "Predictable usage and lead time make it easier to size the reserve and use the visual signal reliably.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-027",
+          "question": "Which quantity does the two-bin signal primarily help determine?",
+          "options": [
+            "When to reorder",
+            "The supplier's unit price",
+            "The product's annual sales value",
+            "The machine's production capacity"
+          ],
+          "answer": 0,
+          "explanation": "The empty working bin indicates when replenishment should be initiated.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-028",
+          "question": "A reserve bin contains 90 units. Demand is 15 units/day and lead time is 5 days. The reserve provides:",
+          "options": [
+            "4 days of coverage",
+            "5 days of coverage",
+            "9 days of coverage",
+            "6 days of coverage"
+          ],
+          "answer": 3,
+          "explanation": "Coverage = 90/15 = 6 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-029",
+          "question": "A two-bin system's replenishment order has not arrived and the reserve bin is nearly empty. Which response is most appropriate?",
+          "options": [
+            "Wait for a stockout without informing production",
+            "Expedite the open order and assess an approved alternative supply or controlled allocation",
+            "Change the bin labels",
+            "Record the missing quantity as received"
+          ],
+          "answer": 1,
+          "explanation": "The reserve is a buffer; near depletion before receipt requires corrective supply action.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-two-bin-030",
+          "question": "Which statement best explains why the second bin acts as a reorder buffer?",
+          "options": [
+            "It increases annual demand",
+            "It replaces the normal working stock permanently",
+            "It supports issues while the replenishment order is processed and delivered",
+            "It determines the inventory's ABC class"
+          ],
+          "answer": 2,
+          "explanation": "Reserve stock bridges the replenishment lead time after the reorder signal is triggered.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
