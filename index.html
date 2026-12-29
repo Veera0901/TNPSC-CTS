@@ -123,8 +123,10 @@ h4{font-size:14px;margin:0 0 6px}
 .option.incorrect{border-color:var(--red);background:var(--red-soft)}
 .option-letter{display:grid;place-items:center;width:25px;height:25px;border:1px solid #d2d9e4;border-radius:50%;font-size:11px;font-weight:800;flex:none}
 .option.selected .option-letter{border-color:var(--blue);color:var(--blue)}
-.feedback{display:none;margin-top:15px;padding:12px 14px;border-radius:9px;background:#f3f6ff;border:1px solid #dbe4ff;font-size:12px;line-height:1.55}
-.feedback.show{display:block}
+.mode-picker{margin:16px 0}.mode-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:15px}.mode-option{display:flex;align-items:center;gap:12px;min-width:0;padding:15px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);text-align:left;cursor:pointer}.mode-option.selected{border:2px solid var(--blue);background:var(--blue-soft);padding:14px}.mode-option-icon{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:10px;background:#eef2fa;font-size:19px}.mode-option strong,.mode-option small{display:block}.mode-option small{font-size:11px;color:var(--muted);margin-top:3px}.mode-check{margin-left:auto;color:var(--blue);opacity:0}.mode-option.selected .mode-check{opacity:1}
+.feedback{display:none;margin:14px 16px 16px;padding:15px 16px;border-radius:10px;background:#f3f6ff;border:1px solid #dbe4ff;font-size:13px;line-height:1.6}
+.feedback.show{display:block}.solution-result{font-weight:800;font-size:15px;margin-bottom:8px}.solution-answer{margin:5px 0 8px}.solution-explanation{margin:0;color:#34445e}
+@media(max-width:620px){.mode-options{grid-template-columns:1fr;padding:12px;gap:9px}.mode-option{padding:12px}.mode-option.selected{padding:11px}.mode-option small{line-height:1.4}.feedback{margin:12px;padding:13px}}
 .question-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:13px 16px;border-top:1px solid var(--line);background:#fafbfd}
 .push{flex:1}
 .navigator-panel{position:sticky;top:84px}
@@ -223,6 +225,13 @@ h4{font-size:14px;margin:0 0 6px}
       <div class="stat"><strong id="subtopicBest">—</strong><span>Best score</span></div>
       <div class="stat"><strong id="subtopicAccuracy">—</strong><span>Overall accuracy</span></div>
     </div>
+    <section class="mode-picker panel">
+      <div class="panel-heading"><div><h2>Choose learning mode</h2><p>Select how you want to attempt this subtopic.</p></div></div>
+      <div class="mode-options">
+        <button class="mode-option selected" id="testModeButton" type="button" aria-pressed="true"><span class="mode-option-icon">⏱</span><span><strong>Test Mode</strong><small>Exam-style · No instant answers · Timed</small></span><span class="mode-check">✓</span></button>
+        <button class="mode-option" id="practiceModeButton" type="button" aria-pressed="false"><span class="mode-option-icon">✎</span><span><strong>Practice Mode</strong><small>Instant validation · Explanation after each answer</small></span><span class="mode-check">✓</span></button>
+      </div>
+    </section>
     <div class="content-grid">
       <div class="content-stack">
         <section class="panel">
@@ -258,7 +267,6 @@ h4{font-size:14px;margin:0 0 6px}
           <div class="question-meta"><span id="questionCountLabel">Question 1 of 30</span><span id="questionTypeLabel">Practice</span></div>
           <div class="question-text" id="questionText"></div>
           <div id="optionList" class="option-list"></div>
-          <div class="feedback" id="instantFeedback" aria-live="polite"></div>
         </div>
         <div class="question-actions">
           <button class="btn" id="clearResponse" type="button">Clear response</button>
@@ -267,6 +275,7 @@ h4{font-size:14px;margin:0 0 6px}
           <button class="btn" id="previousQuestion" type="button">Previous</button>
           <button class="btn primary" id="saveNext" type="button">Save &amp; Next</button>
         </div>
+        <div class="feedback solution-panel" id="instantFeedback" aria-live="polite"></div>
       </section>
       <aside class="panel navigator-panel">
         <div class="panel-heading"><div><h2>Question navigator</h2><p>Select a number to move to that question.</p></div><span class="badge" id="answeredCount">0 / 0</span></div>
@@ -314,7 +323,7 @@ const screenIds = ["homeView","unitView","chapterView","subtopicView","testView"
 const storageKey = "tnpsc-cts-progress-v2";
 let registry = [], activeUnit = null, activeChapter = null, activeSubtopic = null, activeBank = null;
 let activeSet = null, activeQuestions = [], selectedAnswers = {}, reviewMarks = new Set(), currentQuestion = 0;
-let sessionMode = "practice", timerId = null, secondsRemaining = 0, testSubmitted = false, latestAttempt = null;
+let sessionMode = "practice", learningMode = "test", timerId = null, secondsRemaining = 0, testSubmitted = false, latestAttempt = null;
 let resultReturnScreen = "subtopicView", subtopicLoadToken = 0;
 
 function safe(value){
@@ -703,16 +712,29 @@ function renderSets(sets,hostId,type){
     const button = document.createElement("button");
     button.type = "button";
     button.className = "btn primary";
-    button.textContent = "Start set";
+    button.textContent = learningMode === "practice" ? "Start practice" : "Start test";
     const valid = validateSet(set);
     button.disabled = !valid;
     button.title = valid ? "Start this set" : "This set has incomplete or invalid question data.";
-    button.addEventListener("click",function(){if(valid)startSession(set,type)});
+    button.addEventListener("click",function(){if(valid)startSession(set,type,learningMode)});
     foot.append(badge,button);
     card.append(title,meta,foot);
     host.append(card);
   });
 }
+function setLearningMode(mode){
+  learningMode = mode;
+  $("testModeButton").classList.toggle("selected",mode === "test");
+  $("practiceModeButton").classList.toggle("selected",mode === "practice");
+  $("testModeButton").setAttribute("aria-pressed",mode === "test" ? "true" : "false");
+  $("practiceModeButton").setAttribute("aria-pressed",mode === "practice" ? "true" : "false");
+  if(activeBank){
+    renderSets(activeBank.sets,"practiceSetList","practice");
+    renderSets(activeBank.pyq_sets,"pyqSetList","pyq");
+  }
+}
+$("testModeButton").addEventListener("click",function(){setLearningMode("test")});
+$("practiceModeButton").addEventListener("click",function(){setLearningMode("practice")});
 async function openSubtopic(chapter,topic){
   activeChapter = chapter;
   activeSubtopic = topic;
@@ -764,20 +786,22 @@ async function openSubtopic(chapter,topic){
 function formatDuration(seconds){
   return Math.floor(seconds / 60).toString().padStart(2,"0") + ":" + String(seconds % 60).padStart(2,"0");
 }
-function startSession(set,type){
+function startSession(set,type,mode){
   if(!validateSet(set))return;
   stopTimer();
   activeSet = set;
   activeQuestions = set.questions.slice();
   sessionMode = type;
+  learningMode = mode || "test";
+  activeSet = Object.assign({},set,{instant_feedback:learningMode === "practice"});
   selectedAnswers = {};
   reviewMarks = new Set();
   currentQuestion = 0;
   testSubmitted = false;
-  secondsRemaining = set.duration_minutes ? set.duration_minutes * 60 : 0;
+  secondsRemaining = learningMode === "test" && set.duration_minutes ? set.duration_minutes * 60 : 0;
   $("testTitle").textContent = set.title;
   $("testSubtitle").textContent = activeSubtopic.name + " · " + (type === "pyq" ? "Previous-Year Questions" : "Subtopic practice") + " · " + activeQuestions.length + " questions";
-  $("testModeLabel").textContent = type === "pyq" ? "PREVIOUS-YEAR QUESTION SESSION" : "PRACTICE SESSION";
+  $("testModeLabel").textContent = (learningMode === "test" ? "TEST MODE" : "PRACTICE MODE") + (type === "pyq" ? " · PREVIOUS-YEAR QUESTIONS" : "");
   if(secondsRemaining > 0){
     $("timerLabel").classList.remove("hidden");
     $("timerLabel").textContent = formatDuration(secondsRemaining);
@@ -800,7 +824,7 @@ function renderQuestion(){
   $("questionPosition").textContent = "Question " + (currentQuestion + 1);
   $("questionCountLabel").textContent = "Question " + (currentQuestion + 1) + " of " + activeQuestions.length;
   $("questionStatus").textContent = selectedAnswers[currentQuestion] === undefined ? "Not answered" : "Answered";
-  $("questionTypeLabel").textContent = sessionMode === "pyq" ? "PYQ" : "Practice";
+  $("questionTypeLabel").textContent = (sessionMode === "pyq" ? "PYQ" : "Practice") + " · " + (learningMode === "practice" ? "Instant feedback" : "Test");
   $("questionText").textContent = question.question;
   const optionHost = $("optionList");
   optionHost.innerHTML = "";
@@ -827,10 +851,21 @@ function renderQuestion(){
   });
   const feedback = $("instantFeedback");
   feedback.classList.remove("show");
-  feedback.textContent = "";
-  if(activeSet.instant_feedback === true && selectedAnswers[currentQuestion] !== undefined){
-    feedback.textContent = (selectedAnswers[currentQuestion] === question.answer ? "Correct. " : "Not quite. ") +
-      (question.explanation || "The correct option is " + String.fromCharCode(65 + question.answer) + ".");
+  feedback.innerHTML = "";
+  if(learningMode === "practice" && selectedAnswers[currentQuestion] !== undefined){
+    const isCorrect = selectedAnswers[currentQuestion] === question.answer;
+    const result = document.createElement("div");
+    result.className = "solution-result";
+    result.textContent = isCorrect ? "✓ Correct answer" : "✕ Incorrect answer";
+    const answer = document.createElement("p");
+    answer.className = "solution-answer";
+    answer.textContent = "Correct answer: " + String.fromCharCode(65 + question.answer) + ". " + question.options[question.answer];
+    const explanationLabel = document.createElement("strong");
+    explanationLabel.textContent = "Explanation";
+    const explanation = document.createElement("p");
+    explanation.className = "solution-explanation";
+    explanation.textContent = question.explanation || "No detailed explanation has been added for this question yet.";
+    feedback.append(result,answer,explanationLabel,explanation);
     feedback.classList.add("show");
   }
   $("previousQuestion").disabled = currentQuestion === 0;
