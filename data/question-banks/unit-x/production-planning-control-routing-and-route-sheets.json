@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-routing-and-route-sheets",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-routing-001",
+          "question": "Routing is best defined as the determination of:",
+          "options": [
+            "The path and sequence of operations for a job",
+            "The quantity to be produced each month",
+            "The wage rate for each operation",
+            "The inspection sampling frequency"
+          ],
+          "answer": 0,
+          "explanation": "Routing establishes the route through work centres and the sequence of operations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-002",
+          "question": "Which document most directly records the operation sequence and work centres for a component?",
+          "options": [
+            "Pay slip",
+            "Material issue invoice",
+            "Route sheet",
+            "Finished-goods ledger"
+          ],
+          "answer": 2,
+          "explanation": "A route sheet lists the operations and the work centres or departments through which the component passes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-003",
+          "question": "Before routing a new component, the planner should primarily study its:",
+          "options": [
+            "Selling price and advertising plan",
+            "Drawing, material and manufacturing requirements",
+            "Payroll grade and leave entitlement",
+            "Warehouse rent only"
+          ],
+          "answer": 1,
+          "explanation": "The drawing, material specification, tolerances and process requirements determine suitable operations and resources.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-004",
+          "question": "Which item is normally found on a route sheet?",
+          "options": [
+            "Customer credit limit",
+            "Employee tax deduction",
+            "Supplier bank details",
+            "Operation number and work centre"
+          ],
+          "answer": 3,
+          "explanation": "Route sheets commonly identify operation sequence, work centre, machine and related process details.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-005",
+          "question": "The operation sequence for a shaft is turning, drilling, keyway milling and grinding. Selecting this order is:",
+          "options": [
+            "Scheduling",
+            "Routing",
+            "Dispatching",
+            "Expediting"
+          ],
+          "answer": 1,
+          "explanation": "Selecting and arranging the processing steps is routing; assigning times is scheduling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-006",
+          "question": "Why should routing consider the capability of available machines?",
+          "options": [
+            "To ensure the specified operation can be performed within required limits",
+            "To make every operation use the same machine",
+            "To avoid recording operation sequence",
+            "To eliminate setup requirements"
+          ],
+          "answer": 0,
+          "explanation": "The chosen route must be technically feasible for the available equipment and process capabilities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-007",
+          "question": "A route sheet indicates that an operation can be performed at either of two equivalent machines. This primarily provides:",
+          "options": [
+            "A fixed customer due date",
+            "A product cost standard",
+            "An inspection acceptance number",
+            "Routing flexibility"
+          ],
+          "answer": 3,
+          "explanation": "Alternative work centres can provide flexibility when capacity or availability changes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-008",
+          "question": "Which factor is most likely to cause a route to be revised?",
+          "options": [
+            "The operator's payroll category changes",
+            "The finished product receives a new catalogue photograph",
+            "A machine becomes unsuitable for the specified tolerance",
+            "The customer changes its payment method"
+          ],
+          "answer": 2,
+          "explanation": "A change in equipment capability or process requirements can make the original route technically or operationally unsuitable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-009",
+          "question": "Which distinction between a route sheet and a schedule is correct?",
+          "options": [
+            "Route sheet gives the operation path; schedule assigns timing",
+            "Route sheet gives wages; schedule gives material grade",
+            "Both documents only record actual completion",
+            "Schedule determines product design; route sheet determines demand"
+          ],
+          "answer": 0,
+          "explanation": "Routing identifies where and in what order work is performed; scheduling determines when it is performed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-010",
+          "question": "A route sheet lists operation 20 before operation 10 even though operation 10 creates the datum needed for operation 20. What is the main issue?",
+          "options": [
+            "The schedule must use backward loading",
+            "The route may violate process precedence",
+            "The material must be classified as VED",
+            "The dispatch list must omit operation numbers"
+          ],
+          "answer": 1,
+          "explanation": "Routing must respect technical precedence and ensure preceding operations create the conditions needed by later steps.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-011",
+          "question": "In process planning, a route is generally prepared after examining:",
+          "options": [
+            "Only the worker's attendance",
+            "Only the sales commission",
+            "Part geometry, material, tolerances and production quantity",
+            "Only the inventory turnover ratio"
+          ],
+          "answer": 2,
+          "explanation": "Process planning uses component design and production requirements to choose appropriate processes and sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-012",
+          "question": "Which route is most appropriate for a turned shaft requiring a final ground bearing surface?",
+          "options": [
+            "Grinding before all material removal",
+            "Final inspection followed by turning",
+            "Painting before grinding",
+            "Turning followed by finish grinding"
+          ],
+          "answer": 3,
+          "explanation": "Turning performs major material removal; finish grinding follows to achieve the required surface and dimensional accuracy.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-013",
+          "question": "A route sheet includes standard setup and operation times. These data can support:",
+          "options": [
+            "Only product advertising",
+            "Only financial auditing",
+            "Loading and scheduling",
+            "Supplier selection without process details"
+          ],
+          "answer": 2,
+          "explanation": "Operation and setup times help estimate work content, allocate capacity and create schedules.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-014",
+          "question": "What is the main benefit of standardising route sheets for repeat components?",
+          "options": [
+            "Consistent process instructions and easier planning",
+            "Elimination of all machine maintenance",
+            "Guarantee that no product revision is needed",
+            "Removal of the need for quality checks"
+          ],
+          "answer": 0,
+          "explanation": "Standard route information improves consistency and provides a reliable basis for planning and control.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-015",
+          "question": "Which of these is not a routing decision?",
+          "options": [
+            "Selecting the work centre for an operation",
+            "Setting the exact start time for each job",
+            "Determining the sequence of manufacturing operations",
+            "Identifying alternative process routes"
+          ],
+          "answer": 1,
+          "explanation": "Exact start and finish timing belongs to scheduling, not routing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-016",
+          "question": "A component can be made by casting followed by machining, or by machining from bar stock. Comparing these alternatives is part of:",
+          "options": [
+            "Dispatching",
+            "Follow-up",
+            "Cycle counting",
+            "Process planning and route selection"
+          ],
+          "answer": 3,
+          "explanation": "Selecting a feasible manufacturing method and route is part of process planning.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-017",
+          "question": "Why is production quantity relevant when choosing a route?",
+          "options": [
+            "It determines the material's chemical composition",
+            "It can influence the economical process and equipment choice",
+            "It removes the need for tolerances",
+            "It fixes the operator's performance rating"
+          ],
+          "answer": 1,
+          "explanation": "Quantity affects the economic suitability of tooling, dedicated equipment, batch methods and process alternatives.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-018",
+          "question": "A route card accompanies a job through successive departments and records completed operations. Its use supports:",
+          "options": [
+            "Determination of annual demand only",
+            "Selection of employee benefits",
+            "Traceability of job progress through the route",
+            "Calculation of supplier lead-time variance"
+          ],
+          "answer": 2,
+          "explanation": "Route cards can travel with the job and provide a record of operations and progress.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-019",
+          "question": "Which statement about routing in a process layout is correct?",
+          "options": [
+            "Different products may follow different department sequences",
+            "Every product must follow one straight line",
+            "Routing is unnecessary when machines are grouped by function",
+            "All jobs must visit every department"
+          ],
+          "answer": 0,
+          "explanation": "Functional layouts allow different jobs to take routes suited to their processing requirements.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-020",
+          "question": "A planner chooses a machine that can meet the tolerance but is currently unavailable. What should be done?",
+          "options": [
+            "Ignore availability because routing is independent of capacity",
+            "Change the drawing tolerance without approval",
+            "Dispatch the job without checking feasibility",
+            "Consider a technically suitable alternative route or revise the plan"
+          ],
+          "answer": 3,
+          "explanation": "A route must be technically suitable and operationally feasible; alternatives or revised timing may be needed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-021",
+          "question": "Which route document entry is most useful for identifying a required special fixture?",
+          "options": [
+            "Customer invoice number",
+            "Employee grade",
+            "Operation/tooling requirement",
+            "Product launch date"
+          ],
+          "answer": 2,
+          "explanation": "Special tooling and fixture requirements may be recorded with the operation details to ensure availability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-022",
+          "question": "A route sheet states that deburring follows drilling. The sequence mainly reflects:",
+          "options": [
+            "The priority of the customer account",
+            "Process precedence and the need to remove burrs after hole formation",
+            "The order in which invoices are posted",
+            "The ABC value category of the component"
+          ],
+          "answer": 1,
+          "explanation": "Deburring generally follows the operation that creates burrs, illustrating technical sequence logic.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-023",
+          "question": "Which route-planning choice usually reduces unnecessary material movement?",
+          "options": [
+            "Sending every job through all departments",
+            "Placing final inspection at the raw-material store",
+            "Choosing the route with the highest number of transfers",
+            "Selecting a sequence that avoids repeated backtracking between work centres"
+          ],
+          "answer": 3,
+          "explanation": "A sensible route seeks a logical progression and limits unnecessary transport and backtracking.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-024",
+          "question": "A process is subcontracted because the plant lacks the required heat-treatment facility. This route decision is:",
+          "options": [
+            "An external operation in the manufacturing route",
+            "A dispatching priority rule",
+            "A stock valuation method",
+            "A performance-rating adjustment"
+          ],
+          "answer": 0,
+          "explanation": "Routing may include outside processing when a required operation is not performed in-house.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-025",
+          "question": "Which information is needed to determine whether a selected route is feasible?",
+          "options": [
+            "Only the order's selling price",
+            "Only the operator's designation",
+            "Machine capability, tooling, material and operation requirements",
+            "Only the product's storage location"
+          ],
+          "answer": 2,
+          "explanation": "Technical and resource requirements must be checked against the capabilities and availability of the proposed route.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-026",
+          "question": "The route sheet is revised following a design change that adds a precision bore. Why?",
+          "options": [
+            "All design changes automatically cancel the production order",
+            "The new feature may require an additional or altered operation sequence",
+            "Routing controls customer credit",
+            "A precision bore can only be produced by dispatching"
+          ],
+          "answer": 1,
+          "explanation": "The changed geometry or tolerance may require a new process, machine, setup or inspection step.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-027",
+          "question": "Which statement correctly describes routing and material flow?",
+          "options": [
+            "Routing defines the intended path; actual flow follows it subject to control and disruptions",
+            "Routing records only the location of finished goods",
+            "Routing determines the payment terms for materials",
+            "Routing is identical to production follow-up"
+          ],
+          "answer": 0,
+          "explanation": "The route is the planned path through production; control monitors whether the job follows that path.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-028",
+          "question": "If a part requires heat treatment between rough machining and finish machining, the route should:",
+          "options": [
+            "Place heat treatment after final inspection only",
+            "Omit the heat-treatment stage from the route",
+            "Place finish machining before all rough machining",
+            "Place heat treatment after rough machining and before finish machining"
+          ],
+          "answer": 3,
+          "explanation": "The route must respect the process sequence required to achieve the final properties and dimensions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-029",
+          "question": "What is the principal purpose of an operation number on a route sheet?",
+          "options": [
+            "To show the operator's pay scale",
+            "To identify and order individual process steps",
+            "To indicate inventory annual demand",
+            "To set the delivery penalty"
+          ],
+          "answer": 1,
+          "explanation": "Operation numbers give an unambiguous reference to the sequence of manufacturing steps.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-routing-030",
+          "question": "A route sheet contains no material specification for a component. Which risk is most direct?",
+          "options": [
+            "The job will automatically be scheduled backward",
+            "The route becomes a Gantt chart",
+            "The wrong material may be issued or processed",
+            "The product's demand forecast becomes invalid"
+          ],
+          "answer": 2,
+          "explanation": "Material identity and specification are essential process information; omission can cause incorrect issue and manufacture.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
