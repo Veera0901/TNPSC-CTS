@@ -13,11 +13,11 @@
           "question": "What is the first step in the basic work-study procedure?",
           "options": [
             "Record the existing method",
-            "Install the improved method",
             "Select the job or process to be studied",
-            "Establish the standard time"
+            "Examine the recorded method",
+            "Develop an improved method"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Selection defines the subject of investigation before facts are collected or analysed.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-proc-002",
           "question": "After selecting a job, what is the next basic step?",
           "options": [
-            "Record all relevant facts about the existing job",
-            "Develop an improved method immediately",
-            "Install a new method",
-            "Maintain the new method"
+            "Examine the recorded method",
+            "Develop an improved method",
+            "Evaluate possible alternatives",
+            "Record the existing job and its relevant facts"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Recording follows selection and captures the facts needed for examination.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-proc-003",
           "question": "Which step uses systematic questioning of recorded facts?",
           "options": [
-            "Select",
-            "Install",
-            "Maintain",
-            "Examine"
+            "Examine",
+            "Record",
+            "Develop",
+            "Evaluate"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Examination challenges the purpose, place, sequence and means of each activity.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-proc-004",
           "question": "The main purpose of the develop step is to:",
           "options": [
-            "Record the current method again",
+            "Document the selected method",
+            "Compare the proposed method with alternatives",
             "Create a practical improved method",
-            "Set the worker's wage rate",
-            "Prepare the final audit report"
+            "Introduce the approved method"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Development uses examination findings to devise a more effective method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -64,12 +64,12 @@
           "id": "ws-proc-005",
           "question": "Which step compares a proposed method with alternatives before adoption?",
           "options": [
-            "Record",
+            "Examine",
+            "Develop",
             "Evaluate",
-            "Select",
-            "Maintain"
+            "Define"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Evaluation assesses the proposed method against alternatives and relevant criteria.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-proc-006",
           "question": "In work study, define means to:",
           "options": [
-            "Choose a job for investigation",
-            "Measure the old method only",
-            "Observe workers without recording",
-            "Specify the new method clearly and establish its details"
+            "Specify the selected method, conditions and responsibilities",
+            "Select the job and set the study boundary",
+            "Record the existing method in detail",
+            "Compare alternative methods against agreed criteria"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Defining documents the selected method so everyone understands the procedure and conditions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,12 +90,12 @@
           "id": "ws-proc-007",
           "question": "What is the purpose of the install step?",
           "options": [
-            "Put the defined method into practical operation",
-            "Prepare a list of possible jobs",
-            "Calculate original work content",
-            "Stop observing the process"
+            "Document the method and prepare work instructions",
+            "Compare the method with alternative proposals",
+            "Check whether the installed method is still followed",
+            "Put the defined method into practical operation"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Installation implements the agreed method, including preparation and changeover.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -103,12 +103,12 @@
           "id": "ws-proc-008",
           "question": "Which step ensures that an improved method continues to be used?",
           "options": [
-            "Examine",
-            "Select",
+            "Install",
             "Maintain",
-            "Record"
+            "Evaluate",
+            "Define"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Maintenance checks that the installed method is followed and remains effective.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -116,12 +116,12 @@
           "id": "ws-proc-009",
           "question": "Which sequence correctly represents the eight basic steps of work study?",
           "options": [
+            "Select, record, develop, examine, define, evaluate, install, maintain",
             "Select, record, examine, develop, evaluate, define, install, maintain",
-            "Record, select, develop, examine, install, evaluate, maintain, define",
-            "Select, examine, record, install, develop, define, evaluate, maintain",
-            "Select, record, develop, define, examine, maintain, evaluate, install"
+            "Record, select, examine, develop, evaluate, install, define, maintain",
+            "Select, examine, record, evaluate, develop, define, maintain, install"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "The sequence progresses from selection and recording through examination, development, evaluation, definition, installation and maintenance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-proc-010",
           "question": "Why should recording precede critical examination?",
           "options": [
-            "Recording automatically proves the method is best",
-            "It removes the need to consult workers",
-            "Examination should be based on an accurate picture of the existing method",
-            "It establishes standard time without observation"
+            "To establish the time standard before the method is selected",
+            "To confirm that the proposed method is already the best alternative",
+            "To replace the need for observing the workplace",
+            "To provide factual information about the current method for critical examination"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Accurate recorded facts form the basis for sound questioning and improvement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,12 +142,12 @@
           "id": "ws-proc-011",
           "question": "A supervisor asks for process changes before the analyst observes the job. Which step is being bypassed?",
           "options": [
-            "Maintain the installed method",
+            "Examine the recorded method",
+            "Evaluate the proposed alternatives",
             "Record the existing facts",
-            "Evaluate alternatives",
-            "Define the new method"
+            "Develop the improved method"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The current method should first be recorded so the solution is not based on assumptions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-proc-012",
           "question": "Which is an appropriate output of the examine step?",
           "options": [
-            "A signed installation approval",
-            "A final maintenance audit",
-            "A completed payroll register",
-            "Identification of unnecessary activities or activities that could be changed"
+            "Identification of activities whose purpose or sequence may be changed",
+            "A comparison of the final method with the original time standard",
+            "A record of the training and changeover arrangements",
+            "A follow-up report on continued use of the installed method"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Critical examination reveals why, where, when and by whom work is performed.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-proc-013",
           "question": "When should the proposed method be evaluated?",
           "options": [
-            "Before the job is selected",
-            "Only after it has been used for several years",
-            "Before any facts are recorded",
-            "After it has been developed and before it is defined for installation"
+            "Immediately after job selection and before the current method is recorded",
+            "After installation, during the maintenance review",
+            "After alternatives have been developed and before the selected method is defined",
+            "Before the current method is critically examined"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Developed alternatives are evaluated before the selected method is defined and installed.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-proc-014",
           "question": "Why is a method defined before installation?",
           "options": [
-            "So workers can choose unrelated procedures",
-            "So the method, conditions and responsibilities are unambiguous",
-            "So the original method remains undocumented",
-            "So no training is required"
+            "To specify the selected method and its operating conditions unambiguously",
+            "To determine the performance rating for each operator",
+            "To assign the job's cost centre and wage grade",
+            "To record every timing observation from the original method"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "A clear definition communicates the selected method and conditions for consistent implementation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,12 +194,12 @@
           "id": "ws-proc-015",
           "question": "Which activity best belongs to the installation stage?",
           "options": [
-            "Selecting another unrelated job",
-            "Drawing conclusions without a recorded method",
-            "Training affected personnel and arranging the changeover",
-            "Deleting the method specification"
+            "Comparing the proposed method with the original method",
+            "Preparing equipment, training affected personnel and managing the changeover",
+            "Recording the existing sequence, movement and delays",
+            "Checking long-term compliance after the method is established"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Installation requires preparation, communication and practical introduction of the method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-proc-016",
           "question": "What is the main reason for maintaining an improved method after installation?",
           "options": [
-            "To prevent return to the old method and detect deterioration",
-            "To prevent any future review",
-            "To remove the need for supervision",
-            "To avoid measuring performance"
+            "To prevent any later review of the method",
+            "To repeat the original job-selection process at fixed intervals",
+            "To remove the need for operator training and supervision",
+            "To check continued use and identify deterioration or the need for revision"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Without follow-up, workers may revert to familiar practices or conditions may change.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,12 +220,12 @@
           "id": "ws-proc-017",
           "question": "A study begins by identifying a repetitive packing task with high labour cost and frequent delays. Which stage is illustrated?",
           "options": [
-            "Develop",
-            "Define",
             "Select",
+            "Record",
+            "Develop",
             "Maintain"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Choosing a job based on cost, delay or improvement potential is selection.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -235,10 +235,10 @@
           "options": [
             "Evaluate",
             "Install",
-            "Maintain",
-            "Record"
+            "Record",
+            "Maintain"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "Collecting facts about the current method is recording.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -248,8 +248,8 @@
           "options": [
             "Define",
             "Examine",
-            "Install",
-            "Maintain"
+            "Develop",
+            "Evaluate"
           ],
           "answer": 1,
           "explanation": "Questioning the necessity and sequence of activities is critical examination.",
@@ -259,12 +259,12 @@
           "id": "ws-proc-020",
           "question": "Two alternative workplace layouts are designed to reduce travel. Which stage is being performed?",
           "options": [
-            "Develop",
             "Record",
-            "Select",
-            "Maintain"
+            "Evaluate",
+            "Install",
+            "Develop"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Creating alternative methods from examination findings is development.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,9 +272,9 @@
           "id": "ws-proc-021",
           "question": "A proposed layout is compared for safety, cost, space and expected time. Which stage is this?",
           "options": [
-            "Install",
-            "Record",
-            "Select",
+            "Examine",
+            "Define",
+            "Maintain",
             "Evaluate"
           ],
           "answer": 3,
@@ -285,8 +285,8 @@
           "id": "ws-proc-022",
           "question": "The chosen layout is documented with workstation positions and handling instructions. Which stage is this?",
           "options": [
-            "Examine",
-            "Select",
+            "Record",
+            "Install",
             "Define",
             "Maintain"
           ],
@@ -299,9 +299,9 @@
           "question": "Workers are instructed and the revised process starts operating. Which stage is this?",
           "options": [
             "Install",
-            "Record",
             "Develop",
-            "Select"
+            "Evaluate",
+            "Maintain"
           ],
           "answer": 0,
           "explanation": "Putting the defined method into operation is installation.",
@@ -313,8 +313,8 @@
           "options": [
             "Select",
             "Maintain",
-            "Examine",
-            "Develop"
+            "Record",
+            "Examine"
           ],
           "answer": 1,
           "explanation": "Follow-up after implementation is part of maintaining the new method.",
@@ -324,12 +324,12 @@
           "id": "ws-proc-025",
           "question": "Which statement about the basic work-study procedure is correct?",
           "options": [
-            "It is only for assembly-line work",
-            "It applies to different kinds of jobs and processes, not only factory production",
-            "It can omit recording when a supervisor knows the job",
-            "It ends immediately after a method is developed"
+            "It is limited to repetitive production operations performed by machines",
+            "It can be applied only after a new production line has been installed",
+            "It applies to production, service and administrative work where work can be examined",
+            "It is intended mainly for setting wage rates and employee grades"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The ILO describes the basic procedure as applicable in industry, services and offices.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-proc-026",
           "question": "Why is it unsound to skip critical examination?",
           "options": [
-            "Existing facts must be questioned before an improvement can be developed",
-            "A new method can always be guessed from the job title",
-            "Recording alone guarantees the best method",
-            "Installation is independent of method analysis"
+            "Because recording by itself guarantees that all waste has been removed",
+            "Because examination tests the need and method of activities before an alternative is developed",
+            "Because installation must occur before the current method is recorded",
+            "Because time standards can be set without defining the method"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Skipping examination risks preserving unnecessary work or developing an unsuitable method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-proc-027",
           "question": "Which stage is most directly associated with preparing people for practical changeover?",
           "options": [
-            "Record",
-            "Select",
-            "Install",
-            "Examine"
+            "Define",
+            "Evaluate",
+            "Maintain",
+            "Install"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Installation includes preparing and informing those affected by the change.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-proc-028",
           "question": "A method works well during the first week but operators later revert to the previous sequence. Which stage needs strengthening?",
           "options": [
-            "Select",
-            "Record",
+            "Maintain",
+            "Evaluate",
             "Develop",
-            "Maintain"
+            "Record"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Maintenance includes follow-up to ensure the installed method remains in use.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,12 +376,12 @@
           "id": "ws-proc-029",
           "question": "Which pair of stages is most directly concerned with creating and then comparing possible improvements?",
           "options": [
-            "Develop and evaluate",
             "Select and record",
-            "Define and maintain",
-            "Install and record"
+            "Develop and evaluate",
+            "Define and install",
+            "Examine and maintain"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Development creates alternatives; evaluation judges their suitability before adoption.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,10 +389,10 @@
           "id": "ws-proc-030",
           "question": "Which pair converts the chosen method into sustained workplace practice?",
           "options": [
-            "Select and examine",
-            "Record and develop",
+            "Record and examine",
+            "Develop and evaluate",
             "Install and maintain",
-            "Examine and evaluate"
+            "Select and define"
           ],
           "answer": 2,
           "explanation": "Installation introduces the method; maintenance follows up its continued use.",
