@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-safety-stock-and-buffer-stock",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-safety-001",
+          "question": "Safety stock is inventory held primarily to:",
+          "options": [
+            "Protect against uncertainty in demand or replenishment lead time",
+            "Meet the normal cycle demand alone",
+            "Reduce unit purchase price",
+            "Replace the EOQ calculation"
+          ],
+          "answer": 0,
+          "explanation": "Safety stock is a buffer above expected demand during lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-002",
+          "question": "Which change is most likely to increase the required safety stock?",
+          "options": [
+            "More reliable supply",
+            "Lower demand variability",
+            "Greater variability in demand during lead time",
+            "A shorter and more predictable lead time"
+          ],
+          "answer": 2,
+          "explanation": "Greater uncertainty raises the buffer needed to achieve the same service level.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-003",
+          "question": "If demand and lead time are perfectly constant and known, the uncertainty-based safety stock required under the basic deterministic model is:",
+          "options": [
+            "Equal to EOQ",
+            "Zero",
+            "Equal to annual demand",
+            "Equal to maximum stock"
+          ],
+          "answer": 1,
+          "explanation": "With no uncertainty, expected lead-time demand can be covered without an additional safety buffer.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-004",
+          "question": "A common maximum-usage safety-stock expression is:",
+          "options": [
+            "EOQ + annual demand",
+            "Average stock − order quantity",
+            "Ordering cost ÷ holding cost",
+            "Maximum lead-time demand − normal lead-time demand"
+          ],
+          "answer": 3,
+          "explanation": "The buffer is the excess of a conservative maximum lead-time requirement over normal expected lead-time consumption.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-005",
+          "question": "Maximum usage is 50 units/day, normal usage 40 units/day, maximum lead time 8 days and normal lead time 6 days. Safety stock by the stated method is:",
+          "options": [
+            "80 units",
+            "240 units",
+            "160 units",
+            "400 units"
+          ],
+          "answer": 2,
+          "explanation": "Maximum lead-time demand=50×8=400; normal=40×6=240; safety stock=160 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-006",
+          "question": "Why does safety stock generally increase when the target service level rises?",
+          "options": [
+            "A higher service target requires protection against less probable demand or lead-time outcomes",
+            "A higher service target reduces uncertainty",
+            "A higher service target reduces lead time to zero",
+            "A higher service target eliminates carrying cost"
+          ],
+          "answer": 0,
+          "explanation": "A higher service level requires a lower probability of stockout, usually achieved with a larger buffer.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-007",
+          "question": "In a normal-demand model, safety stock is often calculated as:",
+          "options": [
+            "Annual demand × ordering cost",
+            "EOQ × holding-cost rate",
+            "Average stock ÷ lead time",
+            "Service factor × standard deviation of demand during lead time"
+          ],
+          "answer": 3,
+          "explanation": "A common statistical expression is z multiplied by the standard deviation of demand over lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-008",
+          "question": "If the required service factor z increases while demand variability is unchanged, safety stock:",
+          "options": [
+            "Decreases",
+            "Increases",
+            "Remains unchanged",
+            "Becomes equal to annual demand"
+          ],
+          "answer": 1,
+          "explanation": "Safety stock increases in proportion to the service factor z.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-009",
+          "question": "If standard deviation of lead-time demand is 30 units and z=1.65, safety stock is approximately:",
+          "options": [
+            "50 units",
+            "18 units",
+            "30 units",
+            "80 units"
+          ],
+          "answer": 0,
+          "explanation": "Safety stock = 1.65×30=49.5, approximately 50 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-010",
+          "question": "Which stock is normally depleted first during routine demand?",
+          "options": [
+            "Safety stock",
+            "Emergency reserve only",
+            "Cycle stock",
+            "Obsolete stock"
+          ],
+          "answer": 2,
+          "explanation": "Normal usage consumes cycle stock; safety stock is intended to protect against unexpected variation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-011",
+          "question": "A company uses safety stock to protect against late deliveries. Which supply-chain measure could reduce the need for this buffer?",
+          "options": [
+            "Increasing order processing errors",
+            "Improving supplier delivery reliability",
+            "Increasing demand variability",
+            "Reducing inventory record accuracy"
+          ],
+          "answer": 1,
+          "explanation": "More reliable and predictable replenishment reduces lead-time uncertainty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-012",
+          "question": "Which statement about safety stock and reorder point is correct?",
+          "options": [
+            "Safety stock replaces expected lead-time demand",
+            "Safety stock is the same as EOQ",
+            "Safety stock is subtracted from the reorder point",
+            "Safety stock is added to expected lead-time demand to determine the trigger"
+          ],
+          "answer": 3,
+          "explanation": "ROP normally includes expected demand during lead time plus the chosen protective buffer.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-013",
+          "question": "A firm has average daily usage 30 units and average lead time 5 days. Maximum usage is 40/day and maximum lead time is 7 days. Safety stock using max-minus-normal lead-time demand is:",
+          "options": [
+            "50 units",
+            "100 units",
+            "130 units",
+            "280 units"
+          ],
+          "answer": 1,
+          "explanation": "Maximum demand=40×7=280; normal demand=30×5=150; safety stock=130 units. Correct option is 130.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-014",
+          "question": "Safety stock is increased from 100 to 160 units. What is the direct effect, other factors unchanged?",
+          "options": [
+            "Higher average inventory and carrying cost",
+            "Lower average inventory and carrying cost",
+            "A lower reorder point",
+            "A shorter supplier lead time"
+          ],
+          "answer": 0,
+          "explanation": "Extra safety stock raises the average quantity held and its carrying cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-015",
+          "question": "Which factor is least directly related to the calculation of safety stock?",
+          "options": [
+            "Demand variability",
+            "Lead-time variability",
+            "Fixed administrative cost per purchase order",
+            "Target service level"
+          ],
+          "answer": 2,
+          "explanation": "Ordering administration cost affects order quantity decisions, not the uncertainty buffer directly.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-016",
+          "question": "A plant holds 75 units as safety stock. Expected demand during lead time is 240 units. Reorder point is:",
+          "options": [
+            "165 units",
+            "240 units",
+            "360 units",
+            "315 units"
+          ],
+          "answer": 3,
+          "explanation": "ROP = 240+75=315 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-017",
+          "question": "Which condition may justify a lower safety stock without reducing the target service level?",
+          "options": [
+            "Shorter and more predictable replenishment lead time",
+            "Higher demand variability",
+            "Longer and less reliable supplier lead time",
+            "More frequent unexpected quality rejections"
+          ],
+          "answer": 0,
+          "explanation": "Reducing replenishment uncertainty reduces the buffer required for the same service target.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-018",
+          "question": "A stockout occurs despite safety stock because actual demand is far above the assumed maximum. What should be reviewed?",
+          "options": [
+            "Only the unit purchase price",
+            "The demand distribution and buffer assumptions",
+            "The product's depreciation method",
+            "The machine's colour code"
+          ],
+          "answer": 1,
+          "explanation": "Safety stock protects only against the variability represented in its assumptions; unusual demand requires a policy review.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-019",
+          "question": "Which inventory concept is closest in meaning to safety stock?",
+          "options": [
+            "Cycle stock",
+            "Pipeline stock",
+            "Work-in-process",
+            "Buffer stock"
+          ],
+          "answer": 3,
+          "explanation": "Safety or buffer stock is held as a reserve against uncertainty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-020",
+          "question": "A firm increases lead-time reliability but leaves average demand unchanged. Which safety-stock component is most likely to fall?",
+          "options": [
+            "Normal demand during lead time",
+            "The annual purchase requirement",
+            "The portion protecting against lead-time variability",
+            "The order processing cost"
+          ],
+          "answer": 2,
+          "explanation": "Less variation in replenishment time reduces the uncertainty component of safety stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-021",
+          "question": "Demand during lead time has standard deviation 20 units. For z=2.0, safety stock is:",
+          "options": [
+            "10 units",
+            "40 units",
+            "20 units",
+            "80 units"
+          ],
+          "answer": 1,
+          "explanation": "Safety stock = zσ = 2×20=40 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-022",
+          "question": "If demand variability increases by 50%, while z and lead time remain constant, safety stock under the standard-deviation model:",
+          "options": [
+            "Increases by 50%",
+            "Decreases by 50%",
+            "Remains constant",
+            "Doubles"
+          ],
+          "answer": 0,
+          "explanation": "Safety stock equals z times standard deviation, so it changes in the same proportion as σ.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-023",
+          "question": "Which statement about buffer stock is correct?",
+          "options": [
+            "It is the same as the production batch size",
+            "It is always issued before cycle stock",
+            "It is not intended to replace normal replenishment quantities",
+            "It eliminates the need to monitor demand"
+          ],
+          "answer": 2,
+          "explanation": "Buffer stock is additional protection beyond normal cycle inventory and does not replace replenishment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-024",
+          "question": "A service policy requires a 95% cycle service level. The z-value should be selected from:",
+          "options": [
+            "The EOQ formula",
+            "The unit purchase-price list",
+            "The inventory turnover ratio",
+            "The relevant probability distribution and service-level convention"
+          ],
+          "answer": 3,
+          "explanation": "The service factor is derived from the probability distribution used to model demand or lead-time uncertainty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-025",
+          "question": "Which choice is most appropriate when a component is cheap but its stockout can stop a critical process?",
+          "options": [
+            "Set safety stock to zero because its price is low",
+            "Use only its ABC class to determine criticality",
+            "Maintain a buffer based on operational risk, not only monetary value",
+            "Ignore supplier reliability"
+          ],
+          "answer": 2,
+          "explanation": "Operational criticality and shortage consequences can justify a buffer even for low-value items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-026",
+          "question": "Why may a firm avoid holding excessive safety stock?",
+          "options": [
+            "It automatically reduces all inventory costs",
+            "It increases capital, storage and obsolescence exposure",
+            "It eliminates demand variability",
+            "It guarantees shorter lead time"
+          ],
+          "answer": 1,
+          "explanation": "Safety stock improves availability but raises holding costs and can conceal process problems.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-027",
+          "question": "If z=1.28 and standard deviation of lead-time demand is 25 units, safety stock is approximately:",
+          "options": [
+            "32 units",
+            "20 units",
+            "25 units",
+            "40 units"
+          ],
+          "answer": 0,
+          "explanation": "Safety stock = 1.28×25=32 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-028",
+          "question": "A firm has maximum lead-time demand 500 units and normal lead-time demand 380 units. The safety buffer by maximum-minus-normal method is:",
+          "options": [
+            "80 units",
+            "100 units",
+            "880 units",
+            "120 units"
+          ],
+          "answer": 3,
+          "explanation": "Buffer = 500−380=120 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-029",
+          "question": "Which policy best aligns safety stock with risk?",
+          "options": [
+            "Set the same buffer for every item regardless of risk",
+            "Use higher protection for items with uncertain demand or costly stockouts",
+            "Set buffer only by physical item size",
+            "Choose safety stock from the item's selling price alone"
+          ],
+          "answer": 1,
+          "explanation": "A risk-based buffer considers uncertainty, service targets and the consequences of shortage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-safety-030",
+          "question": "A stock policy raises safety stock while all other variables are fixed. Reorder point will:",
+          "options": [
+            "Decrease by the same number of units",
+            "Remain unchanged",
+            "Increase by the same number of units",
+            "Become equal to annual demand"
+          ],
+          "answer": 2,
+          "explanation": "ROP is expected lead-time demand plus safety stock, so the change is one-for-one.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
