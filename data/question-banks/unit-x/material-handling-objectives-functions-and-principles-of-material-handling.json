@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-objectives-functions-and-principles-of-material-handling",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-principles-001",
+          "question": "Which statement correctly describes main objective?",
+          "options": [
+            "safe and efficient movement at minimum total handling cost",
+            "unnecessary transfers and excess handling",
+            "minimum travel with no regard to safety",
+            "maximum equipment utilisation regardless of cost"
+          ],
+          "answer": 0,
+          "explanation": "Safe and efficient movement at minimum total handling cost. This is the relevant material-handling concept for main objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-002",
+          "question": "Which statement correctly describes minimum-distance principle?",
+          "options": [
+            "increase the number of transfers",
+            "store all materials in aisles",
+            "reduce travel distance and avoid needless movement",
+            "use the longest route to balance traffic"
+          ],
+          "answer": 2,
+          "explanation": "Reduce travel distance and avoid needless movement. This is the relevant material-handling concept for minimum-distance principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-003",
+          "question": "Which statement correctly describes unit-load principle?",
+          "options": [
+            "handle every item separately",
+            "combine compatible items into one handling unit",
+            "keep all materials loose on the floor",
+            "use only manual handling"
+          ],
+          "answer": 1,
+          "explanation": "Combine compatible items into one handling unit. This is the relevant material-handling concept for unit-load principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-004",
+          "question": "Which statement correctly describes systems principle?",
+          "options": [
+            "optimise one machine independently",
+            "separate handling from production planning",
+            "focus only on dispatch",
+            "coordinate receiving, storage, production and dispatch"
+          ],
+          "answer": 3,
+          "explanation": "Coordinate receiving, storage, production and dispatch. This is the relevant material-handling concept for systems principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-005",
+          "question": "Which statement correctly describes space-utilisation principle?",
+          "options": [
+            "maximise floor area while ignoring height",
+            "store material in aisles",
+            "use floor and vertical space safely and effectively",
+            "avoid vertical storage in every case"
+          ],
+          "answer": 2,
+          "explanation": "Use floor and vertical space safely and effectively. This is the relevant material-handling concept for space-utilisation principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-006",
+          "question": "Which statement correctly describes flexibility principle?",
+          "options": [
+            "adapt handling methods to changes in product and route",
+            "permanently fix every route",
+            "use one device regardless of load",
+            "avoid modular equipment"
+          ],
+          "answer": 0,
+          "explanation": "Adapt handling methods to changes in product and route. This is the relevant material-handling concept for flexibility principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-007",
+          "question": "Which statement correctly describes gravity principle?",
+          "options": [
+            "power every movement even downhill",
+            "lift every load vertically",
+            "increase horizontal travel",
+            "use elevation difference to move material where feasible"
+          ],
+          "answer": 3,
+          "explanation": "Use elevation difference to move material where feasible. This is the relevant material-handling concept for gravity principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-008",
+          "question": "Which statement correctly describes standardisation principle?",
+          "options": [
+            "select unique equipment for identical tasks",
+            "use common equipment and methods where suitable",
+            "eliminate maintenance planning",
+            "use maximum-capacity equipment for every task"
+          ],
+          "answer": 1,
+          "explanation": "Use common equipment and methods where suitable. This is the relevant material-handling concept for standardisation principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-009",
+          "question": "Which statement correctly describes safety principle?",
+          "options": [
+            "protect people, loads and equipment during movement",
+            "maximise speed regardless of stability",
+            "permit loads to obstruct aisles",
+            "bypass equipment inspections"
+          ],
+          "answer": 0,
+          "explanation": "Protect people, loads and equipment during movement. This is the relevant material-handling concept for safety principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-010",
+          "question": "Which statement correctly describes mechanisation?",
+          "options": [
+            "carry every load by hand",
+            "record receipts in a ledger",
+            "use powered equipment such as a conveyor for movement",
+            "prepare a route sheet"
+          ],
+          "answer": 2,
+          "explanation": "Use powered equipment such as a conveyor for movement. This is the relevant material-handling concept for mechanisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-011",
+          "question": "Which statement correctly describes handling productivity?",
+          "options": [
+            "increase backtracking",
+            "reduce empty travel and repeated handling",
+            "add intermediate transfers",
+            "increase double handling"
+          ],
+          "answer": 1,
+          "explanation": "Reduce empty travel and repeated handling. This is the relevant material-handling concept for handling productivity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-012",
+          "question": "Which statement correctly describes integrated flow?",
+          "options": [
+            "move parts randomly between departments",
+            "separate storage from production",
+            "increase work-in-process transfers",
+            "link material movement with the sequence of operations"
+          ],
+          "answer": 3,
+          "explanation": "Link material movement with the sequence of operations. This is the relevant material-handling concept for integrated flow.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-013",
+          "question": "Which statement correctly describes damage prevention?",
+          "options": [
+            "allow packages to fall between stations",
+            "provide stable support and controlled movement",
+            "increase impact at transfer points",
+            "stack fragile goods under heavy loads"
+          ],
+          "answer": 1,
+          "explanation": "Provide stable support and controlled movement. This is the relevant material-handling concept for damage prevention.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-014",
+          "question": "Which statement correctly describes total handling cost?",
+          "options": [
+            "include equipment, labour, energy, maintenance and damage",
+            "include only initial purchase price",
+            "include only operator wages",
+            "exclude downtime and damage"
+          ],
+          "answer": 0,
+          "explanation": "Include equipment, labour, energy, maintenance and damage. This is the relevant material-handling concept for total handling cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-015",
+          "question": "Which statement correctly describes layout improvement?",
+          "options": [
+            "add another transfer station",
+            "increase intermediate storage",
+            "remove unnecessary transfers by reviewing process sequence and layout",
+            "increase travel distance"
+          ],
+          "answer": 2,
+          "explanation": "Remove unnecessary transfers by reviewing process sequence and layout. This is the relevant material-handling concept for layout improvement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-016",
+          "question": "In a material-handling system, what is the appropriate understanding of main objective?",
+          "options": [
+            "unnecessary transfers and excess handling",
+            "minimum travel with no regard to safety",
+            "maximum equipment utilisation regardless of cost",
+            "safe and efficient movement at minimum total handling cost"
+          ],
+          "answer": 3,
+          "explanation": "Safe and efficient movement at minimum total handling cost. This is the relevant material-handling concept for main objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-017",
+          "question": "In a material-handling system, what is the appropriate understanding of minimum-distance principle?",
+          "options": [
+            "reduce travel distance and avoid needless movement",
+            "increase the number of transfers",
+            "store all materials in aisles",
+            "use the longest route to balance traffic"
+          ],
+          "answer": 0,
+          "explanation": "Reduce travel distance and avoid needless movement. This is the relevant material-handling concept for minimum-distance principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-018",
+          "question": "In a material-handling system, what is the appropriate understanding of unit-load principle?",
+          "options": [
+            "handle every item separately",
+            "combine compatible items into one handling unit",
+            "keep all materials loose on the floor",
+            "use only manual handling"
+          ],
+          "answer": 1,
+          "explanation": "Combine compatible items into one handling unit. This is the relevant material-handling concept for unit-load principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-019",
+          "question": "In a material-handling system, what is the appropriate understanding of systems principle?",
+          "options": [
+            "optimise one machine independently",
+            "separate handling from production planning",
+            "focus only on dispatch",
+            "coordinate receiving, storage, production and dispatch"
+          ],
+          "answer": 3,
+          "explanation": "Coordinate receiving, storage, production and dispatch. This is the relevant material-handling concept for systems principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-020",
+          "question": "In a material-handling system, what is the appropriate understanding of space-utilisation principle?",
+          "options": [
+            "maximise floor area while ignoring height",
+            "store material in aisles",
+            "use floor and vertical space safely and effectively",
+            "avoid vertical storage in every case"
+          ],
+          "answer": 2,
+          "explanation": "Use floor and vertical space safely and effectively. This is the relevant material-handling concept for space-utilisation principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-021",
+          "question": "In a material-handling system, what is the appropriate understanding of flexibility principle?",
+          "options": [
+            "permanently fix every route",
+            "adapt handling methods to changes in product and route",
+            "use one device regardless of load",
+            "avoid modular equipment"
+          ],
+          "answer": 1,
+          "explanation": "Adapt handling methods to changes in product and route. This is the relevant material-handling concept for flexibility principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-022",
+          "question": "In a material-handling system, what is the appropriate understanding of gravity principle?",
+          "options": [
+            "use elevation difference to move material where feasible",
+            "power every movement even downhill",
+            "lift every load vertically",
+            "increase horizontal travel"
+          ],
+          "answer": 0,
+          "explanation": "Use elevation difference to move material where feasible. This is the relevant material-handling concept for gravity principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-023",
+          "question": "In a material-handling system, what is the appropriate understanding of standardisation principle?",
+          "options": [
+            "select unique equipment for identical tasks",
+            "eliminate maintenance planning",
+            "use common equipment and methods where suitable",
+            "use maximum-capacity equipment for every task"
+          ],
+          "answer": 2,
+          "explanation": "Use common equipment and methods where suitable. This is the relevant material-handling concept for standardisation principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-024",
+          "question": "In a material-handling system, what is the appropriate understanding of safety principle?",
+          "options": [
+            "maximise speed regardless of stability",
+            "permit loads to obstruct aisles",
+            "bypass equipment inspections",
+            "protect people, loads and equipment during movement"
+          ],
+          "answer": 3,
+          "explanation": "Protect people, loads and equipment during movement. This is the relevant material-handling concept for safety principle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-025",
+          "question": "In a material-handling system, what is the appropriate understanding of mechanisation?",
+          "options": [
+            "carry every load by hand",
+            "record receipts in a ledger",
+            "use powered equipment such as a conveyor for movement",
+            "prepare a route sheet"
+          ],
+          "answer": 2,
+          "explanation": "Use powered equipment such as a conveyor for movement. This is the relevant material-handling concept for mechanisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-026",
+          "question": "In a material-handling system, what is the appropriate understanding of handling productivity?",
+          "options": [
+            "increase backtracking",
+            "reduce empty travel and repeated handling",
+            "add intermediate transfers",
+            "increase double handling"
+          ],
+          "answer": 1,
+          "explanation": "Reduce empty travel and repeated handling. This is the relevant material-handling concept for handling productivity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-027",
+          "question": "In a material-handling system, what is the appropriate understanding of integrated flow?",
+          "options": [
+            "link material movement with the sequence of operations",
+            "move parts randomly between departments",
+            "separate storage from production",
+            "increase work-in-process transfers"
+          ],
+          "answer": 0,
+          "explanation": "Link material movement with the sequence of operations. This is the relevant material-handling concept for integrated flow.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-028",
+          "question": "In a material-handling system, what is the appropriate understanding of damage prevention?",
+          "options": [
+            "allow packages to fall between stations",
+            "increase impact at transfer points",
+            "stack fragile goods under heavy loads",
+            "provide stable support and controlled movement"
+          ],
+          "answer": 3,
+          "explanation": "Provide stable support and controlled movement. This is the relevant material-handling concept for damage prevention.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-029",
+          "question": "In a material-handling system, what is the appropriate understanding of total handling cost?",
+          "options": [
+            "include only initial purchase price",
+            "include equipment, labour, energy, maintenance and damage",
+            "include only operator wages",
+            "exclude downtime and damage"
+          ],
+          "answer": 1,
+          "explanation": "Include equipment, labour, energy, maintenance and damage. This is the relevant material-handling concept for total handling cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-principles-030",
+          "question": "In a material-handling system, what is the appropriate understanding of layout improvement?",
+          "options": [
+            "add another transfer station",
+            "increase intermediate storage",
+            "remove unnecessary transfers by reviewing process sequence and layout",
+            "increase travel distance"
+          ],
+          "answer": 2,
+          "explanation": "Remove unnecessary transfers by reviewing process sequence and layout. This is the relevant material-handling concept for layout improvement.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
