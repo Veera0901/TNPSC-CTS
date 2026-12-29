@@ -8,393 +8,393 @@
       "duration_minutes": 30,
       "questions": [
         {
-          "id": "or-model-001",
-          "question": "The first task in formulating an OR model is to identify:",
+          "id": "or-models-001",
+          "question": "Which statement correctly describes model formulation?",
           "options": [
-            "Decision variables and the decision problem",
-            "The final numerical answer",
-            "The software colour scheme",
-            "Only the model's title"
+            "translate a real decision problem into variables, objective and constraints",
+            "write a narrative without measurable quantities",
+            "solve before identifying decisions",
+            "omit resource limitations"
           ],
           "answer": 0,
-          "explanation": "Formulation begins by defining the decision choices and the problem.",
+          "explanation": "Translate a real decision problem into variables, objective and constraints. This is the relevant OR concept for model formulation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-002",
-          "question": "A parameter in a mathematical model is:",
+          "id": "or-models-002",
+          "question": "Which statement correctly describes decision variables?",
           "options": [
-            "A controllable decision variable",
-            "The optimal solution",
-            "A known input value treated as fixed for the analysis",
-            "A constraint violation"
+            "fixed resource coefficients",
+            "uncontrollable random events only",
+            "quantities controlled by the decision-maker",
+            "objective-function constants only"
           ],
           "answer": 2,
-          "explanation": "Parameters represent model inputs such as resource availability or unit cost.",
+          "explanation": "Quantities controlled by the decision-maker. This is the relevant OR concept for decision variables.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-003",
-          "question": "A constraint is written to represent:",
+          "id": "or-models-003",
+          "question": "Which statement correctly describes parameter?",
           "options": [
-            "The decision maker's preferred font",
-            "A resource limit, requirement or relationship",
-            "The objective alone",
-            "An unrelated historical event"
+            "unknown decision to be selected",
+            "known input value or coefficient used in a model",
+            "a constraint violation",
+            "a final solution only"
           ],
           "answer": 1,
-          "explanation": "Constraints encode limits and requirements that decisions must satisfy.",
+          "explanation": "Known input value or coefficient used in a model. This is the relevant OR concept for parameter.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-004",
-          "question": "A model is linear when:",
+          "id": "or-models-004",
+          "question": "Which statement correctly describes deterministic model?",
           "options": [
-            "All variables must be integers",
-            "All coefficients must be positive",
-            "There can be no constraints",
-            "Objective and constraints are linear functions of decision variables"
+            "models all inputs as random",
+            "contains no equations",
+            "requires a probability distribution for every input",
+            "assumes relevant parameters are known with certainty"
           ],
           "answer": 3,
-          "explanation": "Linearity requires first-degree expressions with constant coefficients.",
+          "explanation": "Assumes relevant parameters are known with certainty. This is the relevant OR concept for deterministic model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-005",
-          "question": "Which is a nonlinear expression?",
+          "id": "or-models-005",
+          "question": "Which statement correctly describes stochastic model?",
           "options": [
-            "4x + 2y",
-            "x + y ≤ 10",
-            "x² + 3y",
-            "5x − 2y"
+            "assumes all parameters are fixed with certainty",
+            "contains no uncertain input",
+            "represents uncertainty using random variables or probability distributions",
+            "is always a linear model"
           ],
           "answer": 2,
-          "explanation": "The squared variable makes the expression nonlinear.",
+          "explanation": "Represents uncertainty using random variables or probability distributions. This is the relevant OR concept for stochastic model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-006",
-          "question": "An integer programming model requires:",
+          "id": "or-models-006",
+          "question": "Which statement correctly describes linear model?",
           "options": [
-            "Some or all decision variables to take integer values",
-            "All parameters to be integers",
-            "All constraints to be equalities",
-            "The objective to be nonlinear"
+            "has linear objective and constraint expressions",
+            "contains products of decision variables",
+            "requires exponential terms",
+            "uses only integer variables"
           ],
           "answer": 0,
-          "explanation": "Integer programming imposes integrality on specified decision variables.",
+          "explanation": "Has linear objective and constraint expressions. This is the relevant OR concept for linear model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-007",
-          "question": "A binary decision variable can take values:",
+          "id": "or-models-007",
+          "question": "Which statement correctly describes nonlinear model?",
           "options": [
-            "Any real number",
-            "Only negative values",
-            "Any integer from 0 to 100",
-            "0 or 1"
+            "has only linear expressions",
+            "must be deterministic",
+            "cannot represent engineering systems",
+            "contains at least one nonlinear relationship"
           ],
           "answer": 3,
-          "explanation": "Binary variables represent yes/no or selected/not-selected decisions.",
+          "explanation": "Contains at least one nonlinear relationship. This is the relevant OR concept for nonlinear model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-008",
-          "question": "A goal programming model is useful when:",
+          "id": "or-models-008",
+          "question": "Which statement correctly describes integer programming model?",
           "options": [
-            "Only one resource limit exists and no goal is specified",
-            "Several objectives or targets must be considered",
-            "No decision variables exist",
-            "All parameters are random"
+            "requires every variable to be continuous",
+            "requires some or all decision variables to take integer values",
+            "has no constraints",
+            "minimises only cost"
           ],
           "answer": 1,
-          "explanation": "Goal programming handles multiple targets, often with priorities or weights.",
+          "explanation": "Requires some or all decision variables to take integer values. This is the relevant OR concept for integer programming model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-009",
-          "question": "A deterministic model assumes:",
+          "id": "or-models-009",
+          "question": "Which statement correctly describes network model?",
           "options": [
-            "Model parameters are known with certainty",
-            "Every input is random",
-            "No data are available",
-            "All outcomes are equally likely"
+            "represents activities, locations or states using nodes and arcs",
+            "uses only a single algebraic variable",
+            "is always a queueing model",
+            "cannot represent transportation"
           ],
           "answer": 0,
-          "explanation": "Deterministic models use fixed parameter values.",
+          "explanation": "Represents activities, locations or states using nodes and arcs. This is the relevant OR concept for network model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-010",
-          "question": "A stochastic model includes:",
+          "id": "or-models-010",
+          "question": "Which statement correctly describes simulation model?",
           "options": [
-            "Only exact fixed values",
-            "No uncertainty",
-            "Random variables or probability distributions",
-            "Only integer restrictions"
+            "always gives an exact analytical optimum",
+            "replaces data collection",
+            "imitates system behaviour over time under specified rules",
+            "has no assumptions"
           ],
           "answer": 2,
-          "explanation": "Stochastic models explicitly represent uncertainty.",
+          "explanation": "Imitates system behaviour over time under specified rules. This is the relevant OR concept for simulation model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-011",
-          "question": "A static model represents:",
+          "id": "or-models-011",
+          "question": "Which statement correctly describes static model?",
           "options": [
-            "A system changing continuously over time",
-            "A system at a particular point or period without explicit time evolution",
-            "Only a queue",
-            "Only a project network"
+            "explicitly models every time transition",
+            "represents a system at a particular time or steady condition",
+            "requires a time-indexed state",
+            "must be a queueing model"
           ],
           "answer": 1,
-          "explanation": "Static models do not explicitly track state changes over time.",
+          "explanation": "Represents a system at a particular time or steady condition. This is the relevant OR concept for static model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-012",
-          "question": "A dynamic model explicitly considers:",
+          "id": "or-models-012",
+          "question": "Which statement correctly describes dynamic model?",
           "options": [
-            "Only a single fixed snapshot",
-            "Only one algebraic constraint",
-            "No state variables",
-            "Changes over time or stages"
+            "ignores time",
+            "uses only one fixed snapshot",
+            "contains no state variables",
+            "represents changes in system state over time"
           ],
           "answer": 3,
-          "explanation": "Dynamic models represent time-dependent decisions or system evolution.",
+          "explanation": "Represents changes in system state over time. This is the relevant OR concept for dynamic model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-013",
-          "question": "A descriptive model is intended to:",
+          "id": "or-models-013",
+          "question": "Which statement correctly describes objective coefficient?",
           "options": [
-            "Always find the maximum profit",
-            "Describe system behaviour rather than prescribe an optimal decision",
-            "Guarantee a feasible solution",
-            "Replace all measurements"
+            "right-hand side resource limit",
+            "contribution of a decision variable to objective value",
+            "slack variable name",
+            "feasibility tolerance"
           ],
           "answer": 1,
-          "explanation": "Descriptive models represent or explain how a system behaves.",
+          "explanation": "Contribution of a decision variable to objective value. This is the relevant OR concept for objective coefficient.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-014",
-          "question": "A prescriptive model is intended to:",
+          "id": "or-models-014",
+          "question": "Which statement correctly describes right-hand-side value?",
           "options": [
-            "Recommend a course of action or best decision",
-            "Only record historical observations",
-            "Describe a drawing symbol",
-            "List variables without analysis"
+            "available amount or requirement in a constraint",
+            "objective function coefficient",
+            "decision variable",
+            "optimal objective value"
           ],
           "answer": 0,
-          "explanation": "Prescriptive models guide decisions and actions.",
+          "explanation": "Available amount or requirement in a constraint. This is the relevant OR concept for right-hand-side value.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-015",
-          "question": "Which formulation correctly represents total profit for products A and B with unit profits ₹40 and ₹30?",
+          "id": "or-models-015",
+          "question": "Which statement correctly describes model assumption?",
           "options": [
-            "Minimise Z=40x−30y",
-            "Maximise Z=x+y+70",
-            "Maximise Z=40x+30y",
-            "Minimise Z=30x+40"
+            "is always a proven fact",
+            "eliminates the need for validation",
+            "simplifies reality to make analysis tractable and must be checked",
+            "must never be documented"
           ],
           "answer": 2,
-          "explanation": "Total profit is the sum of unit profit times the quantity of each product.",
+          "explanation": "Simplifies reality to make analysis tractable and must be checked. This is the relevant OR concept for model assumption.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-016",
-          "question": "If product A requires 2 labour hours and B requires 3 hours, with 120 hours available, the labour constraint is:",
+          "id": "or-models-016",
+          "question": "In operations research, what is the correct interpretation of model formulation?",
           "options": [
-            "2x+3y≥120",
-            "3x−2y=120",
-            "x+y≤120",
-            "2x+3y≤120"
+            "write a narrative without measurable quantities",
+            "solve before identifying decisions",
+            "omit resource limitations",
+            "translate a real decision problem into variables, objective and constraints"
           ],
           "answer": 3,
-          "explanation": "Total labour use cannot exceed the available 120 hours.",
+          "explanation": "Translate a real decision problem into variables, objective and constraints. This is the relevant OR concept for model formulation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-017",
-          "question": "If at least 20 units of product A must be produced, the constraint is:",
+          "id": "or-models-017",
+          "question": "In operations research, what is the correct interpretation of decision variables?",
           "options": [
-            "x≥20",
-            "x≤20",
-            "x=0",
-            "x+y≥20"
+            "quantities controlled by the decision-maker",
+            "fixed resource coefficients",
+            "uncontrollable random events only",
+            "objective-function constants only"
           ],
           "answer": 0,
-          "explanation": "At least 20 means the quantity cannot be below 20.",
+          "explanation": "Quantities controlled by the decision-maker. This is the relevant OR concept for decision variables.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-018",
-          "question": "Non-negativity constraints such as x≥0 mean:",
+          "id": "or-models-018",
+          "question": "In operations research, what is the correct interpretation of parameter?",
           "options": [
-            "x must equal zero",
-            "Negative production quantities are not allowed",
-            "x must be an integer",
-            "x has no upper bound"
+            "unknown decision to be selected",
+            "known input value or coefficient used in a model",
+            "a constraint violation",
+            "a final solution only"
           ],
           "answer": 1,
-          "explanation": "Non-negativity reflects that production or allocation quantities cannot be negative.",
+          "explanation": "Known input value or coefficient used in a model. This is the relevant OR concept for parameter.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-019",
-          "question": "Which is a common modelling assumption in linear programming?",
+          "id": "or-models-019",
+          "question": "In operations research, what is the correct interpretation of deterministic model?",
           "options": [
-            "Increasing returns with squared terms",
-            "Random coefficients without probabilities",
-            "Decision variables are always binary",
-            "Proportionality"
+            "models all inputs as random",
+            "contains no equations",
+            "requires a probability distribution for every input",
+            "assumes relevant parameters are known with certainty"
           ],
           "answer": 3,
-          "explanation": "Proportionality is one of the standard LP assumptions.",
+          "explanation": "Assumes relevant parameters are known with certainty. This is the relevant OR concept for deterministic model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-020",
-          "question": "The additivity assumption in LP means:",
+          "id": "or-models-020",
+          "question": "In operations research, what is the correct interpretation of stochastic model?",
           "options": [
-            "Products must be added physically",
-            "All coefficients are identical",
-            "Total contribution and resource use equal the sum of individual activities",
-            "Only one activity can be selected"
+            "assumes all parameters are fixed with certainty",
+            "contains no uncertain input",
+            "represents uncertainty using random variables or probability distributions",
+            "is always a linear model"
           ],
           "answer": 2,
-          "explanation": "Additivity assumes no interaction terms between activities.",
+          "explanation": "Represents uncertainty using random variables or probability distributions. This is the relevant OR concept for stochastic model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-021",
-          "question": "The divisibility assumption allows:",
+          "id": "or-models-021",
+          "question": "In operations research, what is the correct interpretation of linear model?",
           "options": [
-            "Only whole-number values",
-            "Decision variables to take fractional values unless integrality is imposed",
-            "Only binary values",
-            "No feasible values"
+            "contains products of decision variables",
+            "has linear objective and constraint expressions",
+            "requires exponential terms",
+            "uses only integer variables"
           ],
           "answer": 1,
-          "explanation": "Basic LP allows fractional decision-variable values.",
+          "explanation": "Has linear objective and constraint expressions. This is the relevant OR concept for linear model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-022",
-          "question": "The certainty assumption in basic LP means:",
+          "id": "or-models-022",
+          "question": "In operations research, what is the correct interpretation of nonlinear model?",
           "options": [
-            "Coefficients are known and constant during the analysis",
-            "All coefficients change randomly",
-            "The objective is unknown",
-            "No resource limits exist"
+            "contains at least one nonlinear relationship",
+            "has only linear expressions",
+            "must be deterministic",
+            "cannot represent engineering systems"
           ],
           "answer": 0,
-          "explanation": "Basic LP treats model coefficients as known constants.",
+          "explanation": "Contains at least one nonlinear relationship. This is the relevant OR concept for nonlinear model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-023",
-          "question": "Which is a valid decision variable in a transportation model?",
+          "id": "or-models-023",
+          "question": "In operations research, what is the correct interpretation of integer programming model?",
           "options": [
-            "Cost per unit on a route",
-            "Supply available at a source",
-            "Quantity shipped from source i to destination j",
-            "Demand required at a destination"
+            "requires every variable to be continuous",
+            "has no constraints",
+            "requires some or all decision variables to take integer values",
+            "minimises only cost"
           ],
           "answer": 2,
-          "explanation": "Shipment quantities are decisions; costs, supplies and demands are model parameters.",
+          "explanation": "Requires some or all decision variables to take integer values. This is the relevant OR concept for integer programming model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-024",
-          "question": "A model with too many unnecessary details may become:",
+          "id": "or-models-024",
+          "question": "In operations research, what is the correct interpretation of network model?",
           "options": [
-            "Automatically more accurate",
-            "Always linear",
-            "Guaranteed to be optimal",
-            "Difficult to solve and validate without improving decision quality"
+            "uses only a single algebraic variable",
+            "is always a queueing model",
+            "cannot represent transportation",
+            "represents activities, locations or states using nodes and arcs"
           ],
           "answer": 3,
-          "explanation": "Overcomplicated models can be difficult to understand, solve and maintain.",
+          "explanation": "Represents activities, locations or states using nodes and arcs. This is the relevant OR concept for network model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-025",
-          "question": "Which is the best test of a formulated model?",
+          "id": "or-models-025",
+          "question": "In operations research, what is the correct interpretation of simulation model?",
           "options": [
-            "Check only the equation formatting",
-            "Check whether all coefficients are positive",
-            "Check units, constraints, assumptions and behaviour against the real system",
-            "Check only the number of variables"
+            "always gives an exact analytical optimum",
+            "replaces data collection",
+            "imitates system behaviour over time under specified rules",
+            "has no assumptions"
           ],
           "answer": 2,
-          "explanation": "Model validation checks whether the mathematical representation is credible.",
+          "explanation": "Imitates system behaviour over time under specified rules. This is the relevant OR concept for simulation model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-026",
-          "question": "A constraint that is satisfied exactly at the solution is:",
+          "id": "or-models-026",
+          "question": "In operations research, what is the correct interpretation of static model?",
           "options": [
-            "Redundant",
-            "Binding",
-            "Infeasible",
-            "Unbounded"
+            "explicitly models every time transition",
+            "represents a system at a particular time or steady condition",
+            "requires a time-indexed state",
+            "must be a queueing model"
           ],
           "answer": 1,
-          "explanation": "A binding constraint holds at equality at the solution.",
+          "explanation": "Represents a system at a particular time or steady condition. This is the relevant OR concept for static model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-027",
-          "question": "A constraint that does not restrict the feasible region is:",
+          "id": "or-models-027",
+          "question": "In operations research, what is the correct interpretation of dynamic model?",
           "options": [
-            "Redundant",
-            "Binding",
-            "Infeasible",
-            "Integer"
+            "represents changes in system state over time",
+            "ignores time",
+            "uses only one fixed snapshot",
+            "contains no state variables"
           ],
           "answer": 0,
-          "explanation": "A redundant constraint does not change the feasible set.",
+          "explanation": "Represents changes in system state over time. This is the relevant OR concept for dynamic model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-028",
-          "question": "A model with multiple optimal solutions has:",
+          "id": "or-models-028",
+          "question": "In operations research, what is the correct interpretation of objective coefficient?",
           "options": [
-            "No feasible point",
-            "An objective that improves without bound",
-            "No constraints",
-            "More than one feasible point giving the same best objective value"
+            "right-hand side resource limit",
+            "slack variable name",
+            "feasibility tolerance",
+            "contribution of a decision variable to objective value"
           ],
           "answer": 3,
-          "explanation": "Multiple optima occur when several feasible points attain the same optimum.",
+          "explanation": "Contribution of a decision variable to objective value. This is the relevant OR concept for objective coefficient.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-029",
-          "question": "Which modelling choice best represents a yes/no plant-opening decision?",
+          "id": "or-models-029",
+          "question": "In operations research, what is the correct interpretation of right-hand-side value?",
           "options": [
-            "Continuous variable",
-            "Binary variable",
-            "Unrestricted real variable",
-            "Slack variable only"
+            "objective function coefficient",
+            "available amount or requirement in a constraint",
+            "decision variable",
+            "optimal objective value"
           ],
           "answer": 1,
-          "explanation": "A binary variable represents a discrete yes/no decision.",
+          "explanation": "Available amount or requirement in a constraint. This is the relevant OR concept for right-hand-side value.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-model-030",
-          "question": "A model should be reformulated when:",
+          "id": "or-models-030",
+          "question": "In operations research, what is the correct interpretation of model assumption?",
           "options": [
-            "A solution is obtained quickly",
-            "The variable names are short",
-            "Its equations do not correctly represent the stated operating rules",
-            "The objective has units"
+            "is always a proven fact",
+            "eliminates the need for validation",
+            "simplifies reality to make analysis tractable and must be checked",
+            "must never be documented"
           ],
           "answer": 2,
-          "explanation": "A model must faithfully represent the real decision rules and constraints.",
+          "explanation": "Simplifies reality to make analysis tractable and must be checked. This is the relevant OR concept for model assumption.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
