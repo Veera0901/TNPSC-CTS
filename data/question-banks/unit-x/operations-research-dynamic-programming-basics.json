@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes dynamic programming?",
           "options": [
             "solves multistage problems by decomposing them into stages and states",
-            "solves only one-variable linear models",
-            "is a method for stock valuation",
-            "uses no recurrence"
+            "represents a step or decision period in a multistage problem",
+            "represents the choice made at a given stage and state",
+            "evaluates stages from terminal condition toward the initial state"
           ],
           "answer": 0,
           "explanation": "Solves multistage problems by decomposing them into stages and states. This is the relevant OR concept for dynamic programming.",
@@ -24,10 +24,10 @@
           "id": "or-dp-002",
           "question": "Which statement correctly describes principle of optimality?",
           "options": [
-            "every decision must be locally greedy",
-            "all stages must have identical decisions",
+            "represents a step or decision period in a multistage problem",
+            "represents the choice made at a given stage and state",
             "an optimal policy has optimal remaining decisions for the state reached",
-            "future stages are ignored"
+            "evaluates stages from terminal condition toward the initial state"
           ],
           "answer": 2,
           "explanation": "An optimal policy has optimal remaining decisions for the state reached. This is the relevant OR concept for principle of optimality.",
@@ -37,10 +37,10 @@
           "id": "or-dp-003",
           "question": "Which statement correctly describes stage?",
           "options": [
-            "is an objective coefficient",
+            "represents the choice made at a given stage and state",
             "represents a step or decision period in a multistage problem",
-            "is a slack variable",
-            "is a resource unit only"
+            "evaluates stages from terminal condition toward the initial state",
+            "describes how a decision changes the current state to a next state"
           ],
           "answer": 1,
           "explanation": "Represents a step or decision period in a multistage problem. This is the relevant OR concept for stage.",
@@ -50,9 +50,9 @@
           "id": "or-dp-004",
           "question": "Which statement correctly describes state?",
           "options": [
-            "is the final objective only",
-            "is always the decision variable",
-            "is a random number",
+            "represents the choice made at a given stage and state",
+            "evaluates stages from terminal condition toward the initial state",
+            "describes how a decision changes the current state to a next state",
             "describes the information needed to represent the system at a stage"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "or-dp-005",
           "question": "Which statement correctly describes decision variable in DP?",
           "options": [
-            "represents only fixed parameters",
-            "is the same as a constraint RHS",
+            "evaluates stages from terminal condition toward the initial state",
+            "describes how a decision changes the current state to a next state",
             "represents the choice made at a given stage and state",
-            "is always binary"
+            "distributes a limited resource among activities over stages"
           ],
           "answer": 2,
           "explanation": "Represents the choice made at a given stage and state. This is the relevant OR concept for decision variable in DP.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes recurrence relation?",
           "options": [
             "connects the value at one stage to feasible decisions and future-stage values",
-            "lists only the initial data",
-            "removes stage dependence",
-            "is a graphical constraint"
+            "evaluates stages from terminal condition toward the initial state",
+            "describes how a decision changes the current state to a next state",
+            "distributes a limited resource among activities over stages"
           ],
           "answer": 0,
           "explanation": "Connects the value at one stage to feasible decisions and future-stage values. This is the relevant OR concept for recurrence relation.",
@@ -89,9 +89,9 @@
           "id": "or-dp-007",
           "question": "Which statement correctly describes backward recursion?",
           "options": [
-            "starts at the final decision and ignores earlier stages",
-            "uses no boundary condition",
-            "is a queueing formula",
+            "describes how a decision changes the current state to a next state",
+            "distributes a limited resource among activities over stages",
+            "stores previously computed state values to avoid repeated calculation",
             "evaluates stages from terminal condition toward the initial state"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "or-dp-008",
           "question": "Which statement correctly describes terminal condition?",
           "options": [
-            "is an intermediate decision only",
+            "describes how a decision changes the current state to a next state",
             "specifies the value or condition at the final stage",
-            "is the first constraint",
-            "is a shadow price"
+            "distributes a limited resource among activities over stages",
+            "stores previously computed state values to avoid repeated calculation"
           ],
           "answer": 1,
           "explanation": "Specifies the value or condition at the final stage. This is the relevant OR concept for terminal condition.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes state transition?",
           "options": [
             "describes how a decision changes the current state to a next state",
-            "describes only objective coefficients",
-            "removes resource limits",
-            "is always deterministic"
+            "distributes a limited resource among activities over stages",
+            "stores previously computed state values to avoid repeated calculation",
+            "multistage decisions such as equipment replacement, inventory and resource allocation"
           ],
           "answer": 0,
           "explanation": "Describes how a decision changes the current state to a next state. This is the relevant OR concept for state transition.",
@@ -128,10 +128,10 @@
           "id": "or-dp-010",
           "question": "Which statement correctly describes knapsack problem?",
           "options": [
-            "assigns jobs to machines only",
-            "finds a shortest queue",
+            "distributes a limited resource among activities over stages",
+            "stores previously computed state values to avoid repeated calculation",
             "selects items subject to a capacity limit to maximise total value",
-            "calculates conveyor speed"
+            "multistage decisions such as equipment replacement, inventory and resource allocation"
           ],
           "answer": 2,
           "explanation": "Selects items subject to a capacity limit to maximise total value. This is the relevant OR concept for knapsack problem.",
@@ -141,10 +141,10 @@
           "id": "or-dp-011",
           "question": "Which statement correctly describes resource allocation DP?",
           "options": [
-            "removes the resource constraint",
+            "stores previously computed state values to avoid repeated calculation",
             "distributes a limited resource among activities over stages",
-            "requires all activities to be selected",
-            "is always linear programming"
+            "multistage decisions such as equipment replacement, inventory and resource allocation",
+            "an optimal policy has optimal remaining decisions for the state reached"
           ],
           "answer": 1,
           "explanation": "Distributes a limited resource among activities over stages. This is the relevant OR concept for resource allocation DP.",
@@ -154,9 +154,9 @@
           "id": "or-dp-012",
           "question": "Which statement correctly describes curse of dimensionality?",
           "options": [
-            "means the objective is always linear",
-            "means there is no optimal policy",
-            "is a rounding error",
+            "stores previously computed state values to avoid repeated calculation",
+            "multistage decisions such as equipment replacement, inventory and resource allocation",
+            "an optimal policy has optimal remaining decisions for the state reached",
             "number of states can grow rapidly with state variables and ranges"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "or-dp-013",
           "question": "Which statement correctly describes memoisation?",
           "options": [
-            "deletes intermediate results",
+            "multistage decisions such as equipment replacement, inventory and resource allocation",
             "stores previously computed state values to avoid repeated calculation",
-            "randomises the decisions",
-            "removes recurrence"
+            "an optimal policy has optimal remaining decisions for the state reached",
+            "describes the information needed to represent the system at a stage"
           ],
           "answer": 1,
           "explanation": "Stores previously computed state values to avoid repeated calculation. This is the relevant OR concept for memoisation.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes DP versus greedy method?",
           "options": [
             "DP considers future consequences through state-value relationships",
-            "greedy always examines all future states",
-            "both are identical",
-            "DP ignores the objective"
+            "multistage decisions such as equipment replacement, inventory and resource allocation",
+            "an optimal policy has optimal remaining decisions for the state reached",
+            "describes the information needed to represent the system at a stage"
           ],
           "answer": 0,
           "explanation": "DP considers future consequences through state-value relationships. This is the relevant OR concept for DP versus greedy method.",
@@ -193,10 +193,10 @@
           "id": "or-dp-015",
           "question": "Which statement correctly describes DP application?",
           "options": [
-            "only drawing machine components",
-            "measuring surface roughness",
+            "an optimal policy has optimal remaining decisions for the state reached",
+            "describes the information needed to represent the system at a stage",
             "multistage decisions such as equipment replacement, inventory and resource allocation",
-            "recording employee attendance"
+            "connects the value at one stage to feasible decisions and future-stage values"
           ],
           "answer": 2,
           "explanation": "Multistage decisions such as equipment replacement, inventory and resource allocation. This is the relevant OR concept for DP application.",
@@ -206,9 +206,9 @@
           "id": "or-dp-016",
           "question": "In operations research, what is the correct interpretation of dynamic programming?",
           "options": [
-            "solves only one-variable linear models",
-            "is a method for stock valuation",
-            "uses no recurrence",
+            "an optimal policy has optimal remaining decisions for the state reached",
+            "describes the information needed to represent the system at a stage",
+            "connects the value at one stage to feasible decisions and future-stage values",
             "solves multistage problems by decomposing them into stages and states"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In operations research, what is the correct interpretation of principle of optimality?",
           "options": [
             "an optimal policy has optimal remaining decisions for the state reached",
-            "every decision must be locally greedy",
-            "all stages must have identical decisions",
-            "future stages are ignored"
+            "describes the information needed to represent the system at a stage",
+            "connects the value at one stage to feasible decisions and future-stage values",
+            "specifies the value or condition at the final stage"
           ],
           "answer": 0,
           "explanation": "An optimal policy has optimal remaining decisions for the state reached. This is the relevant OR concept for principle of optimality.",
@@ -232,10 +232,10 @@
           "id": "or-dp-018",
           "question": "In operations research, what is the correct interpretation of stage?",
           "options": [
-            "is an objective coefficient",
+            "describes the information needed to represent the system at a stage",
             "represents a step or decision period in a multistage problem",
-            "is a slack variable",
-            "is a resource unit only"
+            "connects the value at one stage to feasible decisions and future-stage values",
+            "specifies the value or condition at the final stage"
           ],
           "answer": 1,
           "explanation": "Represents a step or decision period in a multistage problem. This is the relevant OR concept for stage.",
@@ -245,9 +245,9 @@
           "id": "or-dp-019",
           "question": "In operations research, what is the correct interpretation of state?",
           "options": [
-            "is the final objective only",
-            "is always the decision variable",
-            "is a random number",
+            "connects the value at one stage to feasible decisions and future-stage values",
+            "specifies the value or condition at the final stage",
+            "selects items subject to a capacity limit to maximise total value",
             "describes the information needed to represent the system at a stage"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "or-dp-020",
           "question": "In operations research, what is the correct interpretation of decision variable in DP?",
           "options": [
-            "represents only fixed parameters",
-            "is the same as a constraint RHS",
+            "connects the value at one stage to feasible decisions and future-stage values",
+            "specifies the value or condition at the final stage",
             "represents the choice made at a given stage and state",
-            "is always binary"
+            "selects items subject to a capacity limit to maximise total value"
           ],
           "answer": 2,
           "explanation": "Represents the choice made at a given stage and state. This is the relevant OR concept for decision variable in DP.",
@@ -271,10 +271,10 @@
           "id": "or-dp-021",
           "question": "In operations research, what is the correct interpretation of recurrence relation?",
           "options": [
-            "lists only the initial data",
+            "specifies the value or condition at the final stage",
             "connects the value at one stage to feasible decisions and future-stage values",
-            "removes stage dependence",
-            "is a graphical constraint"
+            "selects items subject to a capacity limit to maximise total value",
+            "number of states can grow rapidly with state variables and ranges"
           ],
           "answer": 1,
           "explanation": "Connects the value at one stage to feasible decisions and future-stage values. This is the relevant OR concept for recurrence relation.",
@@ -285,9 +285,9 @@
           "question": "In operations research, what is the correct interpretation of backward recursion?",
           "options": [
             "evaluates stages from terminal condition toward the initial state",
-            "starts at the final decision and ignores earlier stages",
-            "uses no boundary condition",
-            "is a queueing formula"
+            "specifies the value or condition at the final stage",
+            "selects items subject to a capacity limit to maximise total value",
+            "number of states can grow rapidly with state variables and ranges"
           ],
           "answer": 0,
           "explanation": "Evaluates stages from terminal condition toward the initial state. This is the relevant OR concept for backward recursion.",
@@ -297,10 +297,10 @@
           "id": "or-dp-023",
           "question": "In operations research, what is the correct interpretation of terminal condition?",
           "options": [
-            "is an intermediate decision only",
-            "is the first constraint",
+            "selects items subject to a capacity limit to maximise total value",
+            "number of states can grow rapidly with state variables and ranges",
             "specifies the value or condition at the final stage",
-            "is a shadow price"
+            "DP considers future consequences through state-value relationships"
           ],
           "answer": 2,
           "explanation": "Specifies the value or condition at the final stage. This is the relevant OR concept for terminal condition.",
@@ -310,9 +310,9 @@
           "id": "or-dp-024",
           "question": "In operations research, what is the correct interpretation of state transition?",
           "options": [
-            "describes only objective coefficients",
-            "removes resource limits",
-            "is always deterministic",
+            "selects items subject to a capacity limit to maximise total value",
+            "number of states can grow rapidly with state variables and ranges",
+            "DP considers future consequences through state-value relationships",
             "describes how a decision changes the current state to a next state"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "or-dp-025",
           "question": "In operations research, what is the correct interpretation of knapsack problem?",
           "options": [
-            "assigns jobs to machines only",
-            "finds a shortest queue",
+            "number of states can grow rapidly with state variables and ranges",
+            "DP considers future consequences through state-value relationships",
             "selects items subject to a capacity limit to maximise total value",
-            "calculates conveyor speed"
+            "solves multistage problems by decomposing them into stages and states"
           ],
           "answer": 2,
           "explanation": "Selects items subject to a capacity limit to maximise total value. This is the relevant OR concept for knapsack problem.",
@@ -336,10 +336,10 @@
           "id": "or-dp-026",
           "question": "In operations research, what is the correct interpretation of resource allocation DP?",
           "options": [
-            "removes the resource constraint",
+            "number of states can grow rapidly with state variables and ranges",
             "distributes a limited resource among activities over stages",
-            "requires all activities to be selected",
-            "is always linear programming"
+            "DP considers future consequences through state-value relationships",
+            "solves multistage problems by decomposing them into stages and states"
           ],
           "answer": 1,
           "explanation": "Distributes a limited resource among activities over stages. This is the relevant OR concept for resource allocation DP.",
@@ -350,9 +350,9 @@
           "question": "In operations research, what is the correct interpretation of curse of dimensionality?",
           "options": [
             "number of states can grow rapidly with state variables and ranges",
-            "means the objective is always linear",
-            "means there is no optimal policy",
-            "is a rounding error"
+            "DP considers future consequences through state-value relationships",
+            "solves multistage problems by decomposing them into stages and states",
+            "represents a step or decision period in a multistage problem"
           ],
           "answer": 0,
           "explanation": "Number of states can grow rapidly with state variables and ranges. This is the relevant OR concept for curse of dimensionality.",
@@ -362,9 +362,9 @@
           "id": "or-dp-028",
           "question": "In operations research, what is the correct interpretation of memoisation?",
           "options": [
-            "deletes intermediate results",
-            "randomises the decisions",
-            "removes recurrence",
+            "DP considers future consequences through state-value relationships",
+            "solves multistage problems by decomposing them into stages and states",
+            "represents a step or decision period in a multistage problem",
             "stores previously computed state values to avoid repeated calculation"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "or-dp-029",
           "question": "In operations research, what is the correct interpretation of DP versus greedy method?",
           "options": [
-            "greedy always examines all future states",
+            "solves multistage problems by decomposing them into stages and states",
             "DP considers future consequences through state-value relationships",
-            "both are identical",
-            "DP ignores the objective"
+            "represents a step or decision period in a multistage problem",
+            "represents the choice made at a given stage and state"
           ],
           "answer": 1,
           "explanation": "DP considers future consequences through state-value relationships. This is the relevant OR concept for DP versus greedy method.",
@@ -388,10 +388,10 @@
           "id": "or-dp-030",
           "question": "In operations research, what is the correct interpretation of DP application?",
           "options": [
-            "only drawing machine components",
-            "measuring surface roughness",
+            "solves multistage problems by decomposing them into stages and states",
+            "represents a step or decision period in a multistage problem",
             "multistage decisions such as equipment replacement, inventory and resource allocation",
-            "recording employee attendance"
+            "represents the choice made at a given stage and state"
           ],
           "answer": 2,
           "explanation": "Multistage decisions such as equipment replacement, inventory and resource allocation. This is the relevant OR concept for DP application.",
