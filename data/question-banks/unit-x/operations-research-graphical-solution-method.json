@@ -9,392 +9,392 @@
       "questions": [
         {
           "id": "or-graph-001",
-          "question": "The graphical method is most practical for LP problems with:",
+          "question": "Which statement correctly describes graphical LP method?",
           "options": [
-            "Two decision variables",
-            "More than ten decision variables",
-            "No decision variables",
-            "Only binary variables"
+            "plots constraints and objective for a problem with two decision variables",
+            "solves any number of variables visually",
+            "requires no constraints",
+            "is used only for integer programming"
           ],
           "answer": 0,
-          "explanation": "Two-variable LPs can be visualised on a plane.",
+          "explanation": "Plots constraints and objective for a problem with two decision variables. This is the relevant OR concept for graphical LP method.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-002",
-          "question": "The boundary of a linear inequality in two variables is:",
+          "question": "Which statement correctly describes constraint boundary?",
           "options": [
-            "A circle",
-            "A parabola",
-            "A straight line",
-            "A three-dimensional surface"
+            "is drawn by setting every variable to zero",
+            "is the objective value",
+            "is drawn by replacing the inequality with equality",
+            "is always parallel to both axes"
           ],
           "answer": 2,
-          "explanation": "The equality form of a linear constraint plots as a straight line.",
+          "explanation": "Is drawn by replacing the inequality with equality. This is the relevant OR concept for constraint boundary.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-003",
-          "question": "To graph 2x+y≤8, first plot:",
+          "question": "Which statement correctly describes feasible region?",
           "options": [
-            "The line 2x−y=8",
-            "The line 2x+y=8",
-            "The circle 2x+y=8",
-            "The curve y=8x²"
+            "area outside every constraint",
+            "intersection of half-planes satisfying all constraints",
+            "objective line only",
+            "any point on the graph"
           ],
           "answer": 1,
-          "explanation": "The boundary line is obtained by replacing the inequality with equality.",
+          "explanation": "Intersection of half-planes satisfying all constraints. This is the relevant OR concept for feasible region.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-004",
-          "question": "For 2x+y≤8, the origin (0,0) is:",
+          "question": "Which statement correctly describes corner-point theorem?",
           "options": [
-            "Always outside the feasible half-plane",
-            "The optimal point for every objective",
-            "A point on the boundary",
-            "A feasible test point for the inequality"
+            "optimum must be at the origin",
+            "optimum always lies at the centre",
+            "optimum must be on every constraint",
+            "an optimum of a bounded linear programme occurs at an extreme point"
           ],
           "answer": 3,
-          "explanation": "Substitution gives 0≤8, so the origin satisfies the inequality.",
+          "explanation": "An optimum of a bounded linear programme occurs at an extreme point. This is the relevant OR concept for corner-point theorem.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-005",
-          "question": "The feasible region is found by:",
+          "question": "Which statement correctly describes objective line?",
           "options": [
-            "Taking the union of all violating regions",
-            "Plotting only the objective function",
-            "Intersecting the half-planes satisfying all constraints",
-            "Ignoring non-negativity"
+            "represents a single resource constraint only",
+            "is the feasible region boundary in every case",
+            "represents combinations with equal objective value",
+            "shows variable non-negativity only"
           ],
           "answer": 2,
-          "explanation": "The feasible set is the common intersection of all constraint half-planes.",
+          "explanation": "Represents combinations with equal objective value. This is the relevant OR concept for objective line.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-006",
-          "question": "The corner-point method relies on the fact that, for a bounded LP with an optimum, an optimum occurs:",
+          "question": "Which statement correctly describes parallel objective lines?",
           "options": [
-            "At at least one extreme point of the feasible region",
-            "Only at the origin",
-            "At the midpoint of every edge",
-            "Outside the feasible region"
+            "can be shifted in the improving direction until reaching the last feasible contact",
+            "must pass through origin",
+            "never touch feasible region",
+            "always indicate infeasibility"
           ],
           "answer": 0,
-          "explanation": "A linear objective over a bounded polygonal feasible region attains an optimum at an extreme point.",
+          "explanation": "Can be shifted in the improving direction until reaching the last feasible contact. This is the relevant OR concept for parallel objective lines.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-007",
-          "question": "The intercepts of 2x+y=8 are:",
+          "question": "Which statement correctly describes infeasible graphical model?",
           "options": [
-            "(8,0) and (0,4)",
-            "(2,0) and (0,8)",
-            "(4,4) only",
-            "(4,0) and (0,8)"
+            "has a very large feasible region",
+            "has multiple optima",
+            "has a redundant constraint only",
+            "has no common region satisfying all constraints"
           ],
           "answer": 3,
-          "explanation": "Set y=0 gives x=4; set x=0 gives y=8.",
+          "explanation": "Has no common region satisfying all constraints. This is the relevant OR concept for infeasible graphical model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-008",
-          "question": "For x+y≤6 with x,y≥0, the feasible region lies:",
+          "question": "Which statement correctly describes unbounded graphical model?",
           "options": [
-            "Above the line in the first quadrant",
-            "On or below the line in the first quadrant",
-            "Only on the line",
-            "Outside the first quadrant"
+            "has no feasible point",
+            "permits indefinite improvement of objective within feasible region",
+            "has one corner only",
+            "has all constraints binding"
           ],
           "answer": 1,
-          "explanation": "The inequality and non-negativity define the first-quadrant region below the boundary.",
+          "explanation": "Permits indefinite improvement of objective within feasible region. This is the relevant OR concept for unbounded graphical model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-009",
-          "question": "A test point is used to:",
+          "question": "Which statement correctly describes multiple optimum graphical condition?",
           "options": [
-            "Determine which side of a constraint line satisfies the inequality",
-            "Calculate the objective coefficient",
-            "Find the slope of every line",
-            "Remove redundant constraints"
+            "objective line is parallel to an active boundary edge at optimum",
+            "objective line is perpendicular to all constraints",
+            "feasible region is empty",
+            "all variables equal zero"
           ],
           "answer": 0,
-          "explanation": "Substituting a test point identifies the feasible half-plane.",
+          "explanation": "Objective line is parallel to an active boundary edge at optimum. This is the relevant OR concept for multiple optimum graphical condition.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-010",
-          "question": "An objective line in the graphical method is:",
+          "question": "Which statement correctly describes non-negativity region?",
           "options": [
-            "A constraint that must be an equality",
-            "Always vertical",
-            "A family of parallel lines for different objective values",
-            "Always horizontal"
+            "includes only negative coordinates",
+            "removes the axes",
+            "restricts the solution to the first quadrant when both variables are non-negative",
+            "makes every constraint redundant"
           ],
           "answer": 2,
-          "explanation": "Changing the objective value shifts a parallel objective line.",
+          "explanation": "Restricts the solution to the first quadrant when both variables are non-negative. This is the relevant OR concept for non-negativity region.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-011",
-          "question": "For maximisation, the objective line is moved:",
+          "question": "Which statement correctly describes intersection point?",
           "options": [
-            "Toward decreasing values",
-            "In the direction of increasing objective value until the last feasible contact",
-            "Outside the feasible region at the start",
-            "Only along the x-axis"
+            "is always the origin",
+            "may be obtained by solving two active boundary equations simultaneously",
+            "is always infeasible",
+            "cannot be a corner point"
           ],
           "answer": 1,
-          "explanation": "The line moves in the improving direction while remaining in contact with the feasible set.",
+          "explanation": "May be obtained by solving two active boundary equations simultaneously. This is the relevant OR concept for intersection point.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-012",
-          "question": "If the feasible region is empty, the LP is:",
+          "question": "Which statement correctly describes testing a point?",
           "options": [
-            "Unbounded",
-            "Degenerate",
-            "Multiple-optimum",
-            "Infeasible"
+            "check only the objective function",
+            "check only one constraint",
+            "compare only variable names",
+            "substitute coordinates into every inequality"
           ],
           "answer": 3,
-          "explanation": "No point satisfies all constraints in an infeasible model.",
+          "explanation": "Substitute coordinates into every inequality. This is the relevant OR concept for testing a point.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-013",
-          "question": "If the objective can improve indefinitely over the feasible region, the LP is:",
+          "question": "Which statement correctly describes objective evaluation?",
           "options": [
-            "Infeasible",
-            "Unbounded",
-            "Unique optimum",
-            "Redundant"
+            "calculate at arbitrary infeasible points",
+            "calculate the objective at feasible corner points",
+            "evaluate only the origin",
+            "ignore the objective coefficients"
           ],
           "answer": 1,
-          "explanation": "An unbounded objective has no finite optimum in the improving direction.",
+          "explanation": "Calculate the objective at feasible corner points. This is the relevant OR concept for objective evaluation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-014",
-          "question": "If the objective line coincides with a feasible edge at optimum, there may be:",
+          "question": "Which statement correctly describes redundant constraint?",
           "options": [
-            "Multiple optimal solutions",
-            "No feasible solution",
-            "No constraints",
-            "Only one feasible point"
+            "does not further reduce the feasible region",
+            "makes the model infeasible automatically",
+            "must be binding at optimum",
+            "always changes the optimum"
           ],
           "answer": 0,
-          "explanation": "Every point on that edge can give the same optimal objective value.",
+          "explanation": "Does not further reduce the feasible region. This is the relevant OR concept for redundant constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-015",
-          "question": "A redundant constraint:",
+          "question": "Which statement correctly describes graphical method limitation?",
           "options": [
-            "Removes every feasible point",
-            "Defines the objective function",
-            "Does not change the feasible region",
-            "Must always be binding"
+            "cannot solve two-variable LPs",
+            "requires nonlinear functions",
+            "is practical mainly for two decision variables",
+            "cannot show feasible regions"
           ],
           "answer": 2,
-          "explanation": "A redundant constraint is already implied by the other constraints.",
+          "explanation": "Is practical mainly for two decision variables. This is the relevant OR concept for graphical method limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-016",
-          "question": "For x+y=10, the intercepts are:",
+          "question": "In operations research, what is the correct interpretation of graphical LP method?",
           "options": [
-            "(5,0) and (0,5)",
-            "(0,0) and (10,10)",
-            "(10,10) only",
-            "(10,0) and (0,10)"
+            "solves any number of variables visually",
+            "requires no constraints",
+            "is used only for integer programming",
+            "plots constraints and objective for a problem with two decision variables"
           ],
           "answer": 3,
-          "explanation": "Set y=0 gives x=10; set x=0 gives y=10.",
+          "explanation": "Plots constraints and objective for a problem with two decision variables. This is the relevant OR concept for graphical LP method.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-017",
-          "question": "The slope of 2x+4y=12 is:",
+          "question": "In operations research, what is the correct interpretation of constraint boundary?",
           "options": [
-            "−1/2",
-            "−2",
-            "1/2",
-            "2"
+            "is drawn by replacing the inequality with equality",
+            "is drawn by setting every variable to zero",
+            "is the objective value",
+            "is always parallel to both axes"
           ],
           "answer": 0,
-          "explanation": "Rearrange to y=3−(1/2)x; slope is −1/2.",
+          "explanation": "Is drawn by replacing the inequality with equality. This is the relevant OR concept for constraint boundary.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-018",
-          "question": "For x+2y≤12, the point (4,3) gives:",
+          "question": "In operations research, what is the correct interpretation of feasible region?",
           "options": [
-            "12>12, so it violates the constraint",
-            "10≤12, so it satisfies the constraint",
-            "14≤12, so it satisfies",
-            "7≤12, so it is on the boundary"
+            "area outside every constraint",
+            "intersection of half-planes satisfying all constraints",
+            "objective line only",
+            "any point on the graph"
           ],
           "answer": 1,
-          "explanation": "4+2(3)=10, which is below the limit of 12.",
+          "explanation": "Intersection of half-planes satisfying all constraints. This is the relevant OR concept for feasible region.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-019",
-          "question": "For 3x+2y=12, the x-intercept is:",
+          "question": "In operations research, what is the correct interpretation of corner-point theorem?",
           "options": [
-            "6",
-            "8",
-            "12",
-            "4"
+            "optimum must be at the origin",
+            "optimum always lies at the centre",
+            "optimum must be on every constraint",
+            "an optimum of a bounded linear programme occurs at an extreme point"
           ],
           "answer": 3,
-          "explanation": "Set y=0: 3x=12, so x=4.",
+          "explanation": "An optimum of a bounded linear programme occurs at an extreme point. This is the relevant OR concept for corner-point theorem.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-020",
-          "question": "For 3x+2y=12, the y-intercept is:",
+          "question": "In operations research, what is the correct interpretation of objective line?",
           "options": [
-            "3",
-            "4",
-            "6",
-            "12"
+            "represents a single resource constraint only",
+            "is the feasible region boundary in every case",
+            "represents combinations with equal objective value",
+            "shows variable non-negativity only"
           ],
           "answer": 2,
-          "explanation": "Set x=0: 2y=12, so y=6.",
+          "explanation": "Represents combinations with equal objective value. This is the relevant OR concept for objective line.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-021",
-          "question": "If a feasible polygon has vertices (0,0), (4,0), (2,3), the maximum of Z=3x+2y is:",
+          "question": "In operations research, what is the correct interpretation of parallel objective lines?",
           "options": [
-            "10",
-            "12",
-            "8",
-            "6"
+            "must pass through origin",
+            "can be shifted in the improving direction until reaching the last feasible contact",
+            "never touch feasible region",
+            "always indicate infeasibility"
           ],
           "answer": 1,
-          "explanation": "Z values are 0, 12 and 12; the maximum is 12 at (4,0) and (2,3), so there are multiple optima along the edge.",
+          "explanation": "Can be shifted in the improving direction until reaching the last feasible contact. This is the relevant OR concept for parallel objective lines.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-022",
-          "question": "If objective values at all feasible corner points are calculated, the best value identifies:",
+          "question": "In operations research, what is the correct interpretation of infeasible graphical model?",
           "options": [
-            "An optimal corner point or edge",
-            "The slope of each constraint",
-            "The model's units",
-            "The number of variables"
+            "has no common region satisfying all constraints",
+            "has a very large feasible region",
+            "has multiple optima",
+            "has a redundant constraint only"
           ],
           "answer": 0,
-          "explanation": "The corner-point method evaluates the objective at feasible vertices.",
+          "explanation": "Has no common region satisfying all constraints. This is the relevant OR concept for infeasible graphical model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-023",
-          "question": "A constraint line parallel to an objective line can indicate:",
+          "question": "In operations research, what is the correct interpretation of unbounded graphical model?",
           "options": [
-            "Infeasibility in every case",
-            "Unboundedness in every case",
-            "Possibility of multiple optima if it supports a feasible edge",
-            "No feasible region"
+            "has no feasible point",
+            "has one corner only",
+            "permits indefinite improvement of objective within feasible region",
+            "has all constraints binding"
           ],
           "answer": 2,
-          "explanation": "Parallelism can produce a constant objective value along an optimal boundary edge.",
+          "explanation": "Permits indefinite improvement of objective within feasible region. This is the relevant OR concept for unbounded graphical model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-024",
-          "question": "The non-negativity constraints x≥0 and y≥0 restrict the solution to:",
+          "question": "In operations research, what is the correct interpretation of multiple optimum graphical condition?",
           "options": [
-            "The third quadrant only",
-            "All four quadrants",
-            "The line y=x",
-            "The first quadrant including axes"
+            "objective line is perpendicular to all constraints",
+            "feasible region is empty",
+            "all variables equal zero",
+            "objective line is parallel to an active boundary edge at optimum"
           ],
           "answer": 3,
-          "explanation": "Both coordinates must be non-negative.",
+          "explanation": "Objective line is parallel to an active boundary edge at optimum. This is the relevant OR concept for multiple optimum graphical condition.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-025",
-          "question": "For x≤5, the feasible side is:",
+          "question": "In operations research, what is the correct interpretation of non-negativity region?",
           "options": [
-            "The half-plane to the right of x=5",
-            "Only the line y=5",
-            "The half-plane to the left of x=5",
-            "The region above y=5"
+            "includes only negative coordinates",
+            "removes the axes",
+            "restricts the solution to the first quadrant when both variables are non-negative",
+            "makes every constraint redundant"
           ],
           "answer": 2,
-          "explanation": "x≤5 includes points with x-coordinate no greater than 5.",
+          "explanation": "Restricts the solution to the first quadrant when both variables are non-negative. This is the relevant OR concept for non-negativity region.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-026",
-          "question": "For y≥3, the feasible side is:",
+          "question": "In operations research, what is the correct interpretation of intersection point?",
           "options": [
-            "The half-plane below y=3",
-            "The half-plane above y=3",
-            "Only the y-axis",
-            "The region right of x=3"
+            "is always the origin",
+            "may be obtained by solving two active boundary equations simultaneously",
+            "is always infeasible",
+            "cannot be a corner point"
           ],
           "answer": 1,
-          "explanation": "The inequality requires y-coordinate at least 3.",
+          "explanation": "May be obtained by solving two active boundary equations simultaneously. This is the relevant OR concept for intersection point.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-027",
-          "question": "The intersection of x+y≤8 and x≥2 is:",
+          "question": "In operations research, what is the correct interpretation of testing a point?",
           "options": [
-            "The region satisfying both inequalities simultaneously",
-            "The region violating either constraint",
-            "Only the point (2,8)",
-            "The entire plane"
+            "substitute coordinates into every inequality",
+            "check only the objective function",
+            "check only one constraint",
+            "compare only variable names"
           ],
           "answer": 0,
-          "explanation": "The feasible set is the common area satisfying both constraints.",
+          "explanation": "Substitute coordinates into every inequality. This is the relevant OR concept for testing a point.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-028",
-          "question": "Which statement about the graphical method is correct?",
+          "question": "In operations research, what is the correct interpretation of objective evaluation?",
           "options": [
-            "It is the preferred direct method for hundreds of variables",
-            "It does not require constraints",
-            "It cannot identify infeasibility",
-            "It provides a visual solution but becomes impractical for many variables"
+            "calculate at arbitrary infeasible points",
+            "evaluate only the origin",
+            "ignore the objective coefficients",
+            "calculate the objective at feasible corner points"
           ],
           "answer": 3,
-          "explanation": "Graphical analysis is intuitive for two variables but does not scale well.",
+          "explanation": "Calculate the objective at feasible corner points. This is the relevant OR concept for objective evaluation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-029",
-          "question": "A feasible solution that lies at the intersection of two active constraint boundaries is:",
+          "question": "In operations research, what is the correct interpretation of redundant constraint?",
           "options": [
-            "Always infeasible",
-            "A corner point or extreme point",
-            "Always unbounded",
-            "A slack variable"
+            "makes the model infeasible automatically",
+            "does not further reduce the feasible region",
+            "must be binding at optimum",
+            "always changes the optimum"
           ],
           "answer": 1,
-          "explanation": "Intersections of active boundaries commonly define vertices of the feasible polygon.",
+          "explanation": "Does not further reduce the feasible region. This is the relevant OR concept for redundant constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-graph-030",
-          "question": "For a maximisation LP, the optimum is found by:",
+          "question": "In operations research, what is the correct interpretation of graphical method limitation?",
           "options": [
-            "Choosing the point with the largest x only",
-            "Selecting any point on a constraint line",
-            "Evaluating the objective at feasible extreme points or examining the improving objective direction",
-            "Maximising the number of constraints"
+            "cannot solve two-variable LPs",
+            "requires nonlinear functions",
+            "is practical mainly for two decision variables",
+            "cannot show feasible regions"
           ],
           "answer": 2,
-          "explanation": "The objective is compared over the feasible region; for a bounded LP an extreme point is optimal.",
+          "explanation": "Is practical mainly for two decision variables. This is the relevant OR concept for graphical method limitation.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
