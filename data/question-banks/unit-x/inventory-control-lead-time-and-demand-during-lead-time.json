@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-lead-time-and-demand-during-lead-time",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-lead-001",
+          "question": "Inventory replenishment lead time is the interval between:",
+          "options": [
+            "Placing a replenishment order and receiving the usable stock",
+            "Receiving an item and issuing it to production",
+            "Opening a stores ledger and closing it",
+            "Paying a supplier and selling the product"
+          ],
+          "answer": 0,
+          "explanation": "Replenishment lead time is the elapsed time from order placement to receipt and availability, according to the system definition.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-002",
+          "question": "Demand during lead time is the quantity expected to be used:",
+          "options": [
+            "During the full financial year only",
+            "After the next order has been received",
+            "While waiting for replenishment",
+            "Only during a stock audit"
+          ],
+          "answer": 2,
+          "explanation": "Lead-time demand is the usage expected during the replenishment interval.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-003",
+          "question": "Average demand is 25 units/day and lead time is 8 days. Expected demand during lead time is:",
+          "options": [
+            "100 units",
+            "200 units",
+            "150 units",
+            "250 units"
+          ],
+          "answer": 1,
+          "explanation": "Lead-time demand = 25×8=200 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-004",
+          "question": "Weekly usage is 350 units and replenishment lead time is 2 weeks. Expected lead-time demand is:",
+          "options": [
+            "350 units",
+            "525 units",
+            "1,050 units",
+            "700 units"
+          ],
+          "answer": 3,
+          "explanation": "Lead-time demand = 350×2=700 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-005",
+          "question": "If daily usage is constant but supplier lead time doubles, lead-time demand:",
+          "options": [
+            "Halves",
+            "Remains unchanged",
+            "Doubles",
+            "Becomes the EOQ"
+          ],
+          "answer": 2,
+          "explanation": "Expected lead-time usage is proportional to lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-006",
+          "question": "Which component is normally included in procurement lead time?",
+          "options": [
+            "Supplier processing and transportation time",
+            "Only the time to consume the item",
+            "Only the annual stock audit",
+            "Only the time to prepare the product design"
+          ],
+          "answer": 0,
+          "explanation": "Procurement lead time can include internal processing, supplier preparation, dispatch and transit, depending on its defined start and end points.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-007",
+          "question": "A supplier quotes 6 days, but internal approval requires 2 days before the order is placed. If lead time is measured from approval request to receipt, total time is:",
+          "options": [
+            "4 days",
+            "6 days",
+            "12 days",
+            "8 days"
+          ],
+          "answer": 3,
+          "explanation": "The stated total interval includes 2 days of internal approval plus 6 supplier days = 8 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-008",
+          "question": "Which statement about lead time is most accurate?",
+          "options": [
+            "It always begins when an item is used",
+            "Its definition should specify the start and end events being measured",
+            "It excludes all transport time",
+            "It is always the same for every supplier"
+          ],
+          "answer": 1,
+          "explanation": "Lead-time measures need clear start and end points so the data are comparable and usable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-009",
+          "question": "A component's demand is 18 units/day and lead time is 5 days. Lead-time demand is:",
+          "options": [
+            "90 units",
+            "23 units",
+            "72 units",
+            "180 units"
+          ],
+          "answer": 0,
+          "explanation": "18×5=90 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-010",
+          "question": "Actual lead time varies from 4 to 7 days. Which effect does this variability have?",
+          "options": [
+            "It changes the item's unit price automatically",
+            "It eliminates the need for safety stock",
+            "It creates uncertainty in demand accumulated before replenishment arrives",
+            "It makes demand during lead time constant"
+          ],
+          "answer": 2,
+          "explanation": "Variable lead time changes the exposure period and can increase the uncertainty in lead-time demand.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-011",
+          "question": "Which action can reduce procurement lead time?",
+          "options": [
+            "Increasing the number of approval stages",
+            "Streamlining approvals and improving supplier responsiveness",
+            "Delaying purchase-order transmission",
+            "Reducing supplier communication"
+          ],
+          "answer": 1,
+          "explanation": "Removing avoidable administrative delay and improving supplier processes can shorten replenishment time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-012",
+          "question": "Demand during lead time is 240 units and safety stock is 60 units. The reorder point is:",
+          "options": [
+            "180 units",
+            "240 units",
+            "360 units",
+            "300 units"
+          ],
+          "answer": 3,
+          "explanation": "ROP = lead-time demand + safety stock = 240+60=300 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-013",
+          "question": "A supplier's transport time falls from 5 to 3 days, while ordering and handling times remain 2 days. New total lead time is:",
+          "options": [
+            "3 days",
+            "5 days",
+            "7 days",
+            "10 days"
+          ],
+          "answer": 1,
+          "explanation": "Total = 2 days internal/supplier handling + 3 days transport = 5 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-014",
+          "question": "Which factor does not directly determine demand during lead time?",
+          "options": [
+            "The cost of placing a purchase order",
+            "Demand rate",
+            "Lead time",
+            "Demand pattern during the lead-time period"
+          ],
+          "answer": 0,
+          "explanation": "Ordering cost does not determine the amount consumed during lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-015",
+          "question": "If demand is 100 units/week and lead time is 1.5 weeks, expected lead-time demand is:",
+          "options": [
+            "100 units",
+            "125 units",
+            "150 units",
+            "200 units"
+          ],
+          "answer": 2,
+          "explanation": "100×1.5=150 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-016",
+          "question": "Which lead-time component can be reduced by holding a local consignment or supplier-managed buffer?",
+          "options": [
+            "The product's manufacturing cycle time in every case",
+            "The annual demand rate",
+            "The unit's inspection specification",
+            "The effective replenishment delay to the user"
+          ],
+          "answer": 3,
+          "explanation": "A nearby or supplier-managed buffer can shorten the time between requirement and availability to the user, depending on the arrangement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-017",
+          "question": "Why should lead-time data be measured over multiple orders?",
+          "options": [
+            "To identify average and variability rather than rely on one observation",
+            "To ensure every order has identical lead time",
+            "To eliminate supplier performance assessment",
+            "To calculate annual purchase price"
+          ],
+          "answer": 0,
+          "explanation": "Multiple observations reveal both the typical lead time and its variation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-018",
+          "question": "A stock item has daily demand 12 units. Lead time is 4 days normally and 6 days at the upper planning bound. Additional usage exposure is:",
+          "options": [
+            "12 units",
+            "24 units",
+            "48 units",
+            "72 units"
+          ],
+          "answer": 1,
+          "explanation": "The extra two days create 12×2=24 units of additional lead-time demand.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-019",
+          "question": "What is the difference between supplier lead time and internal production lead time?",
+          "options": [
+            "They always start and end at the same events",
+            "Supplier lead time includes only machine setup",
+            "Production lead time excludes all queueing",
+            "Supplier lead time concerns replenishment from a supplier; production lead time concerns internal processing"
+          ],
+          "answer": 3,
+          "explanation": "The terms describe different portions of the supply or production process and should be defined consistently.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-020",
+          "question": "A supplier's average lead time is 10 days and daily demand is 45 units. Expected lead-time demand is:",
+          "options": [
+            "45 units",
+            "225 units",
+            "450 units",
+            "900 units"
+          ],
+          "answer": 2,
+          "explanation": "45×10=450 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-021",
+          "question": "A company receives 90 units after placing an order. If its average daily usage is 15 units and lead time is 6 days, the delivery exactly covers:",
+          "options": [
+            "Half the lead-time demand",
+            "The expected lead-time demand",
+            "Twice the lead-time demand",
+            "One month's demand"
+          ],
+          "answer": 1,
+          "explanation": "Expected lead-time demand = 15×6=90 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-022",
+          "question": "Which practice most directly improves the reliability of lead-time estimates?",
+          "options": [
+            "Recording actual order and receipt dates consistently",
+            "Using only the supplier's best-case quotation",
+            "Ignoring delayed orders",
+            "Combining all suppliers into one average without distinction"
+          ],
+          "answer": 0,
+          "explanation": "Actual order-to-receipt observations allow meaningful lead-time statistics by supplier or item.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-023",
+          "question": "A supplier has average lead time of 8 days with a standard deviation of 2 days. The standard deviation indicates:",
+          "options": [
+            "The average demand in units",
+            "The annual ordering cost",
+            "The spread of observed lead times around the average",
+            "The required EOQ"
+          ],
+          "answer": 2,
+          "explanation": "Standard deviation measures variability around the mean lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-024",
+          "question": "Which situation can create a difference between quoted and effective lead time?",
+          "options": [
+            "The item has a printed barcode",
+            "The supplier changes its invoice font",
+            "The stock is classified as category C",
+            "Receiving inspection or internal put-away delays before stock is usable"
+          ],
+          "answer": 3,
+          "explanation": "A delivered shipment may not be usable until inspection, documentation and put-away are completed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-025",
+          "question": "A component is used at 20 units/day. A replenishment delay extends from 5 to 8 days. Extra demand exposure is:",
+          "options": [
+            "40 units",
+            "50 units",
+            "60 units",
+            "160 units"
+          ],
+          "answer": 2,
+          "explanation": "The extra 3 days create 20×3=60 additional units of demand.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-026",
+          "question": "Which statement about demand during lead time is correct?",
+          "options": [
+            "It is always equal to EOQ",
+            "It is the basis of the expected-demand component of the reorder point",
+            "It is independent of daily usage",
+            "It is the same as annual demand"
+          ],
+          "answer": 1,
+          "explanation": "Expected demand during replenishment lead time forms the base component of ROP.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-027",
+          "question": "Why may a company split lead time into internal and external components?",
+          "options": [
+            "To identify which stage causes delay and can be improved",
+            "To ensure the total lead time is not measured",
+            "To calculate unit purchase discounts",
+            "To classify stock by movement"
+          ],
+          "answer": 0,
+          "explanation": "Separating approval, supplier processing, transit and receiving helps identify the source of delay.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-028",
+          "question": "A firm operates 250 days/year and annual demand is 5,000 units. Average daily demand is:",
+          "options": [
+            "10 units/day",
+            "15 units/day",
+            "25 units/day",
+            "20 units/day"
+          ],
+          "answer": 3,
+          "explanation": "Average daily demand = 5,000/250 = 20 units/day.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-029",
+          "question": "Average daily demand is 20 units and lead time is 7 working days. Expected lead-time demand is:",
+          "options": [
+            "100 units",
+            "140 units",
+            "120 units",
+            "160 units"
+          ],
+          "answer": 1,
+          "explanation": "20×7=140 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-lead-030",
+          "question": "A lead-time reduction is achieved but demand variability remains high. Which conclusion is correct?",
+          "options": [
+            "Safety stock must become zero",
+            "The reorder point must equal EOQ",
+            "Expected lead-time demand falls, but a safety buffer may still be needed",
+            "Demand during lead time becomes certain"
+          ],
+          "answer": 2,
+          "explanation": "Shorter lead time reduces expected exposure, but variability in demand or delivery may still require safety stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
