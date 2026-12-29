@@ -1,32 +1,33 @@
-# TNPSC-CTS
+# TNPSC CTS — Mechanical Engineering Practice Portal
 
-Mobile-first, Testbook-style practice platform for TNPSC Combined Technical Services (Mechanical Engineering).
+A mobile-first, syllabus-led practice portal for TNPSC Combined Technical Services (Mechanical Engineering).
 
-## Reusable learning and test hierarchy
+## Learning structure
 
 **Exam → Paper → Unit → Chapter → Subtopic → Practice Set**
 
-This hierarchy is data-driven. The app reads the unit registry from `data/units.json`, loads each unit's syllabus catalog, and resolves question banks by unit and subtopic ID. Adding another unit should require adding its catalog and one registry entry; the same screens and test flow are reused.
+The interface is data-driven. The unit registry points to a syllabus catalog, and each subtopic resolves to its own question-bank file.
 
-## Independent question-bank rules
+## User journey
 
-- Every subtopic is independently selectable and owns a separate question bank.
+1. Open a syllabus unit from the unit dashboard.
+2. Browse its chapters or search by chapter/subtopic name.
+3. Open one subtopic. Previous/Next topic navigation is available without combining question banks.
+4. Choose an independent Practice Set or the separate Previous-Year Questions (PYQs) collection.
+5. Complete the session using the question navigator, answer options, Clear response, Mark for review, Previous and Save & Next.
+6. Submit to view score, accuracy, correct/incorrect/unanswered totals, and question-wise explanations.
+7. Return to the subtopic, review incorrect responses, or inspect a saved attempt from history.
+
+Home, Back and clickable breadcrumbs are available throughout the learning flow. Leaving an active session asks for confirmation so responses are not discarded unintentionally.
+
+## Question-bank rules
+
+- Every subtopic is independently selectable and owns its own question bank.
 - Subtopic practice never mixes questions from other subtopics.
-- Each practice set contains **30 questions by default**. This is a default set size, not a cap; add as many sets and questions as needed.
-- Genuine/verified PYQs are stored in a separate `pyq_sets` collection, distinct from newly written practice questions.
-- Chapter, unit and full-syllabus mock tests are separate modes and may mix questions only when explicitly curated for those tests.
-- Progress and attempt history are keyed by subtopic ID and stored locally in the browser.
-
-## Testbook-style user flow
-
-1. Select a unit from the unit dashboard.
-2. Open a chapter and select an individual subtopic.
-3. Choose a practice set or a separate PYQ set.
-4. Attempt questions with four options, question palette, previous/next, clear response and mark-for-review.
-5. Submit and review score, accuracy, correct answers and explanations.
-6. Return to the same subtopic to continue practice and track attempts.
-
-The interface is responsive for mobile and desktop. A timer is shown when a set defines `duration_minutes`.
+- A practice set contains **30 questions by default**. This is not a maximum; additional sets and questions can be added without a fixed limit.
+- Verified Previous-Year Questions are stored separately in `pyq_sets`. Newly authored practice questions must not be labelled as PYQs.
+- Unit-level and full-syllabus mock tests should only be exposed when curated mixed sets and their complete test flow are implemented.
+- Each question has four options and a zero-based correct-answer index (0–3). Explanations and source/year details should be provided when verified.
 
 ## Data layout
 
@@ -40,11 +41,9 @@ data/
       <subtopic-id>.json
 ```
 
-Each question bank file belongs to exactly one subtopic. Follow `data/question-bank.schema.json`. Example path:
+Each bank file belongs to exactly one unit and one subtopic. Follow `data/question-bank.schema.json`.
 
-`data/question-banks/unit-x/work-study-introduction-definition-objectives-and-scope-of-work-study.json`
-
-Question bank file structure:
+Example:
 
 ```json
 {
@@ -70,18 +69,25 @@ Question bank file structure:
 }
 ```
 
-Use four options and a zero-based correct-answer index (0–3). Add a question's source/year when known. Do not label generated or adapted questions as PYQs. Only publish questions after checking the answer and explanation.
+## Current implementation status
 
-## Current status
-
-- Unit X catalog: available, with independently listed subtopics.
-- Generic dashboard and Testbook-style test flow: implemented.
-- Unit registry: currently includes Unit X; future units can be added without changing the UI.
-- Question banks: empty until verified MCQs are added. Empty banks are deliberately shown as "being prepared"; no fabricated questions are served.
-- Some higher-level mixed mock/review features are staged for later expansion.
+- Professional responsive dashboard and syllabus navigation.
+- Search across chapter and subtopic names.
+- Unit X catalog: 11 chapters and 158 independently selectable subtopics.
+- Sequential Previous/Next topic navigation.
+- Separate Practice and PYQ set sections.
+- Test session with question navigator, timer when configured, response clearing, review marks, and submit confirmation.
+- Result summary with question-wise answer and explanation review.
+- Incorrect-response review and detailed saved attempt history.
+- Progress and attempt snapshots saved locally in the browser using `localStorage`.
+- Unit registry currently contains Unit X only.
+- **Question-bank files have not yet been published.** Empty states are intentional; the platform does not generate or mislabel questions as verified PYQs.
+- Unit mock tests are not shown until a curated, working unit mock flow is available.
 
 ## GitHub Pages
 
 Repository: https://github.com/Veera0901/TNPSC-CTS
 
-Enable GitHub Pages from the `main` branch and repository root. The app uses relative paths and fetches the catalog and question banks from the repository.
+Published site: https://veera0901.github.io/TNPSC-CTS/
+
+The application uses relative paths to load registry, catalog and question-bank JSON files.
