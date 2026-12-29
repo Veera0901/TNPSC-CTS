@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes gravity chute driving force?",
           "options": [
             "component of gravity along an inclined surface",
-            "powered helical screw",
-            "chain drive",
-            "hydraulic ram"
+            "free-flowing material or robust packages compatible with surface",
+            "slope, liners, baffles or braking sections",
+            "friction between package and chute surface"
           ],
           "answer": 0,
           "explanation": "Component of gravity along an inclined surface. This is the relevant material-handling concept for gravity chute driving force.",
@@ -24,10 +24,10 @@
           "id": "mh-chutes-002",
           "question": "Which statement correctly describes chute slope?",
           "options": [
-            "must stop all movement",
-            "must increase adhesion",
+            "free-flowing material or robust packages compatible with surface",
+            "slope, liners, baffles or braking sections",
             "must overcome resistance and maintain reliable flow",
-            "must eliminate outlet"
+            "friction between package and chute surface"
           ],
           "answer": 2,
           "explanation": "Must overcome resistance and maintain reliable flow. This is the relevant material-handling concept for chute slope.",
@@ -37,10 +37,10 @@
           "id": "mh-chutes-003",
           "question": "Which statement correctly describes suitable chute material?",
           "options": [
-            "sticky material",
+            "slope, liners, baffles or braking sections",
             "free-flowing material or robust packages compatible with surface",
-            "fragile impact-sensitive components",
-            "material moving uphill"
+            "friction between package and chute surface",
+            "impact or accumulation of discharged material"
           ],
           "answer": 1,
           "explanation": "Free-flowing material or robust packages compatible with surface. This is the relevant material-handling concept for suitable chute material.",
@@ -50,9 +50,9 @@
           "id": "mh-chutes-004",
           "question": "Which statement correctly describes excessive chute slope?",
           "options": [
-            "causes no movement",
-            "reduces acceleration",
-            "automatically balances loads",
+            "slope, liners, baffles or braking sections",
+            "friction between package and chute surface",
+            "impact or accumulation of discharged material",
             "can cause high speed and impact damage"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-chutes-005",
           "question": "Which statement correctly describes discharge speed control?",
           "options": [
-            "increase height without analysis",
-            "remove side guides",
+            "friction between package and chute surface",
+            "impact or accumulation of discharged material",
             "slope, liners, baffles or braking sections",
-            "reduce outlet support"
+            "adhesion and cohesion impede flow"
           ],
           "answer": 2,
           "explanation": "Slope, liners, baffles or braking sections. This is the relevant material-handling concept for discharge speed control.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes spiral chute?",
           "options": [
             "descends through a height with limited floor space",
-            "elevates material vertically",
-            "lifts by hook",
-            "stores pallets"
+            "friction between package and chute surface",
+            "impact or accumulation of discharged material",
+            "adhesion and cohesion impede flow"
           ],
           "answer": 0,
           "explanation": "Descends through a height with limited floor space. This is the relevant material-handling concept for spiral chute.",
@@ -89,9 +89,9 @@
           "id": "mh-chutes-007",
           "question": "Which statement correctly describes sliding resistance?",
           "options": [
-            "operator job title",
-            "invoice number",
-            "annual sales value",
+            "impact or accumulation of discharged material",
+            "adhesion and cohesion impede flow",
+            "uses elevation difference instead of continuous powered drive",
             "friction between package and chute surface"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-chutes-008",
           "question": "Which statement correctly describes gravity roller conveyor?",
           "options": [
-            "uses only smooth inclined plate",
+            "impact or accumulation of discharged material",
             "supports unit loads on rollers",
-            "uses screw flight",
-            "lifts vertically"
+            "adhesion and cohesion impede flow",
+            "uses elevation difference instead of continuous powered drive"
           ],
           "answer": 1,
           "explanation": "Supports unit loads on rollers. This is the relevant material-handling concept for gravity roller conveyor.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes chute outlet hazard?",
           "options": [
             "impact or accumulation of discharged material",
-            "reduced gravity",
-            "absence of flow",
-            "lower stock valuation"
+            "adhesion and cohesion impede flow",
+            "uses elevation difference instead of continuous powered drive",
+            "controls impact, accumulation and safe removal"
           ],
           "answer": 0,
           "explanation": "Impact or accumulation of discharged material. This is the relevant material-handling concept for chute outlet hazard.",
@@ -128,10 +128,10 @@
           "id": "mh-chutes-010",
           "question": "Which statement correctly describes side containment?",
           "options": [
-            "remove edge protection",
-            "increase slope without limit",
+            "adhesion and cohesion impede flow",
+            "uses elevation difference instead of continuous powered drive",
             "provide suitable guides and edges",
-            "undersize chute"
+            "controls impact, accumulation and safe removal"
           ],
           "answer": 2,
           "explanation": "Provide suitable guides and edges. This is the relevant material-handling concept for side containment.",
@@ -141,10 +141,10 @@
           "id": "mh-chutes-011",
           "question": "Which statement correctly describes damp cohesive powder jam?",
           "options": [
-            "forklift capacity",
+            "uses elevation difference instead of continuous powered drive",
             "adhesion and cohesion impede flow",
-            "missing pallet",
-            "low stock value"
+            "controls impact, accumulation and safe removal",
+            "must overcome resistance and maintain reliable flow"
           ],
           "answer": 1,
           "explanation": "Adhesion and cohesion impede flow. This is the relevant material-handling concept for damp cohesive powder jam.",
@@ -154,9 +154,9 @@
           "id": "mh-chutes-012",
           "question": "Which statement correctly describes flow improvement?",
           "options": [
-            "narrow chute without analysis",
-            "increase roughness arbitrarily",
-            "block outlet",
+            "uses elevation difference instead of continuous powered drive",
+            "controls impact, accumulation and safe removal",
+            "must overcome resistance and maintain reliable flow",
             "select suitable liner or engineered flow aid after material assessment"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-chutes-013",
           "question": "Which statement correctly describes gravity system energy?",
           "options": [
-            "uses larger motor",
+            "controls impact, accumulation and safe removal",
             "uses elevation difference instead of continuous powered drive",
-            "requires powered hoist at every point",
-            "uses compressed air"
+            "must overcome resistance and maintain reliable flow",
+            "can cause high speed and impact damage"
           ],
           "answer": 1,
           "explanation": "Uses elevation difference instead of continuous powered drive. This is the relevant material-handling concept for gravity system energy.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes gravity system limitation?",
           "options": [
             "requires suitable elevation difference and route",
-            "moves any material uphill",
-            "requires no layout planning",
-            "guarantees constant speed"
+            "controls impact, accumulation and safe removal",
+            "must overcome resistance and maintain reliable flow",
+            "can cause high speed and impact damage"
           ],
           "answer": 0,
           "explanation": "Requires suitable elevation difference and route. This is the relevant material-handling concept for gravity system limitation.",
@@ -193,10 +193,10 @@
           "id": "mh-chutes-015",
           "question": "Which statement correctly describes receiving-zone design?",
           "options": [
-            "increases uncontrolled pile height",
-            "obstructs inspection",
+            "must overcome resistance and maintain reliable flow",
+            "can cause high speed and impact damage",
             "controls impact, accumulation and safe removal",
-            "eliminates guarding"
+            "descends through a height with limited floor space"
           ],
           "answer": 2,
           "explanation": "Controls impact, accumulation and safe removal. This is the relevant material-handling concept for receiving-zone design.",
@@ -206,9 +206,9 @@
           "id": "mh-chutes-016",
           "question": "In a material-handling system, what is the appropriate understanding of gravity chute driving force?",
           "options": [
-            "powered helical screw",
-            "chain drive",
-            "hydraulic ram",
+            "must overcome resistance and maintain reliable flow",
+            "can cause high speed and impact damage",
+            "descends through a height with limited floor space",
             "component of gravity along an inclined surface"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of chute slope?",
           "options": [
             "must overcome resistance and maintain reliable flow",
-            "must stop all movement",
-            "must increase adhesion",
-            "must eliminate outlet"
+            "can cause high speed and impact damage",
+            "descends through a height with limited floor space",
+            "supports unit loads on rollers"
           ],
           "answer": 0,
           "explanation": "Must overcome resistance and maintain reliable flow. This is the relevant material-handling concept for chute slope.",
@@ -232,10 +232,10 @@
           "id": "mh-chutes-018",
           "question": "In a material-handling system, what is the appropriate understanding of suitable chute material?",
           "options": [
-            "sticky material",
+            "can cause high speed and impact damage",
             "free-flowing material or robust packages compatible with surface",
-            "fragile impact-sensitive components",
-            "material moving uphill"
+            "descends through a height with limited floor space",
+            "supports unit loads on rollers"
           ],
           "answer": 1,
           "explanation": "Free-flowing material or robust packages compatible with surface. This is the relevant material-handling concept for suitable chute material.",
@@ -245,9 +245,9 @@
           "id": "mh-chutes-019",
           "question": "In a material-handling system, what is the appropriate understanding of excessive chute slope?",
           "options": [
-            "causes no movement",
-            "reduces acceleration",
-            "automatically balances loads",
+            "descends through a height with limited floor space",
+            "supports unit loads on rollers",
+            "provide suitable guides and edges",
             "can cause high speed and impact damage"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-chutes-020",
           "question": "In a material-handling system, what is the appropriate understanding of discharge speed control?",
           "options": [
-            "increase height without analysis",
-            "remove side guides",
+            "descends through a height with limited floor space",
+            "supports unit loads on rollers",
             "slope, liners, baffles or braking sections",
-            "reduce outlet support"
+            "provide suitable guides and edges"
           ],
           "answer": 2,
           "explanation": "Slope, liners, baffles or braking sections. This is the relevant material-handling concept for discharge speed control.",
@@ -271,10 +271,10 @@
           "id": "mh-chutes-021",
           "question": "In a material-handling system, what is the appropriate understanding of spiral chute?",
           "options": [
-            "elevates material vertically",
+            "supports unit loads on rollers",
             "descends through a height with limited floor space",
-            "lifts by hook",
-            "stores pallets"
+            "provide suitable guides and edges",
+            "select suitable liner or engineered flow aid after material assessment"
           ],
           "answer": 1,
           "explanation": "Descends through a height with limited floor space. This is the relevant material-handling concept for spiral chute.",
@@ -285,9 +285,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of sliding resistance?",
           "options": [
             "friction between package and chute surface",
-            "operator job title",
-            "invoice number",
-            "annual sales value"
+            "supports unit loads on rollers",
+            "provide suitable guides and edges",
+            "select suitable liner or engineered flow aid after material assessment"
           ],
           "answer": 0,
           "explanation": "Friction between package and chute surface. This is the relevant material-handling concept for sliding resistance.",
@@ -297,10 +297,10 @@
           "id": "mh-chutes-023",
           "question": "In a material-handling system, what is the appropriate understanding of gravity roller conveyor?",
           "options": [
-            "uses only smooth inclined plate",
-            "uses screw flight",
+            "provide suitable guides and edges",
+            "select suitable liner or engineered flow aid after material assessment",
             "supports unit loads on rollers",
-            "lifts vertically"
+            "requires suitable elevation difference and route"
           ],
           "answer": 2,
           "explanation": "Supports unit loads on rollers. This is the relevant material-handling concept for gravity roller conveyor.",
@@ -310,9 +310,9 @@
           "id": "mh-chutes-024",
           "question": "In a material-handling system, what is the appropriate understanding of chute outlet hazard?",
           "options": [
-            "reduced gravity",
-            "absence of flow",
-            "lower stock valuation",
+            "provide suitable guides and edges",
+            "select suitable liner or engineered flow aid after material assessment",
+            "requires suitable elevation difference and route",
             "impact or accumulation of discharged material"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-chutes-025",
           "question": "In a material-handling system, what is the appropriate understanding of side containment?",
           "options": [
-            "remove edge protection",
-            "increase slope without limit",
+            "select suitable liner or engineered flow aid after material assessment",
+            "requires suitable elevation difference and route",
             "provide suitable guides and edges",
-            "undersize chute"
+            "component of gravity along an inclined surface"
           ],
           "answer": 2,
           "explanation": "Provide suitable guides and edges. This is the relevant material-handling concept for side containment.",
@@ -336,10 +336,10 @@
           "id": "mh-chutes-026",
           "question": "In a material-handling system, what is the appropriate understanding of damp cohesive powder jam?",
           "options": [
-            "forklift capacity",
+            "select suitable liner or engineered flow aid after material assessment",
             "adhesion and cohesion impede flow",
-            "missing pallet",
-            "low stock value"
+            "requires suitable elevation difference and route",
+            "component of gravity along an inclined surface"
           ],
           "answer": 1,
           "explanation": "Adhesion and cohesion impede flow. This is the relevant material-handling concept for damp cohesive powder jam.",
@@ -350,9 +350,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of flow improvement?",
           "options": [
             "select suitable liner or engineered flow aid after material assessment",
-            "narrow chute without analysis",
-            "increase roughness arbitrarily",
-            "block outlet"
+            "requires suitable elevation difference and route",
+            "component of gravity along an inclined surface",
+            "free-flowing material or robust packages compatible with surface"
           ],
           "answer": 0,
           "explanation": "Select suitable liner or engineered flow aid after material assessment. This is the relevant material-handling concept for flow improvement.",
@@ -362,9 +362,9 @@
           "id": "mh-chutes-028",
           "question": "In a material-handling system, what is the appropriate understanding of gravity system energy?",
           "options": [
-            "uses larger motor",
-            "requires powered hoist at every point",
-            "uses compressed air",
+            "requires suitable elevation difference and route",
+            "component of gravity along an inclined surface",
+            "free-flowing material or robust packages compatible with surface",
             "uses elevation difference instead of continuous powered drive"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-chutes-029",
           "question": "In a material-handling system, what is the appropriate understanding of gravity system limitation?",
           "options": [
-            "moves any material uphill",
+            "component of gravity along an inclined surface",
             "requires suitable elevation difference and route",
-            "requires no layout planning",
-            "guarantees constant speed"
+            "free-flowing material or robust packages compatible with surface",
+            "slope, liners, baffles or braking sections"
           ],
           "answer": 1,
           "explanation": "Requires suitable elevation difference and route. This is the relevant material-handling concept for gravity system limitation.",
@@ -388,10 +388,10 @@
           "id": "mh-chutes-030",
           "question": "In a material-handling system, what is the appropriate understanding of receiving-zone design?",
           "options": [
-            "increases uncontrolled pile height",
-            "obstructs inspection",
+            "component of gravity along an inclined surface",
+            "free-flowing material or robust packages compatible with surface",
             "controls impact, accumulation and safe removal",
-            "eliminates guarding"
+            "slope, liners, baffles or braking sections"
           ],
           "answer": 2,
           "explanation": "Controls impact, accumulation and safe removal. This is the relevant material-handling concept for receiving-zone design.",
