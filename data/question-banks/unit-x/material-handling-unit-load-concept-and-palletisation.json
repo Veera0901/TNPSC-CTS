@@ -9,392 +9,392 @@
       "questions": [
         {
           "id": "mh-unitload-001",
-          "question": "A unit load is:",
+          "question": "Which statement correctly describes unit load?",
           "options": [
-            "A group of items arranged and secured for handling as one load",
-            "A single item that cannot be grouped",
-            "The maximum annual demand",
-            "A type of overhead crane"
+            "a group of items assembled and handled as one load",
+            "a single item always carried by hand",
+            "maximum crane capacity",
+            "annual production quantity"
           ],
           "answer": 0,
-          "explanation": "A unit load combines items into one handling unit.",
+          "explanation": "A group of items assembled and handled as one load. This is the relevant material-handling concept for unit load.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-002",
-          "question": "The main advantage of unit-load handling is:",
+          "question": "Which statement correctly describes common unit-load device?",
           "options": [
-            "More separate trips for each item",
-            "Higher unpacking frequency",
-            "Fewer individual handling operations",
-            "Elimination of all storage equipment"
+            "lathe chuck",
+            "vernier caliper",
+            "pallet",
+            "route card"
           ],
           "answer": 2,
-          "explanation": "Grouping items reduces repeated handling.",
+          "explanation": "Pallet. This is the relevant material-handling concept for common unit-load device.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-003",
-          "question": "A pallet is primarily used to:",
+          "question": "Which statement correctly describes palletisation benefit?",
           "options": [
-            "Measure conveyor speed",
-            "Support a load for lifting, movement and storage",
-            "Control machine temperature",
-            "Determine production sequence"
+            "increase separate lifts",
+            "reduce individual handling and enable mechanised movement",
+            "eliminate load stability",
+            "increase unpacking damage"
           ],
           "answer": 1,
-          "explanation": "A pallet provides a stable base for handling and storage.",
+          "explanation": "Reduce individual handling and enable mechanised movement. This is the relevant material-handling concept for palletisation benefit.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-004",
-          "question": "Which factor is important when designing a unit load?",
+          "question": "Which statement correctly describes stable pallet stacking?",
           "options": [
-            "Only the product's selling price",
-            "Only the colour of the wrapping",
-            "The operator's shift length",
-            "Load stability and compatibility with handling equipment"
+            "place heaviest packages at the top",
+            "allow excessive overhang",
+            "leave packages unsecured",
+            "distribute weight and maintain a stable centre of gravity"
           ],
           "answer": 3,
-          "explanation": "The load must remain stable and fit the equipment.",
+          "explanation": "Distribute weight and maintain a stable centre of gravity. This is the relevant material-handling concept for stable pallet stacking.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-005",
-          "question": "Palletisation can improve:",
+          "question": "Which statement correctly describes pallet handling equipment?",
           "options": [
-            "Material deterioration by design",
-            "The need for every item to be moved separately",
-            "Handling speed and compatibility across storage and transport",
-            "The number of manual lifts"
+            "screw conveyor",
+            "bucket elevator",
+            "forklift truck",
+            "gravity chute"
           ],
           "answer": 2,
-          "explanation": "Pallets enable mechanised movement of grouped goods.",
+          "explanation": "Forklift truck. This is the relevant material-handling concept for pallet handling equipment.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-006",
-          "question": "Which is a limitation of excessively large unit loads?",
+          "question": "Which statement correctly describes unit-load sizing?",
           "options": [
-            "They may exceed equipment capacity or reduce manoeuvrability",
-            "They always reduce storage density",
-            "They cannot be secured",
-            "They eliminate load stability concerns"
+            "match load dimensions and mass to equipment and storage limits",
+            "exceed rated capacity",
+            "use unstable packages",
+            "block operator visibility"
           ],
           "answer": 0,
-          "explanation": "Oversized loads can exceed rated capacity or obstruct aisles.",
+          "explanation": "Match load dimensions and mass to equipment and storage limits. This is the relevant material-handling concept for unit-load sizing.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-007",
-          "question": "A two-way pallet permits fork entry from:",
+          "question": "Which statement correctly describes oversized unit-load limitation?",
           "options": [
-            "All four sides",
-            "One side only",
-            "No side",
-            "Two opposite sides"
+            "automatic reduction in storage needs",
+            "elimination of equipment requirements",
+            "guaranteed lower damage",
+            "reduced flexibility and difficulty handling partial quantities"
           ],
           "answer": 3,
-          "explanation": "Two-way pallets have fork openings on two opposing sides.",
+          "explanation": "Reduced flexibility and difficulty handling partial quantities. This is the relevant material-handling concept for oversized unit-load limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-008",
-          "question": "A four-way pallet provides:",
+          "question": "Which statement correctly describes warehouse benefit?",
           "options": [
-            "Fork access from one side only",
-            "Fork access from all four sides",
-            "No fork access",
-            "Only overhead lifting access"
+            "remove all aisle requirements",
+            "faster loading, unloading and rack storage",
+            "make all goods identical",
+            "eliminate inventory records"
           ],
           "answer": 1,
-          "explanation": "Four-way entry improves approach flexibility.",
+          "explanation": "Faster loading, unloading and rack storage. This is the relevant material-handling concept for warehouse benefit.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-009",
-          "question": "Which material is commonly used to make pallets?",
+          "question": "Which statement correctly describes stacking check?",
           "options": [
-            "Wood, plastic or metal",
-            "Only glass",
-            "Only paper",
-            "Only rubber"
+            "package compressive strength and stacking pattern",
+            "operator's age",
+            "supplier logo",
+            "invoice font"
           ],
           "answer": 0,
-          "explanation": "Pallets are commonly made from wood, plastic or metal.",
+          "explanation": "Package compressive strength and stacking pattern. This is the relevant material-handling concept for stacking check.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-010",
-          "question": "Which method helps secure goods on a pallet?",
+          "question": "Which statement correctly describes stretch wrapping?",
           "options": [
-            "Leaving the load loose",
-            "Stacking heavy items on an unsupported edge",
-            "Stretch wrapping or strapping",
-            "Removing corner support"
+            "increase product mass",
+            "replace pallet deck",
+            "restrain packages and reduce load shifting",
+            "measure load centre"
           ],
           "answer": 2,
-          "explanation": "Wrapping and strapping restrain goods during movement.",
+          "explanation": "Restrain packages and reduce load shifting. This is the relevant material-handling concept for stretch wrapping.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-011",
-          "question": "The load centre of gravity should ideally be:",
+          "question": "Which statement correctly describes fork entry?",
           "options": [
-            "High and outside the pallet edge",
-            "Low and appropriately centred within the support footprint",
-            "Unrelated to the pallet base",
-            "Shifted to one corner"
+            "seal all access openings",
+            "provide adequate fork openings and clearance",
+            "use an unsupported flexible deck",
+            "make the base uneven"
           ],
           "answer": 1,
-          "explanation": "A low, centred centre of gravity improves stability.",
+          "explanation": "Provide adequate fork openings and clearance. This is the relevant material-handling concept for fork entry.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-012",
-          "question": "Which issue can arise from poor pallet condition?",
+          "question": "Which statement correctly describes load centre effect?",
           "options": [
-            "Automatic increase in pallet life",
-            "Lower risk during lifting",
-            "Improved load distribution",
-            "Load collapse, product damage or handling accidents"
+            "determine annual demand",
+            "determine pallet colour",
+            "determine purchase price",
+            "influence forklift stability and rated capacity"
           ],
           "answer": 3,
-          "explanation": "Damaged pallets may fail under load.",
+          "explanation": "Influence forklift stability and rated capacity. This is the relevant material-handling concept for load centre effect.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-013",
-          "question": "A pallet load must be compatible with:",
+          "question": "Which statement correctly describes pallet inspection?",
           "options": [
-            "Only the supplier's logo",
-            "Pallet dimensions, rated capacity, fork spacing and storage clearances",
-            "Only annual inventory value",
-            "Only product colour"
+            "use cracked boards for heavy loads",
+            "remove damaged pallets from service",
+            "exceed rated capacity",
+            "ignore loose fasteners"
           ],
           "answer": 1,
-          "explanation": "Physical and capacity compatibility is essential.",
+          "explanation": "Remove damaged pallets from service. This is the relevant material-handling concept for pallet inspection.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-014",
-          "question": "Which is a likely benefit of standard pallet dimensions?",
+          "question": "Which statement correctly describes unit-load suitability?",
           "options": [
-            "Interoperability between handling, storage and transport systems",
-            "Need for more customised forks",
-            "Reduced compatibility",
-            "More manual repacking"
+            "repeated movement of compatible small packages",
+            "unique items handled once",
+            "goods that cannot be safely grouped",
+            "negligible handling volume"
           ],
           "answer": 0,
-          "explanation": "Standard dimensions support common interfaces.",
+          "explanation": "Repeated movement of compatible small packages. This is the relevant material-handling concept for unit-load suitability.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-015",
-          "question": "Which statement about unit loads is correct?",
+          "question": "Which statement correctly describes pallet standardisation?",
           "options": [
-            "A unit load can exceed rated capacity if travel is slow",
-            "Unit loads eliminate the need for securing",
-            "The unit load should be stable and within equipment capacity",
-            "Unit loads are always the same size"
+            "require different size for every item",
+            "remove load limits",
+            "improve compatibility with forks, racks and transport equipment",
+            "make rack dimensions irrelevant"
           ],
           "answer": 2,
-          "explanation": "Safe unit-load design considers stability and rated capacity.",
+          "explanation": "Improve compatibility with forks, racks and transport equipment. This is the relevant material-handling concept for pallet standardisation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-016",
-          "question": "A pallet carries 800 kg of goods and the pallet itself weighs 25 kg. Total lifted mass is:",
+          "question": "In a material-handling system, what is the appropriate understanding of unit load?",
           "options": [
-            "775 kg",
-            "800 kg",
-            "850 kg",
-            "825 kg"
+            "a single item always carried by hand",
+            "maximum crane capacity",
+            "annual production quantity",
+            "a group of items assembled and handled as one load"
           ],
           "answer": 3,
-          "explanation": "Total lifted mass includes goods plus pallet: 800+25=825 kg.",
+          "explanation": "A group of items assembled and handled as one load. This is the relevant material-handling concept for unit load.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-017",
-          "question": "Why should pallet mass be included in lifting calculations?",
+          "question": "In a material-handling system, what is the appropriate understanding of common unit-load device?",
           "options": [
-            "The handling equipment supports the pallet and goods together",
-            "Pallet mass is never lifted",
-            "Only product value matters",
-            "Pallet mass reduces the load on forks"
+            "pallet",
+            "lathe chuck",
+            "vernier caliper",
+            "route card"
           ],
           "answer": 0,
-          "explanation": "The equipment carries the pallet, packaging and contents.",
+          "explanation": "Pallet. This is the relevant material-handling concept for common unit-load device.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-018",
-          "question": "Which loading arrangement is generally preferable?",
+          "question": "In a material-handling system, what is the appropriate understanding of palletisation benefit?",
           "options": [
-            "Heavy items at one unsupported edge",
-            "Heavy items low with weight distributed evenly",
-            "All mass concentrated at one corner",
-            "Unsecured layers with gaps"
+            "increase separate lifts",
+            "reduce individual handling and enable mechanised movement",
+            "eliminate load stability",
+            "increase unpacking damage"
           ],
           "answer": 1,
-          "explanation": "Low, evenly distributed loading improves stability.",
+          "explanation": "Reduce individual handling and enable mechanised movement. This is the relevant material-handling concept for palletisation benefit.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-019",
-          "question": "What is overhang in pallet loading?",
+          "question": "In a material-handling system, what is the appropriate understanding of stable pallet stacking?",
           "options": [
-            "Goods fully contained within the footprint",
-            "A pallet with four-way entry",
-            "The pallet's tare mass",
-            "Goods extending beyond the pallet footprint"
+            "place heaviest packages at the top",
+            "allow excessive overhang",
+            "leave packages unsecured",
+            "distribute weight and maintain a stable centre of gravity"
           ],
           "answer": 3,
-          "explanation": "Overhang occurs when goods project beyond pallet edges.",
+          "explanation": "Distribute weight and maintain a stable centre of gravity. This is the relevant material-handling concept for stable pallet stacking.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-020",
-          "question": "Which is a risk of excessive pallet overhang?",
+          "question": "In a material-handling system, what is the appropriate understanding of pallet handling equipment?",
           "options": [
-            "Automatic increase in rated capacity",
-            "Improved rack clearance",
-            "Damage to goods and reduced load stability",
-            "Reduced chance of snagging"
+            "screw conveyor",
+            "bucket elevator",
+            "forklift truck",
+            "gravity chute"
           ],
           "answer": 2,
-          "explanation": "Overhang exposes goods to impact and can compromise stability.",
+          "explanation": "Forklift truck. This is the relevant material-handling concept for pallet handling equipment.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-021",
-          "question": "Which pallet feature is important for rack storage?",
+          "question": "In a material-handling system, what is the appropriate understanding of unit-load sizing?",
           "options": [
-            "Colour matching the floor",
-            "Structural strength compatible with rack-beam support",
-            "Low price regardless of capacity",
-            "No bottom support"
+            "exceed rated capacity",
+            "match load dimensions and mass to equipment and storage limits",
+            "use unstable packages",
+            "block operator visibility"
           ],
           "answer": 1,
-          "explanation": "Rack pallets must safely span beam spacing and carry the load.",
+          "explanation": "Match load dimensions and mass to equipment and storage limits. This is the relevant material-handling concept for unit-load sizing.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-022",
-          "question": "A unit load is 1.2 m long and 1.0 m wide. Its footprint area is:",
+          "question": "In a material-handling system, what is the appropriate understanding of oversized unit-load limitation?",
           "options": [
-            "1.2 m²",
-            "0.8 m²",
-            "1.0 m²",
-            "2.2 m²"
+            "reduced flexibility and difficulty handling partial quantities",
+            "automatic reduction in storage needs",
+            "elimination of equipment requirements",
+            "guaranteed lower damage"
           ],
           "answer": 0,
-          "explanation": "Area=1.2×1.0=1.2 m².",
+          "explanation": "Reduced flexibility and difficulty handling partial quantities. This is the relevant material-handling concept for oversized unit-load limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-023",
-          "question": "Which practice helps prevent unit-load damage during forklift handling?",
+          "question": "In a material-handling system, what is the appropriate understanding of warehouse benefit?",
           "options": [
-            "Lift with fork tips only",
-            "Travel with the load raised high",
-            "Insert forks fully and keep the load stable",
-            "Turn sharply with an unsecured load"
+            "remove all aisle requirements",
+            "make all goods identical",
+            "faster loading, unloading and rack storage",
+            "eliminate inventory records"
           ],
           "answer": 2,
-          "explanation": "Full fork engagement and stable positioning reduce slipping and impact.",
+          "explanation": "Faster loading, unloading and rack storage. This is the relevant material-handling concept for warehouse benefit.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-024",
-          "question": "Which load may need special support before palletisation?",
+          "question": "In a material-handling system, what is the appropriate understanding of stacking check?",
           "options": [
-            "Uniform cartons with stable bases",
-            "Wrapped bags with stable bases",
-            "Standard boxes with even weight",
-            "Long flexible sections that can sag or roll"
+            "operator's age",
+            "supplier logo",
+            "invoice font",
+            "package compressive strength and stacking pattern"
           ],
           "answer": 3,
-          "explanation": "Long flexible or rolling items may need cradles or racks.",
+          "explanation": "Package compressive strength and stacking pattern. This is the relevant material-handling concept for stacking check.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-025",
-          "question": "Which factor can limit pallet stacking height?",
+          "question": "In a material-handling system, what is the appropriate understanding of stretch wrapping?",
           "options": [
-            "Only pallet colour",
-            "Only supplier count",
-            "Load strength, stability, headroom and fire-safety requirements",
-            "Only annual purchase budget"
+            "increase product mass",
+            "replace pallet deck",
+            "restrain packages and reduce load shifting",
+            "measure load centre"
           ],
           "answer": 2,
-          "explanation": "Stack height is constrained by structural and building safety.",
+          "explanation": "Restrain packages and reduce load shifting. This is the relevant material-handling concept for stretch wrapping.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-026",
-          "question": "A pallet collar is used to:",
+          "question": "In a material-handling system, what is the appropriate understanding of fork entry?",
           "options": [
-            "Increase forklift engine power",
-            "Create a retaining wall around a pallet load",
-            "Measure pallet moisture",
-            "Replace all load restraints"
+            "seal all access openings",
+            "provide adequate fork openings and clearance",
+            "use an unsupported flexible deck",
+            "make the base uneven"
           ],
           "answer": 1,
-          "explanation": "Collars contain items and form a reusable box-like load.",
+          "explanation": "Provide adequate fork openings and clearance. This is the relevant material-handling concept for fork entry.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-027",
-          "question": "A slip sheet may be selected to:",
+          "question": "In a material-handling system, what is the appropriate understanding of load centre effect?",
           "options": [
-            "Reduce tare weight where compatible push-pull equipment is available",
-            "Provide rigid fork entry for any forklift",
-            "Increase pallet mass",
-            "Avoid all special attachments"
+            "influence forklift stability and rated capacity",
+            "determine annual demand",
+            "determine pallet colour",
+            "determine purchase price"
           ],
           "answer": 0,
-          "explanation": "Slip sheets reduce tare and cube but require compatible attachments.",
+          "explanation": "Influence forklift stability and rated capacity. This is the relevant material-handling concept for load centre effect.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-028",
-          "question": "The principal purpose of unit-load standardisation is to:",
+          "question": "In a material-handling system, what is the appropriate understanding of pallet inspection?",
           "options": [
-            "Make every product identical",
-            "Increase load instability",
-            "Prevent mechanised handling",
-            "Improve compatibility and reduce handling variation"
+            "use cracked boards for heavy loads",
+            "exceed rated capacity",
+            "ignore loose fasteners",
+            "remove damaged pallets from service"
           ],
           "answer": 3,
-          "explanation": "Standardised dimensions simplify equipment, storage and transport.",
+          "explanation": "Remove damaged pallets from service. This is the relevant material-handling concept for pallet inspection.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-029",
-          "question": "Which check should be made before lifting a palletised load?",
+          "question": "In a material-handling system, what is the appropriate understanding of unit-load suitability?",
           "options": [
-            "Check only pallet colour",
-            "Confirm load security, pallet condition, mass and equipment capacity",
-            "Assume wrapping guarantees safety",
-            "Ignore centre of gravity"
+            "unique items handled once",
+            "repeated movement of compatible small packages",
+            "goods that cannot be safely grouped",
+            "negligible handling volume"
           ],
           "answer": 1,
-          "explanation": "Pre-lift checks confirm load and equipment suitability.",
+          "explanation": "Repeated movement of compatible small packages. This is the relevant material-handling concept for unit-load suitability.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "mh-unitload-030",
-          "question": "A 600 kg payload is placed on a 30 kg pallet. If equipment capacity is 650 kg, the remaining rated capacity is:",
+          "question": "In a material-handling system, what is the appropriate understanding of pallet standardisation?",
           "options": [
-            "10 kg",
-            "30 kg",
-            "20 kg",
-            "50 kg"
+            "require different size for every item",
+            "remove load limits",
+            "improve compatibility with forks, racks and transport equipment",
+            "make rack dimensions irrelevant"
           ],
           "answer": 2,
-          "explanation": "Total lifted mass is 630 kg; remaining capacity is 650−630=20 kg.",
+          "explanation": "Improve compatibility with forks, racks and transport equipment. This is the relevant material-handling concept for pallet standardisation.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
