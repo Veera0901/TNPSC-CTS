@@ -12,12 +12,12 @@
           "id": "am-hungarianmethodm-001",
           "question": "A common conversion of a profit matrix for the Hungarian minimisation method is:",
           "options": [
-            "Maximum profit minus each profit entry",
-            "Each entry plus maximum profit",
             "Reciprocal of each profit",
-            "Row sum minus column sum"
+            "Row sum minus column sum",
+            "Maximum profit minus each profit entry",
+            "Each entry plus maximum profit"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "The opportunity-loss matrix preserves the optimal assignment.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "am-hungarianmethodm-002",
           "question": "The largest original profit becomes what after this conversion?",
           "options": [
+            "A prohibited cell",
             "Zero",
             "The largest transformed cost",
-            "A negative value",
-            "A prohibited cell"
+            "A negative value"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Maximum profit minus maximum profit equals zero.",
           "source": "Original practice question; not a verified previous-year question."
         },
