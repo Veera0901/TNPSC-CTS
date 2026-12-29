@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-hml-analysis",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-hml-001",
+          "question": "HML analysis classifies inventory mainly by:",
+          "options": [
+            "Unit price",
+            "Annual consumption value",
+            "Criticality of shortage",
+            "Frequency of issue"
+          ],
+          "answer": 0,
+          "explanation": "HML groups items by their individual unit price into high, medium and low price categories.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-002",
+          "question": "In HML analysis, H stands for:",
+          "options": [
+            "High annual usage",
+            "High movement",
+            "High unit price",
+            "High criticality"
+          ],
+          "answer": 2,
+          "explanation": "H denotes the high unit-price category.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-003",
+          "question": "Which information is essential for HML classification?",
+          "options": [
+            "Annual issue frequency",
+            "Unit price of each item",
+            "Supplier lead-time variability",
+            "Downtime caused by shortage"
+          ],
+          "answer": 1,
+          "explanation": "HML is based on unit price, not annual usage value or criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-004",
+          "question": "An item costs ₹18,000 per unit but is used only twice a year. HML classification is primarily influenced by:",
+          "options": [
+            "Its low issue frequency",
+            "Its annual demand volume",
+            "Its supplier's transport route",
+            "Its high unit price"
+          ],
+          "answer": 3,
+          "explanation": "HML focuses on the price per unit; low usage does not by itself make the unit price low.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-005",
+          "question": "Which item may be classified as H under HML but C under ABC?",
+          "options": [
+            "A cheap washer used in large quantities",
+            "A medium-priced item with high annual value",
+            "A costly component used very rarely",
+            "A fast-moving consumable with low unit price"
+          ],
+          "answer": 2,
+          "explanation": "A high unit-price item with very low usage can have low annual consumption value despite its expensive unit cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-006",
+          "question": "The main purpose of HML analysis is to:",
+          "options": [
+            "Apply control based on the value of an individual unit",
+            "Rank stock by annual rupee consumption",
+            "Identify operational criticality",
+            "Measure the rate of stock movement"
+          ],
+          "answer": 0,
+          "explanation": "HML helps direct purchase authorisation, custody and control according to unit price.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-007",
+          "question": "Which control may be appropriate for H-class items?",
+          "options": [
+            "No records because demand is low",
+            "Automatic replenishment without review",
+            "Control only at the end of the year",
+            "Stricter purchase approval and secure custody"
+          ],
+          "answer": 3,
+          "explanation": "Expensive individual items warrant stronger authorisation, handling and record controls.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-008",
+          "question": "Which statement distinguishes HML from ABC?",
+          "options": [
+            "HML uses movement; ABC uses criticality",
+            "HML uses unit price; ABC uses annual consumption value",
+            "HML uses lead time; ABC uses unit price",
+            "Both are based only on annual consumption value"
+          ],
+          "answer": 1,
+          "explanation": "The classification bases differ: HML ranks individual unit price, while ABC ranks annual usage value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-009",
+          "question": "An item costs ₹4 per unit and is consumed 20,000 units/year. Its HML class is primarily based on:",
+          "options": [
+            "₹4 unit price",
+            "80,000 annual consumption value",
+            "20,000 annual quantity",
+            "The item's reorder point"
+          ],
+          "answer": 0,
+          "explanation": "HML looks at the unit price irrespective of total annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-010",
+          "question": "Which inventory may require a high unit-price control even if the number of units held is small?",
+          "options": [
+            "A low-cost standard washer",
+            "A bulk commodity with low price per unit",
+            "A precision measuring instrument",
+            "A routine cleaning cloth"
+          ],
+          "answer": 2,
+          "explanation": "A costly instrument warrants careful custody and authorisation despite a small quantity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-011",
+          "question": "Which class in HML generally receives the least intensive unit-price-based approval?",
+          "options": [
+            "High",
+            "Low",
+            "Medium",
+            "All three equally"
+          ],
+          "answer": 1,
+          "explanation": "Low-price items can generally be controlled with simpler approval procedures, subject to other risks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-012",
+          "question": "HML thresholds should be:",
+          "options": [
+            "Identical for every industry and time period",
+            "Based on annual demand only",
+            "Based on issue frequency alone",
+            "Set according to the organisation's unit-price distribution and policy"
+          ],
+          "answer": 3,
+          "explanation": "High, medium and low unit-price limits depend on the organisation's purchasing context.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-013",
+          "question": "A ₹25 item is consumed 10,000 units annually. A ₹5,000 item is consumed 5 units annually. Which statement is correct?",
+          "options": [
+            "The ₹25 item must be H under HML because it is used more often",
+            "The ₹5,000 item is higher under HML even though its annual value may be lower",
+            "Both must have the same HML class",
+            "HML classification is determined by annual value"
+          ],
+          "answer": 1,
+          "explanation": "HML compares unit prices: ₹5,000 is far higher per unit than ₹25.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-014",
+          "question": "Which decision can HML analysis support?",
+          "options": [
+            "Whether an expensive item requires restricted issue and physical security",
+            "How frequently an item moves from stores",
+            "Whether an item is vital to safety",
+            "How much annual usage value it represents"
+          ],
+          "answer": 0,
+          "explanation": "Unit-price analysis can guide approval, safeguarding and handling procedures.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-015",
+          "question": "An organisation buys a low-priced item in huge annual quantities. It may be:",
+          "options": [
+            "High in HML but low in ABC by definition",
+            "Vital under VED automatically",
+            "Low in HML but high in ABC",
+            "Non-moving under FSN automatically"
+          ],
+          "answer": 2,
+          "explanation": "A low unit price can still create high annual consumption value when usage is very large.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-016",
+          "question": "Which item is most likely to be M under HML?",
+          "options": [
+            "The highest-priced item in the catalogue",
+            "The lowest-priced consumable",
+            "An item with no issue during the year",
+            "An item whose unit price lies between the established high and low limits"
+          ],
+          "answer": 3,
+          "explanation": "M denotes a medium unit-price band between the defined high and low thresholds.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-017",
+          "question": "Which factor is not the basis of HML classification?",
+          "options": [
+            "Annual usage quantity",
+            "Unit price",
+            "Price per unit",
+            "Individual item cost"
+          ],
+          "answer": 0,
+          "explanation": "Annual usage quantity is combined with unit price in ABC, not used as the basis of HML.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-018",
+          "question": "Why can HML be useful alongside ABC?",
+          "options": [
+            "It replaces the need for unit prices",
+            "It reveals expensive individual units that annual-value ranking may not highlight",
+            "It measures stock criticality",
+            "It measures issue frequency"
+          ],
+          "answer": 1,
+          "explanation": "HML can flag high-value individual units even when their annual consumption value is modest.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-019",
+          "question": "An item is priced at ₹12,000 each. Under HML it would be placed:",
+          "options": [
+            "In the low-price band if annual use is small",
+            "In the medium band regardless of thresholds",
+            "In the vital class automatically",
+            "In the high-price band if that price exceeds the organisation's H threshold"
+          ],
+          "answer": 3,
+          "explanation": "The class follows unit price and the organisation's chosen price boundaries.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-020",
+          "question": "Which is a likely HML control for a very costly spare?",
+          "options": [
+            "Allow unrestricted withdrawal by any user",
+            "Keep no stock record because only one unit exists",
+            "Issue against authorised requisition with controlled storage",
+            "Use a reorder point based only on its selling price"
+          ],
+          "answer": 2,
+          "explanation": "Expensive individual units warrant controlled custody and authorised issue.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-021",
+          "question": "Which statement about HML is correct?",
+          "options": [
+            "It is calculated by annual issue value only",
+            "It does not directly measure how frequently an item is used",
+            "It classifies items as fast, slow and non-moving",
+            "It measures supply scarcity"
+          ],
+          "answer": 1,
+          "explanation": "HML focuses on unit price, not movement or procurement difficulty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-022",
+          "question": "A unit price is reduced by half while annual usage remains the same. Under HML the item may:",
+          "options": [
+            "Move to a lower unit-price category",
+            "Move automatically to V in VED",
+            "Move to fast-moving in FSN",
+            "Remain in the same class by definition"
+          ],
+          "answer": 0,
+          "explanation": "A lower unit price can move the item into a lower HML band, depending on the thresholds.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-023",
+          "question": "Which is a reasonable reason for tighter control of H-class stock?",
+          "options": [
+            "High-priced stock always moves faster",
+            "H-class items always stop production",
+            "A single loss or damage event can involve a large amount of money",
+            "The annual holding cost is always zero"
+          ],
+          "answer": 2,
+          "explanation": "The high unit price creates a larger financial exposure per unit.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-024",
+          "question": "Which item demonstrates the difference between HML and VED?",
+          "options": [
+            "A vital safety relay must always be H",
+            "Every H-class item is automatically vital",
+            "VED is determined by unit price",
+            "A costly decorative component may be H but desirable rather than vital"
+          ],
+          "answer": 3,
+          "explanation": "Unit price and operational criticality are separate dimensions; an expensive item need not be vital.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-025",
+          "question": "An HML list is being prepared. Which sequence is appropriate?",
+          "options": [
+            "Calculate annual value and classify by issue rate",
+            "Rank items by lead time and safety stock",
+            "Obtain unit prices, rank items and apply approved price bands",
+            "Group items by production route"
+          ],
+          "answer": 2,
+          "explanation": "HML is prepared by ranking individual unit prices and applying high/medium/low limits.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-026",
+          "question": "A high unit-price item is held in a controlled cage. This procedure is most directly supported by:",
+          "options": [
+            "FSN analysis",
+            "HML analysis",
+            "SDE analysis",
+            "XYZ analysis"
+          ],
+          "answer": 1,
+          "explanation": "HML helps identify expensive individual items that may need restricted storage and issue control.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-027",
+          "question": "Which class contains items with unit prices below the medium-price lower boundary?",
+          "options": [
+            "Low",
+            "High",
+            "Medium",
+            "Vital"
+          ],
+          "answer": 0,
+          "explanation": "The low category contains unit prices below the defined medium band.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-028",
+          "question": "Why should HML not be used alone to set replenishment quantities?",
+          "options": [
+            "It does not use unit-price data",
+            "It identifies the exact EOQ",
+            "It automatically calculates safety stock",
+            "It does not by itself consider annual demand, lead time or shortage consequences"
+          ],
+          "answer": 3,
+          "explanation": "HML indicates unit-price exposure but does not determine demand, supply risk or lot size.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-029",
+          "question": "Which pair correctly matches classification basis and method?",
+          "options": [
+            "HML—issue frequency; ABC—criticality",
+            "HML—unit price; ABC—annual consumption value",
+            "HML—procurement difficulty; ABC—closing stock value",
+            "HML—lead time; ABC—unit price"
+          ],
+          "answer": 1,
+          "explanation": "HML uses unit price, whereas ABC uses annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-hml-030",
+          "question": "An organisation uses HML to set authorisation limits. Which policy is most sensible?",
+          "options": [
+            "Ignore all low-priced items regardless of usage",
+            "Set one identical issue procedure for every price band",
+            "Apply higher approval controls to costly units while maintaining separate operational risk controls",
+            "Use the HML class to replace stock records"
+          ],
+          "answer": 2,
+          "explanation": "Unit-price controls should be proportionate and should complement, not replace, other inventory controls.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
