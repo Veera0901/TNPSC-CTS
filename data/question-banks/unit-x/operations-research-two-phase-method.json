@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes two-phase method?",
           "options": [
             "first finds a feasible basis, then optimises the original objective",
-            "optimises original objective before checking feasibility",
-            "uses two unrelated objective functions",
-            "solves only two-variable models"
+            "zero sum of artificial variables indicates a feasible basis for the original constraints",
+            "restore and optimise the original objective using the feasible basis",
+            "avoids choosing an extremely large penalty M"
           ],
           "answer": 0,
           "explanation": "First finds a feasible basis, then optimises the original objective. This is the relevant OR concept for two-phase method.",
@@ -24,10 +24,10 @@
           "id": "or-twophase-002",
           "question": "Which statement correctly describes Phase I objective?",
           "options": [
-            "maximise the original profit immediately",
-            "minimise all slack variables",
+            "zero sum of artificial variables indicates a feasible basis for the original constraints",
+            "restore and optimise the original objective using the feasible basis",
             "minimise the sum of artificial variables",
-            "maximise total RHS"
+            "avoids choosing an extremely large penalty M"
           ],
           "answer": 2,
           "explanation": "Minimise the sum of artificial variables. This is the relevant OR concept for Phase I objective.",
@@ -37,10 +37,10 @@
           "id": "or-twophase-003",
           "question": "Which statement correctly describes Phase I optimum?",
           "options": [
-            "positive sum proves optimality",
+            "restore and optimise the original objective using the feasible basis",
             "zero sum of artificial variables indicates a feasible basis for the original constraints",
-            "negative sum proves unboundedness",
-            "any value is acceptable"
+            "avoids choosing an extremely large penalty M",
+            "uses artificial variables where required to obtain an initial basis"
           ],
           "answer": 1,
           "explanation": "Zero sum of artificial variables indicates a feasible basis for the original constraints. This is the relevant OR concept for Phase I optimum.",
@@ -50,9 +50,9 @@
           "id": "or-twophase-004",
           "question": "Which statement correctly describes positive Phase I optimum?",
           "options": [
-            "indicates multiple optima",
-            "proves the original objective is unbounded",
-            "means every variable is basic",
+            "restore and optimise the original objective using the feasible basis",
+            "avoids choosing an extremely large penalty M",
+            "uses artificial variables where required to obtain an initial basis",
             "indicates the original LP is infeasible"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "or-twophase-005",
           "question": "Which statement correctly describes Phase II?",
           "options": [
-            "introduce new artificial variables without reason",
-            "discard all original constraints",
+            "avoids choosing an extremely large penalty M",
+            "uses artificial variables where required to obtain an initial basis",
             "restore and optimise the original objective using the feasible basis",
-            "minimise the number of variables"
+            "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective"
           ],
           "answer": 2,
           "explanation": "Restore and optimise the original objective using the feasible basis. This is the relevant OR concept for Phase II.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes artificial variables in Phase II?",
           "options": [
             "should be removed from the basis or fixed at zero before continuing",
-            "must remain positive",
-            "become original decision variables",
-            "replace the objective function"
+            "avoids choosing an extremely large penalty M",
+            "uses artificial variables where required to obtain an initial basis",
+            "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective"
           ],
           "answer": 0,
           "explanation": "Should be removed from the basis or fixed at zero before continuing. This is the relevant OR concept for artificial variables in Phase II.",
@@ -89,9 +89,9 @@
           "id": "or-twophase-007",
           "question": "Which statement correctly describes why two phases?",
           "options": [
-            "eliminates the need for feasibility checks",
-            "solves nonlinear equations",
-            "removes all constraints",
+            "uses artificial variables where required to obtain an initial basis",
+            "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective",
+            "may require an artificial variable after subtracting surplus",
             "avoids choosing an extremely large penalty M"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "or-twophase-008",
           "question": "Which statement correctly describes Phase I infeasibility?",
           "options": [
-            "is concluded whenever a slack variable is positive",
+            "uses artificial variables where required to obtain an initial basis",
             "is concluded when the minimum artificial-variable sum is positive",
-            "occurs only when objective is maximised",
-            "cannot be detected"
+            "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective",
+            "may require an artificial variable after subtracting surplus"
           ],
           "answer": 1,
           "explanation": "Is concluded when the minimum artificial-variable sum is positive. This is the relevant OR concept for Phase I infeasibility.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes Phase I basis?",
           "options": [
             "uses artificial variables where required to obtain an initial basis",
-            "contains only original decision variables in every model",
-            "requires no constraints",
-            "is already the final optimum"
+            "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective",
+            "may require an artificial variable after subtracting surplus",
+            "original constraints and non-negativity must be satisfied"
           ],
           "answer": 0,
           "explanation": "Uses artificial variables where required to obtain an initial basis. This is the relevant OR concept for Phase I basis.",
@@ -128,10 +128,10 @@
           "id": "or-twophase-010",
           "question": "Which statement correctly describes Phase II objective row?",
           "options": [
-            "continues minimising artificial-variable sum",
-            "uses arbitrary coefficients",
+            "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective",
+            "may require an artificial variable after subtracting surplus",
             "must represent the original objective consistently with the current basis",
-            "is omitted"
+            "original constraints and non-negativity must be satisfied"
           ],
           "answer": 2,
           "explanation": "Must represent the original objective consistently with the current basis. This is the relevant OR concept for Phase II objective row.",
@@ -141,10 +141,10 @@
           "id": "or-twophase-011",
           "question": "Which statement correctly describes two-phase versus Big-M?",
           "options": [
-            "both are graphical procedures",
+            "may require an artificial variable after subtracting surplus",
             "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective",
-            "Big-M has no artificial variables",
-            "two-phase ignores feasibility"
+            "original constraints and non-negativity must be satisfied",
+            "minimise the sum of artificial variables"
           ],
           "answer": 1,
           "explanation": "Two-phase separates feasibility and optimisation; Big-M uses penalties in one objective. This is the relevant OR concept for two-phase versus Big-M.",
@@ -154,9 +154,9 @@
           "id": "or-twophase-012",
           "question": "Which statement correctly describes equality constraints?",
           "options": [
-            "always use slack variables",
-            "are deleted in Phase I",
-            "cannot enter a simplex model",
+            "may require an artificial variable after subtracting surplus",
+            "original constraints and non-negativity must be satisfied",
+            "minimise the sum of artificial variables",
             "may require artificial variables in Phase I"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "or-twophase-013",
           "question": "Which statement correctly describes surplus constraint?",
           "options": [
-            "always has a slack variable added",
+            "original constraints and non-negativity must be satisfied",
             "may require an artificial variable after subtracting surplus",
-            "has no RHS",
-            "must be nonlinear"
+            "minimise the sum of artificial variables",
+            "indicates the original LP is infeasible"
           ],
           "answer": 1,
           "explanation": "May require an artificial variable after subtracting surplus. This is the relevant OR concept for surplus constraint.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes degeneracy?",
           "options": [
             "can occur during either phase and needs careful pivoting",
-            "is prevented by two phases",
-            "means no feasible solution",
-            "means objective is zero"
+            "original constraints and non-negativity must be satisfied",
+            "minimise the sum of artificial variables",
+            "indicates the original LP is infeasible"
           ],
           "answer": 0,
           "explanation": "Can occur during either phase and needs careful pivoting. This is the relevant OR concept for degeneracy.",
@@ -193,10 +193,10 @@
           "id": "or-twophase-015",
           "question": "Which statement correctly describes final feasibility check?",
           "options": [
-            "only Phase I objective needs checking",
-            "ignore original variables",
+            "minimise the sum of artificial variables",
+            "indicates the original LP is infeasible",
             "original constraints and non-negativity must be satisfied",
-            "check only artificial variables"
+            "should be removed from the basis or fixed at zero before continuing"
           ],
           "answer": 2,
           "explanation": "Original constraints and non-negativity must be satisfied. This is the relevant OR concept for final feasibility check.",
@@ -206,9 +206,9 @@
           "id": "or-twophase-016",
           "question": "In operations research, what is the correct interpretation of two-phase method?",
           "options": [
-            "optimises original objective before checking feasibility",
-            "uses two unrelated objective functions",
-            "solves only two-variable models",
+            "minimise the sum of artificial variables",
+            "indicates the original LP is infeasible",
+            "should be removed from the basis or fixed at zero before continuing",
             "first finds a feasible basis, then optimises the original objective"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In operations research, what is the correct interpretation of Phase I objective?",
           "options": [
             "minimise the sum of artificial variables",
-            "maximise the original profit immediately",
-            "minimise all slack variables",
-            "maximise total RHS"
+            "indicates the original LP is infeasible",
+            "should be removed from the basis or fixed at zero before continuing",
+            "is concluded when the minimum artificial-variable sum is positive"
           ],
           "answer": 0,
           "explanation": "Minimise the sum of artificial variables. This is the relevant OR concept for Phase I objective.",
@@ -232,10 +232,10 @@
           "id": "or-twophase-018",
           "question": "In operations research, what is the correct interpretation of Phase I optimum?",
           "options": [
-            "positive sum proves optimality",
+            "indicates the original LP is infeasible",
             "zero sum of artificial variables indicates a feasible basis for the original constraints",
-            "negative sum proves unboundedness",
-            "any value is acceptable"
+            "should be removed from the basis or fixed at zero before continuing",
+            "is concluded when the minimum artificial-variable sum is positive"
           ],
           "answer": 1,
           "explanation": "Zero sum of artificial variables indicates a feasible basis for the original constraints. This is the relevant OR concept for Phase I optimum.",
@@ -245,9 +245,9 @@
           "id": "or-twophase-019",
           "question": "In operations research, what is the correct interpretation of positive Phase I optimum?",
           "options": [
-            "indicates multiple optima",
-            "proves the original objective is unbounded",
-            "means every variable is basic",
+            "should be removed from the basis or fixed at zero before continuing",
+            "is concluded when the minimum artificial-variable sum is positive",
+            "must represent the original objective consistently with the current basis",
             "indicates the original LP is infeasible"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "or-twophase-020",
           "question": "In operations research, what is the correct interpretation of Phase II?",
           "options": [
-            "introduce new artificial variables without reason",
-            "discard all original constraints",
+            "should be removed from the basis or fixed at zero before continuing",
+            "is concluded when the minimum artificial-variable sum is positive",
             "restore and optimise the original objective using the feasible basis",
-            "minimise the number of variables"
+            "must represent the original objective consistently with the current basis"
           ],
           "answer": 2,
           "explanation": "Restore and optimise the original objective using the feasible basis. This is the relevant OR concept for Phase II.",
@@ -271,10 +271,10 @@
           "id": "or-twophase-021",
           "question": "In operations research, what is the correct interpretation of artificial variables in Phase II?",
           "options": [
-            "must remain positive",
+            "is concluded when the minimum artificial-variable sum is positive",
             "should be removed from the basis or fixed at zero before continuing",
-            "become original decision variables",
-            "replace the objective function"
+            "must represent the original objective consistently with the current basis",
+            "may require artificial variables in Phase I"
           ],
           "answer": 1,
           "explanation": "Should be removed from the basis or fixed at zero before continuing. This is the relevant OR concept for artificial variables in Phase II.",
@@ -285,9 +285,9 @@
           "question": "In operations research, what is the correct interpretation of why two phases?",
           "options": [
             "avoids choosing an extremely large penalty M",
-            "eliminates the need for feasibility checks",
-            "solves nonlinear equations",
-            "removes all constraints"
+            "is concluded when the minimum artificial-variable sum is positive",
+            "must represent the original objective consistently with the current basis",
+            "may require artificial variables in Phase I"
           ],
           "answer": 0,
           "explanation": "Avoids choosing an extremely large penalty M. This is the relevant OR concept for why two phases.",
@@ -297,10 +297,10 @@
           "id": "or-twophase-023",
           "question": "In operations research, what is the correct interpretation of Phase I infeasibility?",
           "options": [
-            "is concluded whenever a slack variable is positive",
-            "occurs only when objective is maximised",
+            "must represent the original objective consistently with the current basis",
+            "may require artificial variables in Phase I",
             "is concluded when the minimum artificial-variable sum is positive",
-            "cannot be detected"
+            "can occur during either phase and needs careful pivoting"
           ],
           "answer": 2,
           "explanation": "Is concluded when the minimum artificial-variable sum is positive. This is the relevant OR concept for Phase I infeasibility.",
@@ -310,9 +310,9 @@
           "id": "or-twophase-024",
           "question": "In operations research, what is the correct interpretation of Phase I basis?",
           "options": [
-            "contains only original decision variables in every model",
-            "requires no constraints",
-            "is already the final optimum",
+            "must represent the original objective consistently with the current basis",
+            "may require artificial variables in Phase I",
+            "can occur during either phase and needs careful pivoting",
             "uses artificial variables where required to obtain an initial basis"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "or-twophase-025",
           "question": "In operations research, what is the correct interpretation of Phase II objective row?",
           "options": [
-            "continues minimising artificial-variable sum",
-            "uses arbitrary coefficients",
+            "may require artificial variables in Phase I",
+            "can occur during either phase and needs careful pivoting",
             "must represent the original objective consistently with the current basis",
-            "is omitted"
+            "first finds a feasible basis, then optimises the original objective"
           ],
           "answer": 2,
           "explanation": "Must represent the original objective consistently with the current basis. This is the relevant OR concept for Phase II objective row.",
@@ -336,10 +336,10 @@
           "id": "or-twophase-026",
           "question": "In operations research, what is the correct interpretation of two-phase versus Big-M?",
           "options": [
-            "both are graphical procedures",
+            "may require artificial variables in Phase I",
             "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective",
-            "Big-M has no artificial variables",
-            "two-phase ignores feasibility"
+            "can occur during either phase and needs careful pivoting",
+            "first finds a feasible basis, then optimises the original objective"
           ],
           "answer": 1,
           "explanation": "Two-phase separates feasibility and optimisation; Big-M uses penalties in one objective. This is the relevant OR concept for two-phase versus Big-M.",
@@ -350,9 +350,9 @@
           "question": "In operations research, what is the correct interpretation of equality constraints?",
           "options": [
             "may require artificial variables in Phase I",
-            "always use slack variables",
-            "are deleted in Phase I",
-            "cannot enter a simplex model"
+            "can occur during either phase and needs careful pivoting",
+            "first finds a feasible basis, then optimises the original objective",
+            "zero sum of artificial variables indicates a feasible basis for the original constraints"
           ],
           "answer": 0,
           "explanation": "May require artificial variables in Phase I. This is the relevant OR concept for equality constraints.",
@@ -362,9 +362,9 @@
           "id": "or-twophase-028",
           "question": "In operations research, what is the correct interpretation of surplus constraint?",
           "options": [
-            "always has a slack variable added",
-            "has no RHS",
-            "must be nonlinear",
+            "can occur during either phase and needs careful pivoting",
+            "first finds a feasible basis, then optimises the original objective",
+            "zero sum of artificial variables indicates a feasible basis for the original constraints",
             "may require an artificial variable after subtracting surplus"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "or-twophase-029",
           "question": "In operations research, what is the correct interpretation of degeneracy?",
           "options": [
-            "is prevented by two phases",
+            "first finds a feasible basis, then optimises the original objective",
             "can occur during either phase and needs careful pivoting",
-            "means no feasible solution",
-            "means objective is zero"
+            "zero sum of artificial variables indicates a feasible basis for the original constraints",
+            "restore and optimise the original objective using the feasible basis"
           ],
           "answer": 1,
           "explanation": "Can occur during either phase and needs careful pivoting. This is the relevant OR concept for degeneracy.",
@@ -388,10 +388,10 @@
           "id": "or-twophase-030",
           "question": "In operations research, what is the correct interpretation of final feasibility check?",
           "options": [
-            "only Phase I objective needs checking",
-            "ignore original variables",
+            "first finds a feasible basis, then optimises the original objective",
+            "zero sum of artificial variables indicates a feasible basis for the original constraints",
             "original constraints and non-negativity must be satisfied",
-            "check only artificial variables"
+            "restore and optimise the original objective using the feasible basis"
           ],
           "answer": 2,
           "explanation": "Original constraints and non-negativity must be satisfied. This is the relevant OR concept for final feasibility check.",
