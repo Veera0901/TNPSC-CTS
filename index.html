@@ -966,7 +966,7 @@ function submitSession(timedOut){
     answers:Object.assign({},selectedAnswers),
     reviewMarks:Array.from(reviewMarks),
     set:activeSet.title || "Practice set",
-    mode:sessionMode,
+    mode:sessionMode + "-" + learningMode,
     timedOut:!!timedOut,
     questionSnapshots:activeQuestions.map(function(question){return {
       id:question.id,question:question.question,options:question.options.slice(),answer:question.answer,
@@ -1032,7 +1032,7 @@ function renderResult(attempt,historical){
   showScreen("resultView");
   window.scrollTo({top:0,behavior:"smooth"});
 }
-$("retryTest").addEventListener("click",function(){if(activeSet)startSession(activeSet,sessionMode)});
+$("retryTest").addEventListener("click",function(){if(activeSet)startSession(activeSet,sessionMode,learningMode)});
 $("returnHistory").addEventListener("click",showHistory);
 $("backToSubtopic").addEventListener("click",function(){openSubtopic(activeChapter,activeSubtopic)});
 function showWrongReview(){
