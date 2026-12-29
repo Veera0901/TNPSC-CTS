@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-reorder-level-and-reorder-point",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-rop-001",
+          "question": "The reorder point is the stock position at which:",
+          "options": [
+            "A replenishment order should be initiated",
+            "Maximum stock is reached",
+            "Annual inventory audit begins",
+            "Supplier payment is made"
+          ],
+          "answer": 0,
+          "explanation": "The reorder point triggers replenishment early enough to cover expected demand during lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-002",
+          "question": "With deterministic demand and lead time, reorder point without safety stock is:",
+          "options": [
+            "EOQ ÷ lead time",
+            "Annual demand × ordering cost",
+            "Demand rate × lead time",
+            "Maximum stock − EOQ"
+          ],
+          "answer": 2,
+          "explanation": "ROP equals expected demand during replenishment lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-003",
+          "question": "Average daily demand is 40 units and lead time is 5 days. With no safety stock, ROP is:",
+          "options": [
+            "45 units",
+            "200 units",
+            "100 units",
+            "400 units"
+          ],
+          "answer": 1,
+          "explanation": "Demand during lead time = 40×5=200 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-004",
+          "question": "Daily demand is 30 units, lead time 8 days and safety stock 50 units. ROP is:",
+          "options": [
+            "190 units",
+            "240 units",
+            "350 units",
+            "290 units"
+          ],
+          "answer": 3,
+          "explanation": "ROP = 30×8+50=290 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-005",
+          "question": "Which statement distinguishes ROP from EOQ?",
+          "options": [
+            "ROP determines lot size; EOQ determines timing",
+            "They are always equal",
+            "ROP determines when to order; EOQ determines how much to order",
+            "EOQ is demand during lead time"
+          ],
+          "answer": 2,
+          "explanation": "ROP is a replenishment trigger; EOQ is an economic order quantity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-006",
+          "question": "If daily usage rises while lead time remains constant, ROP generally:",
+          "options": [
+            "Increases",
+            "Decreases",
+            "Remains unchanged",
+            "Becomes equal to EOQ"
+          ],
+          "answer": 0,
+          "explanation": "Higher usage increases expected consumption during lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-007",
+          "question": "If lead time doubles with constant demand and no safety stock, ROP:",
+          "options": [
+            "Halves",
+            "Remains unchanged",
+            "Becomes zero",
+            "Doubles"
+          ],
+          "answer": 3,
+          "explanation": "Lead-time demand is proportional to lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-008",
+          "question": "A firm uses 500 units/week and supplier lead time is 3 weeks. With no safety stock, ROP is:",
+          "options": [
+            "500 units",
+            "1,500 units",
+            "1,000 units",
+            "2,000 units"
+          ],
+          "answer": 1,
+          "explanation": "ROP = 500×3 = 1,500 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-009",
+          "question": "Inventory position commonly equals:",
+          "options": [
+            "On-hand + on-order − backorders",
+            "On-hand − on-order + backorders",
+            "On-hand + annual demand",
+            "EOQ + lead time"
+          ],
+          "answer": 0,
+          "explanation": "Inventory position includes stock on hand and on order, less committed backorders.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-010",
+          "question": "Why is safety stock added to expected lead-time demand?",
+          "options": [
+            "To increase unit purchase price",
+            "To eliminate ordering cost",
+            "To protect against uncertainty in usage or lead time",
+            "To replace the order quantity"
+          ],
+          "answer": 2,
+          "explanation": "Safety stock buffers the risk that actual demand or replenishment time exceeds expectation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-011",
+          "question": "When ROP is reached, the order quantity is usually determined by:",
+          "options": [
+            "ROP itself in all cases",
+            "The lot-size policy such as EOQ or a fixed order quantity",
+            "Maximum lead time only",
+            "Annual holding-cost rate"
+          ],
+          "answer": 1,
+          "explanation": "The trigger and lot size are separate decisions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-012",
+          "question": "Daily demand is 25 units, lead time is 6 days and safety stock is 30 units. ROP is:",
+          "options": [
+            "150 units",
+            "200 units",
+            "250 units",
+            "180 units"
+          ],
+          "answer": 3,
+          "explanation": "ROP = 25×6+30 = 180 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-013",
+          "question": "If inventory position is 285 units and ROP is 300 units, continuous review should:",
+          "options": [
+            "Wait until physical stock is zero",
+            "Trigger replenishment",
+            "Wait until maximum stock is reached",
+            "Cancel outstanding orders"
+          ],
+          "answer": 1,
+          "explanation": "A continuous-review policy orders when inventory position is at or below the reorder point.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-014",
+          "question": "Which factor does not directly enter the simple ROP equation?",
+          "options": [
+            "Ordering cost per purchase order",
+            "Demand rate",
+            "Replenishment lead time",
+            "Safety-stock allowance"
+          ],
+          "answer": 0,
+          "explanation": "The basic ROP is lead-time demand plus buffer; ordering cost affects lot sizing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-015",
+          "question": "Demand is 200 units/day, lead time 2 days and safety stock 100 units. ROP is:",
+          "options": [
+            "300 units",
+            "400 units",
+            "500 units",
+            "600 units"
+          ],
+          "answer": 2,
+          "explanation": "ROP = 200×2+100=500 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-016",
+          "question": "If supplier lead time becomes shorter and demand is unchanged, deterministic ROP without safety stock will:",
+          "options": [
+            "Increase",
+            "Remain unchanged",
+            "Become annual demand",
+            "Decrease"
+          ],
+          "answer": 3,
+          "explanation": "Expected demand during the shorter lead time is lower.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-017",
+          "question": "When demand and lead time are variable, an appropriate ROP uses:",
+          "options": [
+            "Expected lead-time demand plus safety stock",
+            "Annual demand alone",
+            "EOQ as the trigger",
+            "Reordering only after stockout"
+          ],
+          "answer": 0,
+          "explanation": "Uncertainty calls for an added buffer, often linked to variability and a chosen service level.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-018",
+          "question": "Weekly demand is 600 units and lead time is 2 weeks. ROP without safety stock is:",
+          "options": [
+            "300 units",
+            "1,200 units",
+            "600 units",
+            "1,800 units"
+          ],
+          "answer": 1,
+          "explanation": "Lead-time demand = 600×2=1,200 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-019",
+          "question": "A periodic-review system usually makes its replenishment decision:",
+          "options": [
+            "Whenever stock reaches ROP exactly",
+            "Only when the warehouse is empty",
+            "Only when the supplier requests it",
+            "At fixed review intervals"
+          ],
+          "answer": 3,
+          "explanation": "Periodic-review systems assess inventory at predetermined intervals.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-020",
+          "question": "Setting ROP too low is likely to cause:",
+          "options": [
+            "Excess safety stock",
+            "More orders at higher stock levels",
+            "More stockouts before replenishment arrives",
+            "Higher design capacity"
+          ],
+          "answer": 2,
+          "explanation": "A low trigger may not cover demand during lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-021",
+          "question": "Setting ROP unnecessarily high is likely to cause:",
+          "options": [
+            "Lower working capital in every case",
+            "Higher average inventory and carrying cost",
+            "Reduced stock in all periods",
+            "Elimination of safety stock"
+          ],
+          "answer": 1,
+          "explanation": "A high trigger can cause replenishment to start earlier and raise average stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-022",
+          "question": "ROP is 1,000 units and expected lead-time demand is 800 units. Implied safety stock is:",
+          "options": [
+            "200 units",
+            "100 units",
+            "800 units",
+            "1,800 units"
+          ],
+          "answer": 0,
+          "explanation": "Safety stock = ROP − lead-time demand = 1,000−800=200 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-023",
+          "question": "Inventory position is 250 units, on-order stock is 100 and backorders are 50. On-hand stock is:",
+          "options": [
+            "100 units",
+            "150 units",
+            "200 units",
+            "300 units"
+          ],
+          "answer": 2,
+          "explanation": "250 = on-hand+100−50, so on-hand=200 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-024",
+          "question": "Maximum daily usage is 20 units and lead time is 4 days. Conservative lead-time demand is:",
+          "options": [
+            "60 units",
+            "75 units",
+            "95 units",
+            "80 units"
+          ],
+          "answer": 3,
+          "explanation": "Maximum-usage lead-time demand = 20×4=80 units before any additional buffer.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-025",
+          "question": "Daily demand is 12 units, lead time is 10 days and safety stock is 20 units. ROP is:",
+          "options": [
+            "100 units",
+            "120 units",
+            "140 units",
+            "160 units"
+          ],
+          "answer": 2,
+          "explanation": "ROP = 12×10+20=140 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-026",
+          "question": "What should be considered if ROP is reached while an order is already outstanding?",
+          "options": [
+            "Only physical stock, ignoring open orders",
+            "Inventory position, including on-order quantity",
+            "The supplier's annual sales",
+            "The maximum stock level alone"
+          ],
+          "answer": 1,
+          "explanation": "Inventory-position logic accounts for open orders and helps prevent unnecessary duplicate replenishment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-027",
+          "question": "Which statement about ROP is correct?",
+          "options": [
+            "It depends on lead-time demand and the protection required against uncertainty",
+            "It is always equal to maximum stock",
+            "It is always equal to EOQ",
+            "It is independent of lead time"
+          ],
+          "answer": 0,
+          "explanation": "ROP is a demand-and-lead-time trigger with safety stock as required.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-028",
+          "question": "Stockout occurs even though the recorded ROP was reached. Which cause should be examined?",
+          "options": [
+            "EOQ was necessarily too large",
+            "ABC category must be A",
+            "Supplier invoice was not paid",
+            "Actual demand or lead time exceeded the assumptions used to set ROP"
+          ],
+          "answer": 3,
+          "explanation": "Unexpected demand, delay or record error can exceed the protection designed into the trigger.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-029",
+          "question": "Demand is 50 units/day, lead time 4 days and safety stock 25 units. If lead time rises to 5 days, ROP becomes:",
+          "options": [
+            "225 units",
+            "275 units",
+            "250 units",
+            "300 units"
+          ],
+          "answer": 1,
+          "explanation": "New ROP = 50×5+25=275 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-rop-030",
+          "question": "The direct purpose of ROP in continuous review is to:",
+          "options": [
+            "Set the maximum permitted warehouse quantity",
+            "Calculate annual purchase cost",
+            "Trigger replenishment before expected stock depletion during lead time",
+            "Classify items by annual usage value"
+          ],
+          "answer": 2,
+          "explanation": "The trigger starts replenishment while enough stock remains to cover lead-time demand and buffer.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
