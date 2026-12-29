@@ -61,15 +61,15 @@
         },
         {
           "id": "or-dual-005",
-          "question": "Which statement correctly describes shadow price?",
+          "question": "For a feasible primal and dual pair in a maximisation problem, what does the weak duality theorem establish?",
           "options": [
-            "depends on primal constraint direction and optimisation convention",
-            "maintains dual feasibility while moving toward primal feasibility",
-            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
-            "is selected from a row violating primal feasibility under the chosen convention"
+            "The dual objective value is never less than the primal objective value",
+            "The primal objective value cannot exceed the dual objective value",
+            "Both problems must have identical feasible regions",
+            "Every feasible primal solution is automatically optimal"
           ],
-          "answer": 2,
-          "explanation": "Marginal change in optimal objective for a unit change in a constraint RHS within its valid range. This is the relevant OR concept for shadow price.",
+          "answer": 1,
+          "explanation": "For a primal maximisation problem and its corresponding dual minimisation problem, any feasible primal objective value is less than or equal to any feasible dual objective value.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -256,15 +256,15 @@
         },
         {
           "id": "or-dual-020",
-          "question": "In operations research, what is the correct interpretation of shadow price?",
+          "question": "When both a primal LP and its dual have finite optimal solutions, which theorem states that their optimal objective values are equal?",
           "options": [
-            "links primal slackness with corresponding dual variable values",
-            "commonly becomes a minimisation model under standard primal-dual form",
-            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
-            "is dual feasible but has an infeasible basic solution"
+            "Complementary slackness theorem",
+            "Weak duality theorem",
+            "Strong duality theorem",
+            "Convexity theorem"
           ],
           "answer": 2,
-          "explanation": "Marginal change in optimal objective for a unit change in a constraint RHS within its valid range. This is the relevant OR concept for shadow price.",
+          "explanation": "Strong duality states that, when both primal and dual have finite optimal solutions, their optimal objective values are equal.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
