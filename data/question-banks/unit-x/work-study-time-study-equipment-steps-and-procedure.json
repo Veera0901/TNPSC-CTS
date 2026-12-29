@@ -12,10 +12,10 @@
           "id": "ws-time-001",
           "question": "Which instrument is most commonly associated with traditional time study?",
           "options": [
-            "Vernier height gauge",
-            "Surface plate",
+            "Motion-picture camera",
+            "Tachometer",
             "Stopwatch",
-            "Pressure gauge"
+            "Vernier caliper"
           ],
           "answer": 2,
           "explanation": "A stopwatch is used to measure the elapsed time of work elements during a time study.",
@@ -25,10 +25,10 @@
           "id": "ws-time-002",
           "question": "What is the purpose of a time-study board?",
           "options": [
-            "To hold the study sheet and stopwatch conveniently during observation",
-            "To measure the diameter of a shaft",
-            "To test material hardness",
-            "To store finished components"
+            "To hold the observation sheet and stopwatch conveniently during timing",
+            "To calculate the worker's performance rating automatically",
+            "To measure the distance travelled by the operator",
+            "To record the machine's running and idle periods"
           ],
           "answer": 0,
           "explanation": "A time-study board provides a stable and convenient support for the recording sheet and timing device.",
@@ -38,9 +38,9 @@
           "id": "ws-time-003",
           "question": "Which document is used to record observed element times and study details?",
           "options": [
-            "Purchase order",
-            "Inspection certificate",
-            "Machine layout drawing",
+            "Operation process chart",
+            "Flow process chart",
+            "Method sheet",
             "Time-study observation sheet"
           ],
           "answer": 3,
@@ -51,10 +51,10 @@
           "id": "ws-time-004",
           "question": "Why is the job method checked before timing begins?",
           "options": [
-            "To make the job longer",
+            "To establish the final allowance before observing the work",
             "To ensure the study records the defined and approved method",
-            "To avoid identifying work elements",
-            "To allow the method to change during timing"
+            "To select the worker with the highest observed output",
+            "To decide the number of cycles without defining the task"
           ],
           "answer": 1,
           "explanation": "The method should be checked so that recorded times refer to the correct method.",
@@ -64,12 +64,12 @@
           "id": "ws-time-005",
           "question": "Why is a job divided into elements before timing?",
           "options": [
-            "To make timing and analysis of individual parts of the work more manageable",
-            "To increase the number of workers",
-            "To eliminate performance rating",
-            "To avoid observing the complete cycle"
+            "To ensure every element has the same duration",
+            "To analyse and time the distinct parts of the job separately",
+            "To remove the need to record the complete work cycle",
+            "To separate all machine-controlled elements from the task"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Breaking a job into elements allows separate observation, timing and analysis of distinct parts.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-time-006",
           "question": "Which is a good characteristic of a time-study element?",
           "options": [
-            "It should combine unrelated long activities",
-            "It should be impossible to observe separately",
-            "It should have clearly identifiable start and finish points",
-            "It should change definition during the study"
+            "A duration that changes from cycle to cycle",
+            "A combination of unrelated activities",
+            "An element that cannot be observed separately",
+            "Clearly identifiable start and finish points"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Clear element boundaries help the analyst record consistent times.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,12 +90,12 @@
           "id": "ws-time-007",
           "question": "Which type of element is repeated regularly in every cycle?",
           "options": [
-            "Occasional element",
             "Repetitive element",
+            "Occasional element",
             "Foreign element",
-            "Irregular allowance"
+            "Machine-controlled element"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "A repetitive element occurs in each or nearly each cycle of the task.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -104,11 +104,11 @@
           "question": "Which type of element occurs at intervals rather than in every cycle?",
           "options": [
             "Repetitive element",
-            "Constant element only",
-            "Machine idle allowance",
-            "Occasional element"
+            "Constant element",
+            "Occasional element",
+            "Manual element"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "An occasional element does not occur in every cycle but recurs from time to time.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -116,12 +116,12 @@
           "id": "ws-time-009",
           "question": "What is the main purpose of observing several cycles?",
           "options": [
-            "To guarantee that every reading is identical",
-            "To eliminate the need for rating",
-            "To make the worker perform abnormally fast",
-            "To obtain representative time data and account for normal variation"
+            "To obtain representative times and account for normal cycle variation",
+            "To ensure the fastest cycle is selected as the standard",
+            "To eliminate the need for performance rating",
+            "To avoid identifying abnormal observations"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Repeated observations provide a basis for selecting representative times and assessing variation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-time-010",
           "question": "In continuous stopwatch timing, what does the observer generally do at element boundaries?",
           "options": [
-            "Reset the watch to zero after every element",
-            "Record cumulative watch readings while allowing the watch to continue running",
-            "Stop the entire process after each element",
-            "Estimate all times without reading the watch"
+            "Reset the stopwatch to zero at every element boundary",
+            "Stop the stopwatch permanently after each observed cycle",
+            "Record cumulative readings while allowing the stopwatch to continue running",
+            "Estimate each element time from the final cycle duration"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Continuous timing records cumulative readings without stopping the stopwatch at each boundary.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,12 +142,12 @@
           "id": "ws-time-011",
           "question": "In the snapback or flyback timing method, what happens at the end of an element?",
           "options": [
-            "The stopwatch is returned to zero for timing the next element",
-            "The stopwatch is left running with cumulative readings only",
-            "The stopwatch is removed from the study",
-            "The worker changes to a new method"
+            "Record cumulative readings without stopping the watch",
+            "Reset the stopwatch to zero at the end of each element",
+            "Add the cumulative readings at the end of the cycle",
+            "Use random observation times instead of timing elements"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Snapback timing resets the watch at each element boundary to obtain the next element time directly.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-time-012",
           "question": "Which calculation is required when continuous timing is used?",
           "options": [
-            "Add the watch readings without adjustment",
-            "Multiply the cumulative reading by the worker's age",
-            "Subtract consecutive cumulative readings to obtain individual element times",
-            "Divide the total shift by the number of machines"
+            "Add consecutive cumulative readings to obtain each element time",
+            "Divide each cumulative reading by the number of elements",
+            "Multiply the final cumulative time by the performance rating",
+            "Subtract consecutive cumulative readings to obtain individual element times"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Individual element times are found by subtracting the previous cumulative reading from the current one.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-time-013",
           "question": "An observed element starts at cumulative time 1.25 min and ends at 1.80 min. What is its observed time?",
           "options": [
-            "3.05 min",
-            "0.55 min",
-            "1.80 min",
-            "0.25 min"
+            "0.45 min",
+            "0.50 min",
+            "0.65 min",
+            "0.55 min"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Element time = 1.80 − 1.25 = 0.55 min.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-time-014",
           "question": "A stopwatch shows a cumulative reading of 4.60 min at one element boundary and 5.15 min at the next. What is the element time?",
           "options": [
-            "9.75 min",
-            "5.15 min",
-            "1.45 min",
-            "0.55 min"
+            "0.45 min",
+            "0.55 min",
+            "0.50 min",
+            "0.60 min"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "The element time is the difference: 5.15 − 4.60 = 0.55 min.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,10 +194,10 @@
           "id": "ws-time-015",
           "question": "Why should the analyst record abnormal occurrences during a time study?",
           "options": [
-            "To include every abnormal delay in the basic time",
-            "To change the element definitions",
-            "To identify readings that may need separate treatment rather than treating them as normal cycle performance",
-            "To hide variation from the supervisor"
+            "To include every abnormal event as normal cycle time",
+            "To increase the number of recorded elements",
+            "To identify unusual readings for separate treatment in the analysis",
+            "To replace the need for representative observations"
           ],
           "answer": 2,
           "explanation": "Abnormal events should be identified so they are not confused with representative normal performance.",
@@ -208,9 +208,9 @@
           "question": "Which sequence best describes a basic time-study procedure?",
           "options": [
             "Select the job, record information, check the method, divide into elements, time, rate and analyse",
-            "Rate the worker, install a new method, select a job and then observe",
-            "Inspect the product, calculate wages, set allowances and stop",
-            "Choose a target time and make observations match it"
+            "Select the job, rate the worker, install a method, then record element times",
+            "Record the job, calculate allowances, select the method, then time the elements",
+            "Divide the job into elements, install a new method, then select the job and rate"
           ],
           "answer": 0,
           "explanation": "A time study proceeds from job selection and recording through method checking, elementisation, timing and analysis.",
@@ -220,10 +220,10 @@
           "id": "ws-time-017",
           "question": "Why should the analyst communicate the purpose of the study to the worker?",
           "options": [
-            "To encourage the worker to change pace unpredictably",
-            "To prevent the worker from asking questions",
-            "To explain the study and obtain cooperation and understanding",
-            "To avoid management support"
+            "To ensure the worker increases pace during every observation",
+            "To avoid discussing the method and working conditions",
+            "To explain the study and obtain the worker's cooperation and understanding",
+            "To let the worker select the final time standard"
           ],
           "answer": 2,
           "explanation": "Clear communication reduces misunderstanding and helps obtain cooperation during observation.",
@@ -233,12 +233,12 @@
           "id": "ws-time-018",
           "question": "Which information is normally recorded before detailed timing?",
           "options": [
-            "Only the worker's home address",
-            "Job, operation, machine, material, method and working-condition details",
-            "Only the selling price",
-            "Only the annual output target"
+            "Only the worker's attendance and wage details",
+            "Only the product's selling price and order quantity",
+            "Only the final inspection result and rejection rate",
+            "Job, operation, machine, material, method and working-condition details"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Contextual information identifies the job and conditions to which the measurements apply.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,12 +246,12 @@
           "id": "ws-time-019",
           "question": "What is the purpose of defining the start and finish of each element?",
           "options": [
-            "To make each element overlap randomly",
-            "To avoid classifying the work",
-            "To remove the need for a study sheet",
-            "To ensure observers time the same activity consistently"
+            "To make the element duration identical in every cycle",
+            "To ensure different observers identify and time the same activity consistently",
+            "To remove the need to classify elements",
+            "To allow an element to include unrelated activities"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Consistent boundaries make the observations comparable and reduce ambiguity.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -262,7 +262,7 @@
             "Machine-controlled element",
             "Manual element",
             "Occasional personal element",
-            "Inspection allowance"
+            "Worker-controlled delay"
           ],
           "answer": 0,
           "explanation": "Machine-controlled elements are governed by the machine cycle rather than the operator's manual pace.",
@@ -272,12 +272,12 @@
           "id": "ws-time-021",
           "question": "Which of the following is an example of a manual element?",
           "options": [
-            "An automatic cutting cycle after the start button is pressed",
-            "Placing a component into a fixture by hand",
-            "A machine's programmed heating period",
-            "A conveyor's automatic travel time"
+            "An automatic cutting cycle after the start signal",
+            "A programmed heating period controlled by the machine",
+            "A conveyor's automatic travel interval",
+            "Placing a component into a fixture by hand"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Manual elements are directly performed by the worker.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,12 +285,12 @@
           "id": "ws-time-022",
           "question": "Why are constant elements identified during time study?",
           "options": [
-            "They must be excluded from every study",
-            "They occur only once per year",
-            "They cannot be observed",
-            "Their time values are expected to remain relatively stable under the same conditions"
+            "They occur only once during the complete production run",
+            "Their time values vary with every observed cycle",
+            "Their time values remain relatively stable under the same defined conditions",
+            "They are always performed by the machine rather than the worker"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "A constant element has a consistent time under defined conditions and can be treated accordingly in analysis.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-time-023",
           "question": "What should the observer do if the method changes during a time study?",
           "options": [
-            "Continue combining times from different methods",
-            "Delete the job definition",
             "Stop or separate the study and establish the method being measured",
-            "Increase the rating to compensate"
+            "Continue combining times from both methods in one average",
+            "Increase the performance rating to compensate for the change",
+            "Use the fastest readings from the revised method only"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Times from materially different methods should not be combined as though they describe one defined method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,12 +311,12 @@
           "id": "ws-time-024",
           "question": "Which tool is used to record the sequence and boundaries of work elements?",
           "options": [
+            "Method sheet",
             "Time-study sheet",
-            "String diagram",
-            "Travel chart",
-            "Organisation chart"
+            "Process chart",
+            "Travel chart"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "The study sheet provides a structured place for recording each element and its observations.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-time-025",
           "question": "Why should the time-study observer avoid distracting the worker?",
           "options": [
-            "To minimise interference with the normal performance being observed",
-            "To make the worker change pace",
-            "To prevent a complete cycle from being recorded",
-            "To increase the number of elements"
+            "To ensure the worker is aware of each timing boundary",
+            "To minimise interference with the worker's normal performance",
+            "To encourage the worker to change pace during observation",
+            "To replace direct observation with estimated times"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "The observer should minimise disturbance so the measured performance is representative.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-time-026",
           "question": "Which is a suitable reason for taking multiple observations of an element?",
           "options": [
-            "To ensure the element time always decreases",
-            "To avoid rating performance",
-            "To replace all method analysis",
-            "To reduce the effect of random variation in individual readings"
+            "To reduce the influence of random variation in individual readings",
+            "To ensure that the shortest reading is selected",
+            "To eliminate the need for a defined method",
+            "To make all observed element times equal"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Multiple observations help establish a more representative element time.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-time-027",
           "question": "What is the key difference between continuous and snapback stopwatch methods?",
           "options": [
-            "Continuous timing uses no watch",
+            "Continuous timing resets the watch; snapback records cumulative readings",
+            "Both methods stop the watch after every element",
             "Continuous timing keeps the watch running; snapback resets it at each element boundary",
-            "Snapback timing records only total shift time",
-            "Both methods require the watch to stop permanently after every cycle"
+            "Both methods use random observation instead of timing"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The main distinction is whether cumulative readings are taken or the watch is reset at element boundaries.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-time-028",
           "question": "Which practice improves the reliability of a time-study result?",
           "options": [
-            "Change the work method between observations",
-            "Record only the fastest cycle",
-            "Use clear element definitions, representative cycles and consistent recording",
-            "Ignore unusual events without noting them"
+            "Use different element definitions for every observed cycle",
+            "Select only the fastest cycle and omit all other readings",
+            "Change the work method while timing continues",
+            "Use clear element definitions, representative cycles and consistent recording"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Consistent definitions and representative observations support reliable analysis.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,12 +376,12 @@
           "id": "ws-time-029",
           "question": "A job has a very irregular sequence that does not repeat in a stable cycle. What should the analyst consider?",
           "options": [
-            "Forcing the job into an artificial cycle",
-            "Using only the fastest observed time",
-            "Assigning the same time to every activity",
-            "Whether another work-measurement technique or structured analysis is more suitable"
+            "Consider work sampling or another technique suited to the irregular activity pattern",
+            "Force the job into an artificial repetitive cycle",
+            "Use only the fastest observed element time",
+            "Combine the irregular activities into one unexamined element"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Time study is most effective when the task has identifiable elements and a sufficiently repeatable sequence.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-time-030",
           "question": "What is the purpose of the final analysis after observed times have been recorded?",
           "options": [
-            "To change the product design without evidence",
-            "To select representative times, apply rating where appropriate and determine basic or standard time",
-            "To set a selling price",
-            "To delete the observation sheet"
+            "Add the cumulative readings and select the shortest cycle",
+            "Calculate the worker's wage grade from the observed time",
+            "Select representative times, apply rating where appropriate and determine basic or standard time",
+            "Replace the observation sheet with a layout diagram"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Analysis converts raw observations into a meaningful time value under the stated method and performance assumptions.",
           "source": "Original practice question; not a verified previous-year question."
         }
