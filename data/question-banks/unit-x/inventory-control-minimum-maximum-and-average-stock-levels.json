@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-minimum-maximum-and-average-stock-levels",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-levels-001",
+          "question": "Under the conventional stock-level formula, maximum stock level is:",
+          "options": [
+            "Reorder level + reorder quantity − minimum usage during minimum lead time",
+            "Reorder level − normal usage during normal lead time",
+            "Maximum usage × maximum lead time",
+            "Minimum stock + annual demand"
+          ],
+          "answer": 0,
+          "explanation": "Maximum level is commonly calculated as reorder level plus the replenishment quantity less minimum consumption during the minimum replenishment period.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-002",
+          "question": "Minimum stock level is commonly calculated as:",
+          "options": [
+            "Reorder level + reorder quantity",
+            "Maximum usage × maximum lead time",
+            "Reorder level − normal usage during normal lead time",
+            "Average inventory × holding cost"
+          ],
+          "answer": 2,
+          "explanation": "Minimum level is the reorder level less expected normal consumption during normal lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-003",
+          "question": "The conventional reorder level formula using maximum usage and maximum lead time is:",
+          "options": [
+            "Normal usage × normal lead time",
+            "Maximum usage × maximum lead time",
+            "Minimum usage × minimum lead time",
+            "Annual demand ÷ EOQ"
+          ],
+          "answer": 1,
+          "explanation": "The reorder level is set to cover the maximum expected usage during the maximum replenishment period.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-004",
+          "question": "A store uses 40 units/day normally and normal lead time is 5 days. Reorder level is 300 units. Minimum level is:",
+          "options": [
+            "50 units",
+            "100 units",
+            "500 units",
+            "200 units"
+          ],
+          "answer": 3,
+          "explanation": "Minimum stock = 300 − (40×5) = 100 units. Correct option is 100 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-005",
+          "question": "Reorder level is 500 units, replenishment quantity is 400 units, minimum usage is 20 units/day and minimum lead time is 4 days. Maximum level is:",
+          "options": [
+            "700 units",
+            "900 units",
+            "820 units",
+            "980 units"
+          ],
+          "answer": 2,
+          "explanation": "Maximum = 500+400−(20×4)=820 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-006",
+          "question": "Reorder level is 600 units, normal usage is 30 units/day and normal lead time is 8 days. Minimum stock level is:",
+          "options": [
+            "360 units",
+            "240 units",
+            "300 units",
+            "480 units"
+          ],
+          "answer": 0,
+          "explanation": "Minimum = 600−(30×8)=360 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-007",
+          "question": "The conventional average stock level formula is often expressed as:",
+          "options": [
+            "Reorder level + maximum usage",
+            "Maximum level − annual demand",
+            "Maximum usage × maximum lead time",
+            "Minimum level + one-half of replenishment quantity"
+          ],
+          "answer": 3,
+          "explanation": "Average stock is often estimated as minimum stock plus half the order quantity, assuming a regular replenishment cycle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-008",
+          "question": "Minimum stock is 150 units and order quantity is 500 units. Average stock by the conventional formula is:",
+          "options": [
+            "250 units",
+            "350 units",
+            "400 units",
+            "650 units"
+          ],
+          "answer": 1,
+          "explanation": "Average stock = 150 + 500/2 = 400 units. Correct option is 400.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-009",
+          "question": "Maximum usage is 60 units/day and maximum lead time is 7 days. Reorder level is:",
+          "options": [
+            "420 units",
+            "67 units",
+            "480 units",
+            "600 units"
+          ],
+          "answer": 0,
+          "explanation": "Reorder level = 60×7 = 420 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-010",
+          "question": "Which stock level is intended to represent the upper limit beyond which stock should normally not rise?",
+          "options": [
+            "Minimum level",
+            "Reorder level",
+            "Maximum level",
+            "Danger level"
+          ],
+          "answer": 2,
+          "explanation": "Maximum stock is an upper control limit used to avoid unnecessary inventory accumulation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-011",
+          "question": "Which stock level is intended to protect against stock falling to an unsafe level?",
+          "options": [
+            "Maximum level",
+            "Minimum level",
+            "Average level",
+            "Order quantity"
+          ],
+          "answer": 1,
+          "explanation": "Minimum stock is the lower control level used to reduce the risk of interruption before replenishment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-012",
+          "question": "If the reorder quantity increases while other terms remain fixed, conventional maximum stock level will generally:",
+          "options": [
+            "Decrease",
+            "Remain unchanged",
+            "Become equal to minimum level",
+            "Increase"
+          ],
+          "answer": 3,
+          "explanation": "The maximum-level formula includes the replenishment quantity as a positive term.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-013",
+          "question": "If normal usage during normal lead time increases, minimum stock level will generally:",
+          "options": [
+            "Increase",
+            "Decrease",
+            "Remain unchanged",
+            "Become equal to maximum stock"
+          ],
+          "answer": 1,
+          "explanation": "Minimum level subtracts normal lead-time consumption from the reorder level.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-014",
+          "question": "If maximum consumption or maximum lead time increases, reorder level will generally:",
+          "options": [
+            "Increase",
+            "Decrease",
+            "Remain unchanged",
+            "Become equal to average inventory"
+          ],
+          "answer": 0,
+          "explanation": "The reorder level is based on the product of maximum usage and maximum lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-015",
+          "question": "Reorder level is 900 units, normal consumption is 50 units/day and normal lead time is 10 days. Minimum level is:",
+          "options": [
+            "300 units",
+            "350 units",
+            "400 units",
+            "500 units"
+          ],
+          "answer": 2,
+          "explanation": "Minimum = 900−(50×10)=400 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-016",
+          "question": "Reorder level is 700 units, Q=600 units, minimum usage is 25/day and minimum lead time is 8 days. Maximum stock is:",
+          "options": [
+            "900 units",
+            "1,000 units",
+            "1,500 units",
+            "1,100 units"
+          ],
+          "answer": 3,
+          "explanation": "Maximum = 700+600−(25×8)=1,100 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-017",
+          "question": "Minimum stock is 250 units and order quantity is 450 units. Average stock is:",
+          "options": [
+            "475 units",
+            "350 units",
+            "425 units",
+            "700 units"
+          ],
+          "answer": 0,
+          "explanation": "Average stock = 250+450/2=475 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-018",
+          "question": "Which statement about stock-level formulae is most accurate?",
+          "options": [
+            "Every textbook uses identical terms for all stock levels",
+            "The exact formula convention and lead-time assumptions should be stated before calculation",
+            "Maximum stock is always equal to EOQ",
+            "Minimum stock is always zero"
+          ],
+          "answer": 1,
+          "explanation": "Some texts use slightly different conventions; the chosen formula and the usage/lead-time assumptions should be explicit.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-019",
+          "question": "A firm records stock above the maximum level. Which interpretation is most appropriate?",
+          "options": [
+            "The item has necessarily reached reorder point",
+            "The stock must be issued immediately without checking",
+            "The reorder quantity is invalid in every case",
+            "The inventory policy may have generated excess stock requiring review"
+          ],
+          "answer": 3,
+          "explanation": "An excess above the control maximum may indicate over-ordering, reduced demand or a change in replenishment assumptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-020",
+          "question": "If lead time becomes shorter while usage is unchanged, minimum stock under the conventional formula will:",
+          "options": [
+            "Decrease",
+            "Remain unchanged",
+            "Increase",
+            "Equal the reorder quantity"
+          ],
+          "answer": 2,
+          "explanation": "Shorter normal lead time reduces the consumption subtracted from reorder level, raising the calculated minimum.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-021",
+          "question": "If minimum usage is 15 units/day and minimum lead time is 6 days, minimum lead-time consumption is:",
+          "options": [
+            "21 units",
+            "90 units",
+            "60 units",
+            "150 units"
+          ],
+          "answer": 1,
+          "explanation": "Minimum lead-time consumption = 15×6=90 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-022",
+          "question": "Which level normally triggers the placing of an order?",
+          "options": [
+            "Reorder level",
+            "Maximum stock level",
+            "Average stock level",
+            "Danger level"
+          ],
+          "answer": 0,
+          "explanation": "The reorder level is the ordering trigger; the other stock levels serve different control purposes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-023",
+          "question": "A store's maximum stock level is exceeded because a large shipment was received before consumption could reduce the balance. Which cost is most likely to rise?",
+          "options": [
+            "Ordering cost per order",
+            "Shortage cost",
+            "Carrying cost",
+            "Setup cost per production run"
+          ],
+          "answer": 2,
+          "explanation": "Excess stock increases capital, storage and related carrying costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-024",
+          "question": "A minimum stock level is set too high. What is the likely result?",
+          "options": [
+            "More frequent stockouts in every case",
+            "Lower average stock automatically",
+            "Lower warehouse space requirement",
+            "More capital tied up in inventory"
+          ],
+          "answer": 3,
+          "explanation": "An unnecessarily high lower limit can lead to larger replenishment levels and increased average inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-025",
+          "question": "A stock item has reorder level 450 units, normal usage 20 units/day and normal lead time 7 days. Minimum level is:",
+          "options": [
+            "210 units",
+            "280 units",
+            "310 units",
+            "590 units"
+          ],
+          "answer": 2,
+          "explanation": "Minimum = 450−(20×7)=310 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-026",
+          "question": "Which input is required to compute maximum stock using the conventional formula?",
+          "options": [
+            "Maximum usage and maximum lead time only",
+            "Minimum usage and minimum lead time",
+            "Annual ordering cost and unit price",
+            "Average demand and order frequency"
+          ],
+          "answer": 1,
+          "explanation": "The conventional maximum-level calculation deducts minimum usage during the minimum lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-027",
+          "question": "Which input is required to compute minimum stock using the conventional formula?",
+          "options": [
+            "Normal usage and normal lead time",
+            "Minimum usage and minimum lead time",
+            "Maximum usage and maximum lead time",
+            "Annual demand and EOQ"
+          ],
+          "answer": 0,
+          "explanation": "Minimum level is calculated by subtracting normal lead-time consumption from reorder level.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-028",
+          "question": "If the minimum stock and order quantity are both doubled, the conventional average stock level will:",
+          "options": [
+            "Halve",
+            "Remain unchanged",
+            "Increase fourfold",
+            "Double"
+          ],
+          "answer": 3,
+          "explanation": "Average stock = minimum stock + Q/2; doubling both terms doubles the result.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-029",
+          "question": "A stock level report shows minimum 100, average 350 and maximum 600 units. Which quantity is consistent with the conventional average formula?",
+          "options": [
+            "300 units",
+            "400 units",
+            "500 units",
+            "600 units"
+          ],
+          "answer": 1,
+          "explanation": "If average = minimum + Q/2, then 350=100+Q/2, so Q=500; correct option is 500.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-levels-030",
+          "question": "Why should maximum and minimum levels be reviewed when demand patterns change?",
+          "options": [
+            "They are fixed permanently after first calculation",
+            "They determine the unit purchase price",
+            "Their usage and lead-time assumptions may no longer represent current requirements",
+            "They replace demand forecasting"
+          ],
+          "answer": 2,
+          "explanation": "Changes in demand, supply reliability and lead time can make previously calculated stock limits inappropriate.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
