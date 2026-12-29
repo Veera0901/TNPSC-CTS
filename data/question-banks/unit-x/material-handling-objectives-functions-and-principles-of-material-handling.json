@@ -35,15 +35,15 @@
         },
         {
           "id": "mh-principles-003",
-          "question": "Which statement correctly describes unit-load principle?",
+          "question": "Which material-handling principle requires the movement, storage and control activities to be planned as one coordinated system?",
           "options": [
-            "use floor and vertical space safely and effectively",
-            "combine compatible items into one handling unit",
-            "use elevation difference to move material where feasible",
-            "protect people, loads and equipment during movement"
+            "Unit-load principle",
+            "Systems principle",
+            "Space-utilisation principle",
+            "Standardisation principle"
           ],
           "answer": 1,
-          "explanation": "Combine compatible items into one handling unit. This is the relevant material-handling concept for unit-load principle.",
+          "explanation": "The systems principle treats receiving, storage, production supply and dispatch as connected parts of one material-handling system, rather than optimising each activity in isolation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
