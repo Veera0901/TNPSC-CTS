@@ -1,0 +1,405 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "work-study",
+  "subtopic_id": "work-study-flow-diagram-and-string-diagram",
+  "sets": [
+    {
+      "title": "Practice Set 1 — Flow Diagram and String Diagram",
+      "duration_minutes": 30,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "ws-flowstring-001",
+          "question": "What does a flow diagram primarily show?",
+          "options": [
+            "The path followed by workers or materials on a plan of the workplace",
+            "The detailed time of every hand movement",
+            "The operator's wage rate",
+            "The statistical variation of cycle time"
+          ],
+          "answer": 0,
+          "explanation": "A flow diagram plots movement paths on a drawing showing the relative positions of work points.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-002",
+          "question": "A flow diagram is normally drawn on:",
+          "options": [
+            "A payroll ledger",
+            "A time study summary only",
+            "A scale plan of the work area",
+            "A machine performance graph"
+          ],
+          "answer": 2,
+          "explanation": "The diagram uses a workplace plan to show paths relative to machines, equipment and aisles.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-003",
+          "question": "Which technique uses a string or thread on a scale plan to trace and measure a route?",
+          "options": [
+            "Operation process chart",
+            "String diagram",
+            "Man-machine chart",
+            "Work sampling"
+          ],
+          "answer": 1,
+          "explanation": "A string diagram uses string on a scale layout to trace and measure the path travelled.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-004",
+          "question": "Which technique is more directly suited to measuring the total distance of a repeated, complicated route?",
+          "options": [
+            "Operation process chart",
+            "Two-handed process chart",
+            "SIMO chart",
+            "String diagram"
+          ],
+          "answer": 3,
+          "explanation": "The string length on a scaled plan can be measured and converted into actual travel distance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-005",
+          "question": "What is the main difference between a flow diagram and a string diagram?",
+          "options": [
+            "A flow diagram records only worker wages",
+            "A string diagram records only machine temperatures",
+            "A string diagram uses a thread on a scale plan to measure movement; a flow diagram shows routes on the layout",
+            "They are identical time-study forms"
+          ],
+          "answer": 2,
+          "explanation": "Both show movement, but the string diagram provides a physical means of tracing and measuring route length.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-006",
+          "question": "Which information is necessary before constructing a useful flow diagram?",
+          "options": [
+            "A layout showing relative positions of work points and the observed route",
+            "The annual sales forecast",
+            "The operator's personal history",
+            "The product's market price"
+          ],
+          "answer": 0,
+          "explanation": "The route must be plotted against a sufficiently accurate workplace plan.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-007",
+          "question": "A worker repeatedly travels between stores and an assembly bench. Which method-study tool is especially suitable to analyse the path?",
+          "options": [
+            "Operation process chart only",
+            "Time study rating sheet",
+            "Learning curve",
+            "Flow diagram or string diagram"
+          ],
+          "answer": 3,
+          "explanation": "These movement-recording tools display the physical route taken by workers or materials.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-008",
+          "question": "In a string diagram, how is actual distance obtained from the plotted string?",
+          "options": [
+            "Count the number of symbols in the chart",
+            "Measure the string length and convert it using the drawing scale",
+            "Multiply the worker's speed by the number of operators",
+            "Measure the width of the paper"
+          ],
+          "answer": 1,
+          "explanation": "The scale converts the measured string length on the plan into the corresponding actual distance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-009",
+          "question": "What does a dense web of string lines between two work points suggest?",
+          "options": [
+            "The machine is necessarily overloaded",
+            "The worker's performance rating is low",
+            "The process has no storage",
+            "Frequent movement along that route that may deserve examination"
+          ],
+          "answer": 3,
+          "explanation": "Repeated route use can reveal movement concentration and possible layout improvement opportunities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-010",
+          "question": "Why should a flow diagram usually accompany a process chart where appropriate?",
+          "options": [
+            "The chart records event sequence while the diagram shows spatial paths and layout",
+            "Both records contain identical information",
+            "The diagram replaces all event recording",
+            "The chart shows only the worker's posture"
+          ],
+          "answer": 0,
+          "explanation": "The two tools complement each other: one records events, the other makes movement routes visible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-011",
+          "question": "A proposed layout moves two frequently connected workstations closer together. What should a before-and-after string diagram help compare?",
+          "options": [
+            "The product's tensile strength",
+            "The operator's annual leave",
+            "The total route length and pattern of movement",
+            "The machine's rated power only"
+          ],
+          "answer": 2,
+          "explanation": "Comparing route lengths helps assess whether the proposed layout reduces travel.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-012",
+          "question": "Which is a limitation of a flow diagram?",
+          "options": [
+            "It cannot show any path",
+            "It shows the route spatially but does not by itself provide detailed timing of each operation",
+            "It always measures travel time exactly",
+            "It records only inspection results"
+          ],
+          "answer": 1,
+          "explanation": "A flow diagram primarily represents movement and layout; detailed time information requires other recording or measurement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-013",
+          "question": "When is a string diagram particularly useful?",
+          "options": [
+            "When only the main operations and inspections are needed",
+            "When paths are complex or repeated and actual travel distance needs to be assessed",
+            "When measuring worker rating during stopwatch study",
+            "When recording the chemical composition of a product"
+          ],
+          "answer": 1,
+          "explanation": "A string diagram makes complex routes visible and allows their lengths to be measured.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-014",
+          "question": "What should be kept consistent when comparing original and improved string diagrams?",
+          "options": [
+            "The colour of the string only",
+            "The worker's pay grade",
+            "The paper size regardless of scale",
+            "The scale and the defined scope of the movement being studied"
+          ],
+          "answer": 3,
+          "explanation": "A like-for-like comparison requires the same scale and comparable process boundaries.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-015",
+          "question": "Which layout feature should be shown on a flow diagram to interpret movement correctly?",
+          "options": [
+            "Relative positions of machines, workstations, aisles and relevant equipment",
+            "Only the names of supervisors",
+            "Only the monthly production target",
+            "Only the machine purchase cost"
+          ],
+          "answer": 0,
+          "explanation": "The layout provides the spatial reference for plotting the route.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-016",
+          "question": "A flow diagram shows a worker crossing the same aisle many times. What should the analyst investigate?",
+          "options": [
+            "Whether the worker should walk faster without changing the method",
+            "Whether the route should be hidden",
+            "Whether tasks, tools or workstations can be rearranged to reduce repeated travel",
+            "Whether the production target should be deleted"
+          ],
+          "answer": 2,
+          "explanation": "Repeated crossings may indicate poor layout or task sequence and should be critically examined.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-017",
+          "question": "Which diagram is more suitable for showing the location of workstations and the route followed by material?",
+          "options": [
+            "SIMO chart",
+            "Two-handed process chart",
+            "Flow diagram",
+            "Time study sheet"
+          ],
+          "answer": 2,
+          "explanation": "A flow diagram is drawn on a layout to show the route of workers or materials.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-018",
+          "question": "Which diagram provides a measured trace of the path over a scale model or plan?",
+          "options": [
+            "Operation process chart",
+            "String diagram",
+            "Man-machine chart",
+            "Work sampling chart"
+          ],
+          "answer": 1,
+          "explanation": "The string follows the observed route, and its length can be measured against the scale.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-019",
+          "question": "Why should the route be observed rather than guessed when preparing a movement diagram?",
+          "options": [
+            "A guessed route gives the same information",
+            "Observation is needed only for machine operators",
+            "The route is determined by the building's address",
+            "The recorded route must represent actual movement under the method being studied"
+          ],
+          "answer": 3,
+          "explanation": "Direct observation prevents omissions and inaccurate assumptions about actual movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-020",
+          "question": "Which information can a string diagram reveal that a simple list of operations may not show clearly?",
+          "options": [
+            "Repeated crossings, long routes and movement concentration",
+            "The exact standard time of every operation",
+            "The operator's performance rating",
+            "The quality grade of the finished material"
+          ],
+          "answer": 0,
+          "explanation": "A spatial trace makes distance, crossings and route complexity visible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-021",
+          "question": "A material route is shortened from 90 m to 54 m. What is the percentage reduction in distance?",
+          "options": [
+            "30%",
+            "40%",
+            "60%",
+            "50%"
+          ],
+          "answer": 1,
+          "explanation": "Reduction = (90 − 54) ÷ 90 × 100 = 40%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-022",
+          "question": "Which condition would make a string diagram unreliable for a comparison?",
+          "options": [
+            "Recording the route over a representative cycle",
+            "Marking the work points clearly",
+            "Using different scales for the original and improved layouts without conversion",
+            "Measuring the string carefully"
+          ],
+          "answer": 2,
+          "explanation": "Different scales invalidate direct comparison unless each length is converted to actual distance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-023",
+          "question": "Which statement is correct about a string diagram?",
+          "options": [
+            "It is a scale plan or model on which string traces movement paths",
+            "It is a chart of machine idle time only",
+            "It is a table of inspection frequencies",
+            "It records the rating factor of a worker"
+          ],
+          "answer": 0,
+          "explanation": "The method uses a scaled plan and string to record and measure movement paths.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-024",
+          "question": "A flow diagram records the movement of a trolley. Which reference should be included?",
+          "options": [
+            "Only the trolley's purchase date",
+            "Only the operator's name",
+            "Only the load's market value",
+            "The locations and relative arrangement of the trolley's origin, destinations and route"
+          ],
+          "answer": 3,
+          "explanation": "The diagram must show the spatial locations needed to interpret the path.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-025",
+          "question": "What is the main purpose of a before-and-after movement diagram?",
+          "options": [
+            "To calculate worker allowances",
+            "To establish a learning percentage",
+            "To record product defects only",
+            "To evaluate the effect of a proposed layout or method change on movement"
+          ],
+          "answer": 3,
+          "explanation": "The comparison helps demonstrate whether travel paths and distances have been improved.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-026",
+          "question": "Which technique is most suitable for measuring the cumulative route of a worker who repeatedly follows a winding path around a work area?",
+          "options": [
+            "Operation process chart",
+            "Outline process chart",
+            "String diagram",
+            "Performance rating sheet"
+          ],
+          "answer": 2,
+          "explanation": "The string diagram traces the winding route and enables the total length to be measured.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-027",
+          "question": "Why should unnecessary travel be reduced in method study?",
+          "options": [
+            "It always increases product quality",
+            "It consumes time and effort without directly advancing the required work",
+            "It is a required operation in every process",
+            "It improves machine utilisation in every situation"
+          ],
+          "answer": 1,
+          "explanation": "Avoidable travel adds work content and can often be reduced through improved layout or sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-028",
+          "question": "A diagram shows that material is moved forward and then back to an earlier station. What should be questioned?",
+          "options": [
+            "Whether operation sequence or layout can be rearranged to remove backtracking",
+            "Whether the product should be stored longer",
+            "Whether the worker's rating is too high",
+            "Whether the string should be a different colour"
+          ],
+          "answer": 0,
+          "explanation": "Backtracking suggests a possible layout or sequence problem that warrants critical examination.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-029",
+          "question": "Which tool should be selected to record detailed hand movements at a bench rather than the path around the shop floor?",
+          "options": [
+            "String diagram",
+            "Flow diagram",
+            "Two-handed process chart",
+            "Travel chart"
+          ],
+          "answer": 2,
+          "explanation": "A two-handed chart records detailed hand activities; movement diagrams show larger-scale paths.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-flowstring-030",
+          "question": "Which statement best summarises the use of movement diagrams in method study?",
+          "options": [
+            "They replace all direct observation",
+            "They calculate standard time without measurement",
+            "They are used only for payroll analysis",
+            "They make spatial movement and route inefficiencies visible so alternative layouts can be examined"
+          ],
+          "answer": 3,
+          "explanation": "Movement diagrams support recording and critical examination of routes and layout.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
