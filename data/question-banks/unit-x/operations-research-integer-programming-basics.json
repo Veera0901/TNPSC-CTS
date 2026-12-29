@@ -9,392 +9,392 @@
       "questions": [
         {
           "id": "or-integer-001",
-          "question": "Integer programming requires:",
+          "question": "Which statement correctly describes integer programming?",
           "options": [
-            "Some or all decision variables to take integer values",
-            "All coefficients to be integers",
-            "All constraints to be equalities",
-            "The objective to be nonlinear"
+            "requires selected decision variables to take integer values",
+            "requires all variables to be continuous",
+            "has no constraints",
+            "optimises only quadratic objectives"
           ],
           "answer": 0,
-          "explanation": "Integer programming imposes integrality on specified decision variables.",
+          "explanation": "Requires selected decision variables to take integer values. This is the relevant OR concept for integer programming.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-002",
-          "question": "A binary variable can take:",
+          "question": "Which statement correctly describes binary variable?",
           "options": [
-            "Any real value",
-            "Only negative integers",
-            "0 or 1",
-            "Any fraction between 0 and 2"
+            "takes any non-negative real value",
+            "must be negative",
+            "takes only values zero or one",
+            "represents a slack variable only"
           ],
           "answer": 2,
-          "explanation": "Binary variables represent yes/no decisions.",
+          "explanation": "Takes only values zero or one. This is the relevant OR concept for binary variable.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-003",
-          "question": "A binary variable is suitable for modelling:",
+          "question": "Which statement correctly describes binary decision use?",
           "options": [
-            "A continuously divisible amount of coolant",
-            "Whether a new machine is purchased",
-            "Temperature variation",
-            "A cutting speed with any real value"
+            "models continuous flow only",
+            "models yes/no selection or whether an activity is undertaken",
+            "measures waiting time",
+            "represents a random error"
           ],
           "answer": 1,
-          "explanation": "Machine purchase is a discrete yes/no decision.",
+          "explanation": "Models yes/no selection or whether an activity is undertaken. This is the relevant OR concept for binary decision use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-004",
-          "question": "A pure integer programming problem has:",
+          "question": "Which statement correctly describes mixed-integer model?",
           "options": [
-            "Only one integer variable",
-            "No constraints",
-            "Only continuous variables",
-            "All decision variables restricted to integers"
+            "contains only binary variables",
+            "contains no decision variables",
+            "must be nonlinear",
+            "contains both integer and continuous decision variables"
           ],
           "answer": 3,
-          "explanation": "Pure integer programming requires every decision variable to be integer.",
+          "explanation": "Contains both integer and continuous decision variables. This is the relevant OR concept for mixed-integer model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-005",
-          "question": "A mixed-integer programming problem has:",
+          "question": "Which statement correctly describes pure integer model?",
           "options": [
-            "Only binary variables",
-            "Only continuous variables",
-            "Both integer and continuous decision variables",
-            "No decision variables"
+            "requires exactly one integer variable",
+            "allows all variables to be continuous",
+            "requires all specified decision variables to be integers",
+            "has no objective"
           ],
           "answer": 2,
-          "explanation": "Mixed-integer models combine discrete and continuous decisions.",
+          "explanation": "Requires all specified decision variables to be integers. This is the relevant OR concept for pure integer model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-006",
-          "question": "The LP relaxation of an integer program is obtained by:",
+          "question": "Which statement correctly describes LP relaxation?",
           "options": [
-            "Removing the integrality restrictions while retaining the other model constraints",
-            "Removing all constraints",
-            "Changing the objective",
-            "Fixing all variables to zero"
+            "removes integrality restrictions while retaining the linear model",
+            "adds more integer restrictions",
+            "removes all constraints",
+            "replaces objective with a random function"
           ],
           "answer": 0,
-          "explanation": "The LP relaxation allows fractional values for variables previously restricted to integers.",
+          "explanation": "Removes integrality restrictions while retaining the linear model. This is the relevant OR concept for LP relaxation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-007",
-          "question": "For a maximisation integer program, the LP relaxation objective value is generally:",
+          "question": "Which statement correctly describes branch and bound?",
           "options": [
-            "A lower bound on the integer optimum",
-            "Always equal to the integer optimum",
-            "Always infeasible",
-            "An upper bound on the integer optimum"
+            "enumerates every real number",
+            "ignores objective bounds",
+            "solves only graphical LPs",
+            "systematically partitions the integer feasible region and uses bounds"
           ],
           "answer": 3,
-          "explanation": "The relaxed feasible region is larger, so its maximum cannot be lower than the integer optimum.",
+          "explanation": "Systematically partitions the integer feasible region and uses bounds. This is the relevant OR concept for branch and bound.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-008",
-          "question": "For a minimisation integer program, the LP relaxation objective value is generally:",
+          "question": "Which statement correctly describes integrality gap?",
           "options": [
-            "An upper bound on the integer optimum",
-            "A lower bound on the integer optimum",
-            "Always equal to the integer optimum",
-            "Always unbounded"
+            "difference between two RHS values",
+            "difference between LP relaxation bound and integer optimum under the chosen convention",
+            "number of integer variables",
+            "total number of constraints"
           ],
           "answer": 1,
-          "explanation": "The relaxed feasible region is larger, so its minimum cannot exceed the integer optimum.",
+          "explanation": "Difference between LP relaxation bound and integer optimum under the chosen convention. This is the relevant OR concept for integrality gap.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-009",
-          "question": "Branch-and-bound solves integer programs by:",
+          "question": "Which statement correctly describes feasibility of LP relaxation?",
           "options": [
-            "Partitioning the problem into subproblems and using bounds to prune them",
-            "Enumerating every real-valued point",
-            "Ignoring integrality",
-            "Changing all constraints to equalities"
+            "does not guarantee an integer-feasible solution exists",
+            "always guarantees integer optimum",
+            "proves all variables are binary",
+            "means the integer problem is unbounded"
           ],
           "answer": 0,
-          "explanation": "Branching creates subproblems and bounding determines whether they can improve the incumbent.",
+          "explanation": "Does not guarantee an integer-feasible solution exists. This is the relevant OR concept for feasibility of LP relaxation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-010",
-          "question": "In branch-and-bound, a node is fathomed when:",
+          "question": "Which statement correctly describes binary variable constraint?",
           "options": [
-            "It contains a fractional solution only",
-            "Its objective coefficient is positive",
-            "It cannot produce a better feasible integer solution or is infeasible",
-            "It has the most variables"
+            "y ≥ 2 and continuous",
+            "y is unrestricted real",
+            "0 ≤ y ≤ 1 with y integer",
+            "y must equal the objective"
           ],
           "answer": 2,
-          "explanation": "Nodes are pruned when infeasible, integral with an incumbent update, or unable to beat the bound.",
+          "explanation": "0 ≤ y ≤ 1 with y integer. This is the relevant OR concept for binary variable constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-011",
-          "question": "A fractional LP-relaxation value of x=3.6 violates:",
+          "question": "Which statement correctly describes fixed-charge model?",
           "options": [
-            "A non-negativity restriction",
-            "An integer restriction on x",
-            "A linear objective",
-            "A ≤ constraint automatically"
+            "uses only a slack variable",
+            "uses a binary variable to activate a cost or facility decision",
+            "ignores setup costs",
+            "requires no linking constraint"
           ],
           "answer": 1,
-          "explanation": "An integer variable cannot take a fractional value.",
+          "explanation": "Uses a binary variable to activate a cost or facility decision. This is the relevant OR concept for fixed-charge model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-012",
-          "question": "Rounding an LP-relaxation solution to the nearest integer:",
+          "question": "Which statement correctly describes big-M linking constraint?",
           "options": [
-            "Always gives the integer optimum",
-            "Always preserves every constraint",
-            "Is the definition of branch-and-bound",
-            "Does not guarantee feasibility or optimality"
+            "always uses arbitrary infinite M",
+            "removes the binary variable",
+            "guarantees numerical stability",
+            "can link a continuous activity to a binary activation decision when M is a valid upper bound"
           ],
           "answer": 3,
-          "explanation": "Rounding can violate constraints and may produce a poor solution.",
+          "explanation": "Can link a continuous activity to a binary activation decision when M is a valid upper bound. This is the relevant OR concept for big-M linking constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-013",
-          "question": "A set-up decision for a production line is commonly modelled with:",
+          "question": "Which statement correctly describes integer optimum?",
           "options": [
-            "A continuous variable only",
-            "A binary variable",
-            "A slack variable only",
-            "An unrestricted variable"
+            "must be better than LP relaxation",
+            "may be worse for a maximisation model than its LP relaxation bound",
+            "is always equal to LP relaxation",
+            "does not need feasibility"
           ],
           "answer": 1,
-          "explanation": "A binary variable indicates whether the line is set up.",
+          "explanation": "May be worse for a maximisation model than its LP relaxation bound. This is the relevant OR concept for integer optimum.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-014",
-          "question": "A fixed-charge production model may use a binary variable to:",
+          "question": "Which statement correctly describes cutting plane?",
           "options": [
-            "Activate a fixed cost when production is positive",
-            "Represent a fractional machine hour",
-            "Measure material density",
-            "Calculate the objective slope"
+            "adds a valid inequality to exclude fractional solutions without excluding integer-feasible points",
+            "removes all feasible integer points",
+            "changes the objective to nonlinear",
+            "is a queue discipline"
           ],
           "answer": 0,
-          "explanation": "Binary activation variables link a fixed cost or setup decision to production.",
+          "explanation": "Adds a valid inequality to exclude fractional solutions without excluding integer-feasible points. This is the relevant OR concept for cutting plane.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-015",
-          "question": "A common linking constraint is:",
+          "question": "Which statement correctly describes integer programming challenge?",
           "options": [
-            "x+y=M",
-            "x≥M+y",
-            "x≤My",
-            "x−My=1"
+            "integrality always simplifies the model",
+            "integer models have no feasible region",
+            "combinatorial complexity can increase solution effort",
+            "all integer models solve in one iteration"
           ],
           "answer": 2,
-          "explanation": "If y is binary, x≤My forces x=0 when y=0 and permits bounded x when y=1.",
+          "explanation": "Combinatorial complexity can increase solution effort. This is the relevant OR concept for integer programming challenge.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-016",
-          "question": "In x≤My with y binary, M should be:",
+          "question": "In operations research, what is the correct interpretation of integer programming?",
           "options": [
-            "An arbitrarily huge number without analysis",
-            "The objective value",
-            "A negative constant",
-            "A valid sufficiently large upper bound on x"
+            "requires all variables to be continuous",
+            "has no constraints",
+            "optimises only quadratic objectives",
+            "requires selected decision variables to take integer values"
           ],
           "answer": 3,
-          "explanation": "A tight valid upper bound avoids weakening the model unnecessarily.",
+          "explanation": "Requires selected decision variables to take integer values. This is the relevant OR concept for integer programming.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-017",
-          "question": "The integer feasible region is:",
+          "question": "In operations research, what is the correct interpretation of binary variable?",
           "options": [
-            "A subset of the LP-relaxation feasible region",
-            "A superset of the LP relaxation",
-            "Always identical to the LP relaxation",
-            "Always empty"
+            "takes only values zero or one",
+            "takes any non-negative real value",
+            "must be negative",
+            "represents a slack variable only"
           ],
           "answer": 0,
-          "explanation": "Integrality restricts the feasible points to those with integer values.",
+          "explanation": "Takes only values zero or one. This is the relevant OR concept for binary variable.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-018",
-          "question": "Which is a common application of integer programming?",
+          "question": "In operations research, what is the correct interpretation of binary decision use?",
           "options": [
-            "Only surface roughness measurement",
-            "Facility location and machine assignment",
-            "Only heat transfer calculation",
-            "Only descriptive statistics"
+            "models continuous flow only",
+            "models yes/no selection or whether an activity is undertaken",
+            "measures waiting time",
+            "represents a random error"
           ],
           "answer": 1,
-          "explanation": "Many selection, assignment and location decisions are discrete.",
+          "explanation": "Models yes/no selection or whether an activity is undertaken. This is the relevant OR concept for binary decision use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-019",
-          "question": "A 0–1 knapsack variable indicates:",
+          "question": "In operations research, what is the correct interpretation of mixed-integer model?",
           "options": [
-            "How many fractions of an item are selected",
-            "The item's weight",
-            "The item's unit profit",
-            "Whether an item is selected"
+            "contains only binary variables",
+            "contains no decision variables",
+            "must be nonlinear",
+            "contains both integer and continuous decision variables"
           ],
           "answer": 3,
-          "explanation": "Binary selection variables indicate inclusion or exclusion.",
+          "explanation": "Contains both integer and continuous decision variables. This is the relevant OR concept for mixed-integer model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-020",
-          "question": "A knapsack capacity constraint is commonly:",
+          "question": "In operations research, what is the correct interpretation of pure integer model?",
           "options": [
-            "Sum of profits ≥ capacity",
-            "Number of items = capacity",
-            "Sum of item weights × selection variables ≤ capacity",
-            "Weight × profit = 0"
+            "requires exactly one integer variable",
+            "allows all variables to be continuous",
+            "requires all specified decision variables to be integers",
+            "has no objective"
           ],
           "answer": 2,
-          "explanation": "Total selected weight cannot exceed the knapsack capacity.",
+          "explanation": "Requires all specified decision variables to be integers. This is the relevant OR concept for pure integer model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-021",
-          "question": "If an integer program has no feasible integer point, it is:",
+          "question": "In operations research, what is the correct interpretation of LP relaxation?",
           "options": [
-            "LP-optimal",
-            "Integer-infeasible",
-            "Unbounded by definition",
-            "A pure binary model"
+            "adds more integer restrictions",
+            "removes integrality restrictions while retaining the linear model",
+            "removes all constraints",
+            "replaces objective with a random function"
           ],
           "answer": 1,
-          "explanation": "No assignment satisfies both the constraints and integrality requirements.",
+          "explanation": "Removes integrality restrictions while retaining the linear model. This is the relevant OR concept for LP relaxation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-022",
-          "question": "An LP relaxation can be feasible even when the integer program is:",
+          "question": "In operations research, what is the correct interpretation of branch and bound?",
           "options": [
-            "Infeasible",
-            "Always optimal",
-            "Always unbounded",
-            "Always identical"
+            "systematically partitions the integer feasible region and uses bounds",
+            "enumerates every real number",
+            "ignores objective bounds",
+            "solves only graphical LPs"
           ],
           "answer": 0,
-          "explanation": "The relaxed model may have fractional feasible points but no integer feasible point.",
+          "explanation": "Systematically partitions the integer feasible region and uses bounds. This is the relevant OR concept for branch and bound.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-023",
-          "question": "A cutting-plane method adds:",
+          "question": "In operations research, what is the correct interpretation of integrality gap?",
           "options": [
-            "Random constraints that remove all feasible points",
-            "Only objective coefficients",
-            "Valid inequalities that remove fractional solutions without excluding integer-feasible solutions",
-            "Artificial variables to every row"
+            "difference between two RHS values",
+            "number of integer variables",
+            "difference between LP relaxation bound and integer optimum under the chosen convention",
+            "total number of constraints"
           ],
           "answer": 2,
-          "explanation": "Cuts tighten the relaxation while preserving all integer-feasible solutions.",
+          "explanation": "Difference between LP relaxation bound and integer optimum under the chosen convention. This is the relevant OR concept for integrality gap.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-024",
-          "question": "The incumbent in branch-and-bound is:",
+          "question": "In operations research, what is the correct interpretation of feasibility of LP relaxation?",
           "options": [
-            "The LP relaxation at the root only",
-            "The worst infeasible node",
-            "The number of branches",
-            "The best integer-feasible solution found so far"
+            "always guarantees integer optimum",
+            "proves all variables are binary",
+            "means the integer problem is unbounded",
+            "does not guarantee an integer-feasible solution exists"
           ],
           "answer": 3,
-          "explanation": "The incumbent provides the current best feasible integer objective.",
+          "explanation": "Does not guarantee an integer-feasible solution exists. This is the relevant OR concept for feasibility of LP relaxation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-025",
-          "question": "For a maximisation problem, a node's LP upper bound is no better than the incumbent when:",
+          "question": "In operations research, what is the correct interpretation of binary variable constraint?",
           "options": [
-            "The node must be branched indefinitely",
-            "The incumbent is discarded",
-            "The node can be pruned",
-            "The model becomes nonlinear"
+            "y ≥ 2 and continuous",
+            "y is unrestricted real",
+            "0 ≤ y ≤ 1 with y integer",
+            "y must equal the objective"
           ],
           "answer": 2,
-          "explanation": "If the upper bound cannot beat the incumbent, the node cannot improve the best solution.",
+          "explanation": "0 ≤ y ≤ 1 with y integer. This is the relevant OR concept for binary variable constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-026",
-          "question": "Which variable is often selected for branching?",
+          "question": "In operations research, what is the correct interpretation of fixed-charge model?",
           "options": [
-            "A variable already fixed at zero",
-            "A fractional integer-constrained variable",
-            "A continuous variable without integer restriction",
-            "A constraint RHS"
+            "uses only a slack variable",
+            "uses a binary variable to activate a cost or facility decision",
+            "ignores setup costs",
+            "requires no linking constraint"
           ],
           "answer": 1,
-          "explanation": "Branching commonly fixes a fractional integer variable to alternative integer ranges.",
+          "explanation": "Uses a binary variable to activate a cost or facility decision. This is the relevant OR concept for fixed-charge model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-027",
-          "question": "A binary variable y=1 can represent:",
+          "question": "In operations research, what is the correct interpretation of big-M linking constraint?",
           "options": [
-            "The decision to open a facility",
-            "A facility being closed",
-            "A negative production quantity",
-            "An unlimited production level"
+            "can link a continuous activity to a binary activation decision when M is a valid upper bound",
+            "always uses arbitrary infinite M",
+            "removes the binary variable",
+            "guarantees numerical stability"
           ],
           "answer": 0,
-          "explanation": "Binary values are assigned meanings such as open=1 and closed=0.",
+          "explanation": "Can link a continuous activity to a binary activation decision when M is a valid upper bound. This is the relevant OR concept for big-M linking constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-028",
-          "question": "Which is a disadvantage of integer programming compared with basic LP?",
+          "question": "In operations research, what is the correct interpretation of integer optimum?",
           "options": [
-            "It cannot model discrete choices",
-            "It has no objective function",
-            "It cannot include linear constraints",
-            "It can require substantially more computational effort"
+            "must be better than LP relaxation",
+            "is always equal to LP relaxation",
+            "does not need feasibility",
+            "may be worse for a maximisation model than its LP relaxation bound"
           ],
           "answer": 3,
-          "explanation": "Integrality makes optimisation harder and may require extensive search.",
+          "explanation": "May be worse for a maximisation model than its LP relaxation bound. This is the relevant OR concept for integer optimum.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-029",
-          "question": "A production quantity must be a whole number of units. Which model is appropriate?",
+          "question": "In operations research, what is the correct interpretation of cutting plane?",
           "options": [
-            "Basic continuous LP without integrality",
-            "Integer linear programming",
-            "Queueing theory",
-            "Project crashing"
+            "removes all feasible integer points",
+            "adds a valid inequality to exclude fractional solutions without excluding integer-feasible points",
+            "changes the objective to nonlinear",
+            "is a queue discipline"
           ],
           "answer": 1,
-          "explanation": "Integer restrictions are needed when fractional units are not meaningful.",
+          "explanation": "Adds a valid inequality to exclude fractional solutions without excluding integer-feasible points. This is the relevant OR concept for cutting plane.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-integer-030",
-          "question": "The main purpose of integer programming is to:",
+          "question": "In operations research, what is the correct interpretation of integer programming challenge?",
           "options": [
-            "Eliminate all resource constraints",
-            "Guarantee a fast solution",
-            "Represent discrete decisions accurately in optimisation models",
-            "Replace all continuous models"
+            "integrality always simplifies the model",
+            "integer models have no feasible region",
+            "combinatorial complexity can increase solution effort",
+            "all integer models solve in one iteration"
           ],
           "answer": 2,
-          "explanation": "Integer programming models whole-number and yes/no decisions.",
+          "explanation": "Combinatorial complexity can increase solution effort. This is the relevant OR concept for integer programming challenge.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
