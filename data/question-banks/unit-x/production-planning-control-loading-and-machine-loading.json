@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-loading-and-machine-loading",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-loading-001",
+          "question": "Loading in PPC primarily means:",
+          "options": [
+            "Assigning work to machines or work centres",
+            "Selecting the order of operations",
+            "Releasing a job to the shop floor",
+            "Checking finished-product dimensions"
+          ],
+          "answer": 0,
+          "explanation": "Loading allocates jobs or work quantities to production resources.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-002",
+          "question": "A machine has 40 productive hours available next week and is assigned jobs requiring 46 hours. Its load is:",
+          "options": [
+            "Underloaded by 6 hours",
+            "Loaded at 40% utilisation",
+            "Overloaded by 6 hours",
+            "Balanced at 100% efficiency"
+          ],
+          "answer": 2,
+          "explanation": "Assigned work exceeds available capacity by 6 hours, so the machine is overloaded.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-003",
+          "question": "A machine has 50 available hours and 40 hours of assigned work. Its planned load utilisation is:",
+          "options": [
+            "20%",
+            "80%",
+            "90%",
+            "125%"
+          ],
+          "answer": 1,
+          "explanation": "Planned utilisation = assigned hours / available hours × 100 = 40/50 × 100 = 80%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-004",
+          "question": "Finite loading differs from infinite loading because finite loading:",
+          "options": [
+            "Does not consider machine capacity",
+            "Assigns work without regard to availability",
+            "Uses only manual methods",
+            "Respects the capacity limit of the resource"
+          ],
+          "answer": 3,
+          "explanation": "Finite loading schedules work within defined resource-capacity limits; infinite loading may assign more work than capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-005",
+          "question": "A load chart is most useful for showing:",
+          "options": [
+            "Product design dimensions",
+            "Work assigned to a resource over time",
+            "The annual value of inventory",
+            "The inspection characteristics of a lot"
+          ],
+          "answer": 1,
+          "explanation": "Load charts display the workload assigned to a machine or work centre across time periods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-006",
+          "question": "If a bottleneck machine is overloaded, which action is most appropriate?",
+          "options": [
+            "Shift suitable work to an alternative resource or revise the schedule",
+            "Increase its assigned load further",
+            "Ignore the overload if other machines are idle",
+            "Release all jobs without sequence"
+          ],
+          "answer": 0,
+          "explanation": "Reallocation, alternate routing, overtime or schedule changes can help relieve a capacity constraint.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-007",
+          "question": "Which information is essential for calculating a machine's available capacity?",
+          "options": [
+            "Only the machine purchase price",
+            "Only the number of operators in the plant",
+            "The selling price of the output",
+            "Available working time and planned downtime"
+          ],
+          "answer": 3,
+          "explanation": "Available capacity is derived from scheduled time after accounting for relevant downtime and operating calendars.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-008",
+          "question": "A work centre has 2 machines, each available for 7 hours per day for 5 days. Its gross weekly machine capacity is:",
+          "options": [
+            "35 machine-hours",
+            "50 machine-hours",
+            "70 machine-hours",
+            "14 machine-hours"
+          ],
+          "answer": 2,
+          "explanation": "Gross capacity = 2 × 7 × 5 = 70 machine-hours, before any further downtime allowance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-009",
+          "question": "A job requires 3 hours on a machine and 2 hours of setup. For one batch, the load to be assigned is:",
+          "options": [
+            "5 hours",
+            "3 hours",
+            "6 hours",
+            "2 hours"
+          ],
+          "answer": 0,
+          "explanation": "For one batch, total machine load includes setup plus processing time: 2 + 3 = 5 hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-010",
+          "question": "For a batch of 20 units with a cycle time of 4 minutes per unit and a setup of 30 minutes, the total machine load is:",
+          "options": [
+            "80 minutes",
+            "110 minutes",
+            "100 minutes",
+            "120 minutes"
+          ],
+          "answer": 1,
+          "explanation": "Processing = 20 × 4 = 80 minutes; adding 30 minutes setup gives 110 minutes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-011",
+          "question": "A load report shows one work centre at 60 hours against 45 hours available. The load-to-capacity ratio is:",
+          "options": [
+            "75%",
+            "100%",
+            "133.3%",
+            "150%"
+          ],
+          "answer": 2,
+          "explanation": "Load ratio = 60/45 × 100 ≈ 133.3%, indicating an overload.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-012",
+          "question": "Why should loading be coordinated with routing?",
+          "options": [
+            "Routing determines employee salary grades",
+            "Loading eliminates the need to choose an operation sequence",
+            "Both functions calculate finished-goods selling price",
+            "The load must be assigned to resources identified as feasible in the route"
+          ],
+          "answer": 3,
+          "explanation": "Routing identifies eligible work centres; loading then allocates the work to those resources.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-013",
+          "question": "A plant uses alternative machines for an operation. Loading can improve flexibility by:",
+          "options": [
+            "Assigning every job to the most expensive machine",
+            "Ignoring machine capability",
+            "Considering eligible alternatives with available capacity",
+            "Removing operation times from job records"
+          ],
+          "answer": 2,
+          "explanation": "Alternative capable work centres allow work to be shifted to avoid overloads or breakdowns.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-014",
+          "question": "Which is the most likely consequence of persistent overloading at a work centre?",
+          "options": [
+            "Queue growth and longer lead times",
+            "Lower work-in-process in every case",
+            "Reduced waiting time",
+            "Guaranteed delivery performance"
+          ],
+          "answer": 0,
+          "explanation": "When incoming workload exceeds capacity, queues and waiting times tend to increase.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-015",
+          "question": "What is the purpose of a machine-loading chart?",
+          "options": [
+            "To record only maintenance expenditure",
+            "To compare assigned work with machine capacity over time",
+            "To calculate inventory carrying cost",
+            "To select employee training methods"
+          ],
+          "answer": 1,
+          "explanation": "It visualises the load planned for each machine against its available time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-016",
+          "question": "A resource is underloaded while another capable resource is overloaded. Which response is most consistent with load balancing?",
+          "options": [
+            "Increase the overload at both machines",
+            "Keep the allocation unchanged in all cases",
+            "Cancel the product's route sheet",
+            "Transfer suitable operations to the underloaded resource"
+          ],
+          "answer": 3,
+          "explanation": "Where technical requirements permit, reallocating work can use available capacity and reduce bottlenecks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-017",
+          "question": "When calculating capacity, planned preventive maintenance should generally be:",
+          "options": [
+            "Included as available production time",
+            "Excluded from productive capacity if it occupies scheduled time",
+            "Counted as customer demand",
+            "Added to the job's setup time"
+          ],
+          "answer": 1,
+          "explanation": "Scheduled maintenance reduces the time available for production and should be accounted for in capacity calculations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-018",
+          "question": "A machine is available for 8 hours but has 1 hour planned maintenance and 0.5 hour planned meeting downtime. Net planned available time is:",
+          "options": [
+            "6.0 h",
+            "7.0 h",
+            "6.5 h",
+            "7.5 h"
+          ],
+          "answer": 2,
+          "explanation": "Net available time = 8 − 1 − 0.5 = 6.5 hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-019",
+          "question": "Which statement about infinite loading is correct?",
+          "options": [
+            "It may reveal overloads because it does not enforce resource limits",
+            "It guarantees no queues",
+            "It loads all jobs only after capacity has been doubled",
+            "It is identical to finite loading"
+          ],
+          "answer": 0,
+          "explanation": "Infinite loading assigns work without limiting it to available capacity, making overloads visible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-020",
+          "question": "A machine's weekly load is 36 hours and available capacity is 45 hours. The uncommitted capacity is:",
+          "options": [
+            "5 h",
+            "11 h",
+            "81 h",
+            "9 h"
+          ],
+          "answer": 3,
+          "explanation": "Uncommitted capacity = 45 − 36 = 9 hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-021",
+          "question": "A production order needs 12 machine-hours. If 3 identical machines share the order equally, the assigned load per machine is:",
+          "options": [
+            "3 h",
+            "9 h",
+            "4 h",
+            "36 h"
+          ],
+          "answer": 2,
+          "explanation": "Equal division gives 12/3 = 4 machine-hours per machine, provided the work is divisible and machines are suitable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-022",
+          "question": "Which factor should not be ignored when loading jobs onto machines?",
+          "options": [
+            "Only the machine's colour",
+            "Setup requirements and machine capability",
+            "The factory's annual profit margin",
+            "The employee's commuting distance"
+          ],
+          "answer": 1,
+          "explanation": "Machine capability and setup time affect feasibility and the true load placed on a resource.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-023",
+          "question": "A work centre has 30 hours of standard work assigned and a performance factor of 1.2 is applied to available time. The interpretation must be:",
+          "options": [
+            "Always multiply every job load by 1.2",
+            "Always reduce the assigned load by 20%",
+            "Ignore the standard hours",
+            "Use the factor only if the capacity convention defines its meaning"
+          ],
+          "answer": 3,
+          "explanation": "Performance factors must be applied consistently with the stated capacity convention; they cannot be assumed to adjust load or capacity in one universal direction.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-024",
+          "question": "What is the main difference between loading and scheduling?",
+          "options": [
+            "Loading assigns work to resources; scheduling assigns timing",
+            "Loading sets operation sequence; scheduling selects material",
+            "Loading checks quality; scheduling checks quantity",
+            "There is no distinction"
+          ],
+          "answer": 0,
+          "explanation": "Loading answers which resource receives the work; scheduling answers when the work is to be done.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-025",
+          "question": "A job is loaded onto a machine that cannot achieve the required tolerance. The allocation is:",
+          "options": [
+            "Valid if capacity is available",
+            "Automatically finite loading",
+            "Technically infeasible despite available time",
+            "A dispatching priority rule"
+          ],
+          "answer": 2,
+          "explanation": "Capacity alone is insufficient; the selected resource must meet the process and quality requirements.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-026",
+          "question": "If a machine's available weekly capacity falls from 50 to 40 hours while its load remains 44 hours, the new overload is:",
+          "options": [
+            "2 h",
+            "4 h",
+            "6 h",
+            "10 h"
+          ],
+          "answer": 1,
+          "explanation": "Overload = 44 − 40 = 4 hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-027",
+          "question": "Which practice helps reduce excessive queues before a bottleneck?",
+          "options": [
+            "Releasing work in line with downstream capacity",
+            "Releasing every order as early as possible",
+            "Maximising WIP before the bottleneck",
+            "Loading all jobs onto the bottleneck simultaneously"
+          ],
+          "answer": 0,
+          "explanation": "Controlled release aligned to constraint capacity reduces excessive WIP and queueing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-028",
+          "question": "A load chart shows a machine is 100% loaded. Which conclusion is safest?",
+          "options": [
+            "It is operating at 100% efficiency",
+            "It cannot break down",
+            "It must produce defect-free output",
+            "It has no spare planned capacity in that period"
+          ],
+          "answer": 3,
+          "explanation": "A 100% planned load means assigned work equals stated available capacity; it does not prove efficiency, reliability or quality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-029",
+          "question": "Why is it useful to review loads periodically rather than only once?",
+          "options": [
+            "Machine capacities never change",
+            "New orders, breakdowns and changes in priorities alter capacity and workload",
+            "Routing is permanently fixed",
+            "Periodic review prevents all setup time"
+          ],
+          "answer": 1,
+          "explanation": "Production conditions change, so load plans must be updated to remain feasible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-loading-030",
+          "question": "A machine has capacity for 100 standard hours but is assigned 120 standard hours. Which action is not a genuine capacity solution?",
+          "options": [
+            "Authorise suitable overtime",
+            "Use an alternative capable machine",
+            "Record the overload as 100 hours without changing the work",
+            "Subcontract an eligible operation"
+          ],
+          "answer": 2,
+          "explanation": "Changing the record does not remove the 20-hour overload; capacity or workload must actually be changed.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
