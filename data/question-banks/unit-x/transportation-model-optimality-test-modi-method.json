@@ -12,12 +12,12 @@
           "id": "tm-ptimalitytes-001",
           "question": "For an occupied cell, MODI potentials satisfy:",
           "options": [
-            "uᵢ+vⱼ=cᵢⱼ",
-            "uᵢ−vⱼ=cᵢⱼ",
             "uᵢvⱼ=cᵢⱼ",
-            "uᵢ/vⱼ=cᵢⱼ"
+            "uᵢ/vⱼ=cᵢⱼ",
+            "uᵢ+vⱼ=cᵢⱼ",
+            "uᵢ−vⱼ=cᵢⱼ"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "The MODI equations for basic cells are uᵢ+vⱼ=cᵢⱼ.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-ptimalitytes-002",
           "question": "Using Δᵢⱼ=cᵢⱼ−uᵢ−vⱼ, a minimisation solution is optimal when all non-basic Δ values are:",
           "options": [
+            "Undefined",
             "Non-negative",
             "Negative",
-            "Equal to one",
-            "Undefined"
+            "Equal to one"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "With this reduced-cost convention, non-negative values indicate no improving entering cell.",
           "source": "Original practice question; not a verified previous-year question."
         },
