@@ -8,393 +8,393 @@
       "duration_minutes": 30,
       "questions": [
         {
-          "id": "or-dynamic-001",
-          "question": "Dynamic programming is particularly useful for:",
+          "id": "or-dp-001",
+          "question": "Which statement correctly describes dynamic programming?",
           "options": [
-            "Multistage decision problems with linked stages",
-            "Only single-equation linear models",
-            "Measuring surface roughness",
-            "Continuous bulk conveying"
+            "solves multistage problems by decomposing them into stages and states",
+            "solves only one-variable linear models",
+            "is a method for stock valuation",
+            "uses no recurrence"
           ],
           "answer": 0,
-          "explanation": "Dynamic programming decomposes multistage decisions into linked subproblems.",
+          "explanation": "Solves multistage problems by decomposing them into stages and states. This is the relevant OR concept for dynamic programming.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-002",
-          "question": "The principle of optimality is associated with:",
+          "id": "or-dp-002",
+          "question": "Which statement correctly describes principle of optimality?",
           "options": [
-            "Taylor",
-            "Pareto",
-            "Bellman",
-            "Gantt"
+            "every decision must be locally greedy",
+            "all stages must have identical decisions",
+            "an optimal policy has optimal remaining decisions for the state reached",
+            "future stages are ignored"
           ],
           "answer": 2,
-          "explanation": "Bellman's principle states that an optimal policy has optimal subpolicies for the remaining stages.",
+          "explanation": "An optimal policy has optimal remaining decisions for the state reached. This is the relevant OR concept for principle of optimality.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-003",
-          "question": "A stage in a dynamic programming model represents:",
+          "id": "or-dp-003",
+          "question": "Which statement correctly describes stage?",
           "options": [
-            "An objective coefficient",
-            "A step or decision period in the process",
-            "A constraint RHS only",
-            "A random error"
+            "is an objective coefficient",
+            "represents a step or decision period in a multistage problem",
+            "is a slack variable",
+            "is a resource unit only"
           ],
           "answer": 1,
-          "explanation": "Stages divide a multistage problem into sequential decision steps.",
+          "explanation": "Represents a step or decision period in a multistage problem. This is the relevant OR concept for stage.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-004",
-          "question": "A state variable describes:",
+          "id": "or-dp-004",
+          "question": "Which statement correctly describes state?",
           "options": [
-            "Only the final objective value",
-            "A variable that must be random",
-            "The model's title",
-            "The condition of the system at a stage that affects future decisions"
+            "is the final objective only",
+            "is always the decision variable",
+            "is a random number",
+            "describes the information needed to represent the system at a stage"
           ],
           "answer": 3,
-          "explanation": "The state summarises relevant information needed to make future decisions.",
+          "explanation": "Describes the information needed to represent the system at a stage. This is the relevant OR concept for state.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-005",
-          "question": "A decision at a stage is selected based on:",
+          "id": "or-dp-005",
+          "question": "Which statement correctly describes decision variable in DP?",
           "options": [
-            "Only the previous objective coefficient",
-            "The final state alone",
-            "The current state and feasible actions",
-            "The number of constraints"
+            "represents only fixed parameters",
+            "is the same as a constraint RHS",
+            "represents the choice made at a given stage and state",
+            "is always binary"
           ],
           "answer": 2,
-          "explanation": "The decision rule maps the current state to an admissible action.",
+          "explanation": "Represents the choice made at a given stage and state. This is the relevant OR concept for decision variable in DP.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-006",
-          "question": "A recursive equation in dynamic programming relates:",
+          "id": "or-dp-006",
+          "question": "Which statement correctly describes recurrence relation?",
           "options": [
-            "The value at one state to values of possible next states",
-            "Only the objective coefficient to the RHS",
-            "Only two unrelated constraints",
-            "The model to a histogram"
+            "connects the value at one stage to feasible decisions and future-stage values",
+            "lists only the initial data",
+            "removes stage dependence",
+            "is a graphical constraint"
           ],
           "answer": 0,
-          "explanation": "Recursion combines immediate return with the optimal value of subsequent states.",
+          "explanation": "Connects the value at one stage to feasible decisions and future-stage values. This is the relevant OR concept for recurrence relation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-007",
-          "question": "The value function commonly represents:",
+          "id": "or-dp-007",
+          "question": "Which statement correctly describes backward recursion?",
           "options": [
-            "The number of feasible variables",
-            "The average inventory",
-            "The machine's rated capacity",
-            "The best achievable objective from a given state and stage onward"
+            "starts at the final decision and ignores earlier stages",
+            "uses no boundary condition",
+            "is a queueing formula",
+            "evaluates stages from terminal condition toward the initial state"
           ],
           "answer": 3,
-          "explanation": "The value function records the optimal future return from a state.",
+          "explanation": "Evaluates stages from terminal condition toward the initial state. This is the relevant OR concept for backward recursion.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-008",
-          "question": "Backward recursion typically starts from:",
+          "id": "or-dp-008",
+          "question": "Which statement correctly describes terminal condition?",
           "options": [
-            "The first decision without a terminal value",
-            "The final stage or terminal condition",
-            "A random middle stage",
-            "The objective coefficient"
+            "is an intermediate decision only",
+            "specifies the value or condition at the final stage",
+            "is the first constraint",
+            "is a shadow price"
           ],
           "answer": 1,
-          "explanation": "Backward induction uses terminal values to compute earlier-stage values.",
+          "explanation": "Specifies the value or condition at the final stage. This is the relevant OR concept for terminal condition.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-009",
-          "question": "Forward recursion proceeds:",
+          "id": "or-dp-009",
+          "question": "Which statement correctly describes state transition?",
           "options": [
-            "From initial states toward later stages",
-            "From the final stage to the first",
-            "Without state transitions",
-            "Only through infeasible states"
+            "describes how a decision changes the current state to a next state",
+            "describes only objective coefficients",
+            "removes resource limits",
+            "is always deterministic"
           ],
           "answer": 0,
-          "explanation": "Forward approaches propagate states from the initial condition.",
+          "explanation": "Describes how a decision changes the current state to a next state. This is the relevant OR concept for state transition.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-010",
-          "question": "A state transition describes:",
+          "id": "or-dp-010",
+          "question": "Which statement correctly describes knapsack problem?",
           "options": [
-            "The unit price of a product",
-            "The number of constraints",
-            "How a current state changes after an action",
-            "A variable's spelling"
+            "assigns jobs to machines only",
+            "finds a shortest queue",
+            "selects items subject to a capacity limit to maximise total value",
+            "calculates conveyor speed"
           ],
           "answer": 2,
-          "explanation": "The transition function determines the next state from the current state and action.",
+          "explanation": "Selects items subject to a capacity limit to maximise total value. This is the relevant OR concept for knapsack problem.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-011",
-          "question": "Which is a typical application of dynamic programming?",
+          "id": "or-dp-011",
+          "question": "Which statement correctly describes resource allocation DP?",
           "options": [
-            "Only calculation of a single unit's mass",
-            "Equipment replacement over several years",
-            "Surface finish inspection",
-            "Warehouse pallet labelling"
+            "removes the resource constraint",
+            "distributes a limited resource among activities over stages",
+            "requires all activities to be selected",
+            "is always linear programming"
           ],
           "answer": 1,
-          "explanation": "Replacement decisions over time have linked stages and future consequences.",
+          "explanation": "Distributes a limited resource among activities over stages. This is the relevant OR concept for resource allocation DP.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-012",
-          "question": "Dynamic programming can be used for:",
+          "id": "or-dp-012",
+          "question": "Which statement correctly describes curse of dimensionality?",
           "options": [
-            "Only nonlinear regression",
-            "Only inventory valuation",
-            "Only process chart symbols",
-            "Shortest-path and resource-allocation problems"
+            "means the objective is always linear",
+            "means there is no optimal policy",
+            "is a rounding error",
+            "number of states can grow rapidly with state variables and ranges"
           ],
           "answer": 3,
-          "explanation": "Many shortest-path, allocation and multistage optimisation problems can be formulated using DP.",
+          "explanation": "Number of states can grow rapidly with state variables and ranges. This is the relevant OR concept for curse of dimensionality.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-013",
-          "question": "The knapsack problem can be approached by dynamic programming because:",
+          "id": "or-dp-013",
+          "question": "Which statement correctly describes memoisation?",
           "options": [
-            "All item values are identical",
-            "Items can be considered sequentially while tracking remaining capacity",
-            "There are no capacity constraints",
-            "The problem has no decisions"
+            "deletes intermediate results",
+            "stores previously computed state values to avoid repeated calculation",
+            "randomises the decisions",
+            "removes recurrence"
           ],
           "answer": 1,
-          "explanation": "A stage can represent each item and the state can represent remaining capacity.",
+          "explanation": "Stores previously computed state values to avoid repeated calculation. This is the relevant OR concept for memoisation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-014",
-          "question": "In a shortest-path DP, the state may represent:",
+          "id": "or-dp-014",
+          "question": "Which statement correctly describes DP versus greedy method?",
           "options": [
-            "The current node in the network",
-            "The selling price of an edge",
-            "The number of employees",
-            "The total number of constraints"
+            "DP considers future consequences through state-value relationships",
+            "greedy always examines all future states",
+            "both are identical",
+            "DP ignores the objective"
           ],
           "answer": 0,
-          "explanation": "The current node identifies the position from which remaining path decisions are made.",
+          "explanation": "DP considers future consequences through state-value relationships. This is the relevant OR concept for DP versus greedy method.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-015",
-          "question": "The optimal substructure property means:",
+          "id": "or-dp-015",
+          "question": "Which statement correctly describes DP application?",
           "options": [
-            "Every subproblem is independent of all others",
-            "The objective must be linear",
-            "An optimal overall solution can be built from optimal solutions to relevant subproblems",
-            "All states have the same value"
+            "only drawing machine components",
+            "measuring surface roughness",
+            "multistage decisions such as equipment replacement, inventory and resource allocation",
+            "recording employee attendance"
           ],
           "answer": 2,
-          "explanation": "Optimal substructure allows a global optimum to be assembled from optimal subproblem solutions.",
+          "explanation": "Multistage decisions such as equipment replacement, inventory and resource allocation. This is the relevant OR concept for DP application.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-016",
-          "question": "Overlapping subproblems occur when:",
+          "id": "or-dp-016",
+          "question": "In operations research, what is the correct interpretation of dynamic programming?",
           "options": [
-            "Every state is unique and visited once",
-            "There are no stages",
-            "The objective is constant",
-            "The same subproblem is solved repeatedly in a naive recursion"
+            "solves only one-variable linear models",
+            "is a method for stock valuation",
+            "uses no recurrence",
+            "solves multistage problems by decomposing them into stages and states"
           ],
           "answer": 3,
-          "explanation": "Memoisation or tabulation avoids repeated solution of the same subproblems.",
+          "explanation": "Solves multistage problems by decomposing them into stages and states. This is the relevant OR concept for dynamic programming.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-017",
-          "question": "Memoisation means:",
+          "id": "or-dp-017",
+          "question": "In operations research, what is the correct interpretation of principle of optimality?",
           "options": [
-            "Store results of solved subproblems for reuse",
-            "Discard every computed value",
-            "Round all decisions to integers",
-            "Replace recursion with a graph"
+            "an optimal policy has optimal remaining decisions for the state reached",
+            "every decision must be locally greedy",
+            "all stages must have identical decisions",
+            "future stages are ignored"
           ],
           "answer": 0,
-          "explanation": "Memoisation caches computed values so repeated states need not be solved again.",
+          "explanation": "An optimal policy has optimal remaining decisions for the state reached. This is the relevant OR concept for principle of optimality.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-018",
-          "question": "Tabulation generally uses:",
+          "id": "or-dp-018",
+          "question": "In operations research, what is the correct interpretation of stage?",
           "options": [
-            "Only verbal reasoning",
-            "A table filled systematically from smaller subproblems",
-            "A random search with no stored values",
-            "A single objective coefficient"
+            "is an objective coefficient",
+            "represents a step or decision period in a multistage problem",
+            "is a slack variable",
+            "is a resource unit only"
           ],
           "answer": 1,
-          "explanation": "Tabulation stores values in a structured table according to a chosen order.",
+          "explanation": "Represents a step or decision period in a multistage problem. This is the relevant OR concept for stage.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-019",
-          "question": "A terminal condition specifies:",
+          "id": "or-dp-019",
+          "question": "In operations research, what is the correct interpretation of state?",
           "options": [
-            "The first stage's decision variable only",
-            "The number of constraints",
-            "The machine's operating speed",
-            "The value or admissible outcome at the final stage"
+            "is the final objective only",
+            "is always the decision variable",
+            "is a random number",
+            "describes the information needed to represent the system at a stage"
           ],
           "answer": 3,
-          "explanation": "Terminal values provide the base case for recursive calculations.",
+          "explanation": "Describes the information needed to represent the system at a stage. This is the relevant OR concept for state.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-020",
-          "question": "If a decision affects future available resources, the model should include:",
+          "id": "or-dp-020",
+          "question": "In operations research, what is the correct interpretation of decision variable in DP?",
           "options": [
-            "Only the immediate reward",
-            "Only the stage name",
-            "That resource amount in the state description",
-            "No state variable"
+            "represents only fixed parameters",
+            "is the same as a constraint RHS",
+            "represents the choice made at a given stage and state",
+            "is always binary"
           ],
           "answer": 2,
-          "explanation": "Future feasibility depends on the remaining resource, so it must be represented in the state.",
+          "explanation": "Represents the choice made at a given stage and state. This is the relevant OR concept for decision variable in DP.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-021",
-          "question": "A DP model with stages and states is often called:",
+          "id": "or-dp-021",
+          "question": "In operations research, what is the correct interpretation of recurrence relation?",
           "options": [
-            "A single-period accounting model",
-            "A multistage decision model",
-            "A product layout",
-            "A queue discipline"
+            "lists only the initial data",
+            "connects the value at one stage to feasible decisions and future-stage values",
+            "removes stage dependence",
+            "is a graphical constraint"
           ],
           "answer": 1,
-          "explanation": "DP structures decisions across stages and system states.",
+          "explanation": "Connects the value at one stage to feasible decisions and future-stage values. This is the relevant OR concept for recurrence relation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-022",
-          "question": "The main advantage of dynamic programming is:",
+          "id": "or-dp-022",
+          "question": "In operations research, what is the correct interpretation of backward recursion?",
           "options": [
-            "It breaks a complex multistage problem into manageable subproblems",
-            "It removes all constraints",
-            "It always requires fewer calculations than every alternative",
-            "It avoids defining states"
+            "evaluates stages from terminal condition toward the initial state",
+            "starts at the final decision and ignores earlier stages",
+            "uses no boundary condition",
+            "is a queueing formula"
           ],
           "answer": 0,
-          "explanation": "Decomposition can make complex sequential decisions tractable.",
+          "explanation": "Evaluates stages from terminal condition toward the initial state. This is the relevant OR concept for backward recursion.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-023",
-          "question": "A limitation of dynamic programming is:",
+          "id": "or-dp-023",
+          "question": "In operations research, what is the correct interpretation of terminal condition?",
           "options": [
-            "It cannot handle stages",
-            "It cannot represent discrete decisions",
-            "The number of states can grow rapidly with problem size",
-            "It has no objective function"
+            "is an intermediate decision only",
+            "is the first constraint",
+            "specifies the value or condition at the final stage",
+            "is a shadow price"
           ],
           "answer": 2,
-          "explanation": "State-space growth can cause the curse of dimensionality.",
+          "explanation": "Specifies the value or condition at the final stage. This is the relevant OR concept for terminal condition.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-024",
-          "question": "The curse of dimensionality refers to:",
+          "id": "or-dp-024",
+          "question": "In operations research, what is the correct interpretation of state transition?",
           "options": [
-            "A decrease in the number of states",
-            "The absence of decision variables",
-            "A linear reduction in computation",
-            "Rapid growth in computational requirements as state dimensions increase"
+            "describes only objective coefficients",
+            "removes resource limits",
+            "is always deterministic",
+            "describes how a decision changes the current state to a next state"
           ],
           "answer": 3,
-          "explanation": "Adding state dimensions can dramatically increase the number of possible states.",
+          "explanation": "Describes how a decision changes the current state to a next state. This is the relevant OR concept for state transition.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-025",
-          "question": "In a finite-horizon DP, the number of stages is:",
+          "id": "or-dp-025",
+          "question": "In operations research, what is the correct interpretation of knapsack problem?",
           "options": [
-            "Infinite by definition",
-            "Always one",
-            "Limited and specified",
-            "Unrelated to the decision process"
+            "assigns jobs to machines only",
+            "finds a shortest queue",
+            "selects items subject to a capacity limit to maximise total value",
+            "calculates conveyor speed"
           ],
           "answer": 2,
-          "explanation": "Finite-horizon models have a defined final stage.",
+          "explanation": "Selects items subject to a capacity limit to maximise total value. This is the relevant OR concept for knapsack problem.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-026",
-          "question": "An infinite-horizon DP considers:",
+          "id": "or-dp-026",
+          "question": "In operations research, what is the correct interpretation of resource allocation DP?",
           "options": [
-            "Exactly two decisions",
-            "An ongoing sequence of stages without a fixed terminal stage",
-            "Only the initial state",
-            "A single one-time choice"
+            "removes the resource constraint",
+            "distributes a limited resource among activities over stages",
+            "requires all activities to be selected",
+            "is always linear programming"
           ],
           "answer": 1,
-          "explanation": "Infinite-horizon models represent continuing decisions over an indefinite period.",
+          "explanation": "Distributes a limited resource among activities over stages. This is the relevant OR concept for resource allocation DP.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-027",
-          "question": "A policy in dynamic programming is:",
+          "id": "or-dp-027",
+          "question": "In operations research, what is the correct interpretation of curse of dimensionality?",
           "options": [
-            "A rule specifying an action for each relevant state and stage",
-            "A list of objective coefficients",
-            "A set of resource prices only",
-            "A single fixed action regardless of state"
+            "number of states can grow rapidly with state variables and ranges",
+            "means the objective is always linear",
+            "means there is no optimal policy",
+            "is a rounding error"
           ],
           "answer": 0,
-          "explanation": "A policy maps states and stages to decisions.",
+          "explanation": "Number of states can grow rapidly with state variables and ranges. This is the relevant OR concept for curse of dimensionality.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-028",
-          "question": "If two actions lead to the same next state, DP compares them using:",
+          "id": "or-dp-028",
+          "question": "In operations research, what is the correct interpretation of memoisation?",
           "options": [
-            "Only their names",
-            "Only the number of constraints",
-            "Their storage location",
-            "Their immediate returns or costs as well as future value"
+            "deletes intermediate results",
+            "randomises the decisions",
+            "removes recurrence",
+            "stores previously computed state values to avoid repeated calculation"
           ],
           "answer": 3,
-          "explanation": "The best action is selected using immediate contribution and continuation value.",
+          "explanation": "Stores previously computed state values to avoid repeated calculation. This is the relevant OR concept for memoisation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-029",
-          "question": "A stage-wise cost minimisation recursion commonly selects:",
+          "id": "or-dp-029",
+          "question": "In operations research, what is the correct interpretation of DP versus greedy method?",
           "options": [
-            "The maximum of all state values",
-            "The minimum of immediate cost plus optimal future cost",
-            "The sum of every infeasible action",
-            "Only the immediate cost"
+            "greedy always examines all future states",
+            "DP considers future consequences through state-value relationships",
+            "both are identical",
+            "DP ignores the objective"
           ],
           "answer": 1,
-          "explanation": "Cost-to-go recursion minimises current cost plus downstream optimal cost.",
+          "explanation": "DP considers future consequences through state-value relationships. This is the relevant OR concept for DP versus greedy method.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "or-dynamic-030",
-          "question": "A stage-wise reward maximisation recursion commonly selects:",
+          "id": "or-dp-030",
+          "question": "In operations research, what is the correct interpretation of DP application?",
           "options": [
-            "The minimum of all future states",
-            "Only the final stage name",
-            "The maximum of immediate reward plus optimal future reward",
-            "The sum of all constraints"
+            "only drawing machine components",
+            "measuring surface roughness",
+            "multistage decisions such as equipment replacement, inventory and resource allocation",
+            "recording employee attendance"
           ],
           "answer": 2,
-          "explanation": "Reward recursion maximises current reward plus future optimal value.",
+          "explanation": "Multistage decisions such as equipment replacement, inventory and resource allocation. This is the relevant OR concept for DP application.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
