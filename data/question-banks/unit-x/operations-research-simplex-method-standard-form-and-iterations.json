@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "operations-research",
+  "subtopic_id": "operations-research-simplex-method-standard-form-and-iterations",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "or-simplex-001",
+          "question": "The simplex method is used to solve:",
+          "options": [
+            "Linear programming problems",
+            "Only nonlinear differential equations",
+            "Only queueing models",
+            "Only project networks"
+          ],
+          "answer": 0,
+          "explanation": "The simplex method is an iterative algorithm for linear programming.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-002",
+          "question": "The simplex method moves from one:",
+          "options": [
+            "Random point to random point",
+            "Infeasible point to another infeasible point",
+            "Basic feasible solution to an adjacent basic feasible solution",
+            "Objective coefficient to a constraint"
+          ],
+          "answer": 2,
+          "explanation": "Each pivot moves between adjacent bases while maintaining feasibility under the usual primal simplex procedure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-003",
+          "question": "A basic variable in a standard-form LP is:",
+          "options": [
+            "A variable that must be zero",
+            "A variable included in the current basis",
+            "A variable that is always negative",
+            "A parameter outside the model"
+          ],
+          "answer": 1,
+          "explanation": "Basic variables are associated with columns in the basis matrix.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-004",
+          "question": "A non-basic variable in a basic solution is generally set to:",
+          "options": [
+            "One",
+            "Its upper bound in every case",
+            "The objective value",
+            "Zero"
+          ],
+          "answer": 3,
+          "explanation": "In a basic solution, non-basic variables are set to zero.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-005",
+          "question": "A slack variable is introduced for a:",
+          "options": [
+            "Greater-than constraint only",
+            "Non-negativity restriction",
+            "Less-than-or-equal resource constraint",
+            "Objective function"
+          ],
+          "answer": 2,
+          "explanation": "A slack variable converts a ≤ constraint to equality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-006",
+          "question": "For 2x+y≤10, the standard-form equation is:",
+          "options": [
+            "2x+y+s=10, s≥0",
+            "2x+y−s=10, s≥0",
+            "2x+y=0",
+            "2x+y+s≥10"
+          ],
+          "answer": 0,
+          "explanation": "Adding non-negative slack s converts the ≤ constraint into equality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-007",
+          "question": "A pivot operation in simplex:",
+          "options": [
+            "Changes the physical units of the model",
+            "Removes the objective function",
+            "Makes every variable basic",
+            "Changes the basis by selecting entering and leaving variables"
+          ],
+          "answer": 3,
+          "explanation": "Pivoting exchanges one basis variable for another.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-008",
+          "question": "The entering variable is selected using:",
+          "options": [
+            "The largest variable name alphabetically",
+            "Reduced costs or the applicable optimality row",
+            "The smallest RHS only",
+            "The number of constraints"
+          ],
+          "answer": 1,
+          "explanation": "The reduced-cost row identifies a non-basic variable that can improve the objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-009",
+          "question": "The leaving variable in the primal simplex is determined by:",
+          "options": [
+            "Minimum non-negative ratio test",
+            "Largest objective coefficient only",
+            "Smallest column index",
+            "Maximum RHS test"
+          ],
+          "answer": 0,
+          "explanation": "The ratio test preserves feasibility as the entering variable increases.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-010",
+          "question": "The ratio test uses:",
+          "options": [
+            "Entering-column entry divided by RHS",
+            "Objective coefficient divided by slack",
+            "RHS divided by positive entries in the entering column",
+            "RHS multiplied by every coefficient"
+          ],
+          "answer": 2,
+          "explanation": "Only positive pivot-column entries are used in the minimum ratio test.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-011",
+          "question": "If no positive entry exists in the entering column for a maximisation primal simplex step, the problem may be:",
+          "options": [
+            "Infeasible in every case",
+            "Unbounded",
+            "Having multiple optima",
+            "Degenerate by definition"
+          ],
+          "answer": 1,
+          "explanation": "Without a positive limiting ratio, the entering variable can increase without a finite bound.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-012",
+          "question": "A degenerate basic feasible solution has:",
+          "options": [
+            "All variables positive",
+            "No constraints",
+            "An unbounded objective",
+            "At least one basic variable equal to zero"
+          ],
+          "answer": 3,
+          "explanation": "Degeneracy occurs when one or more basic variables have zero value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-013",
+          "question": "An optimal simplex solution is reached when:",
+          "options": [
+            "All slack variables are zero",
+            "No eligible entering variable can improve the objective under the chosen convention",
+            "All decision variables are positive",
+            "The number of iterations reaches ten"
+          ],
+          "answer": 1,
+          "explanation": "The optimality condition is met when reduced costs indicate no further improvement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-014",
+          "question": "For a maximisation tableau using Cj−Zj, optimality requires:",
+          "options": [
+            "All Cj−Zj≤0",
+            "All Cj−Zj≥0",
+            "All RHS values negative",
+            "All slack variables positive"
+          ],
+          "answer": 0,
+          "explanation": "Under the Cj−Zj convention for maximisation, no positive reduced cost remains at optimum.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-015",
+          "question": "The initial basic variables in a ≤-constraint maximisation problem are often:",
+          "options": [
+            "Surplus variables only",
+            "Artificial variables only",
+            "Slack variables",
+            "Decision variables only"
+          ],
+          "answer": 2,
+          "explanation": "Slack variables provide an initial basis when RHS values are non-negative.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-016",
+          "question": "A basic feasible solution must satisfy:",
+          "options": [
+            "Only the objective equation",
+            "Only the resource constraints but not variable signs",
+            "No model restrictions",
+            "All constraints and non-negativity conditions"
+          ],
+          "answer": 3,
+          "explanation": "Feasibility requires every constraint and variable restriction to hold.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-017",
+          "question": "If a pivot row has RHS 12 and entering-column coefficient 3, its ratio is:",
+          "options": [
+            "4",
+            "3",
+            "9",
+            "36"
+          ],
+          "answer": 0,
+          "explanation": "Ratio=12/3=4.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-018",
+          "question": "The entering column has positive coefficients 2 and 4 with RHS values 10 and 12. The minimum ratio is:",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "explanation": "Ratios are 10/2=5 and 12/4=3; minimum is 3.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-019",
+          "question": "If a non-basic variable has zero reduced cost at an optimal tableau, this may indicate:",
+          "options": [
+            "No feasible solution",
+            "An unbounded solution necessarily",
+            "A negative RHS",
+            "An alternative optimal solution"
+          ],
+          "answer": 3,
+          "explanation": "A zero reduced cost can indicate an alternative optimum if a feasible pivot is possible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-020",
+          "question": "The simplex method is efficient for many practical LPs because:",
+          "options": [
+            "It enumerates all real-valued points",
+            "It avoids all matrix calculations",
+            "It examines adjacent extreme points rather than every feasible point",
+            "It requires no objective function"
+          ],
+          "answer": 2,
+          "explanation": "Simplex explores vertices through basis changes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-021",
+          "question": "A standard-form LP generally expresses constraints as:",
+          "options": [
+            "Inequalities with negative variables only",
+            "Equalities with non-negative variables",
+            "Unrestricted verbal statements",
+            "Nonlinear equations"
+          ],
+          "answer": 1,
+          "explanation": "Standard form commonly uses equality constraints and non-negative variables, with transformations as needed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-022",
+          "question": "A ≥ constraint is converted to equality by:",
+          "options": [
+            "Subtracting a surplus variable",
+            "Adding a slack variable",
+            "Multiplying the objective by zero",
+            "Removing the constraint"
+          ],
+          "answer": 0,
+          "explanation": "A non-negative surplus variable is subtracted from the left-hand side.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-023",
+          "question": "An equality constraint may require an artificial variable because:",
+          "options": [
+            "It is always redundant",
+            "It has no RHS",
+            "It may not provide an obvious initial basic variable",
+            "It is not linear"
+          ],
+          "answer": 2,
+          "explanation": "Artificial variables can create an initial basis for equality constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-024",
+          "question": "If the RHS of a constraint is negative, a common first step is to:",
+          "options": [
+            "Delete the constraint",
+            "Set all variables to zero",
+            "Change maximisation to minimisation",
+            "Multiply the entire constraint by −1 and reverse the inequality"
+          ],
+          "answer": 3,
+          "explanation": "Multiplying by −1 requires reversing the inequality direction.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-025",
+          "question": "The basis matrix in simplex is formed from:",
+          "options": [
+            "All rows of the objective only",
+            "Only non-basic columns",
+            "Columns corresponding to the current basic variables",
+            "The RHS values alone"
+          ],
+          "answer": 2,
+          "explanation": "The current basis consists of selected variable columns.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-026",
+          "question": "Which quantity is calculated as Zj in a simplex tableau?",
+          "options": [
+            "The RHS divided by objective value",
+            "The sum of basic-variable costs multiplied by corresponding column coefficients",
+            "The sum of all decision variables",
+            "The slack value alone"
+          ],
+          "answer": 1,
+          "explanation": "Zj is computed from the current basis costs and each tableau column.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-027",
+          "question": "If a maximisation tableau uses Cj−Zj and a non-basic variable has +5, it is:",
+          "options": [
+            "A candidate to enter because it can improve the objective",
+            "Guaranteed to leave the basis",
+            "Already basic",
+            "A constraint RHS"
+          ],
+          "answer": 0,
+          "explanation": "A positive reduced cost indicates potential improvement under this convention.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-028",
+          "question": "If two rows tie in the minimum ratio test, the pivot may be:",
+          "options": [
+            "Automatically infeasible",
+            "Automatically unbounded",
+            "A change in units",
+            "Degenerate or subject to a tie-breaking rule"
+          ],
+          "answer": 3,
+          "explanation": "A tie can lead to degeneracy and may require a tie-breaking rule.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-029",
+          "question": "A slack variable value of 0 at the optimum indicates:",
+          "options": [
+            "The resource is entirely unused",
+            "The associated resource constraint is binding",
+            "The constraint is redundant in every model",
+            "The objective is zero"
+          ],
+          "answer": 1,
+          "explanation": "Zero slack means the resource is fully used and the constraint holds at equality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-simplex-030",
+          "question": "The simplex method's final solution should be checked against:",
+          "options": [
+            "Only the final tableau headings",
+            "Only the first iteration",
+            "Original constraints and objective function",
+            "The variable names"
+          ],
+          "answer": 2,
+          "explanation": "The result should be verified in the original model to avoid transformation or arithmetic errors.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
