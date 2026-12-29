@@ -12,10 +12,10 @@
           "id": "ws-method-001",
           "question": "Which definition best describes method study?",
           "options": [
-            "Measurement of output per unit of labour only",
-            "Systematic recording and critical examination of ways of doing work to make improvements",
-            "Estimation of machine depreciation",
-            "Inspection of finished goods against drawings"
+            "Measure work elements to establish the time standard for a specified task",
+            "Systematically record and critically examine existing work methods to develop improvements",
+            "Observe random activity samples to estimate productive and idle time",
+            "Evaluate jobs to determine their relative value and wage grade"
           ],
           "answer": 1,
           "explanation": "Method study analyses existing work methods systematically to develop improvements.",
@@ -25,10 +25,10 @@
           "id": "ws-method-002",
           "question": "The primary objective of method study is to:",
           "options": [
-            "Increase the number of process steps",
-            "Replace every manual task with automation",
-            "Set wages without studying work",
-            "Find an effective way of carrying out a task"
+            "Establish the time standard for each operation",
+            "Estimate the proportion of time spent on different activities",
+            "Determine the relative value of jobs for wage administration",
+            "Find a more effective way to carry out the work"
           ],
           "answer": 3,
           "explanation": "Method study seeks improved methods by eliminating unnecessary work and simplifying necessary activities.",
@@ -40,8 +40,8 @@
           "options": [
             "Work measurement",
             "Method study",
-            "Value analysis",
-            "Quality inspection"
+            "Work sampling",
+            "Performance rating"
           ],
           "answer": 0,
           "explanation": "Work measurement establishes work content or time standards; method study examines how work is performed.",
@@ -51,10 +51,10 @@
           "id": "ws-method-004",
           "question": "Method study is most directly concerned with which question?",
           "options": [
-            "How many products were sold?",
-            "What is the market price?",
-            "How should the job be done?",
-            "What is the annual depreciation?"
+            "How much time should the defined job take?",
+            "What proportion of the shift is spent working?",
+            "How should the job be performed?",
+            "What allowance should be added to the basic time?"
           ],
           "answer": 2,
           "explanation": "Method study focuses on how work is carried out and seeks a better method.",
@@ -64,12 +64,12 @@
           "id": "ws-method-005",
           "question": "Which is a likely result of successful method study?",
           "options": [
-            "More transport and waiting",
-            "A larger number of avoidable operations",
-            "Reduced unnecessary movement and smoother workflow",
-            "Higher rework with unchanged quality"
+            "Reduced unnecessary movement and a smoother sequence of work",
+            "More reliable time standards for the defined operations",
+            "More consistent estimates of machine and labour utilisation",
+            "More accurate classification of jobs for wage comparison"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "A sound method removes unnecessary activities and improves workflow.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-method-006",
           "question": "Which activity is included in method study?",
           "options": [
+            "Performance rating of the observed worker",
+            "Calculation of allowances for the operation",
             "Critical examination of recorded facts",
-            "Only stopwatch timing of the whole shift",
-            "Only inspection of final dimensions",
-            "Only calculation of material cost"
+            "Statistical estimation of machine utilisation"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Method study records the current method and critically examines it to develop improvements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,10 +90,10 @@
           "id": "ws-method-007",
           "question": "What is the relationship between method study and work measurement?",
           "options": [
-            "Both techniques mean exactly the same thing",
-            "Work measurement replaces method study in every case",
-            "Method study is performed only after payroll calculation",
-            "Method study improves the method; work measurement establishes the time for the defined work"
+            "Method study establishes time; work measurement improves the method",
+            "Both techniques estimate activity proportions from random observations",
+            "Both techniques classify jobs according to relative value",
+            "Method study improves the method; work measurement establishes its time"
           ],
           "answer": 3,
           "explanation": "They are complementary: method study defines a better way, and work measurement establishes its time.",
@@ -103,10 +103,10 @@
           "id": "ws-method-008",
           "question": "Why is it desirable to improve and define the method before setting its time standard?",
           "options": [
-            "The old method must always be retained",
-            "The standard should apply to the selected and specified method",
-            "Time standards are unrelated to methods",
-            "It eliminates the need to observe work"
+            "To establish the worker's performance rating before defining the method",
+            "To ensure the time standard applies to the selected and specified method",
+            "To estimate idle time without recording the work sequence",
+            "To calculate personal and fatigue allowances before selecting the method"
           ],
           "answer": 1,
           "explanation": "A time standard is meaningful when the method and relevant conditions are specified.",
@@ -116,12 +116,12 @@
           "id": "ws-method-009",
           "question": "Which is not a normal objective of method study?",
           "options": [
-            "Improving use of materials and equipment",
-            "Reducing fatigue through better workplace arrangement",
-            "Simplifying the sequence of work",
-            "Increasing avoidable handling and unnecessary operations"
+            "Reducing unnecessary movement between workstations",
+            "Increasing avoidable handling and unnecessary operations",
+            "Simplifying the sequence of required activities",
+            "Improving the use of tools, materials and equipment"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Method study aims to eliminate unnecessary effort, not increase avoidable activities.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-method-010",
           "question": "A technician walks repeatedly between a tool store and a machine. What should method study investigate?",
           "options": [
-            "The technician's salary grade only",
-            "The necessity, frequency and arrangement of tool movements",
-            "The selling price of the machine",
-            "The colour of the tools"
+            "The performance rating to be applied to each handling element",
+            "The allowance required for unavoidable machine stoppages",
+            "The proportion of time the operator spends on tool maintenance",
+            "The necessity, frequency and arrangement of the tool movements"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "The movement should be recorded and questioned to determine whether layout or tool provision can reduce travel.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,10 +142,10 @@
           "id": "ws-method-011",
           "question": "Which job is most suitable for a method-study investigation?",
           "options": [
-            "A job with no identifiable activity or process",
-            "A task selected only because a new worker performs it",
-            "A task with repeated delays, unnecessary handling and high improvement potential",
-            "An operation whose method cannot be examined"
+            "A stable task whose method and resource use have already been optimised",
+            "A task with no repeatable activities or identifiable work sequence",
+            "A task with repeated delays, unnecessary handling and scope for improvement",
+            "An operation for which the method cannot be changed or examined"
           ],
           "answer": 2,
           "explanation": "Jobs with high cost, bottlenecks, excessive movement or safety concerns offer improvement opportunities.",
@@ -155,10 +155,10 @@
           "id": "ws-method-012",
           "question": "Method study can be applied to:",
           "options": [
-            "Manufacturing, service and office work",
-            "Manufacturing only",
-            "Only jobs using powered machines",
-            "Only clerical paperwork"
+            "Manufacturing, service and office activities",
+            "Manufacturing and material-handling activities only",
+            "Office and administrative activities only",
+            "Repetitive machine operations in production departments only"
           ],
           "answer": 0,
           "explanation": "The principles apply to processes across manufacturing, services and office settings.",
@@ -168,12 +168,12 @@
           "id": "ws-method-013",
           "question": "Which statement about method study is most accurate?",
           "options": [
-            "It examines the method and work system rather than blaming an individual worker",
-            "It ranks workers only by speed",
-            "It is a technique for reducing wages",
-            "It is a method of product inspection only"
+            "It measures the speed of individual workers to rank their performance",
+            "It checks finished products against specified dimensional requirements",
+            "It examines the work system and method rather than judging an individual worker",
+            "It establishes the relative worth of jobs for wage administration"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Method study concerns the way work is organised and performed, not simply individual performance.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-method-014",
           "question": "Which action is an example of eliminating an activity during method improvement?",
           "options": [
-            "Moving the same item to another shelf and back",
-            "Adding a second unnecessary form",
             "Removing a duplicate inspection that adds no necessary control",
-            "Repeating a measurement without a reason"
+            "Combining two separate inspections that are both required",
+            "Moving a necessary inspection to an earlier process stage",
+            "Simplifying the method used to perform a required inspection"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Elimination removes an activity that is unnecessary while preserving required quality and control.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,10 +194,10 @@
           "id": "ws-method-015",
           "question": "Which action is an example of combining activities?",
           "options": [
-            "Adding a separate transfer between two operations",
-            "Performing two compatible checks at one workstation in a controlled sequence",
-            "Repeating the same handling step twice",
-            "Splitting one operation into unrelated trips"
+            "Removing an inspection that is no longer required by the process",
+            "Performing two compatible checks at one workstation in a planned sequence",
+            "Changing the order in which two dependent operations are performed",
+            "Reducing the steps needed to adjust a fixture"
           ],
           "answer": 1,
           "explanation": "Combining compatible activities can reduce separate handling or movement where quality and safety permit.",
@@ -207,10 +207,10 @@
           "id": "ws-method-016",
           "question": "Which action best illustrates rearranging the sequence of work?",
           "options": [
-            "Repeating the final inspection at random",
-            "Adding a waiting stage between dependent operations",
-            "Moving the operator away from all required tools",
-            "Performing a required preparation step before the operation that depends on it"
+            "Removing a duplicate operation that has no functional purpose",
+            "Combining two compatible activities in a single workstation",
+            "Using a fixture to reduce the effort of a necessary operation",
+            "Performing a required preparation step before the operation that uses it"
           ],
           "answer": 3,
           "explanation": "Rearrangement changes the order of necessary activities to improve flow and avoid waiting.",
@@ -220,12 +220,12 @@
           "id": "ws-method-017",
           "question": "Which action best illustrates simplification?",
           "options": [
-            "Adding several adjustments to a simple operation",
-            "Using a fixture to hold a component securely during assembly",
-            "Increasing the number of tool changes",
-            "Requiring the operator to reach across the bench"
+            "Using a fixture to locate and hold a component during assembly",
+            "Combining two operations that can be completed in one setup",
+            "Rearranging the sequence of two dependent operations",
+            "Removing an operation that does not contribute to the required result"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Simplification reduces the complexity or effort of a necessary task, for example by using a fixture.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -233,12 +233,12 @@
           "id": "ws-method-018",
           "question": "Which tool commonly records the sequence of events before method study examines it?",
           "options": [
+            "Flow diagram",
+            "String diagram",
             "Process chart",
-            "Balance sheet",
-            "Organisation chart",
-            "Wage-control chart"
+            "Two-handed process chart"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Process charts provide a structured record of operations, inspections, transport, delays and storage.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,12 +246,12 @@
           "id": "ws-method-019",
           "question": "Why should an investigator obtain facts directly from the workplace?",
           "options": [
-            "To avoid involving the people doing the work",
-            "To guarantee that the first method is optimal",
-            "To understand the actual method and conditions rather than rely only on assumptions",
-            "To replace the need for recording"
+            "To determine the final time standard without rating or allowances",
+            "To understand the actual method, work conditions and sequence rather than rely on assumptions",
+            "To establish the number of random observations required for work sampling",
+            "To verify finished-product dimensions against the drawing"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Direct observation reveals actual sequences, movement, conditions and variations.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,10 +259,10 @@
           "id": "ws-method-020",
           "question": "Which is a sound criterion when selecting an improved method?",
           "options": [
-            "Speed alone regardless of safety",
-            "Initial purchase cost alone",
-            "Convenience of the investigator alone",
-            "Safety, quality, cost, time and practicality"
+            "Maximum output rate without regard to safety or quality",
+            "Minimum initial equipment cost regardless of operating expense",
+            "Shortest cycle time without considering process capability",
+            "Safety, quality, cost, time and practical feasibility"
           ],
           "answer": 3,
           "explanation": "A proposed method should be evaluated using technical, human and economic criteria.",
@@ -272,12 +272,12 @@
           "id": "ws-method-021",
           "question": "A revised method reduces cycle time but increases defects. What is the best decision?",
           "options": [
-            "Adopt it because cycle time is the only measure",
-            "Ignore defects if output quantity rises",
-            "Re-examine and modify the proposal to maintain required quality",
-            "Remove final inspection without analysis"
+            "Adopt the method and use additional inspection to accept the extra defects",
+            "Retain the method and increase the output target to offset rework",
+            "Increase the performance rating to compensate for the quality loss",
+            "Re-examine and modify the method so that required quality is maintained"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "A method is not genuinely improved if speed gains sacrifice required quality.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,12 +285,12 @@
           "id": "ws-method-022",
           "question": "Which factor is important for successful method-study implementation?",
           "options": [
-            "Keeping the purpose secret from affected people",
-            "Cooperation among management, supervisors and workers",
-            "Changing instructions without communication",
-            "Ignoring worker feedback"
+            "Management approval after installation without worker consultation",
+            "Worker participation without management resources or support",
+            "Cooperation among management, supervisors and affected workers",
+            "External consultant review without workplace communication"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The human factor and communication influence acceptance and sustained use of a new method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-method-023",
           "question": "Which statement distinguishes method study from work sampling?",
           "options": [
-            "Method study estimates machine utilisation only",
-            "Work sampling designs workplace layouts",
-            "Both are identical charting techniques",
-            "Method study improves work methods; work sampling estimates activity proportions from random observations"
+            "Method study improves methods; work sampling estimates activity proportions from random observations",
+            "Method study estimates activity proportions; work sampling establishes the improved method",
+            "Method study establishes the time standard; work sampling determines performance rating",
+            "Method study records machine utilisation; work sampling records process sequence"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Work sampling is based on random observations; method study systematically analyses and improves a method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,12 +311,12 @@
           "id": "ws-method-024",
           "question": "What is the main purpose of standardising an improved method after installation?",
           "options": [
-            "To ensure the agreed method is understood and followed consistently",
-            "To prevent any future review",
-            "To remove the need for training",
-            "To hide differences in process performance"
+            "To prevent any future modification of the method",
+            "To document the selected method so it can be followed consistently",
+            "To replace the need for training and implementation",
+            "To establish the time standard before the method is selected"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Standardisation documents the method and supports training, operation and follow-up.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-method-025",
           "question": "A method study of a hospital delivery process reduces travel and waiting. This demonstrates that method study:",
           "options": [
-            "Applies to service operations as well as factories",
-            "Is restricted to metal cutting",
-            "Requires every task to be machine operated",
-            "Cannot be applied where output is intangible"
+            "It is limited to manufacturing processes that use powered machines",
+            "It applies only where the output is a tangible product",
+            "It can be applied to service operations as well as manufacturing",
+            "It is restricted to repetitive assembly-line operations"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Service processes can be recorded and examined systematically like industrial processes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-method-026",
           "question": "Which activity is most likely to be improved by method study?",
           "options": [
-            "The statutory tax rate",
-            "Market demand for the finished product",
-            "The annual interest rate on a loan",
-            "The sequence and layout of parts supply to an assembly station"
+            "The performance rating of the operator supplying the parts",
+            "The sequence and layout of parts supply to an assembly workstation",
+            "The sample size required to estimate stores utilisation",
+            "The time allowance for the final assembly inspection"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Method study can improve the sequence and physical organisation of work and material supply.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-method-027",
           "question": "Which is the correct broad progression in a method-study investigation?",
           "options": [
-            "Inspect, pay, recruit, sell, advertise and dispatch",
-            "Select, record, examine, develop, evaluate, define, install and maintain",
-            "Measure, rate, allow, standardise, invoice and audit",
-            "Purchase, store, finance, depreciate, scrap and replace"
+            "Select, record, develop, examine, define, evaluate, install and maintain",
+            "Record, select, examine, develop, evaluate, install, define and maintain",
+            "Select, examine, record, evaluate, develop, define, install and maintain",
+            "Select, record, examine, develop, evaluate, define, install and maintain"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "The eight-stage procedure guides systematic analysis from job selection to sustained implementation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-method-028",
           "question": "Why should method study consider ergonomics and working conditions?",
           "options": [
-            "Ergonomics matters only after the method is abandoned",
-            "Working conditions are unrelated to performance",
-            "A method must be efficient while safe and suitable for the people performing it",
-            "The fastest method is automatically the safest"
+            "A method should be efficient while remaining safe and suitable for the people performing it",
+            "A method should achieve the shortest cycle time even if posture becomes unsafe",
+            "A method should minimise labour input even if quality requirements are affected",
+            "A method should maintain the original posture regardless of ergonomic risk"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "A sustainable improvement considers human capabilities, posture, effort, safety and the working environment.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,12 +376,12 @@
           "id": "ws-method-029",
           "question": "Which statement about a proposed method is correct?",
           "options": [
-            "It should be installed before feasibility is considered",
-            "It should be kept informal so operators interpret it differently",
-            "It should be selected only by comparing operator age",
-            "It should be evaluated before being formally defined and installed"
+            "It should be installed before feasibility and safety are checked",
+            "It should be evaluated before it is formally defined and installed",
+            "It should be maintained before the selected method is documented",
+            "It should be defined only after the method has been in use"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Evaluation precedes formal definition and installation of the selected method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-method-030",
           "question": "A method-study project reduced walking distance and eliminated duplicate handling, but no follow-up checked whether the change is still used. What is missing?",
           "options": [
-            "Initial selection",
+            "Selection of the job for investigation",
+            "Recording the existing method",
             "Maintenance and follow-up",
-            "Recording of the original method",
-            "Development of alternatives"
+            "Development of alternative methods"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Follow-up is needed to sustain the improvement and detect a return to the old method.",
           "source": "Original practice question; not a verified previous-year question."
         }
