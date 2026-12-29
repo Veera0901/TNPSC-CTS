@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes belt conveyor?",
           "options": [
             "continuous transport of bulk or unit materials on a defined route",
-            "vertical passenger lifting",
-            "liquid pumping through pipes",
-            "intermittent hook lifting"
+            "helical screw rotating inside a trough or tube",
+            "positive movement of heavy loads or fixtures",
+            "belt speed, loading cross-section and material density"
           ],
           "answer": 0,
           "explanation": "Continuous transport of bulk or unit materials on a defined route. This is the relevant material-handling concept for belt conveyor.",
@@ -24,10 +24,10 @@
           "id": "mh-conveyors-002",
           "question": "Which statement correctly describes roller conveyor?",
           "options": [
-            "fine powder in sealed pipe",
-            "molten metal in ladle",
+            "helical screw rotating inside a trough or tube",
+            "positive movement of heavy loads or fixtures",
             "packages with a reasonably firm supporting base",
-            "suspended crane loads"
+            "belt speed, loading cross-section and material density"
           ],
           "answer": 2,
           "explanation": "Packages with a reasonably firm supporting base. This is the relevant material-handling concept for roller conveyor.",
@@ -37,10 +37,10 @@
           "id": "mh-conveyors-003",
           "question": "Which statement correctly describes screw conveyor?",
           "options": [
-            "belt over pulleys",
+            "positive movement of heavy loads or fixtures",
             "helical screw rotating inside a trough or tube",
-            "buckets on a vertical chain only",
-            "gravity down an open incline"
+            "belt speed, loading cross-section and material density",
+            "powders and granular materials over suitable distances"
           ],
           "answer": 1,
           "explanation": "Helical screw rotating inside a trough or tube. This is the relevant material-handling concept for screw conveyor.",
@@ -50,9 +50,9 @@
           "id": "mh-conveyors-004",
           "question": "Which statement correctly describes bucket elevator?",
           "options": [
-            "horizontal passenger transport",
-            "sharp-corner package routing",
-            "single machine lifting by crane",
+            "positive movement of heavy loads or fixtures",
+            "belt speed, loading cross-section and material density",
+            "powders and granular materials over suitable distances",
             "vertical or steep-incline lifting of bulk solids"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-conveyors-005",
           "question": "Which statement correctly describes chain conveyor?",
           "options": [
-            "loose liquid transport",
-            "random routes changing continuously",
+            "belt speed, loading cross-section and material density",
+            "powders and granular materials over suitable distances",
             "positive movement of heavy loads or fixtures",
-            "pumping material"
+            "centrifugal action or gravity depending on design"
           ],
           "answer": 2,
           "explanation": "Positive movement of heavy loads or fixtures. This is the relevant material-handling concept for chain conveyor.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes gravity roller conveyor?",
           "options": [
             "gravity movement of suitable unit loads on rollers",
-            "screw conveying",
-            "bucket elevation",
-            "enclosed belt movement"
+            "belt speed, loading cross-section and material density",
+            "powders and granular materials over suitable distances",
+            "centrifugal action or gravity depending on design"
           ],
           "answer": 0,
           "explanation": "Gravity movement of suitable unit loads on rollers. This is the relevant material-handling concept for gravity roller conveyor.",
@@ -89,9 +89,9 @@
           "id": "mh-conveyors-007",
           "question": "Which statement correctly describes belt capacity?",
           "options": [
-            "operator shoe size",
-            "lighting level",
-            "number of purchase orders",
+            "powders and granular materials over suitable distances",
+            "centrifugal action or gravity depending on design",
+            "small or soft-bottom packages may not bridge roller gaps",
             "belt speed, loading cross-section and material density"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-conveyors-008",
           "question": "Which statement correctly describes belt support?",
           "options": [
-            "screw flight",
+            "powders and granular materials over suitable distances",
             "idler rollers",
-            "elevator bucket",
-            "crane trolley"
+            "centrifugal action or gravity depending on design",
+            "small or soft-bottom packages may not bridge roller gaps"
           ],
           "answer": 1,
           "explanation": "Idler rollers. This is the relevant material-handling concept for belt support.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes screw conveyor application?",
           "options": [
             "powders and granular materials over suitable distances",
-            "fragile pallets",
-            "passenger transport",
-            "oversized vehicles"
+            "centrifugal action or gravity depending on design",
+            "small or soft-bottom packages may not bridge roller gaps",
+            "strain, spillage, damage and unsafe operation"
           ],
           "answer": 0,
           "explanation": "Powders and granular materials over suitable distances. This is the relevant material-handling concept for screw conveyor application.",
@@ -128,10 +128,10 @@
           "id": "mh-conveyors-010",
           "question": "Which statement correctly describes screw conveyor limitation?",
           "options": [
-            "inability to move granular solids",
-            "vertical-only operation",
+            "centrifugal action or gravity depending on design",
+            "small or soft-bottom packages may not bridge roller gaps",
             "abrasion, degradation and wear from contact and shear",
-            "absence of moving parts"
+            "strain, spillage, damage and unsafe operation"
           ],
           "answer": 2,
           "explanation": "Abrasion, degradation and wear from contact and shear. This is the relevant material-handling concept for screw conveyor limitation.",
@@ -141,10 +141,10 @@
           "id": "mh-conveyors-011",
           "question": "Which statement correctly describes bucket elevator discharge?",
           "options": [
-            "fork truck",
+            "small or soft-bottom packages may not bridge roller gaps",
             "centrifugal action or gravity depending on design",
-            "screw jack",
-            "hydraulic press"
+            "strain, spillage, damage and unsafe operation",
+            "packages with a reasonably firm supporting base"
           ],
           "answer": 1,
           "explanation": "Centrifugal action or gravity depending on design. This is the relevant material-handling concept for bucket elevator discharge.",
@@ -154,9 +154,9 @@
           "id": "mh-conveyors-012",
           "question": "Which statement correctly describes apron or chain conveyor?",
           "options": [
-            "light office papers",
-            "liquids in a pipe",
-            "small parcels on free rollers",
+            "small or soft-bottom packages may not bridge roller gaps",
+            "strain, spillage, damage and unsafe operation",
+            "packages with a reasonably firm supporting base",
             "heavy, hot or abrasive materials with suitable design"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-conveyors-013",
           "question": "Which statement correctly describes roller conveyor limitation?",
           "options": [
-            "all goods must be liquids",
+            "strain, spillage, damage and unsafe operation",
             "small or soft-bottom packages may not bridge roller gaps",
-            "vertical-only operation",
-            "cannot be installed in lines"
+            "packages with a reasonably firm supporting base",
+            "vertical or steep-incline lifting of bulk solids"
           ],
           "answer": 1,
           "explanation": "Small or soft-bottom packages may not bridge roller gaps. This is the relevant material-handling concept for roller conveyor limitation.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes conveyor safety?",
           "options": [
             "accessible emergency stops and guarded nip points",
-            "unprotected rotating shafts",
-            "loose clothing near drives",
-            "removed guards"
+            "strain, spillage, damage and unsafe operation",
+            "packages with a reasonably firm supporting base",
+            "vertical or steep-incline lifting of bulk solids"
           ],
           "answer": 0,
           "explanation": "Accessible emergency stops and guarded nip points. This is the relevant material-handling concept for conveyor safety.",
@@ -193,10 +193,10 @@
           "id": "mh-conveyors-015",
           "question": "Which statement correctly describes overloading consequence?",
           "options": [
-            "guaranteed longer service life",
-            "reduced motor load in every case",
+            "packages with a reasonably firm supporting base",
+            "vertical or steep-incline lifting of bulk solids",
             "strain, spillage, damage and unsafe operation",
-            "improved belt tracking"
+            "gravity movement of suitable unit loads on rollers"
           ],
           "answer": 2,
           "explanation": "Strain, spillage, damage and unsafe operation. This is the relevant material-handling concept for overloading consequence.",
@@ -206,9 +206,9 @@
           "id": "mh-conveyors-016",
           "question": "In a material-handling system, what is the appropriate understanding of belt conveyor?",
           "options": [
-            "vertical passenger lifting",
-            "liquid pumping through pipes",
-            "intermittent hook lifting",
+            "packages with a reasonably firm supporting base",
+            "vertical or steep-incline lifting of bulk solids",
+            "gravity movement of suitable unit loads on rollers",
             "continuous transport of bulk or unit materials on a defined route"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of roller conveyor?",
           "options": [
             "packages with a reasonably firm supporting base",
-            "fine powder in sealed pipe",
-            "molten metal in ladle",
-            "suspended crane loads"
+            "vertical or steep-incline lifting of bulk solids",
+            "gravity movement of suitable unit loads on rollers",
+            "idler rollers"
           ],
           "answer": 0,
           "explanation": "Packages with a reasonably firm supporting base. This is the relevant material-handling concept for roller conveyor.",
@@ -232,10 +232,10 @@
           "id": "mh-conveyors-018",
           "question": "In a material-handling system, what is the appropriate understanding of screw conveyor?",
           "options": [
-            "belt over pulleys",
+            "vertical or steep-incline lifting of bulk solids",
             "helical screw rotating inside a trough or tube",
-            "buckets on a vertical chain only",
-            "gravity down an open incline"
+            "gravity movement of suitable unit loads on rollers",
+            "idler rollers"
           ],
           "answer": 1,
           "explanation": "Helical screw rotating inside a trough or tube. This is the relevant material-handling concept for screw conveyor.",
@@ -245,9 +245,9 @@
           "id": "mh-conveyors-019",
           "question": "In a material-handling system, what is the appropriate understanding of bucket elevator?",
           "options": [
-            "horizontal passenger transport",
-            "sharp-corner package routing",
-            "single machine lifting by crane",
+            "gravity movement of suitable unit loads on rollers",
+            "idler rollers",
+            "abrasion, degradation and wear from contact and shear",
             "vertical or steep-incline lifting of bulk solids"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-conveyors-020",
           "question": "In a material-handling system, what is the appropriate understanding of chain conveyor?",
           "options": [
-            "loose liquid transport",
-            "random routes changing continuously",
+            "gravity movement of suitable unit loads on rollers",
+            "idler rollers",
             "positive movement of heavy loads or fixtures",
-            "pumping material"
+            "abrasion, degradation and wear from contact and shear"
           ],
           "answer": 2,
           "explanation": "Positive movement of heavy loads or fixtures. This is the relevant material-handling concept for chain conveyor.",
@@ -271,10 +271,10 @@
           "id": "mh-conveyors-021",
           "question": "In a material-handling system, what is the appropriate understanding of gravity roller conveyor?",
           "options": [
-            "screw conveying",
+            "idler rollers",
             "gravity movement of suitable unit loads on rollers",
-            "bucket elevation",
-            "enclosed belt movement"
+            "abrasion, degradation and wear from contact and shear",
+            "heavy, hot or abrasive materials with suitable design"
           ],
           "answer": 1,
           "explanation": "Gravity movement of suitable unit loads on rollers. This is the relevant material-handling concept for gravity roller conveyor.",
@@ -285,9 +285,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of belt capacity?",
           "options": [
             "belt speed, loading cross-section and material density",
-            "operator shoe size",
-            "lighting level",
-            "number of purchase orders"
+            "idler rollers",
+            "abrasion, degradation and wear from contact and shear",
+            "heavy, hot or abrasive materials with suitable design"
           ],
           "answer": 0,
           "explanation": "Belt speed, loading cross-section and material density. This is the relevant material-handling concept for belt capacity.",
@@ -297,10 +297,10 @@
           "id": "mh-conveyors-023",
           "question": "In a material-handling system, what is the appropriate understanding of belt support?",
           "options": [
-            "screw flight",
-            "elevator bucket",
+            "abrasion, degradation and wear from contact and shear",
+            "heavy, hot or abrasive materials with suitable design",
             "idler rollers",
-            "crane trolley"
+            "accessible emergency stops and guarded nip points"
           ],
           "answer": 2,
           "explanation": "Idler rollers. This is the relevant material-handling concept for belt support.",
@@ -310,9 +310,9 @@
           "id": "mh-conveyors-024",
           "question": "In a material-handling system, what is the appropriate understanding of screw conveyor application?",
           "options": [
-            "fragile pallets",
-            "passenger transport",
-            "oversized vehicles",
+            "abrasion, degradation and wear from contact and shear",
+            "heavy, hot or abrasive materials with suitable design",
+            "accessible emergency stops and guarded nip points",
             "powders and granular materials over suitable distances"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-conveyors-025",
           "question": "In a material-handling system, what is the appropriate understanding of screw conveyor limitation?",
           "options": [
-            "inability to move granular solids",
-            "vertical-only operation",
+            "heavy, hot or abrasive materials with suitable design",
+            "accessible emergency stops and guarded nip points",
             "abrasion, degradation and wear from contact and shear",
-            "absence of moving parts"
+            "continuous transport of bulk or unit materials on a defined route"
           ],
           "answer": 2,
           "explanation": "Abrasion, degradation and wear from contact and shear. This is the relevant material-handling concept for screw conveyor limitation.",
@@ -336,10 +336,10 @@
           "id": "mh-conveyors-026",
           "question": "In a material-handling system, what is the appropriate understanding of bucket elevator discharge?",
           "options": [
-            "fork truck",
+            "heavy, hot or abrasive materials with suitable design",
             "centrifugal action or gravity depending on design",
-            "screw jack",
-            "hydraulic press"
+            "accessible emergency stops and guarded nip points",
+            "continuous transport of bulk or unit materials on a defined route"
           ],
           "answer": 1,
           "explanation": "Centrifugal action or gravity depending on design. This is the relevant material-handling concept for bucket elevator discharge.",
@@ -350,9 +350,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of apron or chain conveyor?",
           "options": [
             "heavy, hot or abrasive materials with suitable design",
-            "light office papers",
-            "liquids in a pipe",
-            "small parcels on free rollers"
+            "accessible emergency stops and guarded nip points",
+            "continuous transport of bulk or unit materials on a defined route",
+            "helical screw rotating inside a trough or tube"
           ],
           "answer": 0,
           "explanation": "Heavy, hot or abrasive materials with suitable design. This is the relevant material-handling concept for apron or chain conveyor.",
@@ -362,9 +362,9 @@
           "id": "mh-conveyors-028",
           "question": "In a material-handling system, what is the appropriate understanding of roller conveyor limitation?",
           "options": [
-            "all goods must be liquids",
-            "vertical-only operation",
-            "cannot be installed in lines",
+            "accessible emergency stops and guarded nip points",
+            "continuous transport of bulk or unit materials on a defined route",
+            "helical screw rotating inside a trough or tube",
             "small or soft-bottom packages may not bridge roller gaps"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-conveyors-029",
           "question": "In a material-handling system, what is the appropriate understanding of conveyor safety?",
           "options": [
-            "unprotected rotating shafts",
+            "continuous transport of bulk or unit materials on a defined route",
             "accessible emergency stops and guarded nip points",
-            "loose clothing near drives",
-            "removed guards"
+            "helical screw rotating inside a trough or tube",
+            "positive movement of heavy loads or fixtures"
           ],
           "answer": 1,
           "explanation": "Accessible emergency stops and guarded nip points. This is the relevant material-handling concept for conveyor safety.",
@@ -388,10 +388,10 @@
           "id": "mh-conveyors-030",
           "question": "In a material-handling system, what is the appropriate understanding of overloading consequence?",
           "options": [
-            "guaranteed longer service life",
-            "reduced motor load in every case",
+            "continuous transport of bulk or unit materials on a defined route",
+            "helical screw rotating inside a trough or tube",
             "strain, spillage, damage and unsafe operation",
-            "improved belt tracking"
+            "positive movement of heavy loads or fixtures"
           ],
           "answer": 2,
           "explanation": "Strain, spillage, damage and unsafe operation. This is the relevant material-handling concept for overloading consequence.",
