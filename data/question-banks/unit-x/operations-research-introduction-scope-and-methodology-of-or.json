@@ -100,41 +100,41 @@
         },
         {
           "id": "or-intro-008",
-          "question": "Which statement correctly describes sensitivity analysis?",
+          "question": "After an OR model is formulated, which activity checks whether its outputs are sufficiently consistent with the real system?",
           "options": [
-            "represents an unknown decision quantity in the model",
-            "examines how solution changes when input parameters vary",
-            "represents a limitation or requirement on feasible decisions",
-            "best feasible solution for the stated objective"
+            "Model validation",
+            "Sensitivity analysis",
+            "Objective optimisation",
+            "Resource allocation"
           ],
-          "answer": 1,
-          "explanation": "Examines how solution changes when input parameters vary. This is the relevant OR concept for sensitivity analysis.",
+          "answer": 0,
+          "explanation": "Model validation compares model behaviour and outputs with the real system or accepted evidence to establish whether the model is suitable for its intended use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-intro-009",
-          "question": "Which statement correctly describes decision variable?",
+          "question": "In a linear programming model, what does a decision variable represent?",
           "options": [
-            "represents an unknown decision quantity in the model",
-            "represents a limitation or requirement on feasible decisions",
-            "best feasible solution for the stated objective",
-            "results depend on assumptions, data quality and implementation"
+            "A fixed coefficient supplied by the problem",
+            "A controllable quantity whose value is to be determined",
+            "The maximum permissible resource usage",
+            "The numerical value of the objective at optimum"
           ],
-          "answer": 0,
-          "explanation": "Represents an unknown decision quantity in the model. This is the relevant OR concept for decision variable.",
+          "answer": 1,
+          "explanation": "A decision variable represents an unknown controllable activity level that the model determines.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-intro-010",
-          "question": "Which statement correctly describes objective function?",
+          "question": "Which part of an OR model mathematically expresses the goal of the decision-maker?",
           "options": [
-            "represents a limitation or requirement on feasible decisions",
-            "best feasible solution for the stated objective",
-            "mathematical expression of the goal to maximise or minimise",
-            "results depend on assumptions, data quality and implementation"
+            "Constraint set",
+            "Parameter list",
+            "Objective function",
+            "Feasible region"
           ],
           "answer": 2,
-          "explanation": "Mathematical expression of the goal to maximise or minimise. This is the relevant OR concept for objective function.",
+          "explanation": "The objective function expresses the quantity to be maximised or minimised, such as profit or cost.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
