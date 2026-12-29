@@ -12,12 +12,12 @@
           "id": "ws-pmts-001",
           "question": "What is a predetermined motion-time system (PMTS)?",
           "options": [
-            "A stopwatch study of only the final product",
+            "A system estimating activity proportions from random workplace observations",
+            "A system measuring observed task elements with a stopwatch",
             "A system assigning established time values to defined basic human motions",
-            "A method for counting inventory",
-            "A chart of machine breakdowns"
+            "A system recording the principal operations and inspections of a product"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "PMTS assigns previously established times to basic motions so a task time can be built from its motion sequence.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-pmts-002",
           "question": "What does MTM stand for?",
           "options": [
+            "Methods-Time Measurement",
+            "Motion-Time Management",
             "Machine Timing Method",
-            "Motion Transfer Measurement",
-            "Manufacturing Time Management",
-            "Methods-Time Measurement"
+            "Manufacturing Time Measurement"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "MTM is Methods-Time Measurement, a predetermined motion-time system.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-pmts-003",
           "question": "What is the basic principle of MTM?",
           "options": [
-            "Analyse a task into basic motions and assign established time values to them",
-            "Measure the total shift and divide by output",
-            "Use only the fastest observed cycle",
-            "Estimate time from product selling price"
+            "Observe the complete task and rate the worker's pace",
+            "Estimate the percentage of time spent in each activity",
+            "Record the sequence of major operations and inspections",
+            "Analyse a task into basic motions and assign established time values to them"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "MTM builds a task time from its basic motion elements and predetermined data.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-pmts-004",
           "question": "Which of the following is a basic motion commonly considered in MTM?",
           "options": [
-            "Warehouse storage",
-            "Annual inspection",
+            "Grasp",
             "Reach",
-            "Machine depreciation"
+            "Move",
+            "Position"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Reach is a basic hand motion that may be classified and assigned a predetermined time.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -64,12 +64,12 @@
           "id": "ws-pmts-005",
           "question": "Which motion describes moving an object from one location to another while carrying it?",
           "options": [
-            "Turn",
-            "Release",
+            "Reach",
             "Move",
-            "Disengage"
+            "Turn",
+            "Release"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Move is a basic motion used for transporting an object to another location.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-pmts-006",
           "question": "Which motion refers to taking control of an object with the hand?",
           "options": [
-            "Grasp",
             "Release",
-            "Inspect",
-            "Disengage"
+            "Position",
+            "Reach",
+            "Grasp"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Grasp is the motion of obtaining control of an object.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,12 +90,12 @@
           "id": "ws-pmts-007",
           "question": "Which motion describes putting an object into a definite position?",
           "options": [
-            "Reach",
-            "Move",
-            "Turn",
-            "Position"
+            "Position",
+            "Pre-position",
+            "Grasp",
+            "Release"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Positioning aligns or locates an object as required.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -104,11 +104,11 @@
           "question": "Which motion describes letting go of an object?",
           "options": [
             "Grasp",
+            "Move",
             "Release",
-            "Reach",
-            "Turn"
+            "Position"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Release is the motion of relinquishing control of an object.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -117,9 +117,9 @@
           "question": "What does a predetermined time value represent?",
           "options": [
             "A previously established time for a defined motion under specified conditions",
-            "The exact time every worker must take",
-            "The total annual production time",
-            "A random observation of machine downtime"
+            "The observed time recorded for the fastest worker in a production cycle",
+            "The total time allowed for all activities during a shift",
+            "A time allowance added to the basic work content"
           ],
           "answer": 0,
           "explanation": "Predetermined values are reference times established for defined motions and conditions.",
@@ -130,9 +130,9 @@
           "question": "Which is a major advantage of PMTS during product or workplace design?",
           "options": [
             "It requires a long production run before any estimate is possible",
-            "It measures only machine depreciation",
+            "It measures only machine utilisation after production",
             "It can estimate task time before full production begins",
-            "It eliminates the need to define the method"
+            "It replaces the need to specify the method and movement sequence"
           ],
           "answer": 2,
           "explanation": "PMTS can be applied at the design stage to assess method alternatives before production.",
@@ -142,12 +142,12 @@
           "id": "ws-pmts-011",
           "question": "Which statement distinguishes PMTS from stopwatch time study?",
           "options": [
-            "PMTS uses random snapshots only",
-            "Stopwatch time study uses no observations",
-            "Both methods always give identical results",
-            "PMTS builds time from standard motion data; stopwatch study measures observed work elements"
+            "PMTS measures observed worker pace; stopwatch study uses predetermined motion data",
+            "PMTS builds time from standard motion data; stopwatch study measures observed work elements",
+            "PMTS estimates random activity proportions; stopwatch study records material flow",
+            "PMTS measures only machine time; stopwatch study measures only hand motions"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "PMTS is a synthesis of predetermined motion times, while time study directly times observed work.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-pmts-012",
           "question": "Why must a task be described clearly before a PMTS analysis?",
           "options": [
-            "The system does not use any method description",
-            "Motion times depend on the defined method, distance, control and conditions",
-            "A standard time is independent of movement",
-            "The operator's name determines all motion times"
+            "Predetermined values remain identical regardless of movement distance",
+            "The worker's rating determines every motion value independently",
+            "The task description is unnecessary when the product drawing is available",
+            "Motion times depend on the defined method, distance, control and conditions"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "A clear method specification is needed to select the correct motion categories and data.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,9 +168,9 @@
           "id": "ws-pmts-013",
           "question": "What is a typical unit used in MTM data?",
           "options": [
-            "Kilowatt-hour",
-            "Newton-metre",
-            "Metre per second",
+            "Standard Rating Unit (SRU)",
+            "Work Sampling Unit (WSU)",
+            "Motion Allowance Unit (MAU)",
             "Time Measurement Unit (TMU)"
           ],
           "answer": 3,
@@ -181,12 +181,12 @@
           "id": "ws-pmts-014",
           "question": "One TMU equals how many seconds?",
           "options": [
-            "0.036 seconds",
             "0.36 seconds",
-            "3.6 seconds",
-            "0.0036 seconds"
+            "0.036 seconds",
+            "0.0036 seconds",
+            "0.36 minutes"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "One TMU is 0.00001 hour, which equals 0.036 second.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -195,9 +195,9 @@
           "question": "How many TMU are there in one hour?",
           "options": [
             "10,000 TMU",
-            "1,000 TMU",
+            "36,000 TMU",
             "100,000 TMU",
-            "36,000 TMU"
+            "1,000,000 TMU"
           ],
           "answer": 2,
           "explanation": "One TMU is 0.00001 hour, so one hour contains 100,000 TMU.",
@@ -207,12 +207,12 @@
           "id": "ws-pmts-016",
           "question": "How many TMU are there in one minute, approximately?",
           "options": [
-            "100 TMU",
             "1,666.7 TMU",
-            "60 TMU",
-            "27.8 TMU"
+            "600 TMU",
+            "100 TMU",
+            "3,600 TMU"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "One minute is 60 seconds; 60 ÷ 0.036 ≈ 1,666.7 TMU.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,10 +220,10 @@
           "id": "ws-pmts-017",
           "question": "Which is a potential limitation of PMTS?",
           "options": [
-            "It cannot be used before production",
-            "It requires random observations every minute",
+            "It cannot be used before production begins",
+            "It does not require a defined movement sequence",
             "It requires trained analysis and detailed method information",
-            "It only applies to machine breakdowns"
+            "It is suitable only for random observations of machine idle time"
           ],
           "answer": 2,
           "explanation": "PMTS requires appropriate expertise and precise description of the movements and conditions.",
@@ -233,12 +233,12 @@
           "id": "ws-pmts-018",
           "question": "Which motion is most directly associated with turning the hand or forearm about an axis?",
           "options": [
-            "Turn",
             "Grasp",
+            "Reach",
             "Release",
-            "Position"
+            "Turn"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Turn is a basic movement involving rotation of the hand or forearm.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,10 +246,10 @@
           "id": "ws-pmts-019",
           "question": "Which is a suitable use of MTM in assembly planning?",
           "options": [
-            "Counting annual machine breakdowns",
-            "Comparing alternative assembly methods by estimating their elemental motion times",
-            "Estimating material strength from a stress test",
-            "Recording the number of store rooms"
+            "Estimating machine utilisation from random observations",
+            "Comparing alternative assembly methods by estimating elemental motion times",
+            "Recording the sequence of major operations and inspections",
+            "Measuring the route length between departments"
           ],
           "answer": 1,
           "explanation": "MTM can compare alternative manual sequences by building up times from basic motions.",
@@ -259,12 +259,12 @@
           "id": "ws-pmts-020",
           "question": "Which statement about PMTS and worker rating is correct?",
           "options": [
-            "PMTS is just another name for a performance rating",
-            "PMTS must be based on the fastest worker",
-            "PMTS eliminates the need to specify the task",
-            "PMTS uses established motion-time data rather than relying solely on rating an observed worker's pace"
+            "PMTS uses established motion-time data rather than relying solely on rating an observed worker's pace",
+            "PMTS is a performance-rating scale applied to each observed cycle",
+            "PMTS requires the fastest worker to establish every motion time",
+            "PMTS uses only random observations to estimate the time standard"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "The time values are predetermined for motions, not derived only from the observer's rating of a particular worker.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,12 +272,12 @@
           "id": "ws-pmts-021",
           "question": "Which information may affect the predetermined time for a reach or move?",
           "options": [
-            "Distance, object characteristics and conditions of movement",
-            "The worker's annual salary",
-            "The product's market share",
-            "The factory's tax rate"
+            "The worker's wage grade and length of service",
+            "The machine's depreciation and purchase cost",
+            "The number of inspections in the product process",
+            "Distance, object characteristics and conditions of movement"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Basic motion time depends on the defined motion and relevant factors such as distance and control.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,12 +285,12 @@
           "id": "ws-pmts-022",
           "question": "Which is a major benefit of PMTS for method improvement?",
           "options": [
-            "It automatically corrects all design defects",
-            "It replaces all safety checks",
-            "It determines the product's quality grade",
-            "It can expose the time impact of unnecessary motions in a proposed sequence"
+            "It automatically corrects all product design defects",
+            "It eliminates the need to consider safety and ergonomics",
+            "It can show the time impact of unnecessary motions in a proposed sequence",
+            "It determines the material cost of each motion"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "By assigning times to motions, PMTS helps compare and simplify proposed work sequences.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-pmts-023",
           "question": "Which method is generally more appropriate for a task whose sequence can be described as a series of manual basic motions?",
           "options": [
-            "Work sampling only",
-            "Travel chart only",
-            "MTM or another PMTS",
-            "Inspection checklist"
+            "MTM or another predetermined motion-time system",
+            "Work sampling",
+            "From-to travel chart",
+            "Operation process chart"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Predetermined systems are designed for tasks that can be broken into defined motion elements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,10 +311,10 @@
           "id": "ws-pmts-024",
           "question": "Which statement about TMU conversion is correct?",
           "options": [
-            "1 TMU equals 1 second",
+            "36 TMU correspond to approximately 0.36 seconds",
             "36 TMU correspond to approximately 1.296 seconds",
-            "100 TMU equal 1 hour",
-            "1,000 TMU equal 1 second"
+            "36 TMU correspond to approximately 3.6 seconds",
+            "36 TMU correspond to approximately 12.96 seconds"
           ],
           "answer": 1,
           "explanation": "36 × 0.036 = 1.296 seconds.",
@@ -324,7 +324,7 @@
           "id": "ws-pmts-025",
           "question": "A task contains 500 TMU. What is the equivalent time in seconds?",
           "options": [
-            "5 seconds",
+            "1.8 seconds",
             "18 seconds",
             "36 seconds",
             "50 seconds"
@@ -337,12 +337,12 @@
           "id": "ws-pmts-026",
           "question": "A task contains 2,000 TMU. What is its equivalent time in minutes?",
           "options": [
-            "2 minutes",
-            "0.72 minutes",
             "1.2 minutes",
+            "0.72 minutes",
+            "2.0 minutes",
             "12 minutes"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "2,000 × 0.036 = 72 seconds = 1.2 minutes.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-pmts-027",
           "question": "Which is an appropriate comparison between MTM and ordinary time study?",
           "options": [
-            "MTM can estimate time from motion analysis before production, while time study observes an existing operation",
-            "Time study always works before a method exists",
-            "MTM is used only to measure machine temperature",
-            "Both require identical data collection"
+            "MTM requires a completed production run; time study uses only predetermined data",
+            "MTM records machine idle time; time study records material movement",
+            "MTM can estimate time from motion analysis before production; time study observes an existing operation",
+            "MTM rates workers visually; time study assigns job grades"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "The techniques differ in whether time is synthesised from predetermined motion data or measured from observed work.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -365,8 +365,8 @@
           "options": [
             "Reach",
             "Grasp",
-            "Move",
-            "Annual leave"
+            "Position",
+            "Performance rating"
           ],
           "answer": 3,
           "explanation": "Annual leave is not a manual motion and is not an MTM elemental movement.",
@@ -376,12 +376,12 @@
           "id": "ws-pmts-029",
           "question": "What is an important requirement when using externally sourced PMTS data?",
           "options": [
-            "Choose data from any unrelated task",
-            "Ignore the data's definitions",
-            "Use a valid system and ensure the data match the defined method and conditions",
-            "Apply the same time to every movement"
+            "Use a valid system and ensure data match the defined method and conditions",
+            "Use any available motion-time table without checking its definitions",
+            "Apply the same predetermined value to every movement",
+            "Ignore differences in distance and object control"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "The source system, motion definition and applicable conditions must be appropriate.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-pmts-030",
           "question": "Which statement best describes the role of PMTS in work measurement?",
           "options": [
-            "It provides a systematic way to build standard times from predefined motion data",
-            "It measures only overall machine output",
-            "It records random worker activity proportions",
-            "It replaces the need for a defined work method"
+            "It estimates worker activity proportions from random samples",
+            "It records the principal operations and inspections of a process",
+            "It builds task times systematically from predefined motion data",
+            "It adjusts observed time by the worker's performance rating"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "PMTS is a work-measurement technique that synthesises task time from established motion elements.",
           "source": "Original practice question; not a verified previous-year question."
         }
