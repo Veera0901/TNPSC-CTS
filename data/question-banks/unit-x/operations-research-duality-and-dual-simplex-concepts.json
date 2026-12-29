@@ -9,392 +9,392 @@
       "questions": [
         {
           "id": "or-dual-001",
-          "question": "In linear programming, every primal problem has an associated:",
+          "question": "Which statement correctly describes dual of an LP?",
           "options": [
-            "Dual problem",
-            "Nonlinear problem",
-            "Queueing model",
-            "Simulation only"
+            "is a related optimisation problem formed from the primal",
+            "is always identical in variables and constraints",
+            "has no objective function",
+            "is a nonlinear version of primal"
           ],
           "answer": 0,
-          "explanation": "LP duality associates a dual formulation with a primal LP.",
+          "explanation": "Is a related optimisation problem formed from the primal. This is the relevant OR concept for dual of an LP.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-002",
-          "question": "The number of dual variables is generally equal to the number of primal:",
+          "question": "Which statement correctly describes primal-dual relationship?",
           "options": [
-            "Decision variables",
-            "Objective terms",
-            "Constraints",
-            "Slack variables only"
+            "both have the same number of variables always",
+            "both have identical coefficient matrices in every form",
+            "each primal constraint corresponds to a dual variable and vice versa",
+            "constraints are unrelated"
           ],
           "answer": 2,
-          "explanation": "Each primal constraint corresponds to a dual variable.",
+          "explanation": "Each primal constraint corresponds to a dual variable and vice versa. This is the relevant OR concept for primal-dual relationship.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-003",
-          "question": "The number of dual constraints is generally equal to the number of primal:",
+          "question": "Which statement correctly describes weak duality?",
           "options": [
-            "Constraints",
-            "Decision variables",
-            "Rows in the objective only",
-            "Artificial variables"
+            "primal objective must always exceed dual",
+            "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
+            "both objectives are always equal for infeasible models",
+            "objective values have no relation"
           ],
           "answer": 1,
-          "explanation": "Each primal variable corresponds to a dual constraint.",
+          "explanation": "For a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective. This is the relevant OR concept for weak duality.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-004",
-          "question": "For a primal maximisation problem with ≤ resource constraints, the dual is commonly:",
+          "question": "Which statement correctly describes strong duality?",
           "options": [
-            "A maximisation problem with ≥ constraints",
-            "A minimisation problem with ≤ constraints",
-            "A nonlinear maximisation problem",
-            "A minimisation problem with ≥ constraints"
+            "holds for any infeasible pair",
+            "requires all variables to be integers",
+            "means both models have identical variables",
+            "optimal feasible primal and dual objective values are equal under LP conditions"
           ],
           "answer": 3,
-          "explanation": "The standard primal-max ≤ form has a dual-min ≥ form with non-negative dual variables.",
+          "explanation": "Optimal feasible primal and dual objective values are equal under LP conditions. This is the relevant OR concept for strong duality.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-005",
-          "question": "The dual variable associated with a resource constraint is often interpreted as:",
+          "question": "Which statement correctly describes shadow price?",
           "options": [
-            "Unit selling price of a product",
-            "Inventory turnover",
-            "Shadow price of the resource",
-            "Machine utilisation only"
+            "purchase price of a machine",
+            "unit cost of a decision variable",
+            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
+            "value of a slack variable in every case"
           ],
           "answer": 2,
-          "explanation": "A dual value measures the marginal objective benefit of relaxing a resource constraint within its allowable range.",
+          "explanation": "Marginal change in optimal objective for a unit change in a constraint RHS within its valid range. This is the relevant OR concept for shadow price.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-006",
-          "question": "The weak duality theorem states that for feasible primal and dual solutions in a standard max-min pair:",
+          "question": "Which statement correctly describes complementary slackness?",
           "options": [
-            "The primal objective value cannot exceed the dual objective value",
-            "The primal objective always exceeds the dual",
-            "Both objective values must be zero",
-            "The two solutions must be identical"
+            "links primal slackness with corresponding dual variable values",
+            "requires every variable to be positive",
+            "removes all constraints",
+            "applies only to nonlinear models"
           ],
           "answer": 0,
-          "explanation": "Weak duality gives an objective bound between feasible primal and dual solutions.",
+          "explanation": "Links primal slackness with corresponding dual variable values. This is the relevant OR concept for complementary slackness.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-007",
-          "question": "Strong duality states that when optimal solutions exist for a feasible bounded LP:",
+          "question": "Which statement correctly describes dual variable sign?",
           "options": [
-            "The primal objective is twice the dual",
-            "The dual has no constraints",
-            "All dual variables are zero",
-            "Optimal primal and dual objective values are equal"
+            "is always positive",
+            "is always zero",
+            "is independent of model form",
+            "depends on primal constraint direction and optimisation convention"
           ],
           "answer": 3,
-          "explanation": "Strong duality equates the optimal objective values.",
+          "explanation": "Depends on primal constraint direction and optimisation convention. This is the relevant OR concept for dual variable sign.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-008",
-          "question": "Complementary slackness links:",
+          "question": "Which statement correctly describes dual of a maximisation model?",
           "options": [
-            "Only the primal objective coefficients",
-            "Primal slack variables and corresponding dual variables",
-            "Only the number of decision variables",
-            "Inventory and production quantities"
+            "must also be maximisation",
+            "commonly becomes a minimisation model under standard primal-dual form",
+            "has no objective",
+            "is always integer"
           ],
           "answer": 1,
-          "explanation": "Complementary slackness states that paired primal/dual slack and variable products are zero.",
+          "explanation": "Commonly becomes a minimisation model under standard primal-dual form. This is the relevant OR concept for dual of a maximisation model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-009",
-          "question": "A positive shadow price may indicate:",
+          "question": "Which statement correctly describes dual simplex method?",
           "options": [
-            "An additional unit of the resource can improve the objective locally",
-            "The resource has no value",
-            "The constraint is infeasible",
-            "The objective is unbounded in every case"
+            "maintains dual feasibility while moving toward primal feasibility",
+            "maintains primal feasibility while ignoring dual conditions",
+            "solves only nonlinear models",
+            "uses no pivot operations"
           ],
           "answer": 0,
-          "explanation": "For a maximisation resource constraint, a positive shadow price can indicate marginal value of more resource.",
+          "explanation": "Maintains dual feasibility while moving toward primal feasibility. This is the relevant OR concept for dual simplex method.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-010",
-          "question": "A zero shadow price for a resource may occur when:",
+          "question": "Which statement correctly describes dual simplex starting tableau?",
           "options": [
-            "The resource is always scarce",
-            "The model is infeasible",
-            "Its constraint is non-binding at the optimum",
-            "The resource quantity is negative"
+            "must be primal and dual infeasible",
+            "has no basic variables",
+            "is dual feasible but has an infeasible basic solution",
+            "has all RHS positive in every convention"
           ],
           "answer": 2,
-          "explanation": "A non-binding resource constraint commonly has zero shadow price.",
+          "explanation": "Is dual feasible but has an infeasible basic solution. This is the relevant OR concept for dual simplex starting tableau.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-011",
-          "question": "The dual simplex method maintains:",
+          "question": "Which statement correctly describes dual simplex leaving row?",
           "options": [
-            "Primal feasibility while ignoring dual feasibility",
-            "Dual feasibility while improving primal feasibility",
-            "Neither primal nor dual feasibility",
-            "Only integer feasibility"
+            "is selected by largest objective coefficient",
+            "is selected from a row violating primal feasibility under the chosen convention",
+            "is always the first row",
+            "is selected by maximum RHS"
           ],
           "answer": 1,
-          "explanation": "Dual simplex starts with a dual-feasible but primal-infeasible tableau and restores primal feasibility.",
+          "explanation": "Is selected from a row violating primal feasibility under the chosen convention. This is the relevant OR concept for dual simplex leaving row.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-012",
-          "question": "The primal simplex method typically maintains:",
+          "question": "Which statement correctly describes dual simplex entering column?",
           "options": [
-            "Dual infeasibility at every iteration",
-            "Only integer feasibility",
-            "No feasibility conditions",
-            "Primal feasibility while improving the objective"
+            "is selected randomly",
+            "is always the slack column",
+            "is chosen by smallest RHS only",
+            "is selected using a ratio rule that preserves dual feasibility"
           ],
           "answer": 3,
-          "explanation": "Primal simplex moves between feasible basic solutions.",
+          "explanation": "Is selected using a ratio rule that preserves dual feasibility. This is the relevant OR concept for dual simplex entering column.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-013",
-          "question": "Dual simplex is useful when:",
+          "question": "Which statement correctly describes shadow price use?",
           "options": [
-            "All RHS values are non-negative and the initial basis is primal feasible",
-            "The tableau is dual feasible but has a negative RHS under the chosen convention",
-            "There are no constraints",
-            "The objective is nonlinear"
+            "calculates machine speed",
+            "helps evaluate the marginal value of an additional resource",
+            "determines product dimensions",
+            "measures stock movement"
           ],
           "answer": 1,
-          "explanation": "Dual simplex can restore primal feasibility from a dual-feasible tableau.",
+          "explanation": "Helps evaluate the marginal value of an additional resource. This is the relevant OR concept for shadow price use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-014",
-          "question": "In a dual simplex iteration, the leaving row is commonly selected by:",
+          "question": "Which statement correctly describes dual interpretation?",
           "options": [
-            "A negative RHS under the applicable tableau convention",
-            "The largest positive RHS",
-            "The largest variable name",
-            "The smallest objective coefficient"
+            "can represent marginal resource values in an appropriate economic model",
+            "always represents physical inventory",
+            "is unrelated to resource constraints",
+            "is a production route"
           ],
           "answer": 0,
-          "explanation": "A primal-infeasible row is selected to restore feasibility.",
+          "explanation": "Can represent marginal resource values in an appropriate economic model. This is the relevant OR concept for dual interpretation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-015",
-          "question": "A shadow price is valid over:",
+          "question": "Which statement correctly describes duality limitation?",
           "options": [
-            "All possible changes without limit",
-            "Only when all variables are zero",
-            "An allowable range of RHS changes",
-            "Only for nonlinear models"
+            "shadow prices remain constant for any RHS change",
+            "duality eliminates need for feasibility",
+            "interpretation depends on the model form, assumptions and valid sensitivity range",
+            "every LP has an integer optimum"
           ],
           "answer": 2,
-          "explanation": "Sensitivity ranges define where the current basis and marginal value remain valid.",
+          "explanation": "Interpretation depends on the model form, assumptions and valid sensitivity range. This is the relevant OR concept for duality limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-016",
-          "question": "If the optimal primal and dual objective values differ for a claimed optimal pair, then:",
+          "question": "In operations research, what is the correct interpretation of dual of an LP?",
           "options": [
-            "Strong duality is violated by every LP",
-            "The model is automatically nonlinear",
-            "Both are still optimal",
-            "At least one solution or calculation should be checked"
+            "is always identical in variables and constraints",
+            "has no objective function",
+            "is a nonlinear version of primal",
+            "is a related optimisation problem formed from the primal"
           ],
           "answer": 3,
-          "explanation": "For a standard feasible bounded LP, optimal primal and dual objective values must agree.",
+          "explanation": "Is a related optimisation problem formed from the primal. This is the relevant OR concept for dual of an LP.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-017",
-          "question": "The dual of a dual LP is:",
+          "question": "In operations research, what is the correct interpretation of primal-dual relationship?",
           "options": [
-            "The primal LP, under the standard formulation",
-            "Always a different nonlinear problem",
-            "A transportation model",
-            "An integer-only model"
+            "each primal constraint corresponds to a dual variable and vice versa",
+            "both have the same number of variables always",
+            "both have identical coefficient matrices in every form",
+            "constraints are unrelated"
           ],
           "answer": 0,
-          "explanation": "Duality is reciprocal under the standard construction.",
+          "explanation": "Each primal constraint corresponds to a dual variable and vice versa. This is the relevant OR concept for primal-dual relationship.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-018",
-          "question": "If a primal variable is unrestricted in sign, its corresponding dual constraint is:",
+          "question": "In operations research, what is the correct interpretation of weak duality?",
           "options": [
-            "A ≤ inequality always",
-            "An equality",
-            "A ≥ inequality always",
-            "A non-negativity restriction"
+            "primal objective must always exceed dual",
+            "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
+            "both objectives are always equal for infeasible models",
+            "objective values have no relation"
           ],
           "answer": 1,
-          "explanation": "An unrestricted primal variable produces an equality constraint in the dual.",
+          "explanation": "For a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective. This is the relevant OR concept for weak duality.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-019",
-          "question": "If a primal variable is non-negative in a maximisation problem, its dual constraint is commonly:",
+          "question": "In operations research, what is the correct interpretation of strong duality?",
           "options": [
-            "≤ in every formulation",
-            "An equality in every case",
-            "No dual constraint",
-            "≥ in the standard primal-max formulation"
+            "holds for any infeasible pair",
+            "requires all variables to be integers",
+            "means both models have identical variables",
+            "optimal feasible primal and dual objective values are equal under LP conditions"
           ],
           "answer": 3,
-          "explanation": "For the standard max problem with ≤ constraints, non-negative primal variables correspond to ≥ dual constraints.",
+          "explanation": "Optimal feasible primal and dual objective values are equal under LP conditions. This is the relevant OR concept for strong duality.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-020",
-          "question": "Which statement about dual variables is correct?",
+          "question": "In operations research, what is the correct interpretation of shadow price?",
           "options": [
-            "They are always physical production quantities",
-            "They are always integers",
-            "They quantify marginal value of changing constraint RHS within a valid range",
-            "They are unrelated to constraints"
+            "purchase price of a machine",
+            "unit cost of a decision variable",
+            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
+            "value of a slack variable in every case"
           ],
           "answer": 2,
-          "explanation": "Dual variables are associated with primal constraints and often have a marginal interpretation.",
+          "explanation": "Marginal change in optimal objective for a unit change in a constraint RHS within its valid range. This is the relevant OR concept for shadow price.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-021",
-          "question": "If a resource constraint is binding at optimum, its slack is:",
+          "question": "In operations research, what is the correct interpretation of complementary slackness?",
           "options": [
-            "Positive",
-            "Zero",
-            "Negative",
-            "Equal to the objective value"
+            "requires every variable to be positive",
+            "links primal slackness with corresponding dual variable values",
+            "removes all constraints",
+            "applies only to nonlinear models"
           ],
           "answer": 1,
-          "explanation": "A binding constraint is satisfied at equality.",
+          "explanation": "Links primal slackness with corresponding dual variable values. This is the relevant OR concept for complementary slackness.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-022",
-          "question": "Complementary slackness implies that if a primal constraint has positive slack:",
+          "question": "In operations research, what is the correct interpretation of dual variable sign?",
           "options": [
-            "Its corresponding dual variable is zero",
-            "Its dual variable must be positive",
-            "The primal is infeasible",
-            "The objective must be zero"
+            "depends on primal constraint direction and optimisation convention",
+            "is always positive",
+            "is always zero",
+            "is independent of model form"
           ],
           "answer": 0,
-          "explanation": "A positive primal slack forces the paired dual variable to zero.",
+          "explanation": "Depends on primal constraint direction and optimisation convention. This is the relevant OR concept for dual variable sign.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-023",
-          "question": "Complementary slackness implies that if a dual constraint has positive slack:",
+          "question": "In operations research, what is the correct interpretation of dual of a maximisation model?",
           "options": [
-            "The primal variable must be positive",
-            "The dual is unbounded",
-            "The corresponding primal variable is zero",
-            "All primal constraints are binding"
+            "must also be maximisation",
+            "has no objective",
+            "commonly becomes a minimisation model under standard primal-dual form",
+            "is always integer"
           ],
           "answer": 2,
-          "explanation": "Positive dual slack forces the associated primal variable to zero.",
+          "explanation": "Commonly becomes a minimisation model under standard primal-dual form. This is the relevant OR concept for dual of a maximisation model.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-024",
-          "question": "The dual objective coefficients are taken from:",
+          "question": "In operations research, what is the correct interpretation of dual simplex method?",
           "options": [
-            "The primal variable names",
-            "The primal slack values",
-            "The number of iterations",
-            "The RHS values of the primal constraints"
+            "maintains primal feasibility while ignoring dual conditions",
+            "solves only nonlinear models",
+            "uses no pivot operations",
+            "maintains dual feasibility while moving toward primal feasibility"
           ],
           "answer": 3,
-          "explanation": "Primal constraint RHS values become coefficients in the dual objective.",
+          "explanation": "Maintains dual feasibility while moving toward primal feasibility. This is the relevant OR concept for dual simplex method.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-025",
-          "question": "The dual constraint coefficients are formed from:",
+          "question": "In operations research, what is the correct interpretation of dual simplex starting tableau?",
           "options": [
-            "The primal RHS repeated",
-            "The primal objective value",
-            "The transpose of the primal constraint coefficient matrix",
-            "The simplex iteration count"
+            "must be primal and dual infeasible",
+            "has no basic variables",
+            "is dual feasible but has an infeasible basic solution",
+            "has all RHS positive in every convention"
           ],
           "answer": 2,
-          "explanation": "The dual coefficient matrix is the transpose of the primal constraint matrix.",
+          "explanation": "Is dual feasible but has an infeasible basic solution. This is the relevant OR concept for dual simplex starting tableau.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-026",
-          "question": "A primal maximisation model with m constraints produces a dual with:",
+          "question": "In operations research, what is the correct interpretation of dual simplex leaving row?",
           "options": [
-            "n decision variables where n is primal constraints only",
-            "m decision variables",
-            "No variables",
-            "2m variables always"
+            "is selected by largest objective coefficient",
+            "is selected from a row violating primal feasibility under the chosen convention",
+            "is always the first row",
+            "is selected by maximum RHS"
           ],
           "answer": 1,
-          "explanation": "Each of the m primal constraints creates one dual variable.",
+          "explanation": "Is selected from a row violating primal feasibility under the chosen convention. This is the relevant OR concept for dual simplex leaving row.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-027",
-          "question": "If an extra unit of a resource has zero shadow price, the local objective improvement from that unit is:",
+          "question": "In operations research, what is the correct interpretation of dual simplex entering column?",
           "options": [
-            "Zero within the allowable sensitivity range",
-            "Equal to the entire objective",
-            "Always negative",
-            "Unbounded"
+            "is selected using a ratio rule that preserves dual feasibility",
+            "is selected randomly",
+            "is always the slack column",
+            "is chosen by smallest RHS only"
           ],
           "answer": 0,
-          "explanation": "A zero shadow price indicates no marginal objective improvement within the valid range.",
+          "explanation": "Is selected using a ratio rule that preserves dual feasibility. This is the relevant OR concept for dual simplex entering column.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-028",
-          "question": "The dual simplex method terminates when:",
+          "question": "In operations research, what is the correct interpretation of shadow price use?",
           "options": [
-            "All reduced costs become positive",
-            "All variables become zero",
-            "The objective coefficient matrix is singular",
-            "All RHS values satisfy primal feasibility while dual feasibility is maintained"
+            "calculates machine speed",
+            "determines product dimensions",
+            "measures stock movement",
+            "helps evaluate the marginal value of an additional resource"
           ],
           "answer": 3,
-          "explanation": "Dual simplex restores primal feasibility and retains dual feasibility.",
+          "explanation": "Helps evaluate the marginal value of an additional resource. This is the relevant OR concept for shadow price use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-029",
-          "question": "Which theorem provides a bound for evaluating a primal feasible solution using a dual feasible solution?",
+          "question": "In operations research, what is the correct interpretation of dual interpretation?",
           "options": [
-            "Strong law of large numbers",
-            "Weak duality",
-            "Bayes theorem",
-            "Little's law"
+            "always represents physical inventory",
+            "can represent marginal resource values in an appropriate economic model",
+            "is unrelated to resource constraints",
+            "is a production route"
           ],
           "answer": 1,
-          "explanation": "Weak duality establishes the primal-dual objective bound.",
+          "explanation": "Can represent marginal resource values in an appropriate economic model. This is the relevant OR concept for dual interpretation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-dual-030",
-          "question": "The main value of LP duality is:",
+          "question": "In operations research, what is the correct interpretation of duality limitation?",
           "options": [
-            "Eliminating all constraints",
-            "Avoiding model formulation",
-            "Economic interpretation, bounds and sensitivity insights",
-            "Replacing all decision variables with probabilities"
+            "shadow prices remain constant for any RHS change",
+            "duality eliminates need for feasibility",
+            "interpretation depends on the model form, assumptions and valid sensitivity range",
+            "every LP has an integer optimum"
           ],
           "answer": 2,
-          "explanation": "Duality provides alternative formulations and useful marginal-value interpretations.",
+          "explanation": "Interpretation depends on the model form, assumptions and valid sensitivity range. This is the relevant OR concept for duality limitation.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
