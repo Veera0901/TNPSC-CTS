@@ -12,12 +12,12 @@
           "id": "tm-aximisationt-001",
           "question": "A transportation maximisation model commonly seeks to maximise:",
           "options": [
-            "Total shipment profit",
-            "Number of unused routes",
             "Total unused supply",
-            "Number of destinations"
+            "Number of destinations",
+            "Total shipment profit",
+            "Number of unused routes"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Profit maximisation is a common transportation objective.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-aximisationt-002",
           "question": "A profit matrix can be converted to an opportunity-loss matrix by:",
           "options": [
+            "Replacing all profits with zero",
             "Subtracting each profit from the maximum profit",
             "Adding total supply to each profit",
-            "Dividing profits by demand",
-            "Replacing all profits with zero"
+            "Dividing profits by demand"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Maximum profit minus each cell profit gives an equivalent minimisation opportunity loss.",
           "source": "Original practice question; not a verified previous-year question."
         },
