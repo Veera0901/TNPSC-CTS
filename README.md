@@ -74,12 +74,12 @@ Example:
 - Professional responsive dashboard and syllabus navigation.
 - Search across chapter and subtopic names.
 - Unit X catalog: 11 chapters and 158 independently selectable subtopics.
-- Sequential Previous/Next topic navigation.
+- Sequential Previous/Next subtopic navigation.
 - Separate Practice and PYQ set sections.
 - Test session with question navigator, timer when configured, response clearing, review marks, and submit confirmation.
 - Result summary with question-wise answer and explanation review.
 - Incorrect-response review and detailed saved attempt history.
-- Progress and attempt snapshots saved locally in the browser using `localStorage`.
+- Progress and attempt snapshots saved locally in the browser using `localStorage`, scoped by both unit ID and subtopic ID. Existing Unit X progress stored under the earlier key format is read and migrated when a new attempt is saved.
 - Unit registry currently contains Unit X only.
 - **Question-bank files have not yet been published.** Empty states are intentional; the platform does not generate or mislabel questions as verified PYQs.
 - Unit mock tests are not shown until a curated, working unit mock flow is available.
