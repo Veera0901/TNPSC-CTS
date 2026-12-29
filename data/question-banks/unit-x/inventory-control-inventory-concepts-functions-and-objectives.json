@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-inventory-concepts-functions-and-objectives",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-concepts-001",
+          "question": "The primary role of inventory in a manufacturing system is to:",
+          "options": [
+            "Support continuity of operations while balancing supply and demand",
+            "Eliminate all uncertainty in customer demand",
+            "Replace production planning",
+            "Guarantee zero storage cost"
+          ],
+          "answer": 0,
+          "explanation": "Inventory buffers timing and quantity differences between supply and demand, but it cannot eliminate uncertainty or its own costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-002",
+          "question": "Which statement best describes inventory?",
+          "options": [
+            "Only finished products ready for sale",
+            "Only items awaiting inspection",
+            "Materials and goods held for use in production or to meet demand",
+            "Only materials owned by suppliers"
+          ],
+          "answer": 2,
+          "explanation": "Inventory includes raw materials, work-in-process, components, finished goods and other stock held for operational or sales needs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-003",
+          "question": "Inventory can decouple two successive operations by:",
+          "options": [
+            "Making both operations have identical cycle times",
+            "Allowing one operation to continue temporarily when the other is interrupted",
+            "Removing the need for maintenance",
+            "Increasing the product's design capacity"
+          ],
+          "answer": 1,
+          "explanation": "Buffer stock between stages can protect one operation from short interruptions or variations at another.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-004",
+          "question": "Which is a direct benefit of holding safety stock?",
+          "options": [
+            "Elimination of all carrying cost",
+            "Reduction of the purchase price in every order",
+            "Removal of supplier lead time",
+            "Protection against demand or lead-time uncertainty"
+          ],
+          "answer": 3,
+          "explanation": "Safety stock reduces the risk of stockout when actual demand or replenishment lead time differs from expectations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-005",
+          "question": "Which is a major economic disadvantage of excessive inventory?",
+          "options": [
+            "Lower storage requirement",
+            "Reduced risk of obsolescence",
+            "Higher capital tied up and carrying cost",
+            "Automatic improvement in cash flow"
+          ],
+          "answer": 2,
+          "explanation": "Excess inventory consumes working capital and increases storage, insurance, handling and obsolescence exposure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-006",
+          "question": "Inventory helps achieve economies of scale in purchasing when:",
+          "options": [
+            "Larger order quantities qualify for favourable prices or lower order frequency",
+            "Every item is purchased one unit at a time",
+            "Demand is always zero",
+            "Storage cost is treated as irrelevant"
+          ],
+          "answer": 0,
+          "explanation": "Bulk purchasing can reduce unit purchase prices or the number of orders, although holding cost may rise.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-007",
+          "question": "Which inventory objective conflicts most directly with minimising stock investment?",
+          "options": [
+            "Reducing obsolescence",
+            "Improving record accuracy",
+            "Reducing unnecessary handling",
+            "Maintaining high service levels through larger buffers"
+          ],
+          "answer": 3,
+          "explanation": "Higher service levels may require additional safety stock, increasing the investment in inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-008",
+          "question": "A firm holds components to prevent a supplier delay from stopping assembly. This inventory primarily serves as:",
+          "options": [
+            "A finished-goods display",
+            "A protective buffer",
+            "A capital asset used in production",
+            "A quality inspection standard"
+          ],
+          "answer": 1,
+          "explanation": "Buffer inventory protects operations against supply uncertainty and replenishment delays.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-009",
+          "question": "Which statement about inventory management is most accurate?",
+          "options": [
+            "It balances availability, service and total relevant cost",
+            "It aims to maximise stock regardless of demand",
+            "It considers purchase price but excludes storage",
+            "It is independent of production scheduling"
+          ],
+          "answer": 0,
+          "explanation": "Inventory decisions balance service and continuity against ordering, carrying, shortage and purchase costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-010",
+          "question": "Which is an example of work-in-process inventory?",
+          "options": [
+            "Steel sheets not yet issued to production",
+            "A packed pump ready for shipment",
+            "A machined component waiting for heat treatment",
+            "A spare bearing held in maintenance stores"
+          ],
+          "answer": 2,
+          "explanation": "A component that has entered production but is not yet a finished product is WIP.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-011",
+          "question": "Why may a company hold finished-goods inventory?",
+          "options": [
+            "To eliminate all product demand variability",
+            "To respond quickly to customer orders despite production lead time",
+            "To avoid forecasting",
+            "To prevent finished products from being sold"
+          ],
+          "answer": 1,
+          "explanation": "Finished-goods stock can provide customer service when production cannot respond immediately to orders.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-012",
+          "question": "Which condition is most likely to increase the need for buffer inventory?",
+          "options": [
+            "Perfectly stable supply and demand",
+            "Short and predictable lead time",
+            "Instant replenishment with no constraints",
+            "Unreliable replenishment lead time"
+          ],
+          "answer": 3,
+          "explanation": "Variability in supply or lead time raises the risk of a stockout and can justify a larger buffer.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-013",
+          "question": "Which is not normally an objective of inventory control?",
+          "options": [
+            "Avoiding production interruptions",
+            "Maximising the monetary value of stock held",
+            "Maintaining adequate customer service",
+            "Minimising total inventory-related cost"
+          ],
+          "answer": 1,
+          "explanation": "Inventory control seeks adequate stock with low total cost, not the largest possible stock investment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-014",
+          "question": "An organisation stores spare parts for critical equipment so that failures can be repaired promptly. These stocks primarily support:",
+          "options": [
+            "Maintenance and operational availability",
+            "Finished-goods selling",
+            "Product design engineering",
+            "Customer credit control"
+          ],
+          "answer": 0,
+          "explanation": "Maintenance, repair and operating supplies help maintain equipment and facility availability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-015",
+          "question": "Inventory records show 1,000 units, but a physical count finds 930. Which inventory-control objective has not been achieved?",
+          "options": [
+            "Supplier development",
+            "Production routing",
+            "Record accuracy",
+            "Product standardisation"
+          ],
+          "answer": 2,
+          "explanation": "Reliable stock records require agreement between book quantities and physical quantities, subject to controlled reconciliation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-016",
+          "question": "Which factor creates a trade-off in inventory decisions?",
+          "options": [
+            "Larger orders reduce both order and carrying cost without limit",
+            "Smaller orders always reduce every inventory cost",
+            "Higher stock always reduces purchase price",
+            "Larger orders reduce order frequency but raise average cycle stock"
+          ],
+          "answer": 3,
+          "explanation": "Increasing order quantity typically reduces ordering cost per year but increases average cycle stock and carrying cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-017",
+          "question": "Which inventory function is most closely associated with seasonal demand?",
+          "options": [
+            "Anticipation of predictable future requirements",
+            "Decoupling an operation from a machine breakdown only",
+            "Recording finished-goods quality",
+            "Determining a machine's rated capacity"
+          ],
+          "answer": 0,
+          "explanation": "Anticipation stock is accumulated ahead of predictable seasonal peaks, strikes or planned supply interruptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-018",
+          "question": "Which statement about inventory and cash flow is correct?",
+          "options": [
+            "Inventory always increases available cash",
+            "Excess stock can tie up cash that could be used elsewhere",
+            "Stock has no effect on working capital",
+            "A stock record is equivalent to cash in a bank"
+          ],
+          "answer": 1,
+          "explanation": "Money invested in inventory is not immediately available for other uses and may remain tied up until sale or consumption.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-019",
+          "question": "A firm keeps stock between a stamping operation and welding because their production rates differ. This is an example of:",
+          "options": [
+            "Transit inventory",
+            "Finished-goods stock",
+            "Obsolete stock",
+            "Decoupling inventory"
+          ],
+          "answer": 3,
+          "explanation": "Intermediate buffer stock decouples stages with different rates or interruptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-020",
+          "question": "Which inventory decision most directly affects the risk of a stockout?",
+          "options": [
+            "Product logo selection",
+            "Operator incentive rate",
+            "Reorder point and safety-stock policy",
+            "Machine foundation design"
+          ],
+          "answer": 2,
+          "explanation": "Reorder points and safety stock determine when replenishment is initiated and how much protection exists against variation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-021",
+          "question": "Which is a likely consequence of poor inventory control?",
+          "options": [
+            "All stock records become exact",
+            "Both shortages and excess stock may occur",
+            "Lead times automatically decrease",
+            "Carrying cost becomes zero"
+          ],
+          "answer": 1,
+          "explanation": "Weak forecasting, records and replenishment control can create both shortages and unnecessary stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-022",
+          "question": "A business reduces inventory without improving replenishment reliability. The likely risk is:",
+          "options": [
+            "Greater exposure to stockouts and interruptions",
+            "Guaranteed lower total cost",
+            "Elimination of supplier risk",
+            "Automatic increase in customer service"
+          ],
+          "answer": 0,
+          "explanation": "Lower stock with unreliable replenishment can increase shortages and production or sales interruptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-023",
+          "question": "Which statement distinguishes inventory control from simple stock counting?",
+          "options": [
+            "Inventory control is only a one-time annual count",
+            "Counting alone determines EOQ and reorder points",
+            "Inventory control determines policies and monitors quantities, while counting verifies physical balances",
+            "They are identical in all respects"
+          ],
+          "answer": 2,
+          "explanation": "Physical counting is a verification activity; inventory control also includes classification, replenishment and cost decisions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-024",
+          "question": "Why is inventory visibility important across departments?",
+          "options": [
+            "It allows each department to use unrelated quantities",
+            "It removes the need for issue records",
+            "It makes demand forecasts unnecessary",
+            "Production, purchasing, sales and stores need consistent information for decisions"
+          ],
+          "answer": 3,
+          "explanation": "Shared, accurate inventory information supports coordinated procurement, production and customer fulfilment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-025",
+          "question": "A company holds stock because a supplier offers a price discount for a large order. Which additional factor must be assessed?",
+          "options": [
+            "Whether the warehouse can be left unstaffed",
+            "Whether demand will necessarily double",
+            "Whether purchase savings exceed added carrying and other inventory costs",
+            "Whether ordering cost becomes infinite"
+          ],
+          "answer": 2,
+          "explanation": "A discount is economical only if its savings justify added capital, storage and other holding costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-026",
+          "question": "Which type of inventory is most directly used to meet demand during replenishment lead time?",
+          "options": [
+            "Work content of a route sheet",
+            "Cycle or safety stock available for issue",
+            "Machine loading allowance",
+            "Inspection sampling plan"
+          ],
+          "answer": 1,
+          "explanation": "On-hand inventory is consumed while waiting for replenishment; safety stock protects against deviations from expected usage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-027",
+          "question": "An item is held in a warehouse but has no expected future use because its design has been withdrawn. It is most likely:",
+          "options": [
+            "Obsolete inventory",
+            "Cycle inventory",
+            "Pipeline inventory",
+            "Work-in-process inventory"
+          ],
+          "answer": 0,
+          "explanation": "Obsolete stock has little or no current use due to design, demand or technology changes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-028",
+          "question": "Which measure is a service-related reason for holding stock?",
+          "options": [
+            "Annual depreciation of machinery",
+            "Number of process routes",
+            "Machine setup time",
+            "Probability of meeting demand without a stockout"
+          ],
+          "answer": 3,
+          "explanation": "Inventory service measures include the ability to satisfy demand from available stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-029",
+          "question": "Which policy best reflects sound inventory control?",
+          "options": [
+            "Use the same quantity for every item irrespective of value",
+            "Set stock levels according to demand, lead time, service needs and relevant costs",
+            "Reorder only after a stockout occurs",
+            "Hold a full year of every item"
+          ],
+          "answer": 1,
+          "explanation": "Effective policy varies by item and considers its demand, replenishment, criticality and economics.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-concepts-030",
+          "question": "Which statement about inventory reduction is correct?",
+          "options": [
+            "Any reduction is beneficial regardless of stockout impact",
+            "It should target only finished goods",
+            "It should remove avoidable stock without creating unacceptable service or production risk",
+            "It eliminates the need for supplier coordination"
+          ],
+          "answer": 2,
+          "explanation": "Inventory reduction should be based on total cost and service consequences, not on stock value alone.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
