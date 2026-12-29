@@ -12,12 +12,12 @@
           "id": "tm-orthwestcor-001",
           "question": "Where does the North-West Corner Rule begin?",
           "options": [
-            "Lowest-cost cell",
             "Top-left cell",
             "Largest-supply row",
-            "Largest-demand column"
+            "Largest-demand column",
+            "Lowest-cost cell"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "It starts at the top-left cell and does not use route costs.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-orthwestcor-002",
           "question": "After allocation, what determines the next move?",
           "options": [
-            "Lowest remaining route cost",
-            "Which row or column has been satisfied",
             "Largest remaining demand only",
-            "Highest penalty"
+            "Highest penalty",
+            "Lowest remaining route cost",
+            "Which row or column has been satisfied"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Cross out an exhausted row or column and move to the next eligible cell.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "tm-orthwestcor-003",
           "question": "Which is a limitation of the North-West Corner Rule?",
           "options": [
+            "It always gives an infeasible allocation",
             "It ignores transportation costs",
             "It cannot balance a table",
-            "It requires a square matrix",
-            "It always gives an infeasible allocation"
+            "It requires a square matrix"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Because costs are ignored, the initial solution may be expensive.",
           "source": "Original practice question; not a verified previous-year question."
         }
