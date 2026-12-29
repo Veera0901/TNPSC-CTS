@@ -55,8 +55,8 @@
             "500 units",
             "200 units"
           ],
-          "answer": 3,
-          "explanation": "Minimum stock = 300 − (40×5) = 100 units. Correct option is 100 units.",
+          "answer": 1,
+          "explanation": "Minimum stock = reorder level − normal usage × normal lead time = 300−(40×5)=100 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -107,8 +107,8 @@
             "400 units",
             "650 units"
           ],
-          "answer": 1,
-          "explanation": "Average stock = 150 + 500/2 = 400 units. Correct option is 400.",
+          "answer": 2,
+          "explanation": "Average stock = minimum stock + order quantity/2 = 150+500/2=400 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
