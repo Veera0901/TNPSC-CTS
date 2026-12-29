@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-fsn-analysis",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-fsn-001",
+          "question": "FSN analysis classifies stock according to:",
+          "options": [
+            "Movement or issue frequency",
+            "Annual consumption value",
+            "Unit price",
+            "Criticality of shortage"
+          ],
+          "answer": 0,
+          "explanation": "FSN groups inventory as fast-moving, slow-moving and non-moving based on usage or issue movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-002",
+          "question": "In FSN classification, F stands for:",
+          "options": [
+            "Frequently purchased by price",
+            "Fixed lead time",
+            "Fast-moving",
+            "Finished goods"
+          ],
+          "answer": 2,
+          "explanation": "F denotes items that move or are issued frequently.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-003",
+          "question": "A component issued almost every working day is most likely:",
+          "options": [
+            "Slow-moving",
+            "Fast-moving",
+            "Non-moving",
+            "Obsolete by definition"
+          ],
+          "answer": 1,
+          "explanation": "Frequent issues are characteristic of fast-moving stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-004",
+          "question": "A stock item has had no issue for a long period. FSN analysis would place it in:",
+          "options": [
+            "Fast-moving",
+            "Slow-moving",
+            "Vital",
+            "Non-moving"
+          ],
+          "answer": 3,
+          "explanation": "Non-moving items have no or negligible movement over the specified review period.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-005",
+          "question": "Which record is especially useful in FSN analysis?",
+          "options": [
+            "Unit purchase price alone",
+            "Annual demand value only",
+            "Issue dates and quantities over a defined period",
+            "Supplier credit terms"
+          ],
+          "answer": 2,
+          "explanation": "Issue history reveals how frequently and recently stock has moved.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-006",
+          "question": "Which use of FSN analysis is most appropriate?",
+          "options": [
+            "Identify slow and non-moving stock for review, redeployment or disposal",
+            "Determine the high-price items for approval",
+            "Rank stock by shortage criticality",
+            "Calculate the economic order quantity"
+          ],
+          "answer": 0,
+          "explanation": "FSN highlights movement patterns and helps identify stock that may be excess, obsolete or inactive.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-007",
+          "question": "Which statement about FSN thresholds is correct?",
+          "options": [
+            "One universal number of days applies to all materials",
+            "Every non-moving item is automatically obsolete",
+            "FSN classes are determined by unit price",
+            "Movement periods and thresholds should be set to suit the item and review policy"
+          ],
+          "answer": 3,
+          "explanation": "Fast, slow and non-moving criteria depend on the organisation, item type and analysis period.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-008",
+          "question": "A stock item has 120 issues in a year while another has 2 issues. Which is most likely fast-moving?",
+          "options": [
+            "The item with 2 issues",
+            "The item with 120 issues, subject to issue quantity and period",
+            "Both necessarily have equal movement",
+            "Neither can be classified without unit price"
+          ],
+          "answer": 1,
+          "explanation": "Issue frequency over the review period is a key movement indicator.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-009",
+          "question": "Why should FSN analysis distinguish non-moving stock from obsolete stock?",
+          "options": [
+            "An item may have no recent issue yet still be required for future maintenance or emergency use",
+            "All non-moving stock is always useless",
+            "Obsolete stock is defined by high annual consumption value",
+            "FSN measures only unit price"
+          ],
+          "answer": 0,
+          "explanation": "No recent movement is a warning sign, but future need, criticality and lifecycle must be checked before disposal.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-010",
+          "question": "Which is a possible consequence of excessive non-moving inventory?",
+          "options": [
+            "Production output automatically rises",
+            "Supplier lead time becomes shorter",
+            "Capital and storage space remain tied up in stock with uncertain future use",
+            "Order cost per purchase order becomes zero"
+          ],
+          "answer": 2,
+          "explanation": "Non-moving stock can consume capital and storage and may deteriorate or become obsolete.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-011",
+          "question": "A company reviews the last issue date of each item. The analysis is most directly related to:",
+          "options": [
+            "HML",
+            "FSN",
+            "VED",
+            "SDE"
+          ],
+          "answer": 1,
+          "explanation": "Last issue dates and issue frequency are central to movement-based classification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-012",
+          "question": "Which item could be slow-moving but still vital?",
+          "options": [
+            "A cheap fastener used every hour",
+            "An obsolete label with no demand",
+            "A routine packaging insert",
+            "A rarely used emergency turbine bearing required for safe operation"
+          ],
+          "answer": 3,
+          "explanation": "An emergency spare may have infrequent issues but be critical when needed, showing FSN and VED measure different things.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-013",
+          "question": "FSN analysis is not primarily concerned with:",
+          "options": [
+            "Frequency of issue",
+            "Unit purchase price",
+            "Recency of movement",
+            "Movement over a defined period"
+          ],
+          "answer": 1,
+          "explanation": "Unit price is the basis of HML, not FSN.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-014",
+          "question": "A stores department wants to reduce dead stock. Which first step is appropriate?",
+          "options": [
+            "Prepare a movement report and identify items with no recent issues",
+            "Discard all items with low unit prices",
+            "Reorder every item in the warehouse",
+            "Classify every item as vital"
+          ],
+          "answer": 0,
+          "explanation": "An issue-history report helps locate candidates for review before deciding whether they are obsolete or still needed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-015",
+          "question": "Which information is required for a meaningful comparison of item movement?",
+          "options": [
+            "Only the item's unit price",
+            "Only its reorder quantity",
+            "A common review period and consistent issue-record basis",
+            "Only the supplier's country"
+          ],
+          "answer": 2,
+          "explanation": "Movement rates must be compared over a common period and with consistent data.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-016",
+          "question": "An item is issued 12 times in six months. Its issue frequency is:",
+          "options": [
+            "6 issues/month",
+            "12 issues/month",
+            "72 issues/month",
+            "2 issues/month"
+          ],
+          "answer": 3,
+          "explanation": "12 issues over 6 months equals 2 issues per month.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-017",
+          "question": "A stock item has 0 issues in 24 months but is specified as mandatory emergency insurance stock. The best action is to:",
+          "options": [
+            "Review its criticality and retention need before disposal",
+            "Dispose of it automatically",
+            "Reclassify it as fast-moving",
+            "Increase its order quantity"
+          ],
+          "answer": 0,
+          "explanation": "Movement alone does not establish whether stock is unnecessary; emergency function and criticality must be considered.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-018",
+          "question": "Which statement correctly distinguishes FSN from ABC?",
+          "options": [
+            "FSN uses unit price; ABC uses lead time",
+            "FSN uses movement; ABC uses annual consumption value",
+            "FSN uses criticality; ABC uses movement",
+            "Both methods rank only by closing stock value"
+          ],
+          "answer": 1,
+          "explanation": "FSN measures how stock moves; ABC measures annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-019",
+          "question": "A warehouse finds many slow-moving components after a design revision. Which additional factor should be assessed?",
+          "options": [
+            "Only the original purchase order number",
+            "Only their physical dimensions",
+            "Their HML class alone",
+            "Whether the components remain compatible with current or service products"
+          ],
+          "answer": 3,
+          "explanation": "A design change can make slow-moving items obsolete or may leave continuing service demand; compatibility is important.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-020",
+          "question": "Which policy may be suitable for fast-moving standard consumables?",
+          "options": [
+            "No stock record because issue frequency is high",
+            "Immediate disposal after each issue",
+            "Reliable replenishment with routine stock monitoring and efficient issue control",
+            "Treat all items as non-moving"
+          ],
+          "answer": 2,
+          "explanation": "Fast movers need dependable replenishment and accurate transaction control to avoid shortages.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-021",
+          "question": "Which item most clearly represents a non-moving item?",
+          "options": [
+            "A bearing issued weekly",
+            "A spare part with no issues throughout the defined 2-year review period",
+            "A lubricant issued monthly",
+            "A component issued every production batch"
+          ],
+          "answer": 1,
+          "explanation": "No recorded issues throughout the review period is consistent with non-moving classification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-022",
+          "question": "If issue frequency increases while all other conditions remain similar, an item may move from:",
+          "options": [
+            "Non-moving to slow-moving or fast-moving",
+            "Fast-moving to non-moving automatically",
+            "High-price to low-price",
+            "Vital to desirable"
+          ],
+          "answer": 0,
+          "explanation": "More frequent issues can move an item toward the fast-moving category.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-023",
+          "question": "Which is a limitation of FSN analysis when used alone?",
+          "options": [
+            "It cannot use issue records",
+            "It does not distinguish movement",
+            "It does not show the financial value or criticality of an item",
+            "It always identifies the correct order quantity"
+          ],
+          "answer": 2,
+          "explanation": "FSN measures movement, not annual value, price or the consequence of shortage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-024",
+          "question": "A component is issued once every 18 months but is essential for a major overhaul. It should not be discarded solely because it is:",
+          "options": [
+            "Fast-moving",
+            "High-value",
+            "In transit",
+            "Slow-moving"
+          ],
+          "answer": 3,
+          "explanation": "Low movement does not prove lack of future need, especially for overhaul or emergency spares.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-025",
+          "question": "Which action can improve FSN classification accuracy?",
+          "options": [
+            "Use only opening stock balances",
+            "Ignore returns and adjustments",
+            "Regularly update goods-issue transactions and review the selected time window",
+            "Estimate movement from unit price"
+          ],
+          "answer": 2,
+          "explanation": "Complete and timely issue records are required for accurate movement analysis.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-026",
+          "question": "An item has no movement for 15 months, while the policy defines non-moving as no issue for 12 months. It is:",
+          "options": [
+            "Fast-moving",
+            "Non-moving under that policy",
+            "Slow-moving by default",
+            "Vital"
+          ],
+          "answer": 1,
+          "explanation": "The item exceeds the stated 12-month no-issue threshold.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-027",
+          "question": "Which inventory classification best supports identification of excess and obsolete stock based on movement?",
+          "options": [
+            "FSN",
+            "VED",
+            "HML",
+            "SDE"
+          ],
+          "answer": 0,
+          "explanation": "FSN highlights slow and non-moving items for further review.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-028",
+          "question": "Why should the review period be specified in an FSN report?",
+          "options": [
+            "It changes the item's unit price",
+            "It replaces demand forecasting",
+            "It makes all stock non-moving",
+            "Movement classification depends on how much time is observed"
+          ],
+          "answer": 3,
+          "explanation": "An item may appear fast or slow depending on the period, so the review window must be clear.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-029",
+          "question": "A fast-moving item is also low in annual consumption value. Which is possible?",
+          "options": [
+            "It must be A under ABC",
+            "It can be F under FSN and C under ABC",
+            "It must be V under VED",
+            "It must be H under HML"
+          ],
+          "answer": 1,
+          "explanation": "The item can move frequently but have low annual value if unit price or annual value is low.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-fsn-030",
+          "question": "Which classification method would be least useful if the only question is whether a part has moved in the past year?",
+          "options": [
+            "FSN",
+            "Movement analysis",
+            "HML",
+            "Issue-history review"
+          ],
+          "answer": 2,
+          "explanation": "HML measures unit price; FSN and issue-history analysis directly measure movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
