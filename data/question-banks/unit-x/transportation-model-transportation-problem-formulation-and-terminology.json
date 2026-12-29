@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-transportation-problem-formulation-and-terminology",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-ransportation-001",
+          "question": "In a transportation model, supply at a source denotes what?",
+          "options": [
+            "Quantity available for shipment from that source",
+            "Demand required at every destination",
+            "Unit cost on every route",
+            "Number of routes leaving the source"
+          ],
+          "answer": 0,
+          "explanation": "Supply is the quantity available at an origin for allocation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-ransportation-002",
+          "question": "What does cᵢⱼ represent?",
+          "options": [
+            "Shipment quantity from i to j",
+            "Unit cost from source i to destination j",
+            "Total supply at source i",
+            "Unused capacity at destination j"
+          ],
+          "answer": 1,
+          "explanation": "cᵢⱼ is the per-unit transportation cost on route i–j.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-ransportation-003",
+          "question": "How many shipment variables are defined for m sources and n destinations?",
+          "options": [
+            "m+n",
+            "m×n",
+            "m−n",
+            "2(m+n)"
+          ],
+          "answer": 1,
+          "explanation": "One variable is defined for each source-destination cell, giving mn variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
