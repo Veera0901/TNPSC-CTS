@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes goods lift?",
           "options": [
             "moves materials vertically between levels",
-            "moves bulk solids horizontally in trough",
-            "floor conveyor movement",
-            "rack storage"
+            "rated load, travel height and duty cycle",
+            "suitable safety gear and braking arrangement",
+            "batch trips with a cycle time"
           ],
           "answer": 0,
           "explanation": "Moves materials vertically between levels. This is the relevant material-handling concept for goods lift.",
@@ -24,10 +24,10 @@
           "id": "mh-lifts-002",
           "question": "Which statement correctly describes bucket elevator distinction?",
           "options": [
-            "moves one pallet per trip in a car",
-            "carries passengers",
+            "rated load, travel height and duty cycle",
+            "suitable safety gear and braking arrangement",
             "continuously elevates bulk solids in buckets",
-            "uses fork carriage"
+            "batch trips with a cycle time"
           ],
           "answer": 2,
           "explanation": "Continuously elevates bulk solids in buckets. This is the relevant material-handling concept for bucket elevator distinction.",
@@ -37,10 +37,10 @@
           "id": "mh-lifts-003",
           "question": "Which statement correctly describes goods-lift selection?",
           "options": [
-            "advertising spend",
+            "suitable safety gear and braking arrangement",
             "rated load, travel height and duty cycle",
-            "product colour",
-            "purchase-order count"
+            "batch trips with a cycle time",
+            "door interlock"
           ],
           "answer": 1,
           "explanation": "Rated load, travel height and duty cycle. This is the relevant material-handling concept for goods-lift selection.",
@@ -50,9 +50,9 @@
           "id": "mh-lifts-004",
           "question": "Which statement correctly describes rated load?",
           "options": [
-            "may be exceeded off-peak",
-            "based on visual estimate",
-            "ignored for distributed loads",
+            "suitable safety gear and braking arrangement",
+            "batch trips with a cycle time",
+            "door interlock",
             "must not be exceeded"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-lifts-005",
           "question": "Which statement correctly describes lift safety?",
           "options": [
-            "roller conveyor",
-            "pallet wrapper",
+            "batch trips with a cycle time",
+            "door interlock",
             "suitable safety gear and braking arrangement",
-            "screw flight"
+            "move pallets and components between production floors"
           ],
           "answer": 2,
           "explanation": "Suitable safety gear and braking arrangement. This is the relevant material-handling concept for lift safety.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes bucket elevator application?",
           "options": [
             "grain and free-flowing bulk material",
-            "individual cars",
-            "large machine tools",
-            "office passengers"
+            "batch trips with a cycle time",
+            "door interlock",
+            "move pallets and components between production floors"
           ],
           "answer": 0,
           "explanation": "Grain and free-flowing bulk material. This is the relevant material-handling concept for bucket elevator application.",
@@ -89,9 +89,9 @@
           "id": "mh-lifts-007",
           "question": "Which statement correctly describes goods lift limitation?",
           "options": [
-            "cannot move vertically",
-            "requires no landing space",
-            "has no load limit",
+            "door interlock",
+            "move pallets and components between production floors",
+            "bucket size, spacing, speed and filling efficiency",
             "batch trips with a cycle time"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-lifts-008",
           "question": "Which statement correctly describes platform loading?",
           "options": [
-            "place load outside platform",
+            "door interlock",
             "distribute load within rated capacity and platform limits",
-            "concentrate on unsupported edge",
-            "obstruct gate"
+            "move pallets and components between production floors",
+            "bucket size, spacing, speed and filling efficiency"
           ],
           "answer": 1,
           "explanation": "Distribute load within rated capacity and platform limits. This is the relevant material-handling concept for platform loading.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes landing-door protection?",
           "options": [
             "door interlock",
-            "belt scraper",
-            "stretch film",
-            "forklift backrest"
+            "move pallets and components between production floors",
+            "bucket size, spacing, speed and filling efficiency",
+            "compact vertical transfer where batch operation is acceptable"
           ],
           "answer": 0,
           "explanation": "Door interlock. This is the relevant material-handling concept for landing-door protection.",
@@ -128,10 +128,10 @@
           "id": "mh-lifts-010",
           "question": "Which statement correctly describes repeated overloading?",
           "options": [
-            "increase speed",
-            "disable overload device",
+            "move pallets and components between production floors",
+            "bucket size, spacing, speed and filling efficiency",
             "stop unsafe practice and enforce rated-load limits",
-            "continue if trip is short"
+            "compact vertical transfer where batch operation is acceptable"
           ],
           "answer": 2,
           "explanation": "Stop unsafe practice and enforce rated-load limits. This is the relevant material-handling concept for repeated overloading.",
@@ -141,10 +141,10 @@
           "id": "mh-lifts-011",
           "question": "Which statement correctly describes factory goods-lift use?",
           "options": [
-            "feed powder horizontally",
+            "bucket size, spacing, speed and filling efficiency",
             "move pallets and components between production floors",
-            "move cartons on gravity rollers",
-            "tow trailers"
+            "compact vertical transfer where batch operation is acceptable",
+            "continuously elevates bulk solids in buckets"
           ],
           "answer": 1,
           "explanation": "Move pallets and components between production floors. This is the relevant material-handling concept for factory goods-lift use.",
@@ -154,9 +154,9 @@
           "id": "mh-lifts-012",
           "question": "Which statement correctly describes lift maintenance?",
           "options": [
-            "office chair wheels",
-            "product labels",
-            "wall paint",
+            "bucket size, spacing, speed and filling efficiency",
+            "compact vertical transfer where batch operation is acceptable",
+            "continuously elevates bulk solids in buckets",
             "brakes, ropes or chains, guides, doors and interlocks"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-lifts-013",
           "question": "Which statement correctly describes bucket elevator capacity?",
           "options": [
-            "forklift tyre pressure",
+            "compact vertical transfer where batch operation is acceptable",
             "bucket size, spacing, speed and filling efficiency",
-            "office occupancy",
-            "pallet colour"
+            "continuously elevates bulk solids in buckets",
+            "must not be exceeded"
           ],
           "answer": 1,
           "explanation": "Bucket size, spacing, speed and filling efficiency. This is the relevant material-handling concept for bucket elevator capacity.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes safe loading practice?",
           "options": [
             "secure load and keep personnel clear of moving platform",
-            "allow riders on goods-only lift",
-            "defeat door interlocks",
-            "stand below platform"
+            "compact vertical transfer where batch operation is acceptable",
+            "continuously elevates bulk solids in buckets",
+            "must not be exceeded"
           ],
           "answer": 0,
           "explanation": "Secure load and keep personnel clear of moving platform. This is the relevant material-handling concept for safe loading practice.",
@@ -193,10 +193,10 @@
           "id": "mh-lifts-015",
           "question": "Which statement correctly describes vertical lift suitability?",
           "options": [
-            "continuous high-volume horizontal flow",
-            "entirely horizontal route",
+            "continuously elevates bulk solids in buckets",
+            "must not be exceeded",
             "compact vertical transfer where batch operation is acceptable",
-            "no floor opening"
+            "grain and free-flowing bulk material"
           ],
           "answer": 2,
           "explanation": "Compact vertical transfer where batch operation is acceptable. This is the relevant material-handling concept for vertical lift suitability.",
@@ -206,9 +206,9 @@
           "id": "mh-lifts-016",
           "question": "In a material-handling system, what is the appropriate understanding of goods lift?",
           "options": [
-            "moves bulk solids horizontally in trough",
-            "floor conveyor movement",
-            "rack storage",
+            "continuously elevates bulk solids in buckets",
+            "must not be exceeded",
+            "grain and free-flowing bulk material",
             "moves materials vertically between levels"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of bucket elevator distinction?",
           "options": [
             "continuously elevates bulk solids in buckets",
-            "moves one pallet per trip in a car",
-            "carries passengers",
-            "uses fork carriage"
+            "must not be exceeded",
+            "grain and free-flowing bulk material",
+            "distribute load within rated capacity and platform limits"
           ],
           "answer": 0,
           "explanation": "Continuously elevates bulk solids in buckets. This is the relevant material-handling concept for bucket elevator distinction.",
@@ -232,10 +232,10 @@
           "id": "mh-lifts-018",
           "question": "In a material-handling system, what is the appropriate understanding of goods-lift selection?",
           "options": [
-            "advertising spend",
+            "must not be exceeded",
             "rated load, travel height and duty cycle",
-            "product colour",
-            "purchase-order count"
+            "grain and free-flowing bulk material",
+            "distribute load within rated capacity and platform limits"
           ],
           "answer": 1,
           "explanation": "Rated load, travel height and duty cycle. This is the relevant material-handling concept for goods-lift selection.",
@@ -245,9 +245,9 @@
           "id": "mh-lifts-019",
           "question": "In a material-handling system, what is the appropriate understanding of rated load?",
           "options": [
-            "may be exceeded off-peak",
-            "based on visual estimate",
-            "ignored for distributed loads",
+            "grain and free-flowing bulk material",
+            "distribute load within rated capacity and platform limits",
+            "stop unsafe practice and enforce rated-load limits",
             "must not be exceeded"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-lifts-020",
           "question": "In a material-handling system, what is the appropriate understanding of lift safety?",
           "options": [
-            "roller conveyor",
-            "pallet wrapper",
+            "grain and free-flowing bulk material",
+            "distribute load within rated capacity and platform limits",
             "suitable safety gear and braking arrangement",
-            "screw flight"
+            "stop unsafe practice and enforce rated-load limits"
           ],
           "answer": 2,
           "explanation": "Suitable safety gear and braking arrangement. This is the relevant material-handling concept for lift safety.",
@@ -271,10 +271,10 @@
           "id": "mh-lifts-021",
           "question": "In a material-handling system, what is the appropriate understanding of bucket elevator application?",
           "options": [
-            "individual cars",
+            "distribute load within rated capacity and platform limits",
             "grain and free-flowing bulk material",
-            "large machine tools",
-            "office passengers"
+            "stop unsafe practice and enforce rated-load limits",
+            "brakes, ropes or chains, guides, doors and interlocks"
           ],
           "answer": 1,
           "explanation": "Grain and free-flowing bulk material. This is the relevant material-handling concept for bucket elevator application.",
@@ -285,9 +285,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of goods lift limitation?",
           "options": [
             "batch trips with a cycle time",
-            "cannot move vertically",
-            "requires no landing space",
-            "has no load limit"
+            "distribute load within rated capacity and platform limits",
+            "stop unsafe practice and enforce rated-load limits",
+            "brakes, ropes or chains, guides, doors and interlocks"
           ],
           "answer": 0,
           "explanation": "Batch trips with a cycle time. This is the relevant material-handling concept for goods lift limitation.",
@@ -297,10 +297,10 @@
           "id": "mh-lifts-023",
           "question": "In a material-handling system, what is the appropriate understanding of platform loading?",
           "options": [
-            "place load outside platform",
-            "concentrate on unsupported edge",
+            "stop unsafe practice and enforce rated-load limits",
+            "brakes, ropes or chains, guides, doors and interlocks",
             "distribute load within rated capacity and platform limits",
-            "obstruct gate"
+            "secure load and keep personnel clear of moving platform"
           ],
           "answer": 2,
           "explanation": "Distribute load within rated capacity and platform limits. This is the relevant material-handling concept for platform loading.",
@@ -310,9 +310,9 @@
           "id": "mh-lifts-024",
           "question": "In a material-handling system, what is the appropriate understanding of landing-door protection?",
           "options": [
-            "belt scraper",
-            "stretch film",
-            "forklift backrest",
+            "stop unsafe practice and enforce rated-load limits",
+            "brakes, ropes or chains, guides, doors and interlocks",
+            "secure load and keep personnel clear of moving platform",
             "door interlock"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-lifts-025",
           "question": "In a material-handling system, what is the appropriate understanding of repeated overloading?",
           "options": [
-            "increase speed",
-            "disable overload device",
+            "brakes, ropes or chains, guides, doors and interlocks",
+            "secure load and keep personnel clear of moving platform",
             "stop unsafe practice and enforce rated-load limits",
-            "continue if trip is short"
+            "moves materials vertically between levels"
           ],
           "answer": 2,
           "explanation": "Stop unsafe practice and enforce rated-load limits. This is the relevant material-handling concept for repeated overloading.",
@@ -336,10 +336,10 @@
           "id": "mh-lifts-026",
           "question": "In a material-handling system, what is the appropriate understanding of factory goods-lift use?",
           "options": [
-            "feed powder horizontally",
+            "brakes, ropes or chains, guides, doors and interlocks",
             "move pallets and components between production floors",
-            "move cartons on gravity rollers",
-            "tow trailers"
+            "secure load and keep personnel clear of moving platform",
+            "moves materials vertically between levels"
           ],
           "answer": 1,
           "explanation": "Move pallets and components between production floors. This is the relevant material-handling concept for factory goods-lift use.",
@@ -350,9 +350,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of lift maintenance?",
           "options": [
             "brakes, ropes or chains, guides, doors and interlocks",
-            "office chair wheels",
-            "product labels",
-            "wall paint"
+            "secure load and keep personnel clear of moving platform",
+            "moves materials vertically between levels",
+            "rated load, travel height and duty cycle"
           ],
           "answer": 0,
           "explanation": "Brakes, ropes or chains, guides, doors and interlocks. This is the relevant material-handling concept for lift maintenance.",
@@ -362,9 +362,9 @@
           "id": "mh-lifts-028",
           "question": "In a material-handling system, what is the appropriate understanding of bucket elevator capacity?",
           "options": [
-            "forklift tyre pressure",
-            "office occupancy",
-            "pallet colour",
+            "secure load and keep personnel clear of moving platform",
+            "moves materials vertically between levels",
+            "rated load, travel height and duty cycle",
             "bucket size, spacing, speed and filling efficiency"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-lifts-029",
           "question": "In a material-handling system, what is the appropriate understanding of safe loading practice?",
           "options": [
-            "allow riders on goods-only lift",
+            "moves materials vertically between levels",
             "secure load and keep personnel clear of moving platform",
-            "defeat door interlocks",
-            "stand below platform"
+            "rated load, travel height and duty cycle",
+            "suitable safety gear and braking arrangement"
           ],
           "answer": 1,
           "explanation": "Secure load and keep personnel clear of moving platform. This is the relevant material-handling concept for safe loading practice.",
@@ -388,10 +388,10 @@
           "id": "mh-lifts-030",
           "question": "In a material-handling system, what is the appropriate understanding of vertical lift suitability?",
           "options": [
-            "continuous high-volume horizontal flow",
-            "entirely horizontal route",
+            "moves materials vertically between levels",
+            "rated load, travel height and duty cycle",
             "compact vertical transfer where batch operation is acceptable",
-            "no floor opening"
+            "suitable safety gear and braking arrangement"
           ],
           "answer": 2,
           "explanation": "Compact vertical transfer where batch operation is acceptable. This is the relevant material-handling concept for vertical lift suitability.",
