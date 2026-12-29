@@ -12,12 +12,12 @@
           "id": "am-hungarianmethodm-001",
           "question": "Row reduction subtracts from each row:",
           "options": [
-            "Its smallest element",
-            "Its largest element",
             "Its average",
-            "Its diagonal element"
+            "Its diagonal element",
+            "Its smallest element",
+            "Its largest element"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Subtracting the row minimum creates at least one zero in each row.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "am-hungarianmethodm-002",
           "question": "Column reduction subtracts from each column:",
           "options": [
+            "Its first element",
             "Its smallest element",
             "Its largest element",
-            "Its sum",
-            "Its first element"
+            "Its sum"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Column reduction creates at least one zero in each column.",
           "source": "Original practice question; not a verified previous-year question."
         },
