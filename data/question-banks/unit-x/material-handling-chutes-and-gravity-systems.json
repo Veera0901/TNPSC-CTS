@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-chutes-and-gravity-systems",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-chute-001",
+          "question": "A gravity chute moves material primarily by:",
+          "options": [
+            "The component of gravity acting along an inclined surface",
+            "A powered screw flight",
+            "A hydraulic cylinder",
+            "A chain drive"
+          ],
+          "answer": 0,
+          "explanation": "A slope allows gravity to move items down the chute.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-002",
+          "question": "Which factor strongly affects whether an item will slide down a chute?",
+          "options": [
+            "Product selling price",
+            "Operator attendance",
+            "Surface friction and chute inclination",
+            "Annual inventory value"
+          ],
+          "answer": 2,
+          "explanation": "Sliding depends on the balance between the downslope weight component and friction.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-003",
+          "question": "For a simple sliding body, motion begins when:",
+          "options": [
+            "The normal reaction becomes zero",
+            "The downslope component of weight exceeds limiting friction",
+            "The mass becomes zero",
+            "The chute is horizontal in every case"
+          ],
+          "answer": 1,
+          "explanation": "Sliding begins when the downslope force exceeds the maximum static friction.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-004",
+          "question": "A gravity roller conveyor is best suited for:",
+          "options": [
+            "Loose liquid without containment",
+            "Fine dust without a trough",
+            "Flexible cables only",
+            "Loads with a firm, reasonably flat base"
+          ],
+          "answer": 3,
+          "explanation": "Gravity rollers support packages and loads with stable bases.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-005",
+          "question": "A chute's angle should be selected to:",
+          "options": [
+            "Maximise impact regardless of damage",
+            "Prevent all gravity action",
+            "Provide reliable flow without excessive impact speed",
+            "Ignore material friction"
+          ],
+          "answer": 2,
+          "explanation": "The slope must overcome resistance while controlling velocity and damage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-006",
+          "question": "Which device can reduce impact at a chute discharge?",
+          "options": [
+            "Cushioning or a controlled deceleration section",
+            "A sharper drop",
+            "A polished vertical edge",
+            "Removing all side guides"
+          ],
+          "answer": 0,
+          "explanation": "Cushioning and controlled transitions reduce impact and damage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-007",
+          "question": "A spiral chute is commonly used to:",
+          "options": [
+            "Lift materials vertically",
+            "Move loads across a ceiling",
+            "Store bulk powders in bins",
+            "Lower packages between levels with a controlled path"
+          ],
+          "answer": 3,
+          "explanation": "Spiral chutes provide a compact, controlled descent.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-008",
+          "question": "Which material property is important for bulk flow in a chute?",
+          "options": [
+            "Electrical resistance only",
+            "Angle of repose and flowability",
+            "Colour",
+            "Magnetic permeability only"
+          ],
+          "answer": 1,
+          "explanation": "Bulk material flow depends on cohesion, friction and angle of repose.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-009",
+          "question": "A chute is too shallow for a material with high friction. The likely result is:",
+          "options": [
+            "Material may stall or accumulate",
+            "Material accelerates without limit",
+            "Friction becomes zero",
+            "The chute acts as a lift"
+          ],
+          "answer": 0,
+          "explanation": "Insufficient slope may not overcome resistance to motion.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-010",
+          "question": "Which design feature helps contain items on a chute?",
+          "options": [
+            "Removing all edges",
+            "Increasing floor vibration without analysis",
+            "Side walls or guides",
+            "Using a smooth unsupported gap"
+          ],
+          "answer": 2,
+          "explanation": "Side walls keep packages aligned and prevent falling off the route.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-011",
+          "question": "Which is a potential disadvantage of gravity handling?",
+          "options": [
+            "It always requires high electrical power",
+            "Flow rate may be difficult to control and impact can damage goods",
+            "It cannot move anything downhill",
+            "It needs a motor at every section"
+          ],
+          "answer": 1,
+          "explanation": "Gravity systems may have limited flow control and can generate high impact.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-012",
+          "question": "Which item is most suitable for a gravity roller chute?",
+          "options": [
+            "An open bag of powder",
+            "A flexible sheet with no support",
+            "A liquid-filled unsealed tray",
+            "A rigid-bottom carton"
+          ],
+          "answer": 3,
+          "explanation": "Rigid-bottom cartons roll or slide reliably on rollers.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-013",
+          "question": "A body slides down an inclined chute when the angle is increased because:",
+          "options": [
+            "The mass increases",
+            "The downslope component of weight increases relative to normal force",
+            "The normal reaction increases faster in every case",
+            "The coefficient of friction becomes zero"
+          ],
+          "answer": 1,
+          "explanation": "Increasing the incline increases the component of weight parallel to the surface.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-014",
+          "question": "Which method is appropriate for controlling the speed of gravity-fed packages?",
+          "options": [
+            "Use of braking rollers or controlled deceleration zones",
+            "Increase the chute drop height",
+            "Remove all friction",
+            "Allow packages to collide"
+          ],
+          "answer": 0,
+          "explanation": "Braking rollers or controlled transitions limit excessive speed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-015",
+          "question": "Which is an important safety feature at a gravity chute outlet?",
+          "options": [
+            "An open drop into a pedestrian aisle",
+            "No stopping provision",
+            "A guarded receiving zone and controlled discharge",
+            "A sharp exposed edge"
+          ],
+          "answer": 2,
+          "explanation": "The outlet should prevent falling objects and protect people from discharge hazards.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-016",
+          "question": "A chute has a vertical drop of 2 m and horizontal run of 4 m. Its slope angle is approximately:",
+          "options": [
+            "14°",
+            "45°",
+            "63.4°",
+            "26.6°"
+          ],
+          "answer": 3,
+          "explanation": "tan θ=2/4=0.5, so θ≈26.6°.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-017",
+          "question": "Which condition can cause bridging in a bulk-material chute?",
+          "options": [
+            "Cohesive material and an undersized outlet",
+            "Free-flowing material and adequate opening",
+            "A properly designed hopper",
+            "A sufficiently steep wall"
+          ],
+          "answer": 0,
+          "explanation": "Cohesive material can form stable arches across an opening.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-018",
+          "question": "Which design change may reduce bridging?",
+          "options": [
+            "Reduce the outlet size further",
+            "Increase or modify the outlet and use suitable flow aids",
+            "Make the walls rougher without analysis",
+            "Stop all material flow"
+          ],
+          "answer": 1,
+          "explanation": "Appropriate outlet geometry and flow aids can prevent stable arches.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-019",
+          "question": "Which is a common application of a gravity chute?",
+          "options": [
+            "Lifting heavy machinery to a roof",
+            "Automated storage retrieval",
+            "Long-distance road transport",
+            "Transfer of cartons between adjacent levels"
+          ],
+          "answer": 3,
+          "explanation": "Gravity chutes are often used for short vertical or inclined transfers.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-020",
+          "question": "Why may a fragile product need a low-slope chute?",
+          "options": [
+            "To increase impact energy",
+            "To eliminate all contact",
+            "To limit speed and impact at the discharge",
+            "To maximise free fall"
+          ],
+          "answer": 2,
+          "explanation": "A lower controlled slope can reduce acceleration and impact.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-021",
+          "question": "Which factor determines the minimum slope for reliable sliding?",
+          "options": [
+            "Annual consumption value",
+            "Coefficient of friction between load and chute surface",
+            "Pallet tare weight only",
+            "Supplier lead time"
+          ],
+          "answer": 1,
+          "explanation": "Friction coefficient helps determine the angle at which sliding begins.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-022",
+          "question": "A gravity roller section has a 3% slope over 10 m. The vertical drop is:",
+          "options": [
+            "0.3 m",
+            "0.03 m",
+            "3 m",
+            "30 m"
+          ],
+          "answer": 0,
+          "explanation": "Drop=0.03×10=0.3 m.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-023",
+          "question": "Which statement about gravity systems is correct?",
+          "options": [
+            "They have no design constraints",
+            "They always move loads at constant speed",
+            "They can reduce drive energy but still require flow and safety control",
+            "They eliminate the need for inspection"
+          ],
+          "answer": 2,
+          "explanation": "Gravity can reduce power needs but does not remove the need for proper design.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-024",
+          "question": "A chute surface becomes rougher and the friction coefficient increases. For the same load and slope, sliding is likely to:",
+          "options": [
+            "Become easier in every case",
+            "Remain unaffected",
+            "Turn into powered conveying",
+            "Become more difficult"
+          ],
+          "answer": 3,
+          "explanation": "Higher friction increases resistance to sliding.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-025",
+          "question": "Which is a suitable use of a spiral chute?",
+          "options": [
+            "Vertical lifting of pallets",
+            "Moving liquid through a pipeline",
+            "Controlled descent of cartons from an upper floor to a lower floor",
+            "Suspending vehicle bodies from an overhead rail"
+          ],
+          "answer": 2,
+          "explanation": "Spiral chutes provide a controlled path between elevations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-026",
+          "question": "Which factor should be checked for a chute carrying abrasive bulk material?",
+          "options": [
+            "Only the paint colour",
+            "Wear resistance of the lining",
+            "Only the number of operators",
+            "Only the building's office area"
+          ],
+          "answer": 1,
+          "explanation": "Abrasive materials can erode chute surfaces, so wear-resistant liners may be required.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-027",
+          "question": "Why are inspection openings useful on enclosed chutes?",
+          "options": [
+            "They allow blockage and wear checks",
+            "They increase friction deliberately",
+            "They replace structural supports",
+            "They determine the annual demand"
+          ],
+          "answer": 0,
+          "explanation": "Inspection access helps detect buildup, blockages and wear.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-028",
+          "question": "A package gains speed while descending a chute. What must be evaluated at the outlet?",
+          "options": [
+            "Only the package colour",
+            "Only its purchase order",
+            "Only the chute's support paint",
+            "Impact energy and safe stopping or collection"
+          ],
+          "answer": 3,
+          "explanation": "Higher exit speed increases impact and requires a safe discharge design.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-029",
+          "question": "Which arrangement best prevents uncontrolled accumulation at a gravity chute outlet?",
+          "options": [
+            "An unrestricted drop onto a busy walkway",
+            "A receiving buffer or flow-control gate",
+            "A smaller outlet without analysis",
+            "Removing the side guides"
+          ],
+          "answer": 1,
+          "explanation": "A controlled receiving area or gate regulates downstream flow.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-chute-030",
+          "question": "The primary advantage of a gravity chute over a powered conveyor for a suitable short transfer is:",
+          "options": [
+            "Higher ability to lift uphill",
+            "Complete independence from layout",
+            "Lower drive-energy and equipment requirements",
+            "Guaranteed constant speed"
+          ],
+          "answer": 2,
+          "explanation": "Gravity chutes can provide simple, low-energy transfer where elevation permits.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
