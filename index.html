@@ -44,7 +44,7 @@ h4{font-size:14px;margin:0 0 6px}
 .hero p{color:#d5deec;max-width:720px;margin:0}
 .hero-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
 .hero-chip{padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:20px;font-size:12px;color:#e5ebf5}
-.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:24px 0 12px}
+.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:24px 0 12px}.unit-stats{grid-template-columns:repeat(4,minmax(0,1fr))}.filter-bar{display:flex;align-items:center;gap:10px;padding:11px 13px;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:10px}.filter-bar label{font-size:12px;font-weight:700;white-space:nowrap}.filter-bar input{min-width:0;flex:1;padding:9px 11px;border:1px solid var(--line);border-radius:7px;background:#fbfcfe;color:var(--ink);font:inherit}.topic-navigation{justify-content:flex-end;flex-wrap:nowrap}.topic-navigation .btn{white-space:nowrap}
 .section-heading p{margin:3px 0 0;color:var(--muted);font-size:12px}
 .muted{color:var(--muted)}
 .small{font-size:12px}
@@ -167,8 +167,8 @@ h4{font-size:14px;margin:0 0 6px}
 .wrong-card h3{font-size:14px;line-height:1.5}
 .wrong-card .answer-explanation{margin-top:10px}
 .hidden{display:none!important}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.content-grid,.test-layout{grid-template-columns:minmax(0,1fr)}.navigator-panel{position:static}.result-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:620px){.topbar{min-height:60px;padding:8px 11px;gap:8px}.brand{font-size:14px;gap:8px}.brandmark{width:32px;height:32px}.brand small{font-size:9px}.top-actions{gap:5px}.topbtn{padding:7px 8px;font-size:11px}.context-pill{display:none}.timer-pill{padding:6px 8px;font-size:11px}.container{padding:14px 11px 34px}.breadcrumb{margin-bottom:13px}.hero{padding:22px 19px;border-radius:13px}.hero h1{font-size:24px}.page-heading{align-items:flex-start;flex-direction:column;gap:7px}h1{font-size:24px}.section-heading{align-items:flex-start}.grid{grid-template-columns:1fr}.stat-grid{gap:7px}.stat{padding:10px}.stat strong{font-size:19px}.stat span{font-size:10px}.chapter summary{padding:13px}.subtopic-list{padding:4px 8px 9px}.subtopic-item{padding:11px 7px}.subtopic-cta{font-size:11px}.set-list{grid-template-columns:1fr}.panel-body{padding:14px}.panel-heading{padding:13px 14px}.test-heading{align-items:flex-start}.test-heading h1{font-size:20px}.question-body{padding:17px 15px;min-height:300px}.question-text{font-size:17px;margin:19px 0}.question-actions{padding:11px;gap:6px}.question-actions .btn{padding:8px 9px;font-size:11px}.question-actions .push{display:none}.question-actions #previous{margin-left:auto}.question-palette{grid-template-columns:repeat(6,minmax(0,1fr))}.result-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.result-stat{padding:10px}.result-stat strong{font-size:19px}.history-item{align-items:flex-start}.history-item .btn{padding:7px 9px;font-size:11px}}
+@media(max-width:900px){.unit-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.content-grid,.test-layout{grid-template-columns:minmax(0,1fr)}.navigator-panel{position:static}.result-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.filter-bar{flex-wrap:wrap}.filter-bar label{width:100%}.filter-bar input{flex-basis:100%;order:2}.filter-bar #topicSearchCount{order:3;flex:1}.filter-bar #clearTopicSearch{order:4}.topic-navigation{width:100%;justify-content:flex-start}.topic-navigation .btn{flex:1;padding:8px 7px;font-size:11px}.topbar{min-height:60px;padding:8px 11px;gap:8px}.brand{font-size:14px;gap:8px}.brandmark{width:32px;height:32px}.brand small{font-size:9px}.top-actions{gap:5px}.topbtn{padding:7px 8px;font-size:11px}.context-pill{display:none}.timer-pill{padding:6px 8px;font-size:11px}.container{padding:14px 11px 34px}.breadcrumb{margin-bottom:13px}.hero{padding:22px 19px;border-radius:13px}.hero h1{font-size:24px}.page-heading{align-items:flex-start;flex-direction:column;gap:7px}h1{font-size:24px}.section-heading{align-items:flex-start}.grid{grid-template-columns:1fr}.stat-grid{gap:7px}.stat{padding:10px}.stat strong{font-size:19px}.stat span{font-size:10px}.chapter summary{padding:13px}.subtopic-list{padding:4px 8px 9px}.subtopic-item{padding:11px 7px}.subtopic-cta{font-size:11px}.set-list{grid-template-columns:1fr}.panel-body{padding:14px}.panel-heading{padding:13px 14px}.test-heading{align-items:flex-start}.test-heading h1{font-size:20px}.question-body{padding:17px 15px;min-height:300px}.question-text{font-size:17px;margin:19px 0}.question-actions{padding:11px;gap:6px}.question-actions .btn{padding:8px 9px;font-size:11px}.question-actions .push{display:none}.question-actions #previous{margin-left:auto}.question-palette{grid-template-columns:repeat(6,minmax(0,1fr))}.result-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.result-stat{padding:10px}.result-stat strong{font-size:19px}.history-item{align-items:flex-start}.history-item .btn{padding:7px 9px;font-size:11px}}
 @media(max-width:360px){.nav-back-label{display:none}.top-actions .topbtn{padding:7px}.brand small{max-width:150px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.question-actions{display:grid;grid-template-columns:1fr 1fr}.question-actions #previous{margin:0}.question-actions #saveNext{grid-column:1/-1}}
 </style>
 </head>
@@ -200,18 +200,20 @@ h4{font-size:14px;margin:0 0 6px}
 
   <section class="screen" id="unitView" hidden>
     <div class="page-heading"><div><div class="kicker" id="unitKicker">PAPER II · MECHANICAL ENGINEERING</div><h1 id="unitTitle"></h1><p class="lead" id="unitDescription"></p></div></div>
-    <div class="stat-grid">
+    <div class="stat-grid unit-stats">
       <div class="stat"><strong id="unitChapterCount">0</strong><span>Chapters</span></div>
       <div class="stat"><strong id="unitSubtopicCount">0</strong><span>Individual subtopics</span></div>
       <div class="stat"><strong id="unitPractisedCount">0</strong><span>Subtopics practiced</span></div>
+      <div class="stat"><strong id="unitAccuracy">—</strong><span>Overall accuracy</span></div>
     </div>
     <div class="section-heading"><div><h2>Chapters and subtopics</h2><p>Open a chapter, then select one subtopic to practice its own question bank.</p></div></div>
+    <div class="filter-bar"><label for="topicSearch">Find a chapter or subtopic</label><input id="topicSearch" type="search" placeholder="Search syllabus topics"><span id="topicSearchCount" class="muted small"></span><button class="btn" id="clearTopicSearch" type="button">Clear</button></div>
     <div id="chapterList" class="chapter-list"></div>
     <div id="unitError" class="error-note hidden" role="alert"></div>
   </section>
 
   <section class="screen" id="subtopicView" hidden>
-    <div class="page-heading"><div><div class="kicker" id="subtopicPath"></div><h1 id="subtopicTitle"></h1><p class="lead">Practice questions in this subtopic are kept separate from every other subtopic.</p></div></div>
+    <div class="page-heading"><div><div class="kicker" id="subtopicPath"></div><h1 id="subtopicTitle"></h1><p class="lead">Practice questions in this subtopic are kept separate from every other subtopic.</p></div><div class="btn-row topic-navigation"><button class="btn" id="previousTopic" type="button">← Previous topic</button><button class="btn" id="nextTopic" type="button">Next topic →</button></div></div>
     <div class="stat-grid">
       <div class="stat"><strong id="subtopicAttempts">0</strong><span>Attempts</span></div>
       <div class="stat"><strong id="subtopicBest">—</strong><span>Best score</span></div>
@@ -232,7 +234,7 @@ h4{font-size:14px;margin:0 0 6px}
         <div class="panel-heading"><div><h2>Performance and review</h2><p>Progress for this subtopic only</p></div></div>
         <div class="panel-body">
           <div class="stat-grid"><div class="stat"><strong id="subtopicQuestionsAttempted">0</strong><span>Questions attempted</span></div><div class="stat"><strong id="subtopicQuestionsCorrect">0</strong><span>Correct answers</span></div><div class="stat"><strong id="subtopicWrongCount">0</strong><span>Incorrect answers</span></div></div>
-          <div class="progress-track" aria-label="Subtopic practice progress"><span id="subtopicProgress"></span></div>
+          <p class="muted small" style="margin:0 0 7px">Accuracy across completed attempts</p><div class="progress-track" aria-label="Accuracy across completed attempts"><span id="subtopicProgress"></span></div>
           <div class="performance-actions" style="margin-top:15px">
             <button class="btn subtle full" id="reviewIncorrect">Review incorrect responses</button>
             <button class="btn full" id="viewAttemptHistory">View attempt history</button>
@@ -509,12 +511,16 @@ function renderUnit(){
   $("unitChapterCount").textContent = topics.length;
   $("unitSubtopicCount").textContent = subtopicIds.length;
   $("unitPractisedCount").textContent = practiced;
+  const totalAttempts = subtopicIds.reduce(function(sum,id){return sum + ((progress[id]?.attempts || []).reduce(function(n,item){return n + (item.total || 0)},0))},0);
+  const totalCorrect = subtopicIds.reduce(function(sum,id){return sum + ((progress[id]?.attempts || []).reduce(function(n,item){return n + (item.correct || 0)},0))},0);
+  $("unitAccuracy").textContent = totalAttempts ? Math.round(totalCorrect / totalAttempts * 100) + "%" : "—";
   const host = $("chapterList");
   host.innerHTML = "";
   topics.forEach(function(chapter,chapterIndex){
     const details = document.createElement("details");
     details.className = "panel chapter";
     details.dataset.chapterId = chapter.id;
+    details.dataset.chapterName = chapter.name.toLocaleLowerCase();
     details.open = activeChapter ? activeChapter.id === chapter.id : chapterIndex === 0;
     const summary = document.createElement("summary");
     const index = document.createElement("span");
@@ -541,6 +547,7 @@ function renderUnit(){
       const row = document.createElement("button");
       row.type = "button";
       row.className = "subtopic-item";
+      row.dataset.searchText = (chapter.name + " " + topic.name).toLocaleLowerCase();
       const main = document.createElement("span");
       main.className = "subtopic-main";
       const name = document.createElement("span");
@@ -560,6 +567,38 @@ function renderUnit(){
     details.append(summary,list);
     host.append(details);
   });
+  $("topicSearch").value = "";
+  filterTopics();
+}
+function filterTopics(){
+  const query = $("topicSearch").value.trim().toLocaleLowerCase();
+  let visible = 0;
+  Array.from($("chapterList").children).forEach(function(details){
+    const chapterMatches = !query || (details.dataset.chapterName || "").includes(query);
+    let chapterVisible = 0;
+    details.querySelectorAll(".subtopic-item").forEach(function(row){
+      const matches = chapterMatches || (row.dataset.searchText || "").includes(query);
+      row.hidden = !matches;
+      if(matches)chapterVisible++;
+    });
+    details.hidden = chapterVisible === 0;
+    if(query && chapterVisible)details.open = true;
+    visible += chapterVisible;
+  });
+  $("topicSearchCount").textContent = query ? visible + " matching subtopics" : visible + " subtopics";
+}
+$("topicSearch").addEventListener("input",filterTopics);
+$("clearTopicSearch").addEventListener("click",function(){$("topicSearch").value="";filterTopics();});
+function updateTopicNavigation(){
+  const all = [];
+  (activeUnit.catalogData.topics || []).forEach(function(chapter){chapter.subtopics.forEach(function(topic){all.push({chapter:chapter,topic:topic})})});
+  const index = all.findIndex(function(item){return item.topic.id === activeSubtopic.id});
+  const previous = index > 0 ? all[index - 1] : null;
+  const next = index >= 0 && index < all.length - 1 ? all[index + 1] : null;
+  $("previousTopic").disabled = !previous;
+  $("nextTopic").disabled = !next;
+  $("previousTopic").onclick = function(){if(previous)openSubtopic(previous.chapter,previous.topic)};
+  $("nextTopic").onclick = function(){if(next)openSubtopic(next.chapter,next.topic)};
 }
 function openChapter(chapterId){
   if(!activeUnit || !activeUnit.catalogData)return;
@@ -646,6 +685,7 @@ function renderSets(sets,hostId,type){
 async function openSubtopic(chapter,topic){
   activeChapter = chapter;
   activeSubtopic = topic;
+  updateTopicNavigation();
   activeBank = null;
   const token = ++subtopicLoadToken;
   setContext("Unit " + activeUnit.unit_number);
@@ -938,10 +978,21 @@ function showWrongReview(){
       }
     });
   });
+  if(activeBank){
+    const bankQuestions = new Map();
+    (activeBank.sets || []).concat(activeBank.pyq_sets || []).forEach(function(set){(set.questions || []).forEach(function(question){bankQuestions.set(question.id,question)})});
+    (progress.wrong || []).forEach(function(id){
+      if(!seen.has(id) && bankQuestions.has(id)){
+        seen.add(id);
+        records.push({question:bankQuestions.get(id),selected:undefined,date:null,legacy:true});
+      }
+    });
+  }
   const host = $("wrongList");
   host.innerHTML = "";
   if(!records.length){
-    showEmpty(host,"No incorrect responses available.","Incorrect questions from saved attempts will appear here with their correct answers and explanations.");
+    const hasLegacyIds = (progress.wrong || []).length > 0;
+    showEmpty(host,hasLegacyIds ? "Earlier incorrect questions need to be re-linked." : "No incorrect responses available.",hasLegacyIds ? "An older attempt saved question IDs but not the question text. The matching question bank is not available yet. New attempts retain complete question and answer details." : "Incorrect questions from completed attempts will appear here with their correct answers and explanations.");
   }else{
     records.forEach(function(record,index){
       const card = document.createElement("article");
@@ -950,7 +1001,7 @@ function showWrongReview(){
       heading.textContent = (index + 1) + ". " + record.question.question;
       const your = document.createElement("p");
       your.className = "answer-line incorrect";
-      your.textContent = "Your response: " + (record.selected === undefined ? "Not answered" : String.fromCharCode(65 + record.selected) + ". " + record.question.options[record.selected]);
+      your.textContent = record.legacy ? "Earlier response: not retained in the saved attempt." : "Your response: " + (record.selected === undefined ? "Not answered" : String.fromCharCode(65 + record.selected) + ". " + record.question.options[record.selected]);
       const correct = document.createElement("p");
       correct.className = "answer-line correct";
       correct.textContent = "Correct answer: " + String.fromCharCode(65 + record.question.answer) + ". " + record.question.options[record.question.answer];
@@ -985,8 +1036,9 @@ function showHistory(){
       const heading = document.createElement("strong");
       heading.textContent = attempt.set + " · " + attempt.correct + "/" + attempt.total + " (" + attempt.percent + "%)";
       const detail = document.createElement("span");
+      const answeredCount = attempt.answered === undefined ? Object.keys(attempt.answers || {}).length : attempt.answered;
       detail.textContent = new Date(attempt.date).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}) +
-        " · " + (attempt.mode === "pyq" ? "PYQ" : "Practice") + " · " + (attempt.total - attempt.answered) + " unanswered";
+        " · " + (attempt.mode === "pyq" ? "PYQ" : "Practice") + " · " + (attempt.total - answeredCount) + " unanswered";
       meta.append(heading,detail);
       const button = document.createElement("button");
       button.type = "button";
