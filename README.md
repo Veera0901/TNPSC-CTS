@@ -89,9 +89,11 @@ Example:
 - **Chapter 1 — Work Study:** all 24 subtopics have one independent original 30-question Practice Set 1, for **720 questions**. A chapter-wide quality revision improved topic relevance and plausibility of distractors, balanced answer positions, and corrected ambiguous stems and a mismatched key.
 - **Chapter 2 — Production Planning and Control:** all 11 subtopics have one independent 30-question Practice Set 1, for **330 questions**.
 - **Chapter 3 — Inventory Control:** all 20 subtopics have one independent 30-question Practice Set 1, for **600 questions**. Calculation-focused topics include formula-based questions and worked explanations.
-- Chapters 1–3 therefore contain **55 independent subtopic banks and 1,650 original practice questions**. Structural validation checked question counts, four unique options, answer-index ranges, explanations, source labels, bank ownership and empty PYQ collections. Answer positions are balanced across A–D within each set; selected numerical key issues found during review were corrected.
-- All questions in Chapters 1–3 are original practice questions, not verified previous-year questions. Their `pyq_sets` collections remain separate and empty until genuine PYQs are verified and added.
-- Newly added Chapter 2 and Chapter 3 content is a first practice-bank release. Structural and targeted calculation checks have been performed, but this is not a substitute for a complete independent subject-expert review of every item. Continue reviewing technical accuracy and distractor quality as the banks are used and expanded.
+- **Chapter 4 — Material Handling Systems:** all 13 syllabus subtopics have one independent 30-question Practice Set 1, for **390 questions**.
+- **Chapter 5 — Operations Research:** all 11 syllabus subtopics have one independent 30-question Practice Set 1, for **330 questions**. Coverage includes LP formulation, graphical method, simplex, Big-M, two-phase, duality, sensitivity, integer programming and dynamic programming.
+- Chapters 1–5 therefore contain **79 independent subtopic banks and 2,370 original practice questions**. Structural validation checked question counts, four unique options, answer-index ranges, explanations, source labels, bank ownership and empty PYQ collections. Answer positions are balanced across A–D within each set.
+- All questions in Chapters 1–5 are original practice questions, not verified previous-year questions. Their `pyq_sets` collections remain separate and empty until genuine PYQs are verified and added.
+- Chapters 4 and 5 are first-release practice banks. Structural validation has been completed; technical accuracy and distractor quality should continue to receive subject-expert review before treating these banks as fully calibrated exam material.
 - Unit mock tests are not shown until a curated, working unit mock flow is available.
 
 ## GitHub Pages
