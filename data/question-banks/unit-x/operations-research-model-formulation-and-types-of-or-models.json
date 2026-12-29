@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "operations-research",
+  "subtopic_id": "operations-research-model-formulation-and-types-of-or-models",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "or-model-001",
+          "question": "The first task in formulating an OR model is to identify:",
+          "options": [
+            "Decision variables and the decision problem",
+            "The final numerical answer",
+            "The software colour scheme",
+            "Only the model's title"
+          ],
+          "answer": 0,
+          "explanation": "Formulation begins by defining the decision choices and the problem.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-002",
+          "question": "A parameter in a mathematical model is:",
+          "options": [
+            "A controllable decision variable",
+            "The optimal solution",
+            "A known input value treated as fixed for the analysis",
+            "A constraint violation"
+          ],
+          "answer": 2,
+          "explanation": "Parameters represent model inputs such as resource availability or unit cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-003",
+          "question": "A constraint is written to represent:",
+          "options": [
+            "The decision maker's preferred font",
+            "A resource limit, requirement or relationship",
+            "The objective alone",
+            "An unrelated historical event"
+          ],
+          "answer": 1,
+          "explanation": "Constraints encode limits and requirements that decisions must satisfy.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-004",
+          "question": "A model is linear when:",
+          "options": [
+            "All variables must be integers",
+            "All coefficients must be positive",
+            "There can be no constraints",
+            "Objective and constraints are linear functions of decision variables"
+          ],
+          "answer": 3,
+          "explanation": "Linearity requires first-degree expressions with constant coefficients.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-005",
+          "question": "Which is a nonlinear expression?",
+          "options": [
+            "4x + 2y",
+            "x + y ≤ 10",
+            "x² + 3y",
+            "5x − 2y"
+          ],
+          "answer": 2,
+          "explanation": "The squared variable makes the expression nonlinear.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-006",
+          "question": "An integer programming model requires:",
+          "options": [
+            "Some or all decision variables to take integer values",
+            "All parameters to be integers",
+            "All constraints to be equalities",
+            "The objective to be nonlinear"
+          ],
+          "answer": 0,
+          "explanation": "Integer programming imposes integrality on specified decision variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-007",
+          "question": "A binary decision variable can take values:",
+          "options": [
+            "Any real number",
+            "Only negative values",
+            "Any integer from 0 to 100",
+            "0 or 1"
+          ],
+          "answer": 3,
+          "explanation": "Binary variables represent yes/no or selected/not-selected decisions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-008",
+          "question": "A goal programming model is useful when:",
+          "options": [
+            "Only one resource limit exists and no goal is specified",
+            "Several objectives or targets must be considered",
+            "No decision variables exist",
+            "All parameters are random"
+          ],
+          "answer": 1,
+          "explanation": "Goal programming handles multiple targets, often with priorities or weights.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-009",
+          "question": "A deterministic model assumes:",
+          "options": [
+            "Model parameters are known with certainty",
+            "Every input is random",
+            "No data are available",
+            "All outcomes are equally likely"
+          ],
+          "answer": 0,
+          "explanation": "Deterministic models use fixed parameter values.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-010",
+          "question": "A stochastic model includes:",
+          "options": [
+            "Only exact fixed values",
+            "No uncertainty",
+            "Random variables or probability distributions",
+            "Only integer restrictions"
+          ],
+          "answer": 2,
+          "explanation": "Stochastic models explicitly represent uncertainty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-011",
+          "question": "A static model represents:",
+          "options": [
+            "A system changing continuously over time",
+            "A system at a particular point or period without explicit time evolution",
+            "Only a queue",
+            "Only a project network"
+          ],
+          "answer": 1,
+          "explanation": "Static models do not explicitly track state changes over time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-012",
+          "question": "A dynamic model explicitly considers:",
+          "options": [
+            "Only a single fixed snapshot",
+            "Only one algebraic constraint",
+            "No state variables",
+            "Changes over time or stages"
+          ],
+          "answer": 3,
+          "explanation": "Dynamic models represent time-dependent decisions or system evolution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-013",
+          "question": "A descriptive model is intended to:",
+          "options": [
+            "Always find the maximum profit",
+            "Describe system behaviour rather than prescribe an optimal decision",
+            "Guarantee a feasible solution",
+            "Replace all measurements"
+          ],
+          "answer": 1,
+          "explanation": "Descriptive models represent or explain how a system behaves.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-014",
+          "question": "A prescriptive model is intended to:",
+          "options": [
+            "Recommend a course of action or best decision",
+            "Only record historical observations",
+            "Describe a drawing symbol",
+            "List variables without analysis"
+          ],
+          "answer": 0,
+          "explanation": "Prescriptive models guide decisions and actions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-015",
+          "question": "Which formulation correctly represents total profit for products A and B with unit profits ₹40 and ₹30?",
+          "options": [
+            "Minimise Z=40x−30y",
+            "Maximise Z=x+y+70",
+            "Maximise Z=40x+30y",
+            "Minimise Z=30x+40"
+          ],
+          "answer": 2,
+          "explanation": "Total profit is the sum of unit profit times the quantity of each product.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-016",
+          "question": "If product A requires 2 labour hours and B requires 3 hours, with 120 hours available, the labour constraint is:",
+          "options": [
+            "2x+3y≥120",
+            "3x−2y=120",
+            "x+y≤120",
+            "2x+3y≤120"
+          ],
+          "answer": 3,
+          "explanation": "Total labour use cannot exceed the available 120 hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-017",
+          "question": "If at least 20 units of product A must be produced, the constraint is:",
+          "options": [
+            "x≥20",
+            "x≤20",
+            "x=0",
+            "x+y≥20"
+          ],
+          "answer": 0,
+          "explanation": "At least 20 means the quantity cannot be below 20.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-018",
+          "question": "Non-negativity constraints such as x≥0 mean:",
+          "options": [
+            "x must equal zero",
+            "Negative production quantities are not allowed",
+            "x must be an integer",
+            "x has no upper bound"
+          ],
+          "answer": 1,
+          "explanation": "Non-negativity reflects that production or allocation quantities cannot be negative.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-019",
+          "question": "Which is a common modelling assumption in linear programming?",
+          "options": [
+            "Increasing returns with squared terms",
+            "Random coefficients without probabilities",
+            "Decision variables are always binary",
+            "Proportionality"
+          ],
+          "answer": 3,
+          "explanation": "Proportionality is one of the standard LP assumptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-020",
+          "question": "The additivity assumption in LP means:",
+          "options": [
+            "Products must be added physically",
+            "All coefficients are identical",
+            "Total contribution and resource use equal the sum of individual activities",
+            "Only one activity can be selected"
+          ],
+          "answer": 2,
+          "explanation": "Additivity assumes no interaction terms between activities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-021",
+          "question": "The divisibility assumption allows:",
+          "options": [
+            "Only whole-number values",
+            "Decision variables to take fractional values unless integrality is imposed",
+            "Only binary values",
+            "No feasible values"
+          ],
+          "answer": 1,
+          "explanation": "Basic LP allows fractional decision-variable values.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-022",
+          "question": "The certainty assumption in basic LP means:",
+          "options": [
+            "Coefficients are known and constant during the analysis",
+            "All coefficients change randomly",
+            "The objective is unknown",
+            "No resource limits exist"
+          ],
+          "answer": 0,
+          "explanation": "Basic LP treats model coefficients as known constants.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-023",
+          "question": "Which is a valid decision variable in a transportation model?",
+          "options": [
+            "Cost per unit on a route",
+            "Supply available at a source",
+            "Quantity shipped from source i to destination j",
+            "Demand required at a destination"
+          ],
+          "answer": 2,
+          "explanation": "Shipment quantities are decisions; costs, supplies and demands are model parameters.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-024",
+          "question": "A model with too many unnecessary details may become:",
+          "options": [
+            "Automatically more accurate",
+            "Always linear",
+            "Guaranteed to be optimal",
+            "Difficult to solve and validate without improving decision quality"
+          ],
+          "answer": 3,
+          "explanation": "Overcomplicated models can be difficult to understand, solve and maintain.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-025",
+          "question": "Which is the best test of a formulated model?",
+          "options": [
+            "Check only the equation formatting",
+            "Check whether all coefficients are positive",
+            "Check units, constraints, assumptions and behaviour against the real system",
+            "Check only the number of variables"
+          ],
+          "answer": 2,
+          "explanation": "Model validation checks whether the mathematical representation is credible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-026",
+          "question": "A constraint that is satisfied exactly at the solution is:",
+          "options": [
+            "Redundant",
+            "Binding",
+            "Infeasible",
+            "Unbounded"
+          ],
+          "answer": 1,
+          "explanation": "A binding constraint holds at equality at the solution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-027",
+          "question": "A constraint that does not restrict the feasible region is:",
+          "options": [
+            "Redundant",
+            "Binding",
+            "Infeasible",
+            "Integer"
+          ],
+          "answer": 0,
+          "explanation": "A redundant constraint does not change the feasible set.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-028",
+          "question": "A model with multiple optimal solutions has:",
+          "options": [
+            "No feasible point",
+            "An objective that improves without bound",
+            "No constraints",
+            "More than one feasible point giving the same best objective value"
+          ],
+          "answer": 3,
+          "explanation": "Multiple optima occur when several feasible points attain the same optimum.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-029",
+          "question": "Which modelling choice best represents a yes/no plant-opening decision?",
+          "options": [
+            "Continuous variable",
+            "Binary variable",
+            "Unrestricted real variable",
+            "Slack variable only"
+          ],
+          "answer": 1,
+          "explanation": "A binary variable represents a discrete yes/no decision.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-model-030",
+          "question": "A model should be reformulated when:",
+          "options": [
+            "A solution is obtained quickly",
+            "The variable names are short",
+            "Its equations do not correctly represent the stated operating rules",
+            "The objective has units"
+          ],
+          "answer": 2,
+          "explanation": "A model must faithfully represent the real decision rules and constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
