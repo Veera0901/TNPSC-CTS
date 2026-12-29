@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-prohibited-routes-and-special-cases",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-rohibitedrou-001",
+          "question": "How may a prohibited route be represented in a minimisation model?",
+          "options": [
+            "A sufficiently large penalty cost or an explicit prohibition",
+            "Zero cost",
+            "Average route cost",
+            "Negative demand"
+          ],
+          "answer": 0,
+          "explanation": "A large penalty discourages selection; explicit prohibition is preferable when supported.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-rohibitedrou-002",
+          "question": "What must be true of a prohibited route's final allocation?",
+          "options": [
+            "Shipment is zero",
+            "Shipment is maximum",
+            "Cost is average",
+            "It must be selected once"
+          ],
+          "answer": 0,
+          "explanation": "No quantity can be shipped on a prohibited route.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-rohibitedrou-003",
+          "question": "What is the risk of an insufficient penalty for a prohibited route?",
+          "options": [
+            "The optimiser may select the forbidden route",
+            "The problem becomes balanced automatically",
+            "All supplies become zero",
+            "The number of sources doubles"
+          ],
+          "answer": 0,
+          "explanation": "A penalty that is not sufficiently large may still appear economical.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
