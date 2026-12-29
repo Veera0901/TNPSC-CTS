@@ -19,225 +19,2018 @@
       "id": "work-study",
       "name": "Work Study",
       "subtopics": [
-        "Introduction, definition, objectives and scope of work study",
-        "Productivity, work content and productivity improvement",
-        "Procedure and steps of work study",
-        "Method study: definition, objectives and procedure",
-        "Select, record, examine, develop, define, install and maintain",
-        "Recording techniques: operation process chart",
-        "Flow process chart",
-        "Two-handed process chart",
-        "Man-machine chart",
-        "Multiple activity chart",
-        "Flow diagram and string diagram",
-        "Travel chart",
-        "Critical examination and questioning technique",
-        "Principles of motion economy",
-        "Therbligs and micro-motion study",
-        "SIMO chart",
-        "Work measurement: definition, objectives and techniques",
-        "Time study: equipment, steps and procedure",
-        "Rating: performance and synthetic rating",
-        "Allowances: personal, fatigue and unavoidable delay",
-        "Normal time and standard time",
-        "Work sampling",
-        "Predetermined motion time systems (PMTS) and MTM",
-        "Learning curve and its applications"
-      ]
+        {
+          "id": "work-study-introduction-definition-objectives-and-scope-of-work-study",
+          "name": "Introduction, definition, objectives and scope of work study",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-productivity-work-content-and-productivity-improvement",
+          "name": "Productivity, work content and productivity improvement",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-procedure-and-steps-of-work-study",
+          "name": "Procedure and steps of work study",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-method-study-definition-objectives-and-procedure",
+          "name": "Method study: definition, objectives and procedure",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-select-record-examine-develop-define-install-and-maintain",
+          "name": "Select, record, examine, develop, define, install and maintain",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-recording-techniques-operation-process-chart",
+          "name": "Recording techniques: operation process chart",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-flow-process-chart",
+          "name": "Flow process chart",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-two-handed-process-chart",
+          "name": "Two-handed process chart",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-man-machine-chart",
+          "name": "Man-machine chart",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-multiple-activity-chart",
+          "name": "Multiple activity chart",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-flow-diagram-and-string-diagram",
+          "name": "Flow diagram and string diagram",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-travel-chart",
+          "name": "Travel chart",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-critical-examination-and-questioning-technique",
+          "name": "Critical examination and questioning technique",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-principles-of-motion-economy",
+          "name": "Principles of motion economy",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-therbligs-and-micro-motion-study",
+          "name": "Therbligs and micro-motion study",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-simo-chart",
+          "name": "SIMO chart",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-work-measurement-definition-objectives-and-techniques",
+          "name": "Work measurement: definition, objectives and techniques",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-time-study-equipment-steps-and-procedure",
+          "name": "Time study: equipment, steps and procedure",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-rating-performance-and-synthetic-rating",
+          "name": "Rating: performance and synthetic rating",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-allowances-personal-fatigue-and-unavoidable-delay",
+          "name": "Allowances: personal, fatigue and unavoidable delay",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-normal-time-and-standard-time",
+          "name": "Normal time and standard time",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-work-sampling",
+          "name": "Work sampling",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-predetermined-motion-time-systems-pmts-and-mtm",
+          "name": "Predetermined motion time systems (PMTS) and MTM",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "work-study-learning-curve-and-its-applications",
+          "name": "Learning curve and its applications",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "production-planning-control",
       "name": "Production Planning and Control",
       "subtopics": [
-        "Production systems and types of production",
-        "Objectives and functions of PPC",
-        "Routing and route sheets",
-        "Loading and machine loading",
-        "Scheduling and sequencing",
-        "Dispatching",
-        "Follow-up and expediting",
-        "Gantt charts",
-        "Priority sequencing rules",
-        "Johnson's rule",
-        "Capacity planning and production control"
-      ]
+        {
+          "id": "production-planning-control-production-systems-and-types-of-production",
+          "name": "Production systems and types of production",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-objectives-and-functions-of-ppc",
+          "name": "Objectives and functions of PPC",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-routing-and-route-sheets",
+          "name": "Routing and route sheets",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-loading-and-machine-loading",
+          "name": "Loading and machine loading",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-scheduling-and-sequencing",
+          "name": "Scheduling and sequencing",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-dispatching",
+          "name": "Dispatching",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-follow-up-and-expediting",
+          "name": "Follow-up and expediting",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-gantt-charts",
+          "name": "Gantt charts",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-priority-sequencing-rules",
+          "name": "Priority sequencing rules",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-johnson-s-rule",
+          "name": "Johnson's rule",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "production-planning-control-capacity-planning-and-production-control",
+          "name": "Capacity planning and production control",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "inventory-control",
       "name": "Inventory Control",
       "subtopics": [
-        "Inventory concepts, functions and objectives",
-        "Types and classification of inventory",
-        "Inventory carrying, ordering, shortage and purchase costs",
-        "Economic Order Quantity (EOQ)",
-        "EOQ with quantity discounts",
-        "Production Order Quantity / Economic Production Quantity",
-        "Reorder level and reorder point",
-        "Minimum, maximum and average stock levels",
-        "Safety stock and buffer stock",
-        "Lead time and demand during lead time",
-        "ABC analysis",
-        "VED analysis",
-        "HML analysis",
-        "FSN analysis",
-        "SDE analysis",
-        "XYZ analysis",
-        "ABC-VED matrix",
-        "Perpetual inventory system and cycle counting",
-        "Two-bin system",
-        "Selective inventory control and inventory turnover"
-      ]
+        {
+          "id": "inventory-control-inventory-concepts-functions-and-objectives",
+          "name": "Inventory concepts, functions and objectives",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-types-and-classification-of-inventory",
+          "name": "Types and classification of inventory",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-inventory-carrying-ordering-shortage-and-purchase-costs",
+          "name": "Inventory carrying, ordering, shortage and purchase costs",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-economic-order-quantity-eoq",
+          "name": "Economic Order Quantity (EOQ)",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-eoq-with-quantity-discounts",
+          "name": "EOQ with quantity discounts",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-production-order-quantity-economic-production-quantity",
+          "name": "Production Order Quantity / Economic Production Quantity",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-reorder-level-and-reorder-point",
+          "name": "Reorder level and reorder point",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-minimum-maximum-and-average-stock-levels",
+          "name": "Minimum, maximum and average stock levels",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-safety-stock-and-buffer-stock",
+          "name": "Safety stock and buffer stock",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-lead-time-and-demand-during-lead-time",
+          "name": "Lead time and demand during lead time",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-abc-analysis",
+          "name": "ABC analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-ved-analysis",
+          "name": "VED analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-hml-analysis",
+          "name": "HML analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-fsn-analysis",
+          "name": "FSN analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-sde-analysis",
+          "name": "SDE analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-xyz-analysis",
+          "name": "XYZ analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-abc-ved-matrix",
+          "name": "ABC-VED matrix",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-perpetual-inventory-system-and-cycle-counting",
+          "name": "Perpetual inventory system and cycle counting",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-two-bin-system",
+          "name": "Two-bin system",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "inventory-control-selective-inventory-control-and-inventory-turnover",
+          "name": "Selective inventory control and inventory turnover",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "material-handling",
       "name": "Material Handling Systems",
       "subtopics": [
-        "Objectives, functions and principles of material handling",
-        "Material handling system selection and analysis",
-        "Unit load concept and palletisation",
-        "Conveyors: belt, roller, chain, screw and bucket",
-        "Cranes and hoists",
-        "Industrial trucks and forklifts",
-        "Monorails and overhead handling systems",
-        "Elevators and lifts",
-        "Chutes and gravity systems",
-        "Automated guided vehicles (AGVs)",
-        "Automated storage and retrieval systems (AS/RS)",
-        "Layout and material flow",
-        "Material handling cost and safety"
-      ]
+        {
+          "id": "material-handling-objectives-functions-and-principles-of-material-handling",
+          "name": "Objectives, functions and principles of material handling",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-material-handling-system-selection-and-analysis",
+          "name": "Material handling system selection and analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-unit-load-concept-and-palletisation",
+          "name": "Unit load concept and palletisation",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-conveyors-belt-roller-chain-screw-and-bucket",
+          "name": "Conveyors: belt, roller, chain, screw and bucket",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-cranes-and-hoists",
+          "name": "Cranes and hoists",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-industrial-trucks-and-forklifts",
+          "name": "Industrial trucks and forklifts",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-monorails-and-overhead-handling-systems",
+          "name": "Monorails and overhead handling systems",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-elevators-and-lifts",
+          "name": "Elevators and lifts",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-chutes-and-gravity-systems",
+          "name": "Chutes and gravity systems",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-automated-guided-vehicles-agvs",
+          "name": "Automated guided vehicles (AGVs)",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-automated-storage-and-retrieval-systems-as-rs",
+          "name": "Automated storage and retrieval systems (AS/RS)",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-layout-and-material-flow",
+          "name": "Layout and material flow",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "material-handling-material-handling-cost-and-safety",
+          "name": "Material handling cost and safety",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "operations-research",
       "name": "Operations Research",
       "subtopics": [
-        "Introduction, scope and methodology of OR",
-        "Model formulation and types of OR models",
-        "Linear programming problem formulation",
-        "Graphical solution method",
-        "Simplex method: standard form and iterations",
-        "Big-M method",
-        "Two-phase method",
-        "Duality and dual simplex concepts",
-        "Sensitivity analysis",
-        "Integer programming basics",
-        "Dynamic programming basics"
-      ]
+        {
+          "id": "operations-research-introduction-scope-and-methodology-of-or",
+          "name": "Introduction, scope and methodology of OR",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-model-formulation-and-types-of-or-models",
+          "name": "Model formulation and types of OR models",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-linear-programming-problem-formulation",
+          "name": "Linear programming problem formulation",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-graphical-solution-method",
+          "name": "Graphical solution method",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-simplex-method-standard-form-and-iterations",
+          "name": "Simplex method: standard form and iterations",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-big-m-method",
+          "name": "Big-M method",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-two-phase-method",
+          "name": "Two-phase method",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-duality-and-dual-simplex-concepts",
+          "name": "Duality and dual simplex concepts",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-sensitivity-analysis",
+          "name": "Sensitivity analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-integer-programming-basics",
+          "name": "Integer programming basics",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "operations-research-dynamic-programming-basics",
+          "name": "Dynamic programming basics",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "transportation-model",
       "name": "Transportation Model",
       "subtopics": [
-        "Transportation problem formulation and terminology",
-        "Balanced and unbalanced transportation problems",
-        "North-West Corner Rule",
-        "Least Cost Method",
-        "Vogel's Approximation Method (VAM)",
-        "Optimality test: MODI method",
-        "Stepping-stone method",
-        "Degeneracy and its resolution",
-        "Maximisation transportation problems",
-        "Prohibited routes and special cases"
-      ]
+        {
+          "id": "transportation-model-transportation-problem-formulation-and-terminology",
+          "name": "Transportation problem formulation and terminology",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-balanced-and-unbalanced-transportation-problems",
+          "name": "Balanced and unbalanced transportation problems",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-north-west-corner-rule",
+          "name": "North-West Corner Rule",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-least-cost-method",
+          "name": "Least Cost Method",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-vogel-s-approximation-method-vam",
+          "name": "Vogel's Approximation Method (VAM)",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-optimality-test-modi-method",
+          "name": "Optimality test: MODI method",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-stepping-stone-method",
+          "name": "Stepping-stone method",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-degeneracy-and-its-resolution",
+          "name": "Degeneracy and its resolution",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-maximisation-transportation-problems",
+          "name": "Maximisation transportation problems",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "transportation-model-prohibited-routes-and-special-cases",
+          "name": "Prohibited routes and special cases",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "assignment-model",
       "name": "Assignment Model",
       "subtopics": [
-        "Assignment problem formulation",
-        "Balanced and unbalanced assignment problems",
-        "Hungarian method: minimisation",
-        "Hungarian method: maximisation",
-        "Restricted and prohibited assignments",
-        "Multiple optimal solutions",
-        "Travelling Salesman Problem basics"
-      ]
+        {
+          "id": "assignment-model-assignment-problem-formulation",
+          "name": "Assignment problem formulation",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "assignment-model-balanced-and-unbalanced-assignment-problems",
+          "name": "Balanced and unbalanced assignment problems",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "assignment-model-hungarian-method-minimisation",
+          "name": "Hungarian method: minimisation",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "assignment-model-hungarian-method-maximisation",
+          "name": "Hungarian method: maximisation",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "assignment-model-restricted-and-prohibited-assignments",
+          "name": "Restricted and prohibited assignments",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "assignment-model-multiple-optimal-solutions",
+          "name": "Multiple optimal solutions",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "assignment-model-travelling-salesman-problem-basics",
+          "name": "Travelling Salesman Problem basics",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "project-management",
       "name": "Project Management – CPM and PERT",
       "subtopics": [
-        "Project planning and project life cycle",
-        "Network terminology and conventions",
-        "Activity-on-arrow and activity-on-node diagrams",
-        "Network construction and precedence relationships",
-        "Forward pass and earliest event time",
-        "Backward pass and latest event time",
-        "Critical path identification",
-        "Total float, free float and independent float",
-        "PERT three-time estimates",
-        "Expected project duration and variance",
-        "Probability of completing a project by a target date",
-        "CPM versus PERT",
-        "Crashing and time-cost trade-off",
-        "Resource allocation and levelling"
-      ]
+        {
+          "id": "project-management-project-planning-and-project-life-cycle",
+          "name": "Project planning and project life cycle",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-network-terminology-and-conventions",
+          "name": "Network terminology and conventions",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-activity-on-arrow-and-activity-on-node-diagrams",
+          "name": "Activity-on-arrow and activity-on-node diagrams",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-network-construction-and-precedence-relationships",
+          "name": "Network construction and precedence relationships",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-forward-pass-and-earliest-event-time",
+          "name": "Forward pass and earliest event time",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-backward-pass-and-latest-event-time",
+          "name": "Backward pass and latest event time",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-critical-path-identification",
+          "name": "Critical path identification",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-total-float-free-float-and-independent-float",
+          "name": "Total float, free float and independent float",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-pert-three-time-estimates",
+          "name": "PERT three-time estimates",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-expected-project-duration-and-variance",
+          "name": "Expected project duration and variance",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-probability-of-completing-a-project-by-a-target-date",
+          "name": "Probability of completing a project by a target date",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-cpm-versus-pert",
+          "name": "CPM versus PERT",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-crashing-and-time-cost-trade-off",
+          "name": "Crashing and time-cost trade-off",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "project-management-resource-allocation-and-levelling",
+          "name": "Resource allocation and levelling",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "queuing-theory",
       "name": "Queuing Models",
       "subtopics": [
-        "Queuing system elements and characteristics",
-        "Arrival rate and service rate",
-        "Kendall notation",
-        "Poisson arrivals and exponential service",
-        "Single-server M/M/1 model",
-        "Multi-server M/M/c model",
-        "Queue discipline and operating characteristics",
-        "Little's law",
-        "Finite and infinite calling populations"
-      ]
+        {
+          "id": "queuing-theory-queuing-system-elements-and-characteristics",
+          "name": "Queuing system elements and characteristics",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "queuing-theory-arrival-rate-and-service-rate",
+          "name": "Arrival rate and service rate",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "queuing-theory-kendall-notation",
+          "name": "Kendall notation",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "queuing-theory-poisson-arrivals-and-exponential-service",
+          "name": "Poisson arrivals and exponential service",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "queuing-theory-single-server-m-m-1-model",
+          "name": "Single-server M/M/1 model",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "queuing-theory-multi-server-m-m-c-model",
+          "name": "Multi-server M/M/c model",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "queuing-theory-queue-discipline-and-operating-characteristics",
+          "name": "Queue discipline and operating characteristics",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "queuing-theory-little-s-law",
+          "name": "Little's law",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "queuing-theory-finite-and-infinite-calling-populations",
+          "name": "Finite and infinite calling populations",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "management-theory",
       "name": "Management Theory and Practice",
       "subtopics": [
-        "Nature, scope and levels of management",
-        "Management functions: planning, organising, staffing, directing and controlling",
-        "Fayol's 14 principles of management",
-        "Taylor's scientific management",
-        "Management thinkers and contributors",
-        "Planning: types, steps and objectives",
-        "Decision-making and decision theory",
-        "Organisation structure: line, functional, line-and-staff and matrix",
-        "Authority, responsibility and accountability",
-        "Delegation and decentralisation",
-        "Span of control",
-        "Staffing: manpower planning, recruitment, selection and training",
-        "Leadership styles and theories",
-        "Motivation: Maslow, Herzberg, McGregor and Vroom",
-        "Communication: process, types and barriers",
-        "Coordination and supervision",
-        "Controlling: process and techniques",
-        "Budgetary and non-budgetary control",
-        "Break-even analysis and CVP analysis",
-        "Make-or-buy decisions",
-        "Management by Objectives (MBO)",
-        "Quality management and continuous improvement"
-      ]
+        {
+          "id": "management-theory-nature-scope-and-levels-of-management",
+          "name": "Nature, scope and levels of management",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-management-functions-planning-organising-staffing-directing-and-controlling",
+          "name": "Management functions: planning, organising, staffing, directing and controlling",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-fayol-s-14-principles-of-management",
+          "name": "Fayol's 14 principles of management",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-taylor-s-scientific-management",
+          "name": "Taylor's scientific management",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-management-thinkers-and-contributors",
+          "name": "Management thinkers and contributors",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-planning-types-steps-and-objectives",
+          "name": "Planning: types, steps and objectives",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-decision-making-and-decision-theory",
+          "name": "Decision-making and decision theory",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-organisation-structure-line-functional-line-and-staff-and-matrix",
+          "name": "Organisation structure: line, functional, line-and-staff and matrix",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-authority-responsibility-and-accountability",
+          "name": "Authority, responsibility and accountability",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-delegation-and-decentralisation",
+          "name": "Delegation and decentralisation",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-span-of-control",
+          "name": "Span of control",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-staffing-manpower-planning-recruitment-selection-and-training",
+          "name": "Staffing: manpower planning, recruitment, selection and training",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-leadership-styles-and-theories",
+          "name": "Leadership styles and theories",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-motivation-maslow-herzberg-mcgregor-and-vroom",
+          "name": "Motivation: Maslow, Herzberg, McGregor and Vroom",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-communication-process-types-and-barriers",
+          "name": "Communication: process, types and barriers",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-coordination-and-supervision",
+          "name": "Coordination and supervision",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-controlling-process-and-techniques",
+          "name": "Controlling: process and techniques",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-budgetary-and-non-budgetary-control",
+          "name": "Budgetary and non-budgetary control",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-break-even-analysis-and-cvp-analysis",
+          "name": "Break-even analysis and CVP analysis",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-make-or-buy-decisions",
+          "name": "Make-or-buy decisions",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-management-by-objectives-mbo",
+          "name": "Management by Objectives (MBO)",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "management-theory-quality-management-and-continuous-improvement",
+          "name": "Quality management and continuous improvement",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     },
     {
       "id": "industrial-safety",
       "name": "Industrial Safety – Standards and OSHA",
       "subtopics": [
-        "Industrial safety: concepts, objectives and importance",
-        "Accident causation theories and accident prevention",
-        "Hazard identification and risk assessment",
-        "Unsafe acts and unsafe conditions",
-        "Safety organisation and safety committees",
-        "Personal protective equipment (PPE)",
-        "Fire triangle, fire classes and extinguishers",
-        "Fire prevention and emergency response",
-        "Electrical and machine safety",
-        "Material handling safety",
-        "Occupational health and industrial hygiene",
-        "Ergonomics and workplace safety",
-        "Safety signs, colours and signals",
-        "Safety audits, inspection and investigation",
-        "Hierarchy of controls",
-        "OSHA: purpose, standards and general principles",
-        "Relevant Indian industrial safety legislation and standards"
-      ]
+        {
+          "id": "industrial-safety-industrial-safety-concepts-objectives-and-importance",
+          "name": "Industrial safety: concepts, objectives and importance",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-accident-causation-theories-and-accident-prevention",
+          "name": "Accident causation theories and accident prevention",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-hazard-identification-and-risk-assessment",
+          "name": "Hazard identification and risk assessment",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-unsafe-acts-and-unsafe-conditions",
+          "name": "Unsafe acts and unsafe conditions",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-safety-organisation-and-safety-committees",
+          "name": "Safety organisation and safety committees",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-personal-protective-equipment-ppe",
+          "name": "Personal protective equipment (PPE)",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-fire-triangle-fire-classes-and-extinguishers",
+          "name": "Fire triangle, fire classes and extinguishers",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-fire-prevention-and-emergency-response",
+          "name": "Fire prevention and emergency response",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-electrical-and-machine-safety",
+          "name": "Electrical and machine safety",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-material-handling-safety",
+          "name": "Material handling safety",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-occupational-health-and-industrial-hygiene",
+          "name": "Occupational health and industrial hygiene",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-ergonomics-and-workplace-safety",
+          "name": "Ergonomics and workplace safety",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-safety-signs-colours-and-signals",
+          "name": "Safety signs, colours and signals",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-safety-audits-inspection-and-investigation",
+          "name": "Safety audits, inspection and investigation",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-hierarchy-of-controls",
+          "name": "Hierarchy of controls",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-osha-purpose-standards-and-general-principles",
+          "name": "OSHA: purpose, standards and general principles",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        },
+        {
+          "id": "industrial-safety-relevant-indian-industrial-safety-legislation-and-standards",
+          "name": "Relevant Indian industrial safety legislation and standards",
+          "question_bank": {
+            "separate": true,
+            "default_set_size": 30,
+            "question_count_limit": null,
+            "sets": [],
+            "pyq_bank": [],
+            "progress_tracking": "independent"
+          }
+        }
+      ],
+      "mcq_policy": {
+        "subtopics_are_independent": true,
+        "default_questions_per_set": 30,
+        "unlimited_question_bank": true
+      }
     }
   ],
   "platform_structure": {
@@ -250,7 +2043,8 @@
     "question_set_default_size": 30,
     "question_count_limit": null,
     "notes": "30 is the default number of questions in a practice set, not a maximum. Each subtopic can have multiple sets and an unlimited question bank. Reuse this exact hierarchy for every future TNPSC-CTS unit.",
-    "future_units_supported": true
+    "future_units_supported": true,
+    "subtopic_rule": "Every subtopic is an independent selectable item with its own question bank, default 30-question practice set, separate PYQ collection and independent progress. Never combine multiple subtopics into one practice set."
   },
   "unit_number": 10,
   "unit_title": "Industrial Engineering and Management",
@@ -262,6 +2056,7 @@
     "multiple_sets_per_subtopic": true,
     "separate_pyq_bank": true,
     "separate_full_unit_mock": true,
-    "topic_practice_must_not_mix_subtopics": true
+    "topic_practice_must_not_mix_subtopics": true,
+    "subtopic_question_banks_are_separate": true
   }
 }
