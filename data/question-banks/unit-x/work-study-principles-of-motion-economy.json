@@ -1,0 +1,405 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "work-study",
+  "subtopic_id": "work-study-principles-of-motion-economy",
+  "sets": [
+    {
+      "title": "Practice Set 1 — Principles of Motion Economy",
+      "duration_minutes": 30,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "ws-motion-001",
+          "question": "The principles of motion economy are commonly grouped under which three headings?",
+          "options": [
+            "Use of the human body, arrangement of the workplace, and design of tools and equipment",
+            "Cost, quality and delivery",
+            "Selection, recording and evaluation",
+            "Production, inspection and storage"
+          ],
+          "answer": 0,
+          "explanation": "The three broad groups cover body movements, workplace arrangement and tool or equipment design.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-002",
+          "question": "Which principle recommends that both hands should begin and complete their motions at the same time where possible?",
+          "options": [
+            "Keep one hand idle while the other works",
+            "Use only the dominant hand for every task",
+            "Coordinate the two hands to start and finish together",
+            "Alternate the hands after every motion"
+          ],
+          "answer": 2,
+          "explanation": "Simultaneous coordinated hand activity can reduce unnecessary idle time in repetitive tasks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-003",
+          "question": "For a balanced bimanual operation, the two hands should generally move:",
+          "options": [
+            "Only in the same direction",
+            "Simultaneously in opposite and symmetrical directions when suitable",
+            "At unrelated speeds and intervals",
+            "One after the other in every task"
+          ],
+          "answer": 1,
+          "explanation": "Symmetrical opposite movements can provide balanced and economical hand motion.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-004",
+          "question": "Which type of movement is generally preferred for smooth, controlled manual work?",
+          "options": [
+            "Abrupt zigzag movement",
+            "Repeated stopping and restarting",
+            "Unnecessary direction changes",
+            "Continuous curved movement"
+          ],
+          "answer": 3,
+          "explanation": "Smooth continuous motions avoid wasted effort and interruption.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-005",
+          "question": "Which movement is generally faster and less fatiguing for a suitable short reach?",
+          "options": [
+            "A full-body turn for every tool",
+            "A long reach across the bench",
+            "A movement using the appropriate lower body segment rather than an unnecessarily large body movement",
+            "A repeated search followed by grasping"
+          ],
+          "answer": 2,
+          "explanation": "Economical movement uses the smallest suitable body segment and avoids unnecessary large motions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-006",
+          "question": "Which workplace arrangement supports motion economy?",
+          "options": [
+            "Keep frequently used tools and materials within convenient reach",
+            "Place tools randomly around the workplace",
+            "Store the most-used tool farthest away",
+            "Require repeated bending to obtain components"
+          ],
+          "answer": 0,
+          "explanation": "Convenient placement reduces unnecessary reaching, searching and walking.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-007",
+          "question": "Which arrangement helps maintain a definite place for every tool?",
+          "options": [
+            "Unlabelled mixed storage bins",
+            "Tools placed wherever they were last used",
+            "Keeping all tools in a distant central room",
+            "Fixed tool locations or shadow boards"
+          ],
+          "answer": 3,
+          "explanation": "Definite locations reduce search time and make missing tools easier to identify.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-008",
+          "question": "Which arrangement uses gravity to reduce manual handling?",
+          "options": [
+            "Raising every part above shoulder height",
+            "Gravity-feed bins or chutes where appropriate",
+            "Carrying parts individually over long distances",
+            "Stacking tools behind the operator"
+          ],
+          "answer": 1,
+          "explanation": "Gravity-feed arrangements can present materials near the point of use with less manual movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-009",
+          "question": "What is a suitable working height for a bench?",
+          "options": [
+            "Always as low as possible",
+            "Always above shoulder level",
+            "The same height regardless of task",
+            "A height suited to the task and worker to avoid excessive bending or shoulder elevation"
+          ],
+          "answer": 3,
+          "explanation": "A suitable height supports a comfortable posture and reduces unnecessary muscular effort.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-010",
+          "question": "Which tool-design feature can improve motion economy?",
+          "options": [
+            "Combine compatible functions in one tool where practical",
+            "Require frequent tool changes for one task",
+            "Use handles that force awkward wrist posture",
+            "Make tools heavier without a functional benefit"
+          ],
+          "answer": 0,
+          "explanation": "Combining compatible functions can reduce tool changes and handling, provided performance and safety are maintained.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-011",
+          "question": "Why are jigs and fixtures useful in motion economy?",
+          "options": [
+            "They increase the need to hold components by hand",
+            "They remove the need for dimensional control",
+            "They locate or hold work securely and reduce manual positioning effort",
+            "They make workpieces heavier"
+          ],
+          "answer": 2,
+          "explanation": "Jigs and fixtures can support and locate components, reducing repeated holding and adjustment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-012",
+          "question": "Which lighting arrangement supports efficient and safe work?",
+          "options": [
+            "Dim lighting to reduce visibility",
+            "Adequate task lighting positioned to minimise shadows and glare",
+            "A single bright source that causes glare",
+            "Lighting directed away from the work area"
+          ],
+          "answer": 1,
+          "explanation": "Good lighting improves visibility and reduces searching, errors and visual strain.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-013",
+          "question": "Which statement about rhythm in repetitive work is correct?",
+          "options": [
+            "Rhythm requires random pauses after every movement",
+            "A natural, regular rhythm can reduce effort and make motions more consistent",
+            "Rhythm is achieved by making both hands idle",
+            "Rhythm is unrelated to workplace arrangement"
+          ],
+          "answer": 1,
+          "explanation": "A smooth rhythm supports coordinated and consistent repetitive movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-014",
+          "question": "Which motion is most likely to be wasteful in a bench assembly task?",
+          "options": [
+            "Picking a component from a fixed nearby location",
+            "Using a fixture to hold the work",
+            "Releasing a tool after completing the task",
+            "Searching repeatedly for a misplaced tool"
+          ],
+          "answer": 3,
+          "explanation": "Unnecessary searching is avoidable effort that can be reduced through better arrangement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-015",
+          "question": "Which principle is most directly related to arranging tools in the order of use?",
+          "options": [
+            "Arrange the workplace to minimise unnecessary movements",
+            "Use only the left hand",
+            "Increase the distance between operations",
+            "Avoid fixed locations for tools"
+          ],
+          "answer": 0,
+          "explanation": "Ordering tools according to use can shorten reaches and reduce repeated searching.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-016",
+          "question": "Which statement about hand activity is generally consistent with motion economy?",
+          "options": [
+            "Both hands should wait while one tool is used",
+            "One hand should always hold an item even when a fixture can do so",
+            "Both hands should not be idle simultaneously except during necessary rest periods",
+            "The dominant hand should perform every task alone"
+          ],
+          "answer": 2,
+          "explanation": "Coordinated use of both hands reduces avoidable idle time, while appropriate fixtures can remove unnecessary holding.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-017",
+          "question": "Which is an example of using momentum economically?",
+          "options": [
+            "Add abrupt stops to every motion",
+            "Carry excessive loads to increase momentum",
+            "Use a controlled, suitable movement to assist the next action rather than repeatedly starting from rest",
+            "Use uncontrolled swinging near other workers"
+          ],
+          "answer": 2,
+          "explanation": "Appropriate use of momentum can reduce muscular effort, but movement must remain controlled and safe.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-018",
+          "question": "A worker repeatedly bends to collect small components from floor-level boxes. Which improvement is most appropriate?",
+          "options": [
+            "Increase the depth of the boxes",
+            "Raise and position containers near the normal working area",
+            "Move components farther from the bench",
+            "Require the worker to collect larger batches by hand"
+          ],
+          "answer": 1,
+          "explanation": "A suitable container height and location reduce repeated bending and reaching.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-019",
+          "question": "Which principle is most directly related to using foot-operated controls where suitable?",
+          "options": [
+            "Increase unnecessary hand movement",
+            "Make both hands remain idle",
+            "Avoid all body coordination",
+            "Free the hands for productive work when the task and safety requirements permit"
+          ],
+          "answer": 3,
+          "explanation": "Appropriate foot controls can allow the hands to perform other necessary tasks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-020",
+          "question": "Which is an example of a tool-design improvement for motion economy?",
+          "options": [
+            "A self-ejecting fixture that reduces a separate manual release movement",
+            "A handle that requires a tighter awkward grip",
+            "A tool that must be repeatedly repositioned",
+            "A heavier tool without added capability"
+          ],
+          "answer": 0,
+          "explanation": "A self-ejecting or quick-release feature can reduce unnecessary handling steps.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-021",
+          "question": "Why should motion economy consider the human body rather than only cycle time?",
+          "options": [
+            "Only output quantity matters",
+            "The method should reduce unnecessary effort and support safe, sustainable performance",
+            "Worker comfort is unrelated to method design",
+            "Ergonomics applies only to office work"
+          ],
+          "answer": 1,
+          "explanation": "Motion economy considers efficiency and the physical demands imposed on the worker.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-022",
+          "question": "Which movement is usually preferable for a light repetitive task when practical?",
+          "options": [
+            "Use maximum reach for every component",
+            "Twist the trunk repeatedly",
+            "Use smooth, natural movements within a comfortable working range",
+            "Hold the arms elevated for the whole cycle"
+          ],
+          "answer": 2,
+          "explanation": "Natural movements within a comfortable range reduce unnecessary effort and awkward posture.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-023",
+          "question": "Which change is most likely to reduce visual search time?",
+          "options": [
+            "Use clear, consistent locations and suitable visual identification for parts and tools",
+            "Mix all similar parts in one unlabelled container",
+            "Place components behind the operator",
+            "Change tool positions between cycles"
+          ],
+          "answer": 0,
+          "explanation": "Consistent placement and identification help the operator locate items quickly.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-024",
+          "question": "Which of the following best illustrates a principle of tool and equipment design?",
+          "options": [
+            "Place controls where the operator must twist excessively",
+            "Use separate tools for compatible tasks without reason",
+            "Make equipment difficult to adjust",
+            "Provide suitable handles and controls that allow safe, efficient operation"
+          ],
+          "answer": 3,
+          "explanation": "Tool and control design should suit human capabilities and the sequence of work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-025",
+          "question": "Which principle helps avoid unnecessary static muscular effort?",
+          "options": [
+            "Require the worker to grip a component continuously",
+            "Keep both arms raised throughout the task",
+            "Remove all work supports",
+            "Use fixtures or supports to hold work when appropriate"
+          ],
+          "answer": 3,
+          "explanation": "Supports and fixtures can reduce sustained holding and static effort.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-026",
+          "question": "A workstation requires a worker to reach across the body repeatedly for the next part. What should be considered?",
+          "options": [
+            "Increase the reach distance",
+            "Move the bench farther away",
+            "Reposition parts and tools to support a natural sequence of movement",
+            "Use a longer delay between tasks"
+          ],
+          "answer": 2,
+          "explanation": "A revised arrangement can reduce crossing and awkward reaches.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-027",
+          "question": "Which improvement can reduce repeated turning of the body?",
+          "options": [
+            "Move the tool store behind the worker",
+            "Place frequently used materials within the normal work area",
+            "Place all components on the floor",
+            "Require the operator to face away from the work"
+          ],
+          "answer": 1,
+          "explanation": "Keeping needed items within convenient reach can reduce repeated trunk rotation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-028",
+          "question": "Which statement about motion economy is correct?",
+          "options": [
+            "Its principles should be adapted to the task and worker rather than applied mechanically",
+            "All tasks must use identical movements",
+            "The fastest movement is always safest",
+            "Tools should always be held by hand"
+          ],
+          "answer": 0,
+          "explanation": "Principles guide method development, but the actual task, worker, safety and quality requirements must be considered.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-029",
+          "question": "A proposed method shortens cycle time but increases shoulder strain. What should be done?",
+          "options": [
+            "Adopt it because speed alone decides",
+            "Ignore the strain if output increases",
+            "Redesign the method or workstation to maintain acceptable ergonomics",
+            "Remove all rest periods"
+          ],
+          "answer": 2,
+          "explanation": "An improved method must be efficient and physically suitable, not simply faster.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-motion-030",
+          "question": "Which combination is most consistent with motion economy?",
+          "options": [
+            "Long reaching, repeated searching and awkward posture",
+            "Unnecessary holding, random tool locations and crossed movements",
+            "Frequent bending, twisting and avoidable transport",
+            "Convenient tool placement, suitable fixtures and coordinated hand movements"
+          ],
+          "answer": 3,
+          "explanation": "The combination reduces non-value-adding movement and supports effective, safe work.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
