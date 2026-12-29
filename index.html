@@ -78,18 +78,15 @@ h4{font-size:14px;margin:0 0 6px}
 .chapter-title{min-width:0}
 .chapter-title strong{display:block;font-size:16px}
 .chapter-title small{color:var(--muted);font-size:12px}
-.chapter-index{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#f0f3f8;color:#3d506d;font-weight:800;flex:none}
-.chapter-title{min-width:0}
-.chapter-title strong{display:block;font-size:14px}
-.chapter-title small{color:var(--muted);font-size:11px}
-.subtopic-list{border-top:1px solid var(--line);padding:4px 12px 12px}
-.subtopic-item{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:12px 10px;border:0;border-bottom:1px solid #edf0f4;background:transparent;text-align:left;color:var(--ink)}
-.subtopic-item:last-child{border-bottom:0}
-.subtopic-item:hover{background:#f8faff}
-.subtopic-main{min-width:0}
-.subtopic-name{display:block;font-weight:650;font-size:13px}
-.subtopic-meta{display:block;color:var(--muted);font-size:11px;margin-top:3px}
-.subtopic-cta{color:var(--blue);font-size:12px;font-weight:700;white-space:nowrap}
+.subtopic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;padding:16px}
+.subtopic-card{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:15px;min-width:0;min-height:142px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface,#fff);color:var(--ink);text-align:left;cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .15s}
+.subtopic-card:hover{border-color:#b8c8fa;box-shadow:0 4px 14px rgba(34,64,120,.08);transform:translateY(-1px)}
+.subtopic-card:focus-visible{outline:3px solid rgba(49,94,232,.3);outline-offset:2px}
+.subtopic-name{display:block;font-size:14px;font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+.subtopic-meta{display:block;color:var(--muted);font-size:12px;margin-top:8px}
+.subtopic-card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:10px;border-top:1px solid #edf0f4}
+.subtopic-cta{color:var(--blue);font-size:13px;font-weight:750;white-space:nowrap}
+@media(max-width:620px){.chapter-heading{padding:14px}.subtopic-grid{grid-template-columns:minmax(0,1fr);gap:10px;padding:12px}.subtopic-card{min-height:0;padding:14px;gap:12px}.subtopic-name{font-size:14px}.subtopic-card-foot{padding-top:9px}}
 .content-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:15px;align-items:start}
 .content-stack{display:grid;gap:15px}
 .panel-heading{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -549,33 +546,35 @@ function renderUnit(){
     subcount.textContent = chapter.subtopics.length + " individual subtopics";
     titleWrap.append(title,subcount);
     summary.append(index,titleWrap);
-    const list = document.createElement("div");
-    list.className = "subtopic-list";
+    const grid = document.createElement("div");
+    grid.className = "subtopic-grid";
     chapter.subtopics.forEach(function(topic,topicIndex){
       const topicProgress = getUnitTopicProgress(topic.id);
       const attempts = topicProgress.attempts || [];
       const best = attempts.length ? Math.max.apply(null,attempts.map(function(attempt){return attempt.percent || 0})) + "% best" : "Not started";
-      const row = document.createElement("button");
-      row.type = "button";
-      row.className = "subtopic-item";
-      row.dataset.searchText = (chapter.name + " " + topic.name).toLocaleLowerCase();
-      const main = document.createElement("span");
-      main.className = "subtopic-main";
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "subtopic-card";
+      card.dataset.searchText = (chapter.name + " " + topic.name).toLocaleLowerCase();
+      const contentWrap = document.createElement("span");
       const name = document.createElement("span");
       name.className = "subtopic-name";
       name.textContent = (chapterIndex + 1) + "." + (topicIndex + 1) + "  " + topic.name;
       const meta = document.createElement("span");
       meta.className = "subtopic-meta";
       meta.textContent = attempts.length + " attempts · " + best;
-      main.append(name,meta);
+      contentWrap.append(name,meta);
+      const foot = document.createElement("span");
+      foot.className = "subtopic-card-foot";
       const cta = document.createElement("span");
       cta.className = "subtopic-cta";
       cta.textContent = "Open Test →";
-      row.append(main,cta);
-      row.addEventListener("click",function(){openSubtopic(chapter,topic)});
-      list.append(row);
+      foot.append(cta);
+      card.append(contentWrap,foot);
+      card.addEventListener("click",function(){openSubtopic(chapter,topic)});
+      grid.append(card);
     });
-    details.append(summary,list);
+    details.append(summary,grid);
     host.append(details);
   });
   $("topicSearch").value = "";
@@ -587,7 +586,7 @@ function filterTopics(){
   Array.from($("chapterList").children).forEach(function(details){
     const chapterMatches = !query || (details.dataset.chapterName || "").includes(query);
     let chapterVisible = 0;
-    details.querySelectorAll(".subtopic-item").forEach(function(row){
+    details.querySelectorAll(".subtopic-card").forEach(function(row){
       const matches = chapterMatches || (row.dataset.searchText || "").includes(query);
       row.hidden = !matches;
       if(matches)chapterVisible++;
