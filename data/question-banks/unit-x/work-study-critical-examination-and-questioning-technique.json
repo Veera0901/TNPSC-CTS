@@ -23,15 +23,15 @@
         },
         {
           "id": "ws-question-002",
-          "question": "Which four primary aspects are commonly questioned during critical examination?",
+          "question": "Which five aspects are examined in the primary questioning stage?",
           "options": [
-            "Purpose, person, rating and allowance",
-            "Place, time, cost and performance",
-            "Method, measurement, inspection and storage",
-            "Purpose, place, sequence and means"
+            "Purpose, place, sequence, means and allowance",
+            "Purpose, place, work content, person and measurement",
+            "Purpose, place, sequence, rating and performance",
+            "Purpose, place, sequence, person and means"
           ],
           "answer": 3,
-          "explanation": "These categories ask why an activity is done, where, when and how.",
+          "explanation": "The five aspects are purpose, place, sequence, person and means. They establish why, where, when, by whom and how each activity is performed.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -244,15 +244,15 @@
         },
         {
           "id": "ws-question-019",
-          "question": "Which of the following is the correct order of the primary question categories?",
+          "question": "Which is the correct order of the five primary question categories?",
           "options": [
-            "Purpose, sequence, place and means",
-            "Purpose, place, sequence and means",
-            "Place, purpose, means and sequence",
-            "Purpose, place, means and person"
+            "Purpose, sequence, place, person and means",
+            "Purpose, place, sequence, person and means",
+            "Place, purpose, person, means and sequence",
+            "Purpose, place, means, sequence and person"
           ],
           "answer": 1,
-          "explanation": "The four primary categories are purpose, place, sequence and means.",
+          "explanation": "The ILO sequence is purpose, place, sequence, person and means. These five aspects are systematically questioned before alternatives are developed.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
