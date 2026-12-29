@@ -95,7 +95,7 @@
             "₹24,000"
           ],
           "answer": 3,
-          "explanation": "600×₹40=₹24,000.",
+          "explanation": "Annual consumption value = annual usage × unit price = 600×₹40 = ₹24,000.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -186,7 +186,7 @@
             "₹60,000"
           ],
           "answer": 0,
-          "explanation": "300×₹150=₹45,000.",
+          "explanation": "Annual consumption value = 300×₹150 = ₹45,000 for the stated annual usage.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -329,7 +329,7 @@
             "₹25,000"
           ],
           "answer": 2,
-          "explanation": "800×₹25=₹20,000.",
+          "explanation": "Annual consumption value = annual quantity × unit cost = 800×₹25 = ₹20,000.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
