@@ -1,0 +1,93 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-foundations",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 8,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "transportation-foundations-tm-ransportation-001",
+          "question": "In a transportation model, supply at a source denotes what?",
+          "options": [
+            "Unit cost on every route",
+            "Number of routes leaving the source",
+            "Quantity available for shipment from that source",
+            "Demand required at every destination"
+          ],
+          "answer": 0,
+          "explanation": "Supply is the quantity available at an origin for allocation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "transportation-foundations-tm-ransportation-002",
+          "question": "What does cᵢⱼ represent?",
+          "options": [
+            "Shipment quantity from i to j",
+            "Unit cost from source i to destination j",
+            "Total supply at source i",
+            "Unused capacity at destination j"
+          ],
+          "answer": 1,
+          "explanation": "cᵢⱼ is the per-unit transportation cost on route i–j.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "transportation-foundations-tm-ransportation-003",
+          "question": "How many shipment variables are defined for m sources and n destinations?",
+          "options": [
+            "2(m+n)",
+            "m+n",
+            "m×n",
+            "m−n"
+          ],
+          "answer": 2,
+          "explanation": "One variable is defined for each source-destination cell, giving mn variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "transportation-foundations-tm-alancedandu-001",
+          "question": "A transportation problem is balanced when:",
+          "options": [
+            "Number of sources equals destinations",
+            "Total supply equals total demand",
+            "All supplies are equal",
+            "All route costs are equal"
+          ],
+          "answer": 3,
+          "explanation": "Balance requires equality of total supply and total demand.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "transportation-foundations-tm-alancedandu-002",
+          "question": "If total supply exceeds total demand, what is added?",
+          "options": [
+            "Dummy destination",
+            "Dummy source",
+            "Artificial demand at each destination",
+            "A new real source"
+          ],
+          "answer": 0,
+          "explanation": "A dummy destination absorbs excess supply.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "transportation-foundations-tm-alancedandu-003",
+          "question": "If total demand exceeds total supply, what is added?",
+          "options": [
+            "Extra real destination",
+            "A slack variable to each route",
+            "Dummy destination",
+            "Dummy source"
+          ],
+          "answer": 1,
+          "explanation": "A dummy source represents the supply shortfall.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
