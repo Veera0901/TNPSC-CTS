@@ -12,12 +12,12 @@
           "id": "ws-multi-001",
           "question": "What is the defining feature of a multiple activity chart?",
           "options": [
-            "It records only principal operations and inspections",
-            "It shows only a material path",
-            "It records only the hands of one operator",
-            "It records activities of two or more subjects against a common time scale"
+            "It records the detailed motions of one operator's two hands",
+            "It records activities of two or more subjects against a common time scale",
+            "It records the main operations and inspections of a product",
+            "It traces the movement route of one material through a plant"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "A multiple activity chart shows time relationships of several workers or machines on one scale.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-multi-002",
           "question": "Which subjects may be represented on a multiple activity chart?",
           "options": [
-            "Only finished products",
-            "Workers, machines or combinations of workers and equipment",
-            "Only managers",
-            "Only material stores"
+            "Only the operations and inspections of a product",
+            "Only the movement of materials between stores",
+            "Only the hand motions of a single operator",
+            "Workers, machines or combinations of workers and equipment"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "The chart can record relevant combinations of workers, machines or equipment.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -39,9 +39,9 @@
           "question": "What is the main objective of a multiple activity chart?",
           "options": [
             "Identify idle periods and improve coordination among subjects",
-            "Calculate product dimensions",
-            "Record only inspection standards",
-            "Determine market share"
+            "Establish the performance rating of each individual worker",
+            "Record the distance travelled by each material item",
+            "Determine the standard time of a single work element"
           ],
           "answer": 0,
           "explanation": "The chart makes working and idle periods of several subjects visible for balancing.",
@@ -52,9 +52,9 @@
           "question": "Which chart is a common specialised application of the multiple activity chart?",
           "options": [
             "Operation process chart",
-            "String diagram",
+            "Travel chart",
             "Man-machine chart",
-            "Travel chart"
+            "Two-handed process chart"
           ],
           "answer": 2,
           "explanation": "The man-machine chart is a multiple activity chart showing operators and machines.",
@@ -65,9 +65,9 @@
           "question": "Why is a common time scale essential?",
           "options": [
             "It reveals simultaneous activities and where idle gaps occur",
-            "It compares worker salaries",
-            "It makes activity duration unnecessary",
-            "It records store locations"
+            "It shows the sequence of product operations without reference to time",
+            "It measures the distance between workstations",
+            "It identifies the wage cost of each activity"
           ],
           "answer": 0,
           "explanation": "A shared scale aligns subjects' activities and shows overlaps and waiting.",
@@ -77,10 +77,10 @@
           "id": "ws-multi-006",
           "question": "A chart records one operator and three machines. What can it help determine?",
           "options": [
-            "The machines' resale values",
-            "Annual demand forecast",
-            "Whether the operator's time can be allocated to service the machines efficiently",
-            "The operator's personal preferences"
+            "Whether the machines should be assigned to different departments",
+            "Whether the product's inspection frequency should be changed",
+            "Whether operator time can be allocated to service the machines without conflict",
+            "Whether the machines have identical purchase prices"
           ],
           "answer": 2,
           "explanation": "It helps assess work allocation and whether service cycles conflict or leave idle time.",
@@ -90,9 +90,9 @@
           "id": "ws-multi-007",
           "question": "In a multiple activity chart, an idle block for a machine means:",
           "options": [
-            "The machine is performing two operations simultaneously",
-            "The machine is stored permanently",
-            "The machine is under inspection in every case",
+            "The machine is performing an operation and an inspection simultaneously",
+            "The machine is being held in controlled storage",
+            "The machine is performing automatic work while the operator is idle",
             "The machine is not performing productive work during that interval"
           ],
           "answer": 3,
@@ -103,10 +103,10 @@
           "id": "ws-multi-008",
           "question": "A chart shows two workers waiting while a single machine completes an operation. Which opportunity should be examined?",
           "options": [
-            "Whether both workers should wait longer",
+            "Whether both workers should remain idle until the machine stops",
             "Whether tasks can be reassigned or performed in parallel safely",
-            "Whether machine speed should be reduced without analysis",
-            "Whether the machine should be removed"
+            "Whether the machine should be slowed to match the workers' pace",
+            "Whether all tasks should be assigned to the same worker"
           ],
           "answer": 1,
           "explanation": "The chart exposes idle labour and prompts review of task allocation and sequence.",
@@ -116,10 +116,10 @@
           "id": "ws-multi-009",
           "question": "Which is a suitable application of a multiple activity chart?",
           "options": [
-            "Tracing a single trolley on a floor plan",
+            "Tracing a single material route on a scale layout",
             "Analysing a team of workers feeding a shared machine",
-            "Recording only assembly stages",
-            "Calculating a learning percentage"
+            "Recording the detailed movements of both hands at a bench",
+            "Listing the major operations and inspections of a product"
           ],
           "answer": 1,
           "explanation": "A team-and-machine arrangement is a classic case for a shared time-scale activity chart.",
@@ -129,9 +129,9 @@
           "id": "ws-multi-010",
           "question": "A multiple activity chart is most useful when the analyst needs to study:",
           "options": [
-            "Only the quality of one finished product",
-            "Only the market price of output",
-            "Only monthly attendance",
+            "The physical path followed by one operator",
+            "The sequence of product inspections only",
+            "The detailed movement of material through stores",
             "Interdependence and timing among several subjects"
           ],
           "answer": 3,
@@ -142,10 +142,10 @@
           "id": "ws-multi-011",
           "question": "Which statement about a multiple activity chart is correct?",
           "options": [
-            "It cannot record idle periods",
-            "It is limited to one subject",
+            "It records only the total time taken by the complete team",
+            "It is designed for a single subject and cannot show simultaneous activity",
             "It can show whether worker and machine idle periods occur at the same or different times",
-            "It always uses random observations"
+            "It excludes idle periods from the activity record"
           ],
           "answer": 2,
           "explanation": "Activities and idle periods are aligned on one time scale for comparison.",
@@ -156,9 +156,9 @@
           "question": "A group chart shows one worker busy while two workers wait for a shared component. What should be examined?",
           "options": [
             "Task allocation and supply of the shared component",
-            "The workers' age distribution only",
-            "Building depreciation",
-            "Advertising budget"
+            "The wage grade and service length of the operators",
+            "The product's selling price and market demand",
+            "The machine's annual depreciation and replacement cost"
           ],
           "answer": 0,
           "explanation": "The chart can reveal unbalanced work allocation or a supply constraint that causes waiting.",
@@ -168,10 +168,10 @@
           "id": "ws-multi-013",
           "question": "How does a multiple activity chart differ from a two-handed process chart?",
           "options": [
-            "It records only material storage",
-            "It is used only for random sampling",
-            "It compares several subjects such as workers and machines; a two-handed chart focuses on both hands of one operator",
-            "It cannot show a time scale"
+            "It records material routes; a two-handed chart records product quality",
+            "It records only machine idle time; a two-handed chart records only operator work",
+            "It compares several subjects such as workers and machines; a two-handed chart focuses on one operator's hands",
+            "It uses random observations; a two-handed chart uses no time scale"
           ],
           "answer": 2,
           "explanation": "A multiple activity chart has broader scope; the two-handed chart is specialised to hand activities.",
@@ -182,9 +182,9 @@
           "question": "What does balancing activities in a multiple activity chart aim to achieve?",
           "options": [
             "Better distribution of work and less avoidable idle time",
-            "Identical activity for every subject at all times",
-            "Maximum waiting for each worker",
-            "Elimination of all necessary machine service"
+            "Identical activity for every subject throughout the cycle",
+            "Maximum utilisation of one subject regardless of the others",
+            "Elimination of all necessary machine service periods"
           ],
           "answer": 0,
           "explanation": "Balancing improves coordination and uses available time more effectively.",
@@ -194,10 +194,10 @@
           "id": "ws-multi-015",
           "question": "If a machine cycle is fixed but a worker has idle time during automatic running, what can the chart help evaluate?",
           "options": [
-            "Whether the machine's cycle can be ignored",
+            "Whether the worker should increase the machine's automatic running time",
             "Whether the worker can safely perform another task during that period",
-            "Whether the worker should stop recording time",
-            "Whether output quality can be disregarded"
+            "Whether the machine should be stopped during all operator idle periods",
+            "Whether the worker can be assigned an unrelated task without checking timing"
           ],
           "answer": 1,
           "explanation": "The scale identifies unoccupied intervals that may be used for compatible work.",
@@ -207,10 +207,10 @@
           "id": "ws-multi-016",
           "question": "A multiple activity chart is prepared for a crew operating a machine. Why should the analyst study the original method first?",
           "options": [
-            "To avoid recording the current method",
-            "To ensure every worker has identical idle time",
-            "To calculate wages without observation",
-            "To establish actual task durations and dependencies before proposing a new allocation"
+            "The annual output target before recording any activities",
+            "The product's standard cost without observing the process",
+            "The operators' performance ratings before defining the job",
+            "Actual task durations and dependencies before proposing a new allocation"
           ],
           "answer": 3,
           "explanation": "Accurate observations are needed to understand timing, dependencies and possible conflicts.",
@@ -221,9 +221,9 @@
           "question": "A worker is assigned to service two machines whose service tasks occur at exactly the same time. What does the chart reveal?",
           "options": [
             "A scheduling conflict in the proposed arrangement",
-            "Perfect balance automatically",
-            "A quality improvement",
-            "A reduction in basic work content"
+            "A balanced allocation of worker time",
+            "An unavoidable delay in the machine cycle",
+            "A reduction in the number of process operations"
           ],
           "answer": 0,
           "explanation": "Simultaneous demands on one operator are a conflict to resolve by rescheduling or staffing.",
@@ -233,10 +233,10 @@
           "id": "ws-multi-018",
           "question": "Which measure can be estimated from a multiple activity chart?",
           "options": [
-            "The market value of each product",
-            "The probability of a defect without data",
+            "The total number of products sold during the period",
+            "The material distance travelled between departments",
             "The proportion of cycle time each subject spends working or idle",
-            "The annual cost of land"
+            "The performance rating of each operator"
           ],
           "answer": 2,
           "explanation": "The chart can be used to calculate working and idle fractions for each subject.",
@@ -248,8 +248,8 @@
           "options": [
             "40%",
             "60%",
-            "6%",
-            "100%"
+            "50%",
+            "70%"
           ],
           "answer": 1,
           "explanation": "Worker utilisation = 6 ÷ 10 × 100 = 60%.",
@@ -260,8 +260,8 @@
           "question": "A machine operates for 8 minutes and is idle for 2 minutes in a 10-minute cycle. What is its utilisation?",
           "options": [
             "20%",
-            "10%",
-            "100%",
+            "70%",
+            "90%",
             "80%"
           ],
           "answer": 3,
@@ -272,10 +272,10 @@
           "id": "ws-multi-021",
           "question": "What is the main benefit of plotting worker and machine times in parallel rows?",
           "options": [
-            "Remove all numerical time data",
-            "Display only machine costs",
-            "Determine product selling price",
-            "Identify simultaneous activity, waiting and opportunities for rearrangement"
+            "It replaces the need to record start and finish times",
+            "It records the sequence of product operations without showing idle time",
+            "It compares wages and output across departments",
+            "It reveals simultaneous activity, waiting and opportunities for rearrangement"
           ],
           "answer": 3,
           "explanation": "Parallel rows make relationships among subjects' activities visible.",
@@ -285,10 +285,10 @@
           "id": "ws-multi-022",
           "question": "Which is not a normal purpose of a multiple activity chart?",
           "options": [
-            "Studying team coordination",
-            "Analysing worker-machine idle time",
+            "Studying team coordination and workload balance",
+            "Analysing worker-machine idle periods",
             "Determining the chemical composition of a workpiece",
-            "Comparing work allocations"
+            "Comparing alternative work allocations"
           ],
           "answer": 2,
           "explanation": "A multiple activity chart is a method-study time chart, not a material-analysis technique.",
@@ -298,10 +298,10 @@
           "id": "ws-multi-023",
           "question": "A group of three operators shares a machine. The machine is busy but two operators are idle for most of the cycle. What should be considered?",
           "options": [
-            "Whether staffing and task allocation can be changed while preserving safe operation",
-            "Whether more operators should be added",
-            "Whether the machine should be stopped during productive work",
-            "Whether waiting time should be hidden"
+            "Whether staffing and task allocation can be adjusted while maintaining safe operation",
+            "Whether more operators should be added to increase machine idle time",
+            "Whether the machine should be stopped whenever one operator is idle",
+            "Whether the idle periods should be excluded from the chart"
           ],
           "answer": 0,
           "explanation": "The chart may indicate overstaffing or a chance to reallocate support tasks, but the process must be assessed.",
@@ -311,10 +311,10 @@
           "id": "ws-multi-024",
           "question": "Why is a multiple activity chart often prepared for one complete cycle or a representative period?",
           "options": [
-            "To record only the first operation",
-            "To capture recurring timing and interrelationship of subjects",
-            "To avoid comparing work and idle time",
-            "To eliminate the time scale"
+            "To record only the first activity performed by each subject",
+            "To capture recurring timing and interrelationships among the subjects",
+            "To avoid comparing working and idle periods",
+            "To eliminate the need for a common time scale"
           ],
           "answer": 1,
           "explanation": "A representative cycle provides a comparable basis for analysing subject activities.",
@@ -337,10 +337,10 @@
           "id": "ws-multi-026",
           "question": "A proposed method reduces one worker's idle time but increases machine idle time. What is the correct approach?",
           "options": [
-            "Adopt it because worker utilisation alone decides",
+            "Adopt the method based only on the operator's utilisation",
             "Evaluate the overall system rather than optimising one subject alone",
-            "Ignore machine idle time",
-            "Remove the common time scale"
+            "Ignore machine idle time because the worker's idle time is lower",
+            "Remove the time scale and compare total output only"
           ],
           "answer": 1,
           "explanation": "The best arrangement considers the performance of the whole worker-machine system.",
@@ -350,10 +350,10 @@
           "id": "ws-multi-027",
           "question": "What is the main reason to record idle periods explicitly?",
           "options": [
-            "They are never useful in method study",
-            "They prove the worker is at fault",
-            "They replace active-task records",
-            "They may reveal lost capacity or an opportunity for better coordination"
+            "They prove that the worker is responsible for every delay",
+            "They replace the need to record active tasks",
+            "They always represent avoidable time that can be eliminated",
+            "They may reveal lost capacity or opportunities for better coordination"
           ],
           "answer": 3,
           "explanation": "Idle periods may indicate constraints, poor sequencing or opportunities for task reassignment.",
@@ -363,10 +363,10 @@
           "id": "ws-multi-028",
           "question": "Which best describes the difference between a flow process chart and a multiple activity chart?",
           "options": [
-            "A flow process chart records event sequence; a multiple activity chart compares several subjects on a time scale",
-            "Both are identical charts with different names",
-            "A multiple activity chart records only transport distances",
-            "A flow process chart records only worker idle time"
+            "A flow process chart records event sequence; a multiple activity chart compares subjects on a time scale",
+            "A flow process chart records subject utilisation; a multiple activity chart records only product operations",
+            "Both charts record the same events and differ only in page layout",
+            "A multiple activity chart records travel distances; a flow process chart records worker ratings"
           ],
           "answer": 0,
           "explanation": "They answer different questions: event sequence versus time relationships among subjects.",
@@ -376,10 +376,10 @@
           "id": "ws-multi-029",
           "question": "A team of workers performs dependent tasks one after another. Which information is especially important for drawing the chart?",
           "options": [
-            "Only the team's wage cost",
+            "Only the total number of workers in the group",
             "The start and finish times of each subject's activities",
-            "The colour of each uniform",
-            "The final product's selling price"
+            "The product's selling price and material cost",
+            "The machine's rated power and serial number"
           ],
           "answer": 1,
           "explanation": "A common time scale requires activity start and finish points for each subject.",
@@ -389,10 +389,10 @@
           "id": "ws-multi-030",
           "question": "Which statement best summarises multiple activity chart analysis?",
           "options": [
-            "It records only product dimensions",
-            "It establishes standard time by itself",
-            "It helps coordinate people and equipment by revealing simultaneous work and idle periods",
-            "It automatically removes every delay"
+            "It records detailed product specifications for quality inspection",
+            "It establishes standard time by adding allowances to observed time",
+            "It coordinates people and equipment by revealing simultaneous work and idle periods",
+            "It records the route of each material item through the plant"
           ],
           "answer": 2,
           "explanation": "The chart identifies timing relationships and opportunities; improvement still requires analysis and evaluation.",
