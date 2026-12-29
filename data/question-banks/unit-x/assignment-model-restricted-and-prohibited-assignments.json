@@ -12,12 +12,12 @@
           "id": "am-restrictedandpro-001",
           "question": "A prohibited pairing in a minimisation assignment matrix is often represented by:",
           "options": [
-            "A sufficiently large M cost",
-            "Zero cost",
             "The row minimum",
-            "The column average"
+            "The column average",
+            "A sufficiently large M cost",
+            "Zero cost"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "A large penalty discourages a forbidden pairing.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "am-restrictedandpro-002",
           "question": "A fixed agent-job assignment can be handled by:",
           "options": [
+            "Adding a dummy row for each agent",
             "Fixing the pairing and removing its row and column from the residual problem",
             "Doubling its cost",
-            "Ignoring the fixed pairing",
-            "Adding a dummy row for each agent"
+            "Ignoring the fixed pairing"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Once fixed, that agent and job are removed from the remaining assignment choices.",
           "source": "Original practice question; not a verified previous-year question."
         },
