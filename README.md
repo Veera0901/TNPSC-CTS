@@ -82,9 +82,9 @@ Example:
 - Incorrect-response review and detailed saved attempt history.
 - Progress and attempt snapshots saved locally in the browser using `localStorage`, scoped by both unit ID and subtopic ID. Existing Unit X progress stored under the earlier key format is read and migrated when a new attempt is saved.
 - Unit registry currently contains Unit X only.
-- Work Study subtopic 1.1 has one original 30-question practice set with explanations. It is explicitly not labelled as a PYQ.
-- Work Study subtopic 1.2 (Productivity, work content and productivity improvement) now has one original 30-question practice set with explanations. It is explicitly not labelled as a PYQ.
-- Other subtopic question banks are not yet populated. Empty states are intentional; the platform does not generate or mislabel questions as verified PYQs.
+- All **24 Work Study subtopics in Chapter 1** now have one independent original 30-question Practice Set 1, for a total of **720 questions**. Every set includes four-option MCQs and explanations, and is stored in its own subtopic bank.
+- These 720 questions are original practice questions, not verified previous-year questions. The `pyq_sets` collection remains separate and empty for these subtopics until verified PYQs are added.
+- Question banks in the other Unit X chapters are not yet populated. Their empty states are intentional; the platform does not generate or mislabel questions as verified PYQs.
 - Unit mock tests are not shown until a curated, working unit mock flow is available.
 
 ## GitHub Pages
