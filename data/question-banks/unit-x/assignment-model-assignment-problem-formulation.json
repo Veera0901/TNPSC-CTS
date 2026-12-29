@@ -12,12 +12,12 @@
           "id": "am-assignmentproblem-001",
           "question": "The classical assignment problem matches:",
           "options": [
-            "Each agent to one job and each job to one agent",
-            "Each agent to every job",
             "One source to multiple destinations in divisible quantities",
-            "Each job to two agents"
+            "Each job to two agents",
+            "Each agent to one job and each job to one agent",
+            "Each agent to every job"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "The classical assignment model is a one-to-one matching problem.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "am-assignmentproblem-002",
           "question": "In an assignment model, xᵢⱼ is usually:",
           "options": [
+            "A continuous shipment quantity",
             "A binary variable indicating whether agent i gets job j",
             "The total cost of job j",
-            "The supply of agent i",
-            "A continuous shipment quantity"
+            "The supply of agent i"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "xᵢⱼ equals one if the pairing is selected and zero otherwise.",
           "source": "Original practice question; not a verified previous-year question."
         },
