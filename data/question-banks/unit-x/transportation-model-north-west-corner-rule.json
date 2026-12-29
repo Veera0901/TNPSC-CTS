@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-north-west-corner-rule",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-orthwestcor-001",
+          "question": "Where does the North-West Corner Rule begin?",
+          "options": [
+            "Lowest-cost cell",
+            "Top-left cell",
+            "Largest-supply row",
+            "Largest-demand column"
+          ],
+          "answer": 1,
+          "explanation": "It starts at the top-left cell and does not use route costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-orthwestcor-002",
+          "question": "After allocation, what determines the next move?",
+          "options": [
+            "Lowest remaining route cost",
+            "Which row or column has been satisfied",
+            "Largest remaining demand only",
+            "Highest penalty"
+          ],
+          "answer": 1,
+          "explanation": "Cross out an exhausted row or column and move to the next eligible cell.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-orthwestcor-003",
+          "question": "Which is a limitation of the North-West Corner Rule?",
+          "options": [
+            "It ignores transportation costs",
+            "It cannot balance a table",
+            "It requires a square matrix",
+            "It always gives an infeasible allocation"
+          ],
+          "answer": 0,
+          "explanation": "Because costs are ignored, the initial solution may be expensive.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
