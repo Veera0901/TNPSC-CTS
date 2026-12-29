@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "operations-research",
+  "subtopic_id": "operations-research-big-m-method",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "or-bigm-001",
+          "question": "The Big-M method is used in LP when:",
+          "options": [
+            "Artificial variables are needed to obtain an initial basis",
+            "All constraints are simple ≤ constraints with slack basis",
+            "There are no constraints",
+            "The objective is nonlinear"
+          ],
+          "answer": 0,
+          "explanation": "Big-M introduces artificial variables and penalises them in the objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-002",
+          "question": "In a maximisation problem, an artificial variable is assigned an objective coefficient:",
+          "options": [
+            "A large positive reward +M",
+            "Zero in every case",
+            "A large negative penalty −M",
+            "The RHS value"
+          ],
+          "answer": 2,
+          "explanation": "The penalty discourages artificial variables from remaining positive in a maximisation solution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-003",
+          "question": "In a minimisation problem, the Big-M penalty for an artificial variable is commonly:",
+          "options": [
+            "A large negative reward −M",
+            "A large positive cost +M",
+            "Zero",
+            "The objective coefficient of a slack variable"
+          ],
+          "answer": 1,
+          "explanation": "A large positive cost penalises artificial variables in minimisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-004",
+          "question": "The purpose of the large M penalty is to:",
+          "options": [
+            "Increase artificial variable values",
+            "Remove all original constraints",
+            "Change a linear model into a nonlinear one",
+            "Force artificial variables out of the final feasible solution when possible"
+          ],
+          "answer": 3,
+          "explanation": "The penalty makes positive artificial variables unattractive in the objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-005",
+          "question": "An artificial variable is introduced for:",
+          "options": [
+            "Every ≤ constraint with non-negative RHS",
+            "Every non-negativity restriction",
+            "An equality or ≥ constraint when no natural initial basic variable is available",
+            "The objective function"
+          ],
+          "answer": 2,
+          "explanation": "Equality and ≥ constraints may require artificial variables to start simplex.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-006",
+          "question": "For x+y≥8, the standard equation with surplus and artificial variables is:",
+          "options": [
+            "x+y−s+a=8",
+            "x+y+s=8",
+            "x+y+a=0",
+            "x+y−a=8 with no surplus"
+          ],
+          "answer": 0,
+          "explanation": "Subtract surplus s and add artificial a to form an initial equality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-007",
+          "question": "For x+y=10, the Big-M form may be:",
+          "options": [
+            "x+y+s=10",
+            "x+y−s=10",
+            "x+y−a=0",
+            "x+y+a=10"
+          ],
+          "answer": 3,
+          "explanation": "An artificial variable is added to provide an initial basis.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-008",
+          "question": "In a maximisation Big-M model, the objective may be written as:",
+          "options": [
+            "Maximise Z=original profit+M(sum of artificial variables)",
+            "Maximise Z=original profit−M(sum of artificial variables)",
+            "Minimise Z=M only",
+            "Maximise Z=slack variables only"
+          ],
+          "answer": 1,
+          "explanation": "Artificial variables receive a large negative penalty in a maximisation objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-009",
+          "question": "If an artificial variable remains positive in the final solution, the original LP is generally:",
+          "options": [
+            "Infeasible",
+            "Optimal and feasible",
+            "Unbounded in every case",
+            "Degenerate only"
+          ],
+          "answer": 0,
+          "explanation": "A positive artificial variable at the final optimum indicates the original constraints cannot be satisfied without it.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-010",
+          "question": "A large M should be treated as:",
+          "options": [
+            "A measured resource quantity",
+            "A variable to be maximised",
+            "A symbolic penalty sufficiently large relative to original objective coefficients",
+            "A slack variable"
+          ],
+          "answer": 2,
+          "explanation": "M represents a sufficiently large penalty; it is not a physical resource.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-011",
+          "question": "Which is a disadvantage of the Big-M method?",
+          "options": [
+            "It cannot handle equality constraints",
+            "Very large coefficients can create numerical difficulties",
+            "It removes the objective function",
+            "It does not use simplex iterations"
+          ],
+          "answer": 1,
+          "explanation": "Large M values can cause poor numerical conditioning and rounding problems.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-012",
+          "question": "The Big-M method is an alternative to:",
+          "options": [
+            "Graphical method for two-variable LP only",
+            "Transportation method only",
+            "Queueing theory",
+            "Two-phase method for handling artificial variables"
+          ],
+          "answer": 3,
+          "explanation": "Both Big-M and two-phase approaches handle artificial variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-013",
+          "question": "When a ≥ constraint is multiplied by −1, its direction becomes:",
+          "options": [
+            "≥",
+            "≤",
+            "=",
+            "Unchanged"
+          ],
+          "answer": 1,
+          "explanation": "Multiplication by a negative number reverses the inequality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-014",
+          "question": "For a minimisation LP, assigning +M to an artificial variable means:",
+          "options": [
+            "Its presence increases the objective and is penalised",
+            "Its presence improves the objective",
+            "It is forced to be one",
+            "It becomes a slack variable"
+          ],
+          "answer": 0,
+          "explanation": "A large positive cost discourages artificial variables in minimisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-015",
+          "question": "Which variables are not original decision quantities?",
+          "options": [
+            "Production variables",
+            "Shipment variables",
+            "Artificial variables",
+            "Investment variables"
+          ],
+          "answer": 2,
+          "explanation": "Artificial variables are computational devices, not physical decisions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-016",
+          "question": "At an optimum, an artificial variable equal to zero indicates:",
+          "options": [
+            "The model is automatically unbounded",
+            "The objective is necessarily zero",
+            "Every constraint is redundant",
+            "It has been removed from the realised solution, but original feasibility must still be checked"
+          ],
+          "answer": 3,
+          "explanation": "Zero artificial variables allow the original constraints to be satisfied, subject to full feasibility checks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-017",
+          "question": "The penalty M must be chosen so that:",
+          "options": [
+            "It dominates possible gains from retaining artificial variables",
+            "It equals every RHS value",
+            "It is smaller than all objective coefficients",
+            "It changes the units of all variables"
+          ],
+          "answer": 0,
+          "explanation": "The penalty must be sufficiently large to discourage artificial variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-018",
+          "question": "Why can choosing an arbitrary finite small M be incorrect?",
+          "options": [
+            "It always makes the model infeasible",
+            "It may allow an artificial variable to remain because its penalty is not strong enough",
+            "It eliminates the need for a basis",
+            "It reverses all inequalities"
+          ],
+          "answer": 1,
+          "explanation": "An insufficient penalty may fail to enforce the intended artificial-variable exclusion.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-019",
+          "question": "A ≥ constraint usually requires:",
+          "options": [
+            "A slack variable only",
+            "No transformation",
+            "A binary variable",
+            "A surplus variable and an artificial variable for an initial basis"
+          ],
+          "answer": 3,
+          "explanation": "The surplus converts the inequality to equality; the artificial variable supplies an initial basis.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-020",
+          "question": "A = constraint usually requires:",
+          "options": [
+            "A surplus variable only",
+            "A slack variable only",
+            "An artificial variable if no natural basis column is available",
+            "A free variable"
+          ],
+          "answer": 2,
+          "explanation": "An equality does not create a slack column, so an artificial variable may be needed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-021",
+          "question": "Which statement about artificial variables is correct?",
+          "options": [
+            "They represent actual production quantities",
+            "They must be zero in a feasible solution to the original problem",
+            "They are always retained at optimum",
+            "They are identical to slack variables"
+          ],
+          "answer": 1,
+          "explanation": "Artificial variables are introduced for computation and should be zero in an original feasible solution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-022",
+          "question": "The Big-M method is applied after:",
+          "options": [
+            "Converting the constraints to an appropriate equality form",
+            "Removing all original variables",
+            "Ignoring the RHS",
+            "Setting every objective coefficient to zero"
+          ],
+          "answer": 0,
+          "explanation": "The model is standardised and artificial variables are added where necessary.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-023",
+          "question": "If M is represented symbolically, objective comparisons prioritise:",
+          "options": [
+            "Maximising artificial variables",
+            "Ignoring original objective coefficients",
+            "Avoiding artificial-variable use before smaller original objective trade-offs",
+            "Changing constraints into probabilities"
+          ],
+          "answer": 2,
+          "explanation": "The large penalty gives artificial variables dominant dispreference.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-024",
+          "question": "Which situation indicates that a Big-M result should be checked carefully?",
+          "options": [
+            "All artificial variables are zero and constraints are satisfied",
+            "All original variables are non-negative",
+            "The objective value is finite",
+            "A positive artificial variable remains at the final solution"
+          ],
+          "answer": 3,
+          "explanation": "A positive artificial variable means the original constraints may be infeasible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-025",
+          "question": "The Big-M method can be applied to:",
+          "options": [
+            "Only nonlinear programming",
+            "Only integer programming",
+            "Linear programming models with artificial-variable requirements",
+            "Only shortest-path problems"
+          ],
+          "answer": 2,
+          "explanation": "Big-M is a simplex-based LP technique.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-026",
+          "question": "Which is the correct penalty sign for artificial variables in a maximisation Big-M model?",
+          "options": [
+            "＋M",
+            "−M",
+            "0",
+            "RHS"
+          ],
+          "answer": 1,
+          "explanation": "Artificial variables are penalised with a large negative coefficient in maximisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-027",
+          "question": "Which is the correct penalty sign for artificial variables in a minimisation Big-M model?",
+          "options": [
+            "+M",
+            "−M",
+            "0",
+            "−RHS"
+          ],
+          "answer": 0,
+          "explanation": "A large positive coefficient penalises artificial variables in minimisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-028",
+          "question": "If all artificial variables are zero but an original constraint is violated after substitution, the solution is:",
+          "options": [
+            "Automatically optimal",
+            "Automatically unbounded",
+            "A valid solution because artificial variables are zero",
+            "Not a valid solution and the calculations or model must be checked"
+          ],
+          "answer": 3,
+          "explanation": "The final values must satisfy every original constraint.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-029",
+          "question": "A major reason to use the two-phase method instead of Big-M is:",
+          "options": [
+            "It avoids all simplex calculations",
+            "It avoids very large artificial-variable penalty coefficients in the objective",
+            "It does not require feasibility",
+            "It solves nonlinear models"
+          ],
+          "answer": 1,
+          "explanation": "Two-phase separates feasibility search from original objective optimisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-bigm-030",
+          "question": "The main role of Big-M is to:",
+          "options": [
+            "Calculate the economic order quantity",
+            "Determine project critical path",
+            "Incorporate artificial variables into simplex with a dominant objective penalty",
+            "Estimate queue waiting time"
+          ],
+          "answer": 2,
+          "explanation": "Big-M uses a large penalty to drive artificial variables out of the solution.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
