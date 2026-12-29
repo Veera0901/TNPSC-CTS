@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-sde-analysis",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-sde-001",
+          "question": "SDE analysis classifies inventory according to:",
+          "options": [
+            "Procurement difficulty and availability",
+            "Annual consumption value",
+            "Unit price",
+            "Issue frequency"
+          ],
+          "answer": 0,
+          "explanation": "SDE groups items by supply difficulty: scarce, difficult and easy to procure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-002",
+          "question": "In SDE analysis, S stands for:",
+          "options": [
+            "Slow-moving",
+            "Safety",
+            "Scarce",
+            "Standard"
+          ],
+          "answer": 2,
+          "explanation": "S denotes scarce items with very limited or difficult sources of supply.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-003",
+          "question": "Which item is most likely to be classified as scarce?",
+          "options": [
+            "A standard fastener stocked by many local suppliers",
+            "A specialised imported alloy with only one approved source",
+            "A common lubricant available from several distributors",
+            "A widely available office consumable"
+          ],
+          "answer": 1,
+          "explanation": "A specialised material with very limited sources is scarce to procure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-004",
+          "question": "An item that is obtainable but requires long procurement effort or special procedures may be:",
+          "options": [
+            "Scarce",
+            "Easy",
+            "Non-moving",
+            "Difficult"
+          ],
+          "answer": 3,
+          "explanation": "Difficult items are available but require significant procurement effort, time or specialised sourcing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-005",
+          "question": "An item readily available from several local suppliers is most likely:",
+          "options": [
+            "Scarce",
+            "Difficult",
+            "Easy",
+            "Vital"
+          ],
+          "answer": 2,
+          "explanation": "Easy items have accessible sources and relatively straightforward procurement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-006",
+          "question": "Which factor is most relevant to SDE classification?",
+          "options": [
+            "Number and reliability of available sources",
+            "Annual usage value",
+            "Unit purchase price",
+            "Frequency of issue"
+          ],
+          "answer": 0,
+          "explanation": "SDE focuses on supply availability and procurement difficulty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-007",
+          "question": "A component has a 9-month import lead time and only one approved overseas manufacturer. This supports which SDE class?",
+          "options": [
+            "Easy",
+            "Fast-moving",
+            "Low-value",
+            "Scarce"
+          ],
+          "answer": 3,
+          "explanation": "Long lead time and a single source indicate scarcity and high procurement difficulty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-008",
+          "question": "Which inventory policy is reasonable for a scarce item with long lead time?",
+          "options": [
+            "Order only after stock reaches zero",
+            "Plan replenishment early and monitor supply risk closely",
+            "Assume same-day availability",
+            "Use the same policy as an easy-to-buy consumable"
+          ],
+          "answer": 1,
+          "explanation": "Scarce items need proactive planning because replacement may take a long time or be uncertain.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-009",
+          "question": "Which statement distinguishes SDE from ABC?",
+          "options": [
+            "SDE measures procurement difficulty; ABC measures annual consumption value",
+            "SDE measures unit price; ABC measures movement",
+            "SDE measures criticality; ABC measures lead time",
+            "Both use annual consumption value"
+          ],
+          "answer": 0,
+          "explanation": "The methods use different classification bases: supply difficulty versus annual usage value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-010",
+          "question": "A material is cheap but subject to export restrictions and long import delays. Under SDE it may be:",
+          "options": [
+            "Easy",
+            "Low-price only",
+            "Scarce or difficult",
+            "Fast-moving by definition"
+          ],
+          "answer": 2,
+          "explanation": "Procurement restrictions and long delays can make a low-cost material difficult or scarce to obtain.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-011",
+          "question": "Which item is most likely to be easy to procure?",
+          "options": [
+            "A proprietary casting with one approved foundry",
+            "A standard commercial bolt available from several nearby suppliers",
+            "A rare earth alloy with import controls",
+            "A custom electronic chip with a long allocation queue"
+          ],
+          "answer": 1,
+          "explanation": "A common bolt with multiple local sources has low procurement difficulty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-012",
+          "question": "SDE analysis is particularly useful for:",
+          "options": [
+            "Determining the annual value of usage",
+            "Setting the standard time for an operation",
+            "Ranking stock by unit price",
+            "Materials planning and supply-risk management"
+          ],
+          "answer": 3,
+          "explanation": "SDE highlights items whose availability and sourcing difficulty can affect continuity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-013",
+          "question": "Which source issue may shift an item from easy to difficult procurement?",
+          "options": [
+            "The item is issued more frequently",
+            "A supplier becomes unavailable and alternatives require qualification",
+            "The unit price is printed in a new format",
+            "The warehouse changes shelf numbering"
+          ],
+          "answer": 1,
+          "explanation": "Loss of a source and the need to qualify alternatives increase procurement effort and difficulty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-014",
+          "question": "Which is a likely consequence of underestimating procurement difficulty?",
+          "options": [
+            "A critical replenishment may not arrive before stock is exhausted",
+            "Carrying cost automatically becomes zero",
+            "Demand becomes constant",
+            "The item moves to A class"
+          ],
+          "answer": 0,
+          "explanation": "Insufficient lead-time planning for difficult items increases the risk of stockout.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-015",
+          "question": "What is the primary distinction between difficult and scarce items?",
+          "options": [
+            "Difficult items have higher unit price in every case",
+            "Scarce items are always slow-moving",
+            "Scarce items have very limited availability; difficult items can be sourced but with significant effort",
+            "There is no distinction"
+          ],
+          "answer": 2,
+          "explanation": "Scarce indicates particularly restricted availability, while difficult items are obtainable but require time or special effort.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-016",
+          "question": "A manufacturer has two qualified suppliers, but both require special tooling and a 6-month lead time. SDE classification is most likely:",
+          "options": [
+            "Easy",
+            "Scarce by default",
+            "Fast-moving",
+            "Difficult"
+          ],
+          "answer": 3,
+          "explanation": "The item is sourceable but involves special requirements and lengthy procurement, consistent with difficult.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-017",
+          "question": "Which data are useful when assigning an SDE class?",
+          "options": [
+            "Supplier base, lead time, import restrictions and source reliability",
+            "Annual consumption value only",
+            "Unit price only",
+            "Last issue date only"
+          ],
+          "answer": 0,
+          "explanation": "Procurement difficulty depends on available sources, delivery time, restrictions and reliability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-018",
+          "question": "Which is not a direct SDE classification factor?",
+          "options": [
+            "Supplier availability",
+            "Annual consumption value",
+            "Procurement lead time",
+            "Import or allocation restrictions"
+          ],
+          "answer": 1,
+          "explanation": "Annual usage value is used in ABC, not SDE.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-019",
+          "question": "A scarce item is also low in annual consumption value. Which statement is correct?",
+          "options": [
+            "It must be A under ABC",
+            "It must be E under VED",
+            "It cannot be classified by two methods",
+            "It may be C under ABC and S under SDE"
+          ],
+          "answer": 3,
+          "explanation": "Different methods can classify the same item independently by value and procurement difficulty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-020",
+          "question": "Why might a company hold buffer stock of a difficult-to-procure item?",
+          "options": [
+            "Its unit price must be low",
+            "Its movement rate is necessarily fast",
+            "Replenishment may take longer or be less predictable",
+            "It has no future requirement"
+          ],
+          "answer": 2,
+          "explanation": "A longer or uncertain supply process can justify earlier ordering or additional protection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-021",
+          "question": "Which action may reduce the SDE risk of a difficult item?",
+          "options": [
+            "Reduce supplier communication",
+            "Qualify an alternative supplier or develop an approved substitute",
+            "Delay specification approval",
+            "Ignore the procurement lead time"
+          ],
+          "answer": 1,
+          "explanation": "Alternative sources or substitutes can reduce dependence and improve replenishment resilience.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-022",
+          "question": "An item is available from several vendors but only after a formal technical qualification. Which aspect should be examined?",
+          "options": [
+            "Whether procurement is difficult despite multiple potential sources",
+            "Whether its unit price is high",
+            "Whether its issue frequency is zero",
+            "Whether it is finished goods"
+          ],
+          "answer": 0,
+          "explanation": "Multiple potential vendors do not automatically make an item easy if qualification and approval create substantial delays.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-023",
+          "question": "Which classification is most directly concerned with geographic or political restrictions on supply?",
+          "options": [
+            "FSN",
+            "HML",
+            "SDE",
+            "ABC"
+          ],
+          "answer": 2,
+          "explanation": "Restrictions affecting source availability and procurement difficulty are considered in SDE.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-024",
+          "question": "An item can be purchased immediately from a local distributor at short notice. It is most likely:",
+          "options": [
+            "Difficult",
+            "Scarce",
+            "Vital",
+            "Easy"
+          ],
+          "answer": 3,
+          "explanation": "Local and readily available supply is the easy category.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-025",
+          "question": "Which SDE class normally requires the strongest procurement contingency planning?",
+          "options": [
+            "Easy",
+            "Low-value",
+            "Scarce",
+            "Fast-moving"
+          ],
+          "answer": 2,
+          "explanation": "Scarce items have the greatest source and availability risk and warrant proactive contingency planning.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-026",
+          "question": "A supplier's lead time increases from 2 weeks to 20 weeks due to allocation limits. What should be reconsidered?",
+          "options": [
+            "Only HML classification",
+            "SDE classification and replenishment policy",
+            "Only the item's physical dimensions",
+            "The annual financial audit date"
+          ],
+          "answer": 1,
+          "explanation": "Longer and constrained supply can change procurement difficulty and the stock policy.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-027",
+          "question": "Which pair correctly matches method and basis?",
+          "options": [
+            "SDE—procurement difficulty; VED—criticality",
+            "SDE—unit price; VED—annual value",
+            "SDE—movement; VED—lead time",
+            "SDE—closing stock value; VED—issue frequency"
+          ],
+          "answer": 0,
+          "explanation": "SDE measures supply difficulty while VED measures criticality of non-availability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-028",
+          "question": "Why is SDE particularly relevant for imported spares?",
+          "options": [
+            "Imported spares are always high in annual usage value",
+            "SDE determines their machine rating",
+            "SDE replaces technical approval",
+            "Customs, allocation, shipping and limited-source risks can lengthen replenishment"
+          ],
+          "answer": 3,
+          "explanation": "Import and source constraints are central to procurement difficulty.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-029",
+          "question": "Which statement about SDE and safety stock is correct?",
+          "options": [
+            "Every scarce item must have the same safety stock",
+            "SDE can inform supply-risk assessment, but the actual buffer also depends on demand, lead-time variability and shortage impact",
+            "Easy items never need a reorder point",
+            "SDE directly calculates EOQ"
+          ],
+          "answer": 1,
+          "explanation": "SDE informs the procurement risk; quantitative stock policy also considers usage, uncertainty and consequences.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-sde-030",
+          "question": "An item is difficult to procure but has an approved local substitute. The planner should:",
+          "options": [
+            "Classify it as easy without checking the substitute",
+            "Ignore the original item's lead time",
+            "Evaluate substitution approval and availability before setting the replenishment policy",
+            "Remove it from the stores records"
+          ],
+          "answer": 2,
+          "explanation": "An acceptable, readily available substitute may reduce the effective supply risk, but its technical approval must be confirmed.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
