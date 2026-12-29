@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-objectives-and-principles-of-material-handling",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-objectives-001",
+          "question": "The primary objective of material handling is to:",
+          "options": [
+            "Move and store materials efficiently and safely",
+            "Maximise the number of handling operations",
+            "Increase work-in-process deliberately",
+            "Replace production planning"
+          ],
+          "answer": 0,
+          "explanation": "Material handling aims at efficient, safe movement and storage with minimum total cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-002",
+          "question": "Which principle recommends minimising unnecessary movement?",
+          "options": [
+            "Maximum travel principle",
+            "Batch delay principle",
+            "Minimum handling principle",
+            "Reverse-flow principle"
+          ],
+          "answer": 2,
+          "explanation": "Unnecessary handling adds cost, time and damage risk; movements should be minimised.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-003",
+          "question": "The unit-load principle recommends:",
+          "options": [
+            "Handling every item separately",
+            "Handling several items together as one load where practical",
+            "Increasing the number of transfers",
+            "Using only manual handling"
+          ],
+          "answer": 1,
+          "explanation": "Unit loads reduce repeated handling by moving grouped items as one load.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-004",
+          "question": "Which principle stresses selecting equipment after studying the material and movement?",
+          "options": [
+            "Random selection principle",
+            "Maximum-distance principle",
+            "Equipment-first principle",
+            "System principle"
+          ],
+          "answer": 3,
+          "explanation": "A systems approach analyses material, route, quantity, space and process before equipment selection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-005",
+          "question": "Material handling cost includes:",
+          "options": [
+            "Only the purchase price of raw material",
+            "Only direct machining time",
+            "Labour, equipment, space, maintenance and damage-related costs",
+            "Only the depreciation of buildings"
+          ],
+          "answer": 2,
+          "explanation": "Total handling cost includes operating, ownership, space and loss-related components.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-006",
+          "question": "Which is an example of a material-handling function?",
+          "options": [
+            "Positioning a component at the machine for processing",
+            "Determining product selling price",
+            "Inspecting employee attendance",
+            "Preparing a financial balance sheet"
+          ],
+          "answer": 0,
+          "explanation": "Handling includes movement, positioning, storage and control of materials.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-007",
+          "question": "The principle of gravity in material handling seeks to:",
+          "options": [
+            "Eliminate all height differences",
+            "Move every load vertically",
+            "Increase lifting energy",
+            "Use gravity where safe and economical to reduce powered movement"
+          ],
+          "answer": 3,
+          "explanation": "Gravity conveyors and chutes can reduce powered handling where gradients and safety permit.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-008",
+          "question": "Which layout generally reduces backtracking in material flow?",
+          "options": [
+            "A layout with repeated crossing routes",
+            "A layout with a logical, continuous flow between operations",
+            "A layout that sends parts back to earlier stations",
+            "A layout with distant stores for every operation"
+          ],
+          "answer": 1,
+          "explanation": "Logical flow reduces travel, congestion and unnecessary handling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-009",
+          "question": "The principle of ergonomics primarily addresses:",
+          "options": [
+            "Fit between handling tasks, equipment and human capabilities",
+            "Maximum machine speed only",
+            "Minimum purchase price only",
+            "Supplier selection"
+          ],
+          "answer": 0,
+          "explanation": "Ergonomic design reduces physical strain and improves safety and productivity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-010",
+          "question": "Which practice best supports safe manual handling?",
+          "options": [
+            "Hold the load away from the body",
+            "Twist the trunk while carrying",
+            "Keep the load close and avoid twisting while lifting",
+            "Lift with a sudden jerking motion"
+          ],
+          "answer": 2,
+          "explanation": "Keeping loads close and avoiding twisting reduces biomechanical stress.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-011",
+          "question": "Which is a likely result of excessive material handling?",
+          "options": [
+            "Guaranteed improvement in quality",
+            "Higher cost, damage risk and production lead time",
+            "Lower work-in-process in every case",
+            "Zero storage requirement"
+          ],
+          "answer": 1,
+          "explanation": "Repeated unnecessary handling increases time, cost and exposure to damage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-012",
+          "question": "The principle of flexibility in equipment selection means:",
+          "options": [
+            "Equipment must be permanently fixed to one product",
+            "Only the heaviest equipment is acceptable",
+            "No future change should be considered",
+            "The system can accommodate reasonable changes in product or flow"
+          ],
+          "answer": 3,
+          "explanation": "Flexible systems can adapt to changing products, volumes and routes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-013",
+          "question": "Which objective is most directly related to workplace safety?",
+          "options": [
+            "Increase travel distance",
+            "Prevent injury and damage during movement and storage",
+            "Maximise manual lifting",
+            "Reduce visibility in aisles"
+          ],
+          "answer": 1,
+          "explanation": "Safe handling protects people, materials and equipment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-014",
+          "question": "The principle of space utilisation seeks to:",
+          "options": [
+            "Use floor and cubic space effectively without compromising access or safety",
+            "Fill every aisle with stock",
+            "Ignore vertical storage",
+            "Increase unused floor area"
+          ],
+          "answer": 0,
+          "explanation": "Effective use of floor and vertical space improves capacity while maintaining safe access.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-015",
+          "question": "Which measure most directly reduces handling damage?",
+          "options": [
+            "Increase transfer speed regardless of load",
+            "Remove load restraints",
+            "Use suitable containers, supports and controlled transfer methods",
+            "Allow uncontrolled stacking"
+          ],
+          "answer": 2,
+          "explanation": "Appropriate packaging, support and controlled movement protect materials.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-016",
+          "question": "Which statement best describes material handling as a system?",
+          "options": [
+            "It is limited to forklift operation",
+            "It concerns only the purchase department",
+            "It is independent of plant layout",
+            "It links receiving, storage, production movement and dispatch"
+          ],
+          "answer": 3,
+          "explanation": "Handling links multiple stages and should be planned as an integrated system.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-017",
+          "question": "A production line has frequent material shortages at workstations. Which handling objective is not being met?",
+          "options": [
+            "Reliable supply at the point of use",
+            "Maximum storage height",
+            "Minimum equipment ownership cost only",
+            "Maximum transport distance"
+          ],
+          "answer": 0,
+          "explanation": "Material handling should deliver the right material to the right place at the required time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-018",
+          "question": "Which principle favours standardisation?",
+          "options": [
+            "Use a different container for every item without reason",
+            "Use compatible, standard handling methods and equipment where suitable",
+            "Avoid common interfaces",
+            "Change equipment dimensions frequently"
+          ],
+          "answer": 1,
+          "explanation": "Standardisation can reduce equipment variety, training needs and interface problems.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-019",
+          "question": "Which is a key reason to mechanise a repetitive heavy handling task?",
+          "options": [
+            "Increase worker fatigue",
+            "Eliminate all maintenance",
+            "Avoid evaluating task economics",
+            "Reduce manual effort and improve consistency and safety"
+          ],
+          "answer": 3,
+          "explanation": "Mechanisation can reduce ergonomic exposure and improve repeatability when justified.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-020",
+          "question": "The principle of environmental responsibility includes:",
+          "options": [
+            "Increasing empty travel",
+            "Using leaking hydraulic systems",
+            "Reducing energy use, emissions, noise and material waste",
+            "Ignoring packaging waste"
+          ],
+          "answer": 2,
+          "explanation": "Sustainable handling considers energy, emissions, noise and waste over the system life.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-021",
+          "question": "Which is the best basis for comparing two handling alternatives?",
+          "options": [
+            "Purchase price alone",
+            "Total life-cycle cost and performance against the required service",
+            "Colour and appearance",
+            "Maximum rated speed alone"
+          ],
+          "answer": 1,
+          "explanation": "A sound comparison includes ownership, operating, maintenance, space and performance costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-022",
+          "question": "A material flow crosses itself repeatedly. The likely problem is:",
+          "options": [
+            "Congestion and increased handling distance or collision risk",
+            "Automatic reduction in lead time",
+            "Improved route simplicity",
+            "Lower need for traffic control"
+          ],
+          "answer": 0,
+          "explanation": "Crossing flows create congestion and increase travel and safety risks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-023",
+          "question": "Which handling principle is concerned with keeping materials moving through the process?",
+          "options": [
+            "Maximum storage principle",
+            "Random routing principle",
+            "Flow principle",
+            "Batch separation principle"
+          ],
+          "answer": 2,
+          "explanation": "Continuous, orderly flow reduces delays and unnecessary accumulation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-024",
+          "question": "Which is a suitable objective for a warehouse handling system?",
+          "options": [
+            "Maximise the number of stock relocations",
+            "Keep all items on the floor",
+            "Eliminate inventory identification",
+            "Accurate receipt, storage, retrieval and dispatch with safe access"
+          ],
+          "answer": 3,
+          "explanation": "Warehouse handling should support accurate, efficient and safe movement and storage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-025",
+          "question": "Why should material characteristics be considered before selecting equipment?",
+          "options": [
+            "All materials can be handled identically",
+            "Material characteristics affect only product pricing",
+            "Size, shape, weight, fragility and temperature affect equipment suitability",
+            "Equipment capacity is unrelated to load properties"
+          ],
+          "answer": 2,
+          "explanation": "Material properties determine load support, gripping, containment and operating constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-026",
+          "question": "Which action best follows the principle of mechanisation without over-automation?",
+          "options": [
+            "Automate every task regardless of cost",
+            "Use automation where volume, repetition and economics justify it",
+            "Avoid all powered equipment",
+            "Choose equipment without studying demand"
+          ],
+          "answer": 1,
+          "explanation": "Automation should be justified by throughput, consistency, safety and life-cycle economics.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-027",
+          "question": "A plant introduces point-of-use storage. The main handling benefit is:",
+          "options": [
+            "Reduced travel and replenishment movement to operators",
+            "Increased distance from stores",
+            "More interdepartmental transfers",
+            "Higher manual lifting frequency"
+          ],
+          "answer": 0,
+          "explanation": "Point-of-use supply can reduce operator travel and improve material availability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-028",
+          "question": "Which is a direct performance indicator for a handling system?",
+          "options": [
+            "Employee annual leave balance",
+            "Product advertising reach",
+            "Supplier credit rating",
+            "Handling cost per unit moved"
+          ],
+          "answer": 3,
+          "explanation": "Cost per unit moved helps compare handling efficiency when measured consistently.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-029",
+          "question": "Which principle requires coordination of receiving, storage, production and shipping?",
+          "options": [
+            "Maximum inventory principle",
+            "Integration principle",
+            "Separate department principle",
+            "Single-machine principle"
+          ],
+          "answer": 1,
+          "explanation": "Integrated handling plans the whole material flow rather than optimising isolated steps.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-objectives-030",
+          "question": "Which outcome indicates effective material handling?",
+          "options": [
+            "Maximum movement regardless of need",
+            "Highest possible work-in-process",
+            "Right material delivered safely, in the right quantity, place and time",
+            "Frequent damage and searching"
+          ],
+          "answer": 2,
+          "explanation": "Effective handling supports production and delivery with minimum avoidable cost and risk.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
