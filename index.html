@@ -11,6 +11,9 @@
 <div style="color:#64748b;font-size:12px;margin:8px 0">TNPSC CTS / Paper II / Mechanical Engineering</div>
 <div style="background:linear-gradient(125deg,#172554,#1e40af);color:white;border-radius:13px;padding:20px;margin:14px 0"><div style="font-size:12px;color:#bfdbfe">SUBJECT CATEGORY · UNIT X (10)</div><h1 style="font-size:24px;margin:6px 0">Industrial Engineering &amp; Management</h1><p style="color:#dbeafe;margin:0">12 syllabus topics · Topic-wise learning · PYQ practice · Mock tests</p></div>
 <h2 style="font-size:18px">Choose a topic</h2><div id="topicGrid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px"></div>
+<h2 style="font-size:18px;margin-top:22px">Complete topic &amp; subtopic bank</h2>
+<p class="muted">Every important subtopic is listed separately. Question banks are unlimited; topics are activated as verified questions and explanations are added.</p>
+<div id="fullTopicCatalog" style="display:grid;gap:12px"><p class="muted">Loading topic catalog…</p></div>
 <h2 style="font-size:18px;margin-top:22px">Unit-level practice</h2><article class="panel" style="padding:15px"><b>Previous-year question practice</b><p class="muted">Mixed Unit X PYQ-based questions with instant validation and explanations.</p><button class="btn primary" id="openPyq">Start PYQ practice</button></article>
 </section>
 <section id="topicDetail" class="hidden">
@@ -80,6 +83,27 @@ function renderUnitTopics(){
 }
 function openUnitTest(m){document.getElementById("unitHome").classList.add("hidden");document.getElementById("topicDetail").classList.add("hidden");document.getElementById("timer").classList.remove("hidden");document.getElementById("testToolbar").classList.remove("hidden");document.querySelector(".layout").classList.remove("hidden");document.getElementById("testHeading").textContent=m==="pyq"?"Unit X · PYQ Practice":"Management Theory · Topic Practice";seconds=0;startClock();setMode(m)}
 renderUnitTopics();
+(async function loadFullTopicCatalog(){
+ const host=document.getElementById("fullTopicCatalog");
+ try{
+  const response=await fetch("./data/unit-x-topic-catalog.json");
+  if(!response.ok) throw new Error("Catalog unavailable");
+  const catalog=await response.json();host.innerHTML="";
+  catalog.topics.forEach((topic,index)=>{
+   const details=document.createElement("details");details.className="panel";details.style.padding="0";
+   const summary=document.createElement("summary");summary.style.cssText="padding:14px;cursor:pointer;font-weight:700";
+   summary.textContent=String(index+1).padStart(2,"0")+" · "+topic.name+"  ("+topic.subtopics.length+" subtopics)";
+   const list=document.createElement("div");list.style.cssText="padding:0 14px 14px";
+   topic.subtopics.forEach((sub,j)=>{
+    const row=document.createElement("div");row.style.cssText="display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 0;border-top:1px solid #e2e8f0";
+    const name=document.createElement("span");name.style.fontSize="14px";name.textContent=(index+1)+"."+(j+1)+" "+sub;
+    const status=document.createElement("span");status.className="muted";status.style.whiteSpace="nowrap";status.textContent="Bank pending";
+    row.append(name,status);list.append(row);
+   });
+   details.append(summary,list);host.append(details);
+  });
+ }catch(error){host.innerHTML="<p class='muted'>Topic catalog could not be loaded. Please refresh the page.</p>";}
+})();
 document.getElementById("openPyq").onclick=()=>openUnitTest("pyq");document.getElementById("backToUnit").onclick=showUnitHome;document.getElementById("backFromTest").onclick=()=>{if(confirm("Leave this test and return to Unit X? Your saved answers will be kept."))showUnitHome()};
 const TOPIC=[
 ["Management is best described as:",["A process of achieving objectives through people","Only supervision of workers","Only financial planning","A process of manufacturing"],0,"Management coordinates people and resources through planning, organising, staffing, directing and controlling to achieve objectives."],
