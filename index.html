@@ -213,7 +213,7 @@ h4{font-size:14px;margin:0 0 6px}
   </section>
 
   <section class="screen" id="subtopicView" hidden>
-    <div class="page-heading"><div><div class="kicker" id="subtopicPath"></div><h1 id="subtopicTitle"></h1><p class="lead">Practice questions in this subtopic are kept separate from every other subtopic.</p></div><div class="btn-row topic-navigation"><button class="btn" id="previousTopic" type="button">← Previous topic</button><button class="btn" id="nextTopic" type="button">Next topic →</button></div></div>
+    <div class="page-heading"><div><div class="kicker" id="subtopicPath"></div><h1 id="subtopicTitle"></h1><p class="lead">Practice questions in this subtopic are kept separate from every other subtopic.</p></div><div class="btn-row topic-navigation"><button class="btn" id="previousTopic" type="button">← Previous subtopic</button><button class="btn" id="nextTopic" type="button">Next subtopic →</button></div></div>
     <div class="stat-grid">
       <div class="stat"><strong id="subtopicAttempts">0</strong><span>Attempts</span></div>
       <div class="stat"><strong id="subtopicBest">—</strong><span>Best score</span></div>
@@ -326,9 +326,13 @@ function writeProgress(value){
   try{localStorage.setItem(storageKey,JSON.stringify(value));return true}
   catch(error){return false}
 }
+function progressKey(subtopicId){return (activeUnit ? activeUnit.id : "unknown") + "::" + subtopicId;}
 function progressFor(subtopicId){
   const progress = readProgress();
-  return progress[subtopicId] || {attempts:[],wrong:[]};
+  const key = progressKey(subtopicId);
+  if(progress[key])return progress[key];
+  if(activeUnit && activeUnit.id === "unit-x" && progress[subtopicId])return progress[subtopicId];
+  return {attempts:[],wrong:[]};
 }
 function showScreen(id){
   screenIds.forEach(function(screenId){$(screenId).hidden = screenId !== id});
@@ -513,15 +517,16 @@ function renderUnit(){
   const progress = readProgress();
   const subtopicIds = [];
   topics.forEach(function(chapter){chapter.subtopics.forEach(function(topic){subtopicIds.push(topic.id)})});
-  const practiced = subtopicIds.filter(function(id){return (progress[id]?.attempts || []).length > 0}).length;
+  const getUnitTopicProgress = function(id){return progress[activeUnit.id + "::" + id] || (activeUnit.id === "unit-x" ? progress[id] : null) || {attempts:[]};};
+  const practiced = subtopicIds.filter(function(id){return (getUnitTopicProgress(id).attempts || []).length > 0}).length;
   $("unitKicker").textContent = "PAPER II · " + (activeUnit.paper || "MECHANICAL ENGINEERING");
   $("unitTitle").textContent = activeUnit.title;
   $("unitDescription").textContent = activeUnit.description || "Select a chapter and then an individual subtopic.";
   $("unitChapterCount").textContent = topics.length;
   $("unitSubtopicCount").textContent = subtopicIds.length;
   $("unitPractisedCount").textContent = practiced;
-  const totalAttempts = subtopicIds.reduce(function(sum,id){return sum + ((progress[id]?.attempts || []).reduce(function(n,item){return n + (item.total || 0)},0))},0);
-  const totalCorrect = subtopicIds.reduce(function(sum,id){return sum + ((progress[id]?.attempts || []).reduce(function(n,item){return n + (item.correct || 0)},0))},0);
+  const totalAttempts = subtopicIds.reduce(function(sum,id){return sum + ((getUnitTopicProgress(id).attempts || []).reduce(function(n,item){return n + (item.total || 0)},0))},0);
+  const totalCorrect = subtopicIds.reduce(function(sum,id){return sum + ((getUnitTopicProgress(id).attempts || []).reduce(function(n,item){return n + (item.correct || 0)},0))},0);
   $("unitAccuracy").textContent = totalAttempts ? Math.round(totalCorrect / totalAttempts * 100) + "%" : "—";
   const host = $("chapterList");
   host.innerHTML = "";
@@ -550,7 +555,7 @@ function renderUnit(){
     const list = document.createElement("div");
     list.className = "subtopic-list";
     chapter.subtopics.forEach(function(topic,topicIndex){
-      const topicProgress = progress[topic.id] || {attempts:[]};
+      const topicProgress = getUnitTopicProgress(topic.id);
       const attempts = topicProgress.attempts || [];
       const best = attempts.length ? Math.max.apply(null,attempts.map(function(attempt){return attempt.percent || 0})) + "% best" : "Not started";
       const row = document.createElement("button");
@@ -568,7 +573,7 @@ function renderUnit(){
       main.append(name,meta);
       const cta = document.createElement("span");
       cta.className = "subtopic-cta";
-      cta.textContent = "Open topic →";
+      cta.textContent = "Open subtopic →";
       row.append(main,cta);
       row.addEventListener("click",function(){openSubtopic(chapter,topic)});
       list.append(row);
@@ -638,12 +643,14 @@ function updateSubtopicStats(){
 }
 function validateQuestion(question){
   return question && typeof question.id === "string" && typeof question.question === "string" &&
-    Array.isArray(question.options) && question.options.length === 4 &&
-    Number.isInteger(question.answer) && question.answer >= 0 && question.answer <= 3;
+    Array.isArray(question.options) && question.options.length === 4 && question.options.every(function(option){return typeof option === "string"}) &&
+    Number.isInteger(question.answer) && question.answer >= 0 && question.answer <= 3 &&
+    (question.explanation === undefined || typeof question.explanation === "string");
 }
 function validateSet(set){
   return set && typeof set.title === "string" && Array.isArray(set.questions) &&
-    set.questions.length > 0 && set.questions.every(validateQuestion);
+    set.questions.length > 0 && set.questions.every(validateQuestion) &&
+    new Set(set.questions.map(function(question){return question.id})).size === set.questions.length;
 }
 function showEmpty(host,messageTitle,messageBody){
   host.innerHTML = "";
@@ -681,7 +688,7 @@ function renderSets(sets,hostId,type){
     const button = document.createElement("button");
     button.type = "button";
     button.className = "btn primary";
-    button.textContent = "Start";
+    button.textContent = "Start set";
     const valid = validateSet(set);
     button.disabled = !valid;
     button.title = valid ? "Start this set" : "This set has incomplete or invalid question data.";
@@ -718,7 +725,7 @@ async function openSubtopic(chapter,topic){
     }else{
       if(!response.ok)throw new Error("The question bank could not be loaded.");
       const bank = await response.json();
-      if(bank.unit_id !== activeUnit.id || bank.subtopic_id !== topic.id)throw new Error("This question bank is mapped to a different unit or subtopic.");
+      if(bank.unit_id !== activeUnit.id || bank.chapter_id !== chapter.id || bank.subtopic_id !== topic.id)throw new Error("This question bank is mapped to a different unit, chapter or subtopic.");
       if(!Array.isArray(bank.sets) || !Array.isArray(bank.pyq_sets))throw new Error("The question bank is missing its practice or PYQ collection.");
       activeBank = bank;
     }
@@ -874,11 +881,15 @@ $("submitTest").addEventListener("click",function(){
 });
 function saveAttempt(attempt){
   const progress = readProgress();
-  if(!progress[activeSubtopic.id])progress[activeSubtopic.id] = {attempts:[],wrong:[]};
-  progress[activeSubtopic.id].attempts = progress[activeSubtopic.id].attempts || [];
-  progress[activeSubtopic.id].wrong = progress[activeSubtopic.id].wrong || [];
-  progress[activeSubtopic.id].attempts.push(attempt);
-  progress[activeSubtopic.id].wrong = Array.from(new Set(progress[activeSubtopic.id].wrong.concat(attempt.wrongIds)));
+  const key = progressKey(activeSubtopic.id);
+  if(!progress[key]){
+    const legacy = activeUnit.id === "unit-x" ? progress[activeSubtopic.id] : null;
+    progress[key] = legacy ? {attempts:(legacy.attempts || []).slice(),wrong:(legacy.wrong || []).slice()} : {attempts:[],wrong:[]};
+  }
+  progress[key].attempts = progress[key].attempts || [];
+  progress[key].wrong = progress[key].wrong || [];
+  progress[key].attempts.push(attempt);
+  progress[key].wrong = Array.from(new Set(progress[key].wrong.concat(attempt.wrongIds)));
   if(!writeProgress(progress)){
     $("subtopicError").textContent = "This attempt was scored, but browser storage is full. Clear some browser storage to save new progress.";
     $("subtopicError").classList.remove("hidden");
