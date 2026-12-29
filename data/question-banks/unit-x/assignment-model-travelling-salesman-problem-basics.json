@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "assignment-model",
+  "subtopic_id": "assignment-model-travelling-salesman-problem-basics",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "am-travellingsalesma-001",
+          "question": "A basic TSP tour must:",
+          "options": [
+            "Visit each city once and return to the start",
+            "Visit only adjacent cities",
+            "Repeat the starting city before every stop",
+            "Maximise repeated visits"
+          ],
+          "answer": 0,
+          "explanation": "The tour visits each city exactly once and returns to its origin.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "am-travellingsalesma-002",
+          "question": "Assignment constraints alone may produce:",
+          "options": [
+            "Subtours that do not form one complete tour",
+            "Only one valid tour",
+            "Unequal numbers of cities and arcs",
+            "A zero total cost"
+          ],
+          "answer": 0,
+          "explanation": "Subtour-elimination constraints are needed to ensure a single Hamiltonian tour.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "am-travellingsalesma-003",
+          "question": "In a directed TSP model, xᵢⱼ=1 means:",
+          "options": [
+            "The tour travels directly from city i to city j",
+            "City i is visited twice",
+            "The reverse arc is also selected",
+            "The total tour cost equals one"
+          ],
+          "answer": 0,
+          "explanation": "The binary variable indicates selection of directed arc i→j.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
