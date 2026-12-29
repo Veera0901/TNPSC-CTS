@@ -76,12 +76,12 @@
           "id": "ppc-priority-006",
           "question": "A job has 12 hours until its due date and requires 8 hours of processing. Its critical ratio is:",
           "options": [
+            "1.50",
             "0.67",
             "1.00",
-            "1.50",
             "2.00"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Critical ratio = time remaining until due date / remaining processing time = 12/8 = 1.50.",
           "source": "Original practice question; not a verified previous-year question."
         },
