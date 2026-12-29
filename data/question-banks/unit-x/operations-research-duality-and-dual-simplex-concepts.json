@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes dual of an LP?",
           "options": [
             "is a related optimisation problem formed from the primal",
-            "is always identical in variables and constraints",
-            "has no objective function",
-            "is a nonlinear version of primal"
+            "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
+            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
+            "depends on primal constraint direction and optimisation convention"
           ],
           "answer": 0,
           "explanation": "Is a related optimisation problem formed from the primal. This is the relevant OR concept for dual of an LP.",
@@ -24,10 +24,10 @@
           "id": "or-dual-002",
           "question": "Which statement correctly describes primal-dual relationship?",
           "options": [
-            "both have the same number of variables always",
-            "both have identical coefficient matrices in every form",
+            "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
+            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
             "each primal constraint corresponds to a dual variable and vice versa",
-            "constraints are unrelated"
+            "depends on primal constraint direction and optimisation convention"
           ],
           "answer": 2,
           "explanation": "Each primal constraint corresponds to a dual variable and vice versa. This is the relevant OR concept for primal-dual relationship.",
@@ -37,10 +37,10 @@
           "id": "or-dual-003",
           "question": "Which statement correctly describes weak duality?",
           "options": [
-            "primal objective must always exceed dual",
+            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
             "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
-            "both objectives are always equal for infeasible models",
-            "objective values have no relation"
+            "depends on primal constraint direction and optimisation convention",
+            "maintains dual feasibility while moving toward primal feasibility"
           ],
           "answer": 1,
           "explanation": "For a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective. This is the relevant OR concept for weak duality.",
@@ -50,9 +50,9 @@
           "id": "or-dual-004",
           "question": "Which statement correctly describes strong duality?",
           "options": [
-            "holds for any infeasible pair",
-            "requires all variables to be integers",
-            "means both models have identical variables",
+            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
+            "depends on primal constraint direction and optimisation convention",
+            "maintains dual feasibility while moving toward primal feasibility",
             "optimal feasible primal and dual objective values are equal under LP conditions"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "or-dual-005",
           "question": "Which statement correctly describes shadow price?",
           "options": [
-            "purchase price of a machine",
-            "unit cost of a decision variable",
+            "depends on primal constraint direction and optimisation convention",
+            "maintains dual feasibility while moving toward primal feasibility",
             "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
-            "value of a slack variable in every case"
+            "is selected from a row violating primal feasibility under the chosen convention"
           ],
           "answer": 2,
           "explanation": "Marginal change in optimal objective for a unit change in a constraint RHS within its valid range. This is the relevant OR concept for shadow price.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes complementary slackness?",
           "options": [
             "links primal slackness with corresponding dual variable values",
-            "requires every variable to be positive",
-            "removes all constraints",
-            "applies only to nonlinear models"
+            "depends on primal constraint direction and optimisation convention",
+            "maintains dual feasibility while moving toward primal feasibility",
+            "is selected from a row violating primal feasibility under the chosen convention"
           ],
           "answer": 0,
           "explanation": "Links primal slackness with corresponding dual variable values. This is the relevant OR concept for complementary slackness.",
@@ -89,9 +89,9 @@
           "id": "or-dual-007",
           "question": "Which statement correctly describes dual variable sign?",
           "options": [
-            "is always positive",
-            "is always zero",
-            "is independent of model form",
+            "maintains dual feasibility while moving toward primal feasibility",
+            "is selected from a row violating primal feasibility under the chosen convention",
+            "helps evaluate the marginal value of an additional resource",
             "depends on primal constraint direction and optimisation convention"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "or-dual-008",
           "question": "Which statement correctly describes dual of a maximisation model?",
           "options": [
-            "must also be maximisation",
+            "maintains dual feasibility while moving toward primal feasibility",
             "commonly becomes a minimisation model under standard primal-dual form",
-            "has no objective",
-            "is always integer"
+            "is selected from a row violating primal feasibility under the chosen convention",
+            "helps evaluate the marginal value of an additional resource"
           ],
           "answer": 1,
           "explanation": "Commonly becomes a minimisation model under standard primal-dual form. This is the relevant OR concept for dual of a maximisation model.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes dual simplex method?",
           "options": [
             "maintains dual feasibility while moving toward primal feasibility",
-            "maintains primal feasibility while ignoring dual conditions",
-            "solves only nonlinear models",
-            "uses no pivot operations"
+            "is selected from a row violating primal feasibility under the chosen convention",
+            "helps evaluate the marginal value of an additional resource",
+            "interpretation depends on the model form, assumptions and valid sensitivity range"
           ],
           "answer": 0,
           "explanation": "Maintains dual feasibility while moving toward primal feasibility. This is the relevant OR concept for dual simplex method.",
@@ -128,10 +128,10 @@
           "id": "or-dual-010",
           "question": "Which statement correctly describes dual simplex starting tableau?",
           "options": [
-            "must be primal and dual infeasible",
-            "has no basic variables",
+            "is selected from a row violating primal feasibility under the chosen convention",
+            "helps evaluate the marginal value of an additional resource",
             "is dual feasible but has an infeasible basic solution",
-            "has all RHS positive in every convention"
+            "interpretation depends on the model form, assumptions and valid sensitivity range"
           ],
           "answer": 2,
           "explanation": "Is dual feasible but has an infeasible basic solution. This is the relevant OR concept for dual simplex starting tableau.",
@@ -141,10 +141,10 @@
           "id": "or-dual-011",
           "question": "Which statement correctly describes dual simplex leaving row?",
           "options": [
-            "is selected by largest objective coefficient",
+            "helps evaluate the marginal value of an additional resource",
             "is selected from a row violating primal feasibility under the chosen convention",
-            "is always the first row",
-            "is selected by maximum RHS"
+            "interpretation depends on the model form, assumptions and valid sensitivity range",
+            "each primal constraint corresponds to a dual variable and vice versa"
           ],
           "answer": 1,
           "explanation": "Is selected from a row violating primal feasibility under the chosen convention. This is the relevant OR concept for dual simplex leaving row.",
@@ -154,9 +154,9 @@
           "id": "or-dual-012",
           "question": "Which statement correctly describes dual simplex entering column?",
           "options": [
-            "is selected randomly",
-            "is always the slack column",
-            "is chosen by smallest RHS only",
+            "helps evaluate the marginal value of an additional resource",
+            "interpretation depends on the model form, assumptions and valid sensitivity range",
+            "each primal constraint corresponds to a dual variable and vice versa",
             "is selected using a ratio rule that preserves dual feasibility"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "or-dual-013",
           "question": "Which statement correctly describes shadow price use?",
           "options": [
-            "calculates machine speed",
+            "interpretation depends on the model form, assumptions and valid sensitivity range",
             "helps evaluate the marginal value of an additional resource",
-            "determines product dimensions",
-            "measures stock movement"
+            "each primal constraint corresponds to a dual variable and vice versa",
+            "optimal feasible primal and dual objective values are equal under LP conditions"
           ],
           "answer": 1,
           "explanation": "Helps evaluate the marginal value of an additional resource. This is the relevant OR concept for shadow price use.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes dual interpretation?",
           "options": [
             "can represent marginal resource values in an appropriate economic model",
-            "always represents physical inventory",
-            "is unrelated to resource constraints",
-            "is a production route"
+            "interpretation depends on the model form, assumptions and valid sensitivity range",
+            "each primal constraint corresponds to a dual variable and vice versa",
+            "optimal feasible primal and dual objective values are equal under LP conditions"
           ],
           "answer": 0,
           "explanation": "Can represent marginal resource values in an appropriate economic model. This is the relevant OR concept for dual interpretation.",
@@ -193,10 +193,10 @@
           "id": "or-dual-015",
           "question": "Which statement correctly describes duality limitation?",
           "options": [
-            "shadow prices remain constant for any RHS change",
-            "duality eliminates need for feasibility",
+            "each primal constraint corresponds to a dual variable and vice versa",
+            "optimal feasible primal and dual objective values are equal under LP conditions",
             "interpretation depends on the model form, assumptions and valid sensitivity range",
-            "every LP has an integer optimum"
+            "links primal slackness with corresponding dual variable values"
           ],
           "answer": 2,
           "explanation": "Interpretation depends on the model form, assumptions and valid sensitivity range. This is the relevant OR concept for duality limitation.",
@@ -206,9 +206,9 @@
           "id": "or-dual-016",
           "question": "In operations research, what is the correct interpretation of dual of an LP?",
           "options": [
-            "is always identical in variables and constraints",
-            "has no objective function",
-            "is a nonlinear version of primal",
+            "each primal constraint corresponds to a dual variable and vice versa",
+            "optimal feasible primal and dual objective values are equal under LP conditions",
+            "links primal slackness with corresponding dual variable values",
             "is a related optimisation problem formed from the primal"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In operations research, what is the correct interpretation of primal-dual relationship?",
           "options": [
             "each primal constraint corresponds to a dual variable and vice versa",
-            "both have the same number of variables always",
-            "both have identical coefficient matrices in every form",
-            "constraints are unrelated"
+            "optimal feasible primal and dual objective values are equal under LP conditions",
+            "links primal slackness with corresponding dual variable values",
+            "commonly becomes a minimisation model under standard primal-dual form"
           ],
           "answer": 0,
           "explanation": "Each primal constraint corresponds to a dual variable and vice versa. This is the relevant OR concept for primal-dual relationship.",
@@ -232,10 +232,10 @@
           "id": "or-dual-018",
           "question": "In operations research, what is the correct interpretation of weak duality?",
           "options": [
-            "primal objective must always exceed dual",
+            "optimal feasible primal and dual objective values are equal under LP conditions",
             "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
-            "both objectives are always equal for infeasible models",
-            "objective values have no relation"
+            "links primal slackness with corresponding dual variable values",
+            "commonly becomes a minimisation model under standard primal-dual form"
           ],
           "answer": 1,
           "explanation": "For a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective. This is the relevant OR concept for weak duality.",
@@ -245,9 +245,9 @@
           "id": "or-dual-019",
           "question": "In operations research, what is the correct interpretation of strong duality?",
           "options": [
-            "holds for any infeasible pair",
-            "requires all variables to be integers",
-            "means both models have identical variables",
+            "links primal slackness with corresponding dual variable values",
+            "commonly becomes a minimisation model under standard primal-dual form",
+            "is dual feasible but has an infeasible basic solution",
             "optimal feasible primal and dual objective values are equal under LP conditions"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "or-dual-020",
           "question": "In operations research, what is the correct interpretation of shadow price?",
           "options": [
-            "purchase price of a machine",
-            "unit cost of a decision variable",
+            "links primal slackness with corresponding dual variable values",
+            "commonly becomes a minimisation model under standard primal-dual form",
             "marginal change in optimal objective for a unit change in a constraint RHS within its valid range",
-            "value of a slack variable in every case"
+            "is dual feasible but has an infeasible basic solution"
           ],
           "answer": 2,
           "explanation": "Marginal change in optimal objective for a unit change in a constraint RHS within its valid range. This is the relevant OR concept for shadow price.",
@@ -271,10 +271,10 @@
           "id": "or-dual-021",
           "question": "In operations research, what is the correct interpretation of complementary slackness?",
           "options": [
-            "requires every variable to be positive",
+            "commonly becomes a minimisation model under standard primal-dual form",
             "links primal slackness with corresponding dual variable values",
-            "removes all constraints",
-            "applies only to nonlinear models"
+            "is dual feasible but has an infeasible basic solution",
+            "is selected using a ratio rule that preserves dual feasibility"
           ],
           "answer": 1,
           "explanation": "Links primal slackness with corresponding dual variable values. This is the relevant OR concept for complementary slackness.",
@@ -285,9 +285,9 @@
           "question": "In operations research, what is the correct interpretation of dual variable sign?",
           "options": [
             "depends on primal constraint direction and optimisation convention",
-            "is always positive",
-            "is always zero",
-            "is independent of model form"
+            "commonly becomes a minimisation model under standard primal-dual form",
+            "is dual feasible but has an infeasible basic solution",
+            "is selected using a ratio rule that preserves dual feasibility"
           ],
           "answer": 0,
           "explanation": "Depends on primal constraint direction and optimisation convention. This is the relevant OR concept for dual variable sign.",
@@ -297,10 +297,10 @@
           "id": "or-dual-023",
           "question": "In operations research, what is the correct interpretation of dual of a maximisation model?",
           "options": [
-            "must also be maximisation",
-            "has no objective",
+            "is dual feasible but has an infeasible basic solution",
+            "is selected using a ratio rule that preserves dual feasibility",
             "commonly becomes a minimisation model under standard primal-dual form",
-            "is always integer"
+            "can represent marginal resource values in an appropriate economic model"
           ],
           "answer": 2,
           "explanation": "Commonly becomes a minimisation model under standard primal-dual form. This is the relevant OR concept for dual of a maximisation model.",
@@ -310,9 +310,9 @@
           "id": "or-dual-024",
           "question": "In operations research, what is the correct interpretation of dual simplex method?",
           "options": [
-            "maintains primal feasibility while ignoring dual conditions",
-            "solves only nonlinear models",
-            "uses no pivot operations",
+            "is dual feasible but has an infeasible basic solution",
+            "is selected using a ratio rule that preserves dual feasibility",
+            "can represent marginal resource values in an appropriate economic model",
             "maintains dual feasibility while moving toward primal feasibility"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "or-dual-025",
           "question": "In operations research, what is the correct interpretation of dual simplex starting tableau?",
           "options": [
-            "must be primal and dual infeasible",
-            "has no basic variables",
+            "is selected using a ratio rule that preserves dual feasibility",
+            "can represent marginal resource values in an appropriate economic model",
             "is dual feasible but has an infeasible basic solution",
-            "has all RHS positive in every convention"
+            "is a related optimisation problem formed from the primal"
           ],
           "answer": 2,
           "explanation": "Is dual feasible but has an infeasible basic solution. This is the relevant OR concept for dual simplex starting tableau.",
@@ -336,10 +336,10 @@
           "id": "or-dual-026",
           "question": "In operations research, what is the correct interpretation of dual simplex leaving row?",
           "options": [
-            "is selected by largest objective coefficient",
+            "is selected using a ratio rule that preserves dual feasibility",
             "is selected from a row violating primal feasibility under the chosen convention",
-            "is always the first row",
-            "is selected by maximum RHS"
+            "can represent marginal resource values in an appropriate economic model",
+            "is a related optimisation problem formed from the primal"
           ],
           "answer": 1,
           "explanation": "Is selected from a row violating primal feasibility under the chosen convention. This is the relevant OR concept for dual simplex leaving row.",
@@ -350,9 +350,9 @@
           "question": "In operations research, what is the correct interpretation of dual simplex entering column?",
           "options": [
             "is selected using a ratio rule that preserves dual feasibility",
-            "is selected randomly",
-            "is always the slack column",
-            "is chosen by smallest RHS only"
+            "can represent marginal resource values in an appropriate economic model",
+            "is a related optimisation problem formed from the primal",
+            "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective"
           ],
           "answer": 0,
           "explanation": "Is selected using a ratio rule that preserves dual feasibility. This is the relevant OR concept for dual simplex entering column.",
@@ -362,9 +362,9 @@
           "id": "or-dual-028",
           "question": "In operations research, what is the correct interpretation of shadow price use?",
           "options": [
-            "calculates machine speed",
-            "determines product dimensions",
-            "measures stock movement",
+            "can represent marginal resource values in an appropriate economic model",
+            "is a related optimisation problem formed from the primal",
+            "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
             "helps evaluate the marginal value of an additional resource"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "or-dual-029",
           "question": "In operations research, what is the correct interpretation of dual interpretation?",
           "options": [
-            "always represents physical inventory",
+            "is a related optimisation problem formed from the primal",
             "can represent marginal resource values in an appropriate economic model",
-            "is unrelated to resource constraints",
-            "is a production route"
+            "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
+            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range"
           ],
           "answer": 1,
           "explanation": "Can represent marginal resource values in an appropriate economic model. This is the relevant OR concept for dual interpretation.",
@@ -388,10 +388,10 @@
           "id": "or-dual-030",
           "question": "In operations research, what is the correct interpretation of duality limitation?",
           "options": [
-            "shadow prices remain constant for any RHS change",
-            "duality eliminates need for feasibility",
+            "is a related optimisation problem formed from the primal",
+            "for a primal maximisation and its feasible dual minimisation, primal objective cannot exceed dual objective",
             "interpretation depends on the model form, assumptions and valid sensitivity range",
-            "every LP has an integer optimum"
+            "marginal change in optimal objective for a unit change in a constraint RHS within its valid range"
           ],
           "answer": 2,
           "explanation": "Interpretation depends on the model form, assumptions and valid sensitivity range. This is the relevant OR concept for duality limitation.",
