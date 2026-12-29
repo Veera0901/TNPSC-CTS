@@ -9,392 +9,392 @@
       "questions": [
         {
           "id": "or-sensitivity-001",
-          "question": "Sensitivity analysis studies:",
+          "question": "Which statement correctly describes sensitivity analysis?",
           "options": [
-            "How changes in model parameters affect the optimal solution",
-            "How to draw a machine component",
-            "Only the number of variables",
-            "The spelling of constraints"
+            "studies how an optimal solution changes when model parameters vary",
+            "replaces the original model with a simulation only",
+            "calculates only the original objective value",
+            "removes all constraints"
           ],
           "answer": 0,
-          "explanation": "Sensitivity analysis examines the effect of parameter changes on the current solution.",
+          "explanation": "Studies how an optimal solution changes when model parameters vary. This is the relevant OR concept for sensitivity analysis.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-002",
-          "question": "The allowable increase in an objective coefficient indicates:",
+          "question": "Which statement correctly describes objective coefficient range?",
           "options": [
-            "The maximum number of products",
-            "The available resource quantity",
-            "How far the coefficient can rise without changing the current optimal basis",
-            "The number of simplex iterations"
+            "gives the permitted RHS quantity",
+            "shows the number of decision variables",
+            "shows how far an objective coefficient can change without changing the current optimal basis",
+            "is the purchase price range"
           ],
           "answer": 2,
-          "explanation": "The allowable range identifies coefficient changes that preserve the current basis.",
+          "explanation": "Shows how far an objective coefficient can change without changing the current optimal basis. This is the relevant OR concept for objective coefficient range.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-003",
-          "question": "The shadow price of a resource represents:",
+          "question": "Which statement correctly describes RHS sensitivity?",
           "options": [
-            "The purchase price of the resource",
-            "Marginal change in optimal objective for one extra unit of RHS within a valid range",
-            "The average inventory cost",
-            "The total objective value"
+            "changes only variable names",
+            "examines the effect of changing resource availability or requirement",
+            "changes the model's units without recalculation",
+            "removes non-negativity"
           ],
           "answer": 1,
-          "explanation": "A shadow price measures the local marginal value of relaxing a constraint.",
+          "explanation": "Examines the effect of changing resource availability or requirement. This is the relevant OR concept for RHS sensitivity.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-004",
-          "question": "A binding constraint has:",
+          "question": "Which statement correctly describes shadow price?",
           "options": [
-            "Positive unused capacity",
-            "A negative RHS always",
-            "No associated dual variable",
-            "Zero slack at the solution"
+            "equals the total objective value",
+            "equals the slack in every constraint",
+            "is the unit selling price",
+            "measures marginal objective improvement from one additional unit of a constrained resource within its allowable range"
           ],
           "answer": 3,
-          "explanation": "Binding means the constraint is exactly satisfied at equality.",
+          "explanation": "Measures marginal objective improvement from one additional unit of a constrained resource within its allowable range. This is the relevant OR concept for shadow price.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-005",
-          "question": "A non-binding resource constraint commonly has a shadow price of:",
+          "question": "Which statement correctly describes allowable increase/decrease?",
           "options": [
-            "One",
-            "The objective value",
-            "Zero",
-            "The RHS value"
+            "guarantees validity for all possible parameter changes",
+            "is a demand forecast",
+            "defines the range over which a reported sensitivity value remains valid",
+            "is a feasibility violation"
           ],
           "answer": 2,
-          "explanation": "If the resource is not limiting at the optimum, an additional unit usually has no marginal value.",
+          "explanation": "Defines the range over which a reported sensitivity value remains valid. This is the relevant OR concept for allowable increase/decrease.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-006",
-          "question": "The allowable RHS range is useful because:",
+          "question": "Which statement correctly describes binding constraint?",
           "options": [
-            "It indicates where the current shadow price remains valid",
-            "It gives the product's selling-price range",
-            "It eliminates all constraints",
-            "It guarantees no future model change"
+            "has zero slack at the solution",
+            "has positive unused capacity",
+            "is always redundant",
+            "does not affect the feasible region"
           ],
           "answer": 0,
-          "explanation": "Shadow-price interpretation applies within the sensitivity range.",
+          "explanation": "Has zero slack at the solution. This is the relevant OR concept for binding constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-007",
-          "question": "If a resource's RHS increases within its allowable range, a positive shadow price in a maximisation model means:",
+          "question": "Which statement correctly describes non-binding constraint?",
           "options": [
-            "The objective must decrease",
-            "The current basis must change immediately",
-            "All decision variables become zero",
-            "The optimal objective value increases by approximately shadow price × RHS change"
+            "must have zero RHS",
+            "is always infeasible",
+            "must determine the optimum",
+            "has unused slack at the solution for a ≤ constraint"
           ],
           "answer": 3,
-          "explanation": "Within the valid range, the shadow price gives the marginal objective improvement.",
+          "explanation": "Has unused slack at the solution for a ≤ constraint. This is the relevant OR concept for non-binding constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-008",
-          "question": "A resource has shadow price ₹12 per hour. An additional 3 hours are available within the allowable range. The objective improvement is:",
+          "question": "Which statement correctly describes zero shadow price?",
           "options": [
-            "₹12",
-            "₹36",
-            "₹15",
-            "₹48"
+            "always means the resource has no physical value",
+            "often occurs for a non-binding resource constraint in a standard LP",
+            "means the model is infeasible",
+            "means the objective is unbounded"
           ],
           "answer": 1,
-          "explanation": "Improvement=12×3=₹36.",
+          "explanation": "Often occurs for a non-binding resource constraint in a standard LP. This is the relevant OR concept for zero shadow price.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-009",
-          "question": "If an objective coefficient changes outside its allowable range:",
+          "question": "Which statement correctly describes simultaneous parameter changes?",
           "options": [
-            "The current optimal basis may change and the model should be re-optimised",
-            "The solution is guaranteed unchanged",
-            "The model becomes infeasible automatically",
-            "All constraints become redundant"
+            "may require reanalysis because individual allowable ranges may not apply jointly",
+            "can always be evaluated by adding shadow prices without checking",
+            "never affect feasibility",
+            "are ignored by sensitivity reports"
           ],
           "answer": 0,
-          "explanation": "Outside the range, the current basis is no longer guaranteed optimal.",
+          "explanation": "May require reanalysis because individual allowable ranges may not apply jointly. This is the relevant OR concept for simultaneous parameter changes.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-010",
-          "question": "Sensitivity analysis of objective coefficients is often called:",
+          "question": "Which statement correctly describes new resource availability?",
           "options": [
-            "RHS sensitivity only",
-            "Queue sensitivity",
-            "Objective or coefficient sensitivity",
-            "Integer sensitivity"
+            "cannot affect the solution",
+            "always reduces objective value",
+            "may change the optimal basis when RHS moves beyond its allowable range",
+            "always makes the model infeasible"
           ],
           "answer": 2,
-          "explanation": "It studies changes in unit profit or cost coefficients.",
+          "explanation": "May change the optimal basis when RHS moves beyond its allowable range. This is the relevant OR concept for new resource availability.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-011",
-          "question": "RHS sensitivity examines changes in:",
+          "question": "Which statement correctly describes reduced cost?",
           "options": [
-            "Only objective coefficients",
-            "Resource availability or constraint right-hand sides",
-            "Variable names",
-            "The number of decision variables"
+            "is the cost of carrying inventory",
+            "indicates the objective coefficient change needed for a non-basic variable to become attractive under the current basis",
+            "equals the RHS of a constraint",
+            "is the shadow price of every constraint"
           ],
           "answer": 1,
-          "explanation": "RHS values commonly represent resource capacities or minimum requirements.",
+          "explanation": "Indicates the objective coefficient change needed for a non-basic variable to become attractive under the current basis. This is the relevant OR concept for reduced cost.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-012",
-          "question": "A reduced cost indicates:",
+          "question": "Which statement correctly describes sensitivity report limitation?",
           "options": [
-            "The total purchase cost of inventory",
-            "The slack in every constraint",
-            "The resource's physical quantity",
-            "The marginal objective effect of introducing a non-basic variable from zero"
+            "guarantees real-world predictions",
+            "replaces model validation",
+            "does not depend on assumptions",
+            "is based on the current model and stated parameter ranges"
           ],
           "answer": 3,
-          "explanation": "Reduced cost measures the objective impact of bringing a non-basic variable into the solution.",
+          "explanation": "Is based on the current model and stated parameter ranges. This is the relevant OR concept for sensitivity report limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-013",
-          "question": "For a maximisation LP using Cj−Zj, a non-basic variable with negative reduced cost:",
+          "question": "Which statement correctly describes objective coefficient change?",
           "options": [
-            "Must enter the basis",
-            "Does not improve the objective by entering under the current basis convention",
-            "Is necessarily infeasible",
-            "Has a positive shadow price"
+            "always changes the feasible region",
+            "can alter the optimal mix without changing the feasible region",
+            "always makes model infeasible",
+            "changes only the RHS"
           ],
           "answer": 1,
-          "explanation": "A negative Cj−Zj does not offer improvement for a maximisation problem under this convention.",
+          "explanation": "Can alter the optimal mix without changing the feasible region. This is the relevant OR concept for objective coefficient change.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-014",
-          "question": "If a non-basic variable has zero reduced cost at optimum, it may indicate:",
+          "question": "Which statement correctly describes RHS change within allowable range?",
           "options": [
-            "An alternative optimal solution",
-            "Infeasibility",
-            "Unboundedness necessarily",
-            "A negative RHS"
+            "can often be evaluated using the current shadow price",
+            "always requires a new model",
+            "has no effect on objective",
+            "changes every coefficient"
           ],
           "answer": 0,
-          "explanation": "Zero reduced cost can signal another optimal solution if a feasible pivot is possible.",
+          "explanation": "Can often be evaluated using the current shadow price. This is the relevant OR concept for RHS change within allowable range.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-015",
-          "question": "Sensitivity analysis is most reliable when:",
+          "question": "Which statement correctly describes managerial use?",
           "options": [
-            "The underlying process has changed completely",
-            "Important constraints are omitted",
-            "Model structure remains valid and parameter changes stay within reported ranges",
-            "Data are not verified"
+            "replaces all operational judgement",
+            "sets employee salaries",
+            "supports what-if decisions about resource limits, costs and contribution values",
+            "determines machine dimensions"
           ],
           "answer": 2,
-          "explanation": "Sensitivity results rely on the same model structure and assumptions.",
+          "explanation": "Supports what-if decisions about resource limits, costs and contribution values. This is the relevant OR concept for managerial use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-016",
-          "question": "A shadow price should not be extrapolated beyond its allowable RHS range because:",
+          "question": "In operations research, what is the correct interpretation of sensitivity analysis?",
           "options": [
-            "It always becomes zero",
-            "It always doubles",
-            "It becomes a unit price",
-            "The optimal basis and marginal value may change"
+            "replaces the original model with a simulation only",
+            "calculates only the original objective value",
+            "removes all constraints",
+            "studies how an optimal solution changes when model parameters vary"
           ],
           "answer": 3,
-          "explanation": "A basis change can alter the marginal value of the resource.",
+          "explanation": "Studies how an optimal solution changes when model parameters vary. This is the relevant OR concept for sensitivity analysis.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-017",
-          "question": "If a constraint is non-binding with 20 units of slack, reducing its RHS by 5 units may:",
+          "question": "In operations research, what is the correct interpretation of objective coefficient range?",
           "options": [
-            "Leave it non-binding if the slack remains positive and basis remains valid",
-            "Make it binding automatically",
-            "Make the model unbounded",
-            "Remove the objective"
+            "shows how far an objective coefficient can change without changing the current optimal basis",
+            "gives the permitted RHS quantity",
+            "shows the number of decision variables",
+            "is the purchase price range"
           ],
           "answer": 0,
-          "explanation": "The constraint retains slack if the RHS reduction does not consume all 20 units.",
+          "explanation": "Shows how far an objective coefficient can change without changing the current optimal basis. This is the relevant OR concept for objective coefficient range.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-018",
-          "question": "A resource constraint has 10 units of slack. Its RHS is reduced by 12 units. The original solution:",
+          "question": "In operations research, what is the correct interpretation of RHS sensitivity?",
           "options": [
-            "Remains feasible with 2 units slack",
-            "Violates the revised constraint by 2 units",
-            "Has 22 units slack",
-            "Is automatically optimal"
+            "changes only variable names",
+            "examines the effect of changing resource availability or requirement",
+            "changes the model's units without recalculation",
+            "removes non-negativity"
           ],
           "answer": 1,
-          "explanation": "Reducing capacity by 12 when only 10 were unused creates a 2-unit violation.",
+          "explanation": "Examines the effect of changing resource availability or requirement. This is the relevant OR concept for RHS sensitivity.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-019",
-          "question": "Which report commonly provides shadow prices and allowable RHS changes?",
+          "question": "In operations research, what is the correct interpretation of shadow price?",
           "options": [
-            "Machine maintenance log",
-            "Inventory bin card",
-            "Gantt chart",
-            "LP sensitivity report"
+            "equals the total objective value",
+            "equals the slack in every constraint",
+            "is the unit selling price",
+            "measures marginal objective improvement from one additional unit of a constrained resource within its allowable range"
           ],
           "answer": 3,
-          "explanation": "Solver sensitivity reports show dual values and RHS ranges.",
+          "explanation": "Measures marginal objective improvement from one additional unit of a constrained resource within its allowable range. This is the relevant OR concept for shadow price.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-020",
-          "question": "If a product's profit coefficient rises within its allowable increase, the optimal production mix:",
+          "question": "In operations research, what is the correct interpretation of allowable increase/decrease?",
           "options": [
-            "Must change immediately",
-            "Becomes infeasible",
-            "Can remain unchanged while total profit increases",
-            "All variables become integer"
+            "guarantees validity for all possible parameter changes",
+            "is a demand forecast",
+            "defines the range over which a reported sensitivity value remains valid",
+            "is a feasibility violation"
           ],
           "answer": 2,
-          "explanation": "The current basis remains optimal within the allowable coefficient range.",
+          "explanation": "Defines the range over which a reported sensitivity value remains valid. This is the relevant OR concept for allowable increase/decrease.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-021",
-          "question": "If the resource constraint has a zero shadow price, adding one unit of that resource within the valid range:",
+          "question": "In operations research, what is the correct interpretation of binding constraint?",
           "options": [
-            "Improves the objective by one unit",
-            "Does not improve the objective locally",
-            "Reduces the objective to zero",
-            "Makes the model infeasible"
+            "has positive unused capacity",
+            "has zero slack at the solution",
+            "is always redundant",
+            "does not affect the feasible region"
           ],
           "answer": 1,
-          "explanation": "A zero shadow price means no local marginal objective gain.",
+          "explanation": "Has zero slack at the solution. This is the relevant OR concept for binding constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-022",
-          "question": "Sensitivity analysis helps managers:",
+          "question": "In operations research, what is the correct interpretation of non-binding constraint?",
           "options": [
-            "Understand which assumptions and resources most affect the solution",
-            "Avoid collecting data",
-            "Ignore uncertainty",
-            "Guarantee a forecast"
+            "has unused slack at the solution for a ≤ constraint",
+            "must have zero RHS",
+            "is always infeasible",
+            "must determine the optimum"
           ],
           "answer": 0,
-          "explanation": "It identifies influential parameters and the robustness of a recommendation.",
+          "explanation": "Has unused slack at the solution for a ≤ constraint. This is the relevant OR concept for non-binding constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-023",
-          "question": "Which change is an RHS change?",
+          "question": "In operations research, what is the correct interpretation of zero shadow price?",
           "options": [
-            "Increasing unit profit from ₹20 to ₹25",
-            "Changing a variable name",
-            "Increasing available machine hours from 100 to 110",
-            "Changing a coefficient in the objective"
+            "always means the resource has no physical value",
+            "means the model is infeasible",
+            "often occurs for a non-binding resource constraint in a standard LP",
+            "means the objective is unbounded"
           ],
           "answer": 2,
-          "explanation": "Machine-hour availability is the RHS of a resource constraint.",
+          "explanation": "Often occurs for a non-binding resource constraint in a standard LP. This is the relevant OR concept for zero shadow price.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-024",
-          "question": "Which change is an objective-coefficient change?",
+          "question": "In operations research, what is the correct interpretation of simultaneous parameter changes?",
           "options": [
-            "Increasing labour availability",
-            "Increasing material stock limit",
-            "Changing the RHS of a demand constraint",
-            "Changing unit contribution from ₹30 to ₹35"
+            "can always be evaluated by adding shadow prices without checking",
+            "never affect feasibility",
+            "are ignored by sensitivity reports",
+            "may require reanalysis because individual allowable ranges may not apply jointly"
           ],
           "answer": 3,
-          "explanation": "Unit contribution appears in the objective function.",
+          "explanation": "May require reanalysis because individual allowable ranges may not apply jointly. This is the relevant OR concept for simultaneous parameter changes.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-025",
-          "question": "The shadow price of a binding constraint can be:",
+          "question": "In operations research, what is the correct interpretation of new resource availability?",
           "options": [
-            "Always positive in every LP",
-            "Always equal to one",
-            "Positive, negative or zero depending on model and formulation",
-            "Always equal to the RHS"
+            "cannot affect the solution",
+            "always reduces objective value",
+            "may change the optimal basis when RHS moves beyond its allowable range",
+            "always makes the model infeasible"
           ],
           "answer": 2,
-          "explanation": "Its sign and value depend on the optimisation direction and constraint structure.",
+          "explanation": "May change the optimal basis when RHS moves beyond its allowable range. This is the relevant OR concept for new resource availability.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-026",
-          "question": "A resource has shadow price 0 and is non-binding. Which decision is generally supported?",
+          "question": "In operations research, what is the correct interpretation of reduced cost?",
           "options": [
-            "The resource should always be eliminated",
-            "No marginal value is gained from a small increase in that resource",
-            "The resource is necessarily scarce",
-            "The objective must be redefined"
+            "is the cost of carrying inventory",
+            "indicates the objective coefficient change needed for a non-basic variable to become attractive under the current basis",
+            "equals the RHS of a constraint",
+            "is the shadow price of every constraint"
           ],
           "answer": 1,
-          "explanation": "An additional unit does not improve the current objective locally.",
+          "explanation": "Indicates the objective coefficient change needed for a non-basic variable to become attractive under the current basis. This is the relevant OR concept for reduced cost.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-027",
-          "question": "Which is a limitation of sensitivity analysis?",
+          "question": "In operations research, what is the correct interpretation of sensitivity report limitation?",
           "options": [
-            "It usually varies parameters one at a time while holding other assumptions fixed",
-            "It can never examine RHS changes",
-            "It cannot calculate shadow prices",
-            "It removes the need for optimisation"
+            "is based on the current model and stated parameter ranges",
+            "guarantees real-world predictions",
+            "replaces model validation",
+            "does not depend on assumptions"
           ],
           "answer": 0,
-          "explanation": "Standard reports often analyse individual parameter changes, not all interacting changes simultaneously.",
+          "explanation": "Is based on the current model and stated parameter ranges. This is the relevant OR concept for sensitivity report limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-028",
-          "question": "If several parameters change simultaneously, the manager should:",
+          "question": "In operations research, what is the correct interpretation of objective coefficient change?",
           "options": [
-            "Add all shadow prices without checking ranges",
-            "Ignore the changes",
-            "Use the old solution without validation",
-            "Reassess or re-solve the model rather than assume separate effects simply add"
+            "always changes the feasible region",
+            "always makes model infeasible",
+            "changes only the RHS",
+            "can alter the optimal mix without changing the feasible region"
           ],
           "answer": 3,
-          "explanation": "Simultaneous changes may interact and invalidate simple one-at-a-time sensitivity conclusions.",
+          "explanation": "Can alter the optimal mix without changing the feasible region. This is the relevant OR concept for objective coefficient change.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-029",
-          "question": "A reduced cost for a non-basic variable in a minimisation model helps determine:",
+          "question": "In operations research, what is the correct interpretation of RHS change within allowable range?",
           "options": [
-            "The number of constraints",
-            "How its objective coefficient would need to change before it becomes attractive to enter",
-            "The stock's movement rate",
-            "The project completion time"
+            "always requires a new model",
+            "can often be evaluated using the current shadow price",
+            "has no effect on objective",
+            "changes every coefficient"
           ],
           "answer": 1,
-          "explanation": "Reduced cost indicates the marginal disadvantage of introducing a non-basic variable.",
+          "explanation": "Can often be evaluated using the current shadow price. This is the relevant OR concept for RHS change within allowable range.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-sensitivity-030",
-          "question": "The main purpose of sensitivity analysis is to:",
+          "question": "In operations research, what is the correct interpretation of managerial use?",
           "options": [
-            "Find the original decision variables",
-            "Replace model validation",
-            "Assess solution stability and marginal values when model inputs change",
-            "Convert all constraints into equalities"
+            "replaces all operational judgement",
+            "sets employee salaries",
+            "supports what-if decisions about resource limits, costs and contribution values",
+            "determines machine dimensions"
           ],
           "answer": 2,
-          "explanation": "It helps interpret robustness and the value of additional resources.",
+          "explanation": "Supports what-if decisions about resource limits, costs and contribution values. This is the relevant OR concept for managerial use.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
