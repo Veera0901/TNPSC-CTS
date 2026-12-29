@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-conveyors-belt-roller-chain-screw-and-bucket",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-conveyor-001",
+          "question": "A belt conveyor is particularly suitable for:",
+          "options": [
+            "Continuous movement of bulk or unit loads along a fixed route",
+            "Intermittent lifting by a hook only",
+            "Moving people between floors",
+            "Short-term storage without movement"
+          ],
+          "answer": 0,
+          "explanation": "Belt conveyors provide continuous movement along a defined route.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-002",
+          "question": "Which conveyor is commonly used for loose bulk materials on an inclined route with cleats?",
+          "options": [
+            "Plain roller conveyor",
+            "Overhead monorail",
+            "Cleated belt conveyor",
+            "Hand pallet truck"
+          ],
+          "answer": 2,
+          "explanation": "Cleats help prevent material from sliding backward on an incline.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-003",
+          "question": "A roller conveyor is most suitable for:",
+          "options": [
+            "Fine powder without containment",
+            "Packages or loads with a reasonably flat, rigid base",
+            "Molten metal",
+            "Irregular liquids"
+          ],
+          "answer": 1,
+          "explanation": "Roller conveyors support unit loads with stable bases.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-004",
+          "question": "A gravity roller conveyor moves loads mainly by:",
+          "options": [
+            "Compressed air",
+            "A screw flight",
+            "Magnetic attraction",
+            "Gravity acting along a slight slope"
+          ],
+          "answer": 3,
+          "explanation": "A small gradient allows gravity to move loads along rollers.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-005",
+          "question": "A powered roller conveyor uses:",
+          "options": [
+            "Only gravity and no drive",
+            "A suspended hook",
+            "Driven rollers to propel loads",
+            "A bucket elevator chain"
+          ],
+          "answer": 2,
+          "explanation": "Powered rollers provide controlled movement of unit loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-006",
+          "question": "A chain conveyor is useful when:",
+          "options": [
+            "Loads are heavy or need positive engagement",
+            "Only loose fine powders are moved",
+            "The load must float freely",
+            "There is no defined route"
+          ],
+          "answer": 0,
+          "explanation": "Chains provide positive traction and can carry heavy or rugged loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-007",
+          "question": "A screw conveyor moves material using:",
+          "options": [
+            "A continuous fabric belt",
+            "Free-hanging hooks",
+            "A series of gravity rollers",
+            "A rotating helical flight in a trough or tube"
+          ],
+          "answer": 3,
+          "explanation": "The rotating screw flight advances bulk material through a casing or trough.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-008",
+          "question": "A bucket elevator is mainly used for:",
+          "options": [
+            "Horizontal movement of flat cartons only",
+            "Vertical or steep lifting of bulk materials",
+            "Moving vehicles across a yard",
+            "Handling people in a lift"
+          ],
+          "answer": 1,
+          "explanation": "Buckets attached to a belt or chain lift bulk material vertically.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-009",
+          "question": "Which conveyor is often selected for enclosed handling of powders?",
+          "options": [
+            "Screw conveyor",
+            "Open roller conveyor",
+            "Overhead monorail",
+            "Pallet truck"
+          ],
+          "answer": 0,
+          "explanation": "A screw conveyor can be enclosed to contain powders and reduce spillage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-010",
+          "question": "A belt conveyor's capacity is influenced by:",
+          "options": [
+            "Only motor colour",
+            "Only conveyor length",
+            "Belt speed, cross-sectional loading and material bulk density",
+            "Only the number of idlers"
+          ],
+          "answer": 2,
+          "explanation": "Capacity depends on how much material the belt carries per unit length and its speed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-011",
+          "question": "Which component supports the carrying side of a belt conveyor?",
+          "options": [
+            "Screw flight",
+            "Carrying idlers or rollers",
+            "Fork carriage",
+            "Crane hook"
+          ],
+          "answer": 1,
+          "explanation": "Carrying idlers support the loaded belt run.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-012",
+          "question": "The main function of a conveyor take-up is to:",
+          "options": [
+            "Increase material bulk density",
+            "Measure product hardness",
+            "Change the load's centre of gravity",
+            "Maintain appropriate belt tension"
+          ],
+          "answer": 3,
+          "explanation": "A take-up compensates for belt stretch and helps maintain tension.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-013",
+          "question": "Which conveyor is most suitable for cartons that must accumulate in a buffer zone?",
+          "options": [
+            "Bucket elevator",
+            "Accumulation roller conveyor",
+            "Screw conveyor",
+            "Open belt with no control"
+          ],
+          "answer": 1,
+          "explanation": "Accumulation rollers can buffer packages while controlling contact and flow.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-014",
+          "question": "A screw conveyor is generally unsuitable for:",
+          "options": [
+            "Very fragile items that may be damaged by agitation",
+            "Enclosed powder transfer",
+            "Short horizontal bulk transfer",
+            "Metered movement of suitable granular material"
+          ],
+          "answer": 0,
+          "explanation": "The screw action can crush or damage fragile materials.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-015",
+          "question": "Which factor is important when choosing a belt material?",
+          "options": [
+            "Operator's age",
+            "Product advertising cost",
+            "Temperature, abrasion, chemical exposure and load characteristics",
+            "Office lighting"
+          ],
+          "answer": 2,
+          "explanation": "Belt cover and carcass must suit the material and environment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-016",
+          "question": "A bucket elevator has a belt speed of 2 m/s and runs for 30 s. The belt travels:",
+          "options": [
+            "30 m",
+            "45 m",
+            "90 m",
+            "60 m"
+          ],
+          "answer": 3,
+          "explanation": "Distance=speed×time=2×30=60 m.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-017",
+          "question": "Which device is commonly used to prevent rollback on an inclined conveyor?",
+          "options": [
+            "Backstop or holdback",
+            "Screw jack",
+            "Pallet collar",
+            "Fork extension"
+          ],
+          "answer": 0,
+          "explanation": "A backstop prevents reverse motion when drive power is removed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-018",
+          "question": "Which conveyor type can follow a complex overhead path while carrying suspended loads?",
+          "options": [
+            "Flat belt conveyor",
+            "Overhead chain conveyor",
+            "Screw conveyor",
+            "Gravity roller conveyor"
+          ],
+          "answer": 1,
+          "explanation": "Overhead chain systems carry suspended loads along an overhead track.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-019",
+          "question": "A conveyor's emergency pull-cord is intended to:",
+          "options": [
+            "Increase belt speed",
+            "Measure belt tension",
+            "Start automatic lubrication",
+            "Stop the conveyor from accessible points along its length"
+          ],
+          "answer": 3,
+          "explanation": "Pull-cords provide accessible emergency stopping along conveyor routes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-020",
+          "question": "Which maintenance issue can cause belt mistracking?",
+          "options": [
+            "Correct belt tension",
+            "Uniform loading",
+            "Misaligned pulleys or idlers",
+            "Properly aligned structure"
+          ],
+          "answer": 2,
+          "explanation": "Misalignment and uneven loading can cause the belt to run off-centre.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-021",
+          "question": "A roller conveyor with a 5% slope over 8 m has a vertical drop of approximately:",
+          "options": [
+            "0.04 m",
+            "0.4 m",
+            "1.6 m",
+            "4.0 m"
+          ],
+          "answer": 1,
+          "explanation": "Vertical drop=0.05×8=0.4 m.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-022",
+          "question": "Which conveyor is commonly used for grain transfer into a silo?",
+          "options": [
+            "Bucket elevator",
+            "Flat pallet conveyor",
+            "Overhead monorail",
+            "Hand truck"
+          ],
+          "answer": 0,
+          "explanation": "Bucket elevators are widely used for vertical bulk-grain handling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-023",
+          "question": "Which statement about chain conveyors is correct?",
+          "options": [
+            "They rely only on gravity",
+            "They are used only for liquids",
+            "They can provide positive drive for heavy loads and fixtures",
+            "They cannot be enclosed"
+          ],
+          "answer": 2,
+          "explanation": "Chain engagement provides positive movement for heavy or specially supported loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-024",
+          "question": "What is a key advantage of an enclosed screw conveyor?",
+          "options": [
+            "Unlimited handling of fragile parts",
+            "No need for bearings",
+            "No maintenance requirement",
+            "Containment of dusty or fine bulk material"
+          ],
+          "answer": 3,
+          "explanation": "Enclosure helps control dust and spillage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-025",
+          "question": "Which factor limits conveyor selection for a hot material?",
+          "options": [
+            "Paint shade",
+            "Operator uniform",
+            "Belt or component temperature rating",
+            "Number of purchase invoices"
+          ],
+          "answer": 2,
+          "explanation": "The conveyor materials and components must withstand the operating temperature.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-026",
+          "question": "A belt conveyor carries 20 kg per metre at 1.5 m/s. Its ideal mass flow rate is:",
+          "options": [
+            "15 kg/s",
+            "30 kg/s",
+            "20 kg/s",
+            "40 kg/s"
+          ],
+          "answer": 1,
+          "explanation": "Mass flow=20 kg/m×1.5 m/s=30 kg/s.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-027",
+          "question": "Which device transfers material from one conveyor to another?",
+          "options": [
+            "Transfer chute",
+            "Crane runway",
+            "Forklift mast",
+            "Pallet collar"
+          ],
+          "answer": 0,
+          "explanation": "A transfer chute guides material between conveyor sections.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-028",
+          "question": "Which is a common cause of spillage at a conveyor transfer point?",
+          "options": [
+            "Correct skirt sealing",
+            "Controlled feed rate",
+            "Suitable belt speed",
+            "Poor chute design or misaligned loading"
+          ],
+          "answer": 3,
+          "explanation": "Poorly designed transfer geometry can cause material to miss the receiving belt.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-029",
+          "question": "Which conveyor is most appropriate for moving individual pallets through a fixed production route?",
+          "options": [
+            "Fine-powder screw conveyor",
+            "Heavy-duty roller or chain pallet conveyor",
+            "Bucket elevator",
+            "Loose-material chute"
+          ],
+          "answer": 1,
+          "explanation": "Pallet conveyors use rollers or chains to carry unit loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-conveyor-030",
+          "question": "A conveyor system should include guarding primarily to:",
+          "options": [
+            "Increase bulk density",
+            "Reduce product quality",
+            "Prevent contact with moving parts and nip points",
+            "Replace emergency stops"
+          ],
+          "answer": 2,
+          "explanation": "Guards protect workers from belts, rollers, chains and drive components.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
