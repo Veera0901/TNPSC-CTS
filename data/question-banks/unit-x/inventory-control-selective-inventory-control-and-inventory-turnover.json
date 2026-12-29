@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-selective-inventory-control-and-inventory-turnover",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-selective-001",
+          "question": "Selective inventory control means:",
+          "options": [
+            "Different control effort according to relevant item characteristics",
+            "One identical policy for every stock item",
+            "Control of finished goods only",
+            "Avoidance of inventory classification"
+          ],
+          "answer": 0,
+          "explanation": "Selective control concentrates effort according to value, criticality, movement, procurement risk and other attributes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-002",
+          "question": "Which method is based on annual consumption value?",
+          "options": [
+            "VED",
+            "FSN",
+            "ABC",
+            "SDE"
+          ],
+          "answer": 2,
+          "explanation": "ABC classifies items by annual usage quantity multiplied by unit price.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-003",
+          "question": "Which method classifies items by operational criticality?",
+          "options": [
+            "ABC",
+            "VED",
+            "HML",
+            "XYZ"
+          ],
+          "answer": 1,
+          "explanation": "VED assesses the consequences of an item's non-availability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-004",
+          "question": "Which method classifies stock by individual unit price?",
+          "options": [
+            "ABC",
+            "FSN",
+            "SDE",
+            "HML"
+          ],
+          "answer": 3,
+          "explanation": "HML groups items by high, medium and low unit price.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-005",
+          "question": "Which method identifies fast-, slow- and non-moving items?",
+          "options": [
+            "VED",
+            "ABC",
+            "FSN",
+            "XYZ"
+          ],
+          "answer": 2,
+          "explanation": "FSN is based on movement or issue frequency.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-006",
+          "question": "Which method focuses on procurement difficulty?",
+          "options": [
+            "SDE",
+            "HML",
+            "VED",
+            "ABC"
+          ],
+          "answer": 0,
+          "explanation": "SDE classifies items as scarce, difficult or easy to procure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-007",
+          "question": "Which method commonly uses current stock value at a particular date?",
+          "options": [
+            "ABC",
+            "FSN",
+            "VED",
+            "XYZ"
+          ],
+          "answer": 3,
+          "explanation": "XYZ commonly analyses the value of inventory held at the date of review.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-008",
+          "question": "Inventory turnover ratio is commonly calculated as:",
+          "options": [
+            "Average inventory ÷ cost of goods sold",
+            "Cost of goods sold ÷ average inventory at cost",
+            "Annual demand ÷ unit price",
+            "Closing stock ÷ opening stock"
+          ],
+          "answer": 1,
+          "explanation": "The common ratio uses COGS divided by average inventory, on a consistent cost basis.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-009",
+          "question": "Opening stock is ₹2 lakh and closing stock is ₹4 lakh. Average stock is:",
+          "options": [
+            "₹3 lakh",
+            "₹2 lakh",
+            "₹4 lakh",
+            "₹6 lakh"
+          ],
+          "answer": 0,
+          "explanation": "Average stock=(opening+closing)/2=(2+4)/2=₹3 lakh.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-010",
+          "question": "COGS is ₹24 lakh and average inventory is ₹4 lakh. Turnover is:",
+          "options": [
+            "4 times",
+            "5 times",
+            "6 times",
+            "8 times"
+          ],
+          "answer": 2,
+          "explanation": "Turnover=24/4=6 times.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-011",
+          "question": "Annual COGS is ₹18 lakh and average inventory is ₹3 lakh. Turnover is:",
+          "options": [
+            "3 times",
+            "6 times",
+            "5 times",
+            "9 times"
+          ],
+          "answer": 1,
+          "explanation": "18/3=6 times per year.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-012",
+          "question": "A higher turnover generally indicates:",
+          "options": [
+            "Average inventory must have increased",
+            "Stockouts are impossible",
+            "Carrying cost is zero",
+            "Inventory is moving faster relative to average stock"
+          ],
+          "answer": 3,
+          "explanation": "A higher ratio generally means faster movement or lower average stock, subject to service context.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-013",
+          "question": "A very low inventory turnover may indicate:",
+          "options": [
+            "Perfect inventory flow",
+            "Excess or slow-moving stock",
+            "Zero purchase cost",
+            "Insufficient inventory in every case"
+          ],
+          "answer": 1,
+          "explanation": "Low turnover can indicate overstocking, weak demand or obsolete stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-014",
+          "question": "A very high turnover may be a concern when:",
+          "options": [
+            "Lean stock causes frequent shortages or lost sales",
+            "Every item becomes obsolete",
+            "Average stock is necessarily excessive",
+            "Demand has become zero"
+          ],
+          "answer": 0,
+          "explanation": "Excessively high turnover can signal inadequate buffers and stockout risk.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-015",
+          "question": "Inventory holding period in days is commonly estimated as:",
+          "options": [
+            "Annual turnover ÷ 365",
+            "Average inventory × 365",
+            "365 ÷ annual inventory turnover",
+            "COGS ÷ 365"
+          ],
+          "answer": 2,
+          "explanation": "Days inventory=365/annual turnover, using a 365-day convention.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-016",
+          "question": "If annual turnover is 5 times, the approximate holding period is:",
+          "options": [
+            "36.5 days",
+            "50 days",
+            "100 days",
+            "73 days"
+          ],
+          "answer": 3,
+          "explanation": "365/5=73 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-017",
+          "question": "COGS is ₹30 lakh, opening stock ₹4 lakh and closing stock ₹2 lakh. Turnover is:",
+          "options": [
+            "10 times",
+            "5 times",
+            "7.5 times",
+            "15 times"
+          ],
+          "answer": 0,
+          "explanation": "Average stock=(4+2)/2=₹3 lakh; turnover=30/3=10 times.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-018",
+          "question": "Which comparison is valid for a turnover ratio?",
+          "options": [
+            "Use sales revenue over stock at cost without considering the basis",
+            "Use COGS and average inventory measured on a consistent cost basis",
+            "Use unit price over number of orders",
+            "Use closing stock units over annual COGS in rupees"
+          ],
+          "answer": 1,
+          "explanation": "Numerator and denominator should be comparable; the common ratio is cost of goods sold divided by average stock at cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-019",
+          "question": "Why should high turnover not automatically be treated as ideal?",
+          "options": [
+            "It always indicates unprofitability",
+            "It guarantees no obsolete stock",
+            "It proves instant supplier delivery",
+            "It may reflect inadequate stock and lost-service risk"
+          ],
+          "answer": 3,
+          "explanation": "A high ratio can arise from lean stock that may not adequately protect customer service.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-020",
+          "question": "An item has high annual usage value but low stock value at month-end. It may be:",
+          "options": [
+            "C under ABC and X under XYZ by definition",
+            "V under VED and H under HML",
+            "A under ABC and Z under XYZ",
+            "Non-moving under FSN"
+          ],
+          "answer": 2,
+          "explanation": "ABC reflects annual consumption value, while XYZ reflects current stock value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-021",
+          "question": "A costly unit used very rarely should be examined using:",
+          "options": [
+            "FSN alone",
+            "HML along with other risk methods",
+            "VED alone",
+            "ABC alone"
+          ],
+          "answer": 1,
+          "explanation": "HML highlights high individual unit price; other methods add usage and criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-022",
+          "question": "An item has high annual value and vital shortage consequences. Which method combines both characteristics?",
+          "options": [
+            "ABC–VED matrix",
+            "FSN–SDE matrix",
+            "HML–XYZ matrix",
+            "Gantt chart"
+          ],
+          "answer": 0,
+          "explanation": "ABC–VED cross-classifies annual consumption value and operational criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-023",
+          "question": "Why use more than one inventory classification method?",
+          "options": [
+            "All methods always produce identical groups",
+            "Multiple methods remove record-keeping needs",
+            "No single method captures every relevant cost and risk dimension",
+            "Each item can have only one classification"
+          ],
+          "answer": 2,
+          "explanation": "Value, criticality, movement, unit price and procurement difficulty are distinct dimensions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-024",
+          "question": "COGS is ₹12 lakh and average inventory is ₹2 lakh. Turnover is:",
+          "options": [
+            "4 times",
+            "5 times",
+            "8 times",
+            "6 times"
+          ],
+          "answer": 3,
+          "explanation": "12/2=6 times.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-025",
+          "question": "If turnover is 8 times per year, holding period using a 360-day year is:",
+          "options": [
+            "30 days",
+            "60 days",
+            "45 days",
+            "90 days"
+          ],
+          "answer": 2,
+          "explanation": "360/8=45 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-026",
+          "question": "Average inventory is ₹5 lakh and turnover is 4 times. Annual COGS is:",
+          "options": [
+            "₹1.25 lakh",
+            "₹20 lakh",
+            "₹9 lakh",
+            "₹25 lakh"
+          ],
+          "answer": 1,
+          "explanation": "COGS=turnover×average stock=4×₹5 lakh=₹20 lakh.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-027",
+          "question": "COGS remains ₹20 lakh while average stock falls from ₹5 lakh to ₹4 lakh. Turnover changes from:",
+          "options": [
+            "4 to 5 times",
+            "5 to 4 times",
+            "4 to 6 times",
+            "5 to 6 times"
+          ],
+          "answer": 0,
+          "explanation": "Initially 20/5=4; after the reduction 20/4=5 times.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-028",
+          "question": "Which action can improve turnover without harming service?",
+          "options": [
+            "Reduce every safety stock to zero",
+            "Delay receipt posting",
+            "Stop replenishing vital spares",
+            "Remove excess and obsolete stock while maintaining replenishment reliability"
+          ],
+          "answer": 3,
+          "explanation": "Removing avoidable stock can improve turnover if availability and service are preserved.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-029",
+          "question": "Which item should be prioritised for a movement-based review?",
+          "options": [
+            "A routine fast-moving consumable",
+            "A slow-moving item with no issues during the review period",
+            "A newly received item awaiting put-away",
+            "An item with stable weekly issues"
+          ],
+          "answer": 1,
+          "explanation": "FSN and issue-history review help identify items with little or no recent movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-selective-030",
+          "question": "Turnover of 12 times per year corresponds to an average holding period of about:",
+          "options": [
+            "15 days",
+            "45 days",
+            "30.4 days",
+            "60 days"
+          ],
+          "answer": 2,
+          "explanation": "Using 365 days, 365/12≈30.4 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
