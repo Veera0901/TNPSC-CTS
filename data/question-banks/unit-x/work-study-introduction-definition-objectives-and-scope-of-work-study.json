@@ -283,15 +283,15 @@
         },
         {
           "id": "ws-intro-022",
-          "question": "Which of the following is a suitable area for applying work-study principles?",
+          "question": "Which task is a direct material-handling activity that can be examined for travel distance, sequence and effort?",
           "options": [
-            "Selection of the product's market price",
-            "Movement of material between workstations",
-            "Preparation of the annual financial statements",
-            "Determination of the company's tax liability"
+            "Inspecting a finished component against its dimensional tolerance",
+            "Moving components between successive workstations",
+            "Establishing the standard time for a machining operation",
+            "Revising the product specification to reduce material cost"
           ],
           "answer": 1,
-          "explanation": "Material handling is a work activity whose sequence, distance, effort and time can be examined for improvement.",
+          "explanation": "Moving components between workstations is a material-handling activity. Its route, distance, sequence and effort can be recorded and improved through work study.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
