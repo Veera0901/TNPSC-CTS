@@ -8,393 +8,393 @@
       "duration_minutes": 30,
       "questions": [
         {
-          "id": "mh-conveyor-001",
-          "question": "A belt conveyor is particularly suitable for:",
+          "id": "mh-conveyors-001",
+          "question": "Which statement correctly describes belt conveyor?",
           "options": [
-            "Continuous movement of bulk or unit loads along a fixed route",
-            "Intermittent lifting by a hook only",
-            "Moving people between floors",
-            "Short-term storage without movement"
+            "continuous transport of bulk or unit materials on a defined route",
+            "vertical passenger lifting",
+            "liquid pumping through pipes",
+            "intermittent hook lifting"
           ],
           "answer": 0,
-          "explanation": "Belt conveyors provide continuous movement along a defined route.",
+          "explanation": "Continuous transport of bulk or unit materials on a defined route. This is the relevant material-handling concept for belt conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-002",
-          "question": "Which conveyor is commonly used for loose bulk materials on an inclined route with cleats?",
+          "id": "mh-conveyors-002",
+          "question": "Which statement correctly describes roller conveyor?",
           "options": [
-            "Plain roller conveyor",
-            "Overhead monorail",
-            "Cleated belt conveyor",
-            "Hand pallet truck"
+            "fine powder in sealed pipe",
+            "molten metal in ladle",
+            "packages with a reasonably firm supporting base",
+            "suspended crane loads"
           ],
           "answer": 2,
-          "explanation": "Cleats help prevent material from sliding backward on an incline.",
+          "explanation": "Packages with a reasonably firm supporting base. This is the relevant material-handling concept for roller conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-003",
-          "question": "A roller conveyor is most suitable for:",
+          "id": "mh-conveyors-003",
+          "question": "Which statement correctly describes screw conveyor?",
           "options": [
-            "Fine powder without containment",
-            "Packages or loads with a reasonably flat, rigid base",
-            "Molten metal",
-            "Irregular liquids"
+            "belt over pulleys",
+            "helical screw rotating inside a trough or tube",
+            "buckets on a vertical chain only",
+            "gravity down an open incline"
           ],
           "answer": 1,
-          "explanation": "Roller conveyors support unit loads with stable bases.",
+          "explanation": "Helical screw rotating inside a trough or tube. This is the relevant material-handling concept for screw conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-004",
-          "question": "A gravity roller conveyor moves loads mainly by:",
+          "id": "mh-conveyors-004",
+          "question": "Which statement correctly describes bucket elevator?",
           "options": [
-            "Compressed air",
-            "A screw flight",
-            "Magnetic attraction",
-            "Gravity acting along a slight slope"
+            "horizontal passenger transport",
+            "sharp-corner package routing",
+            "single machine lifting by crane",
+            "vertical or steep-incline lifting of bulk solids"
           ],
           "answer": 3,
-          "explanation": "A small gradient allows gravity to move loads along rollers.",
+          "explanation": "Vertical or steep-incline lifting of bulk solids. This is the relevant material-handling concept for bucket elevator.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-005",
-          "question": "A powered roller conveyor uses:",
+          "id": "mh-conveyors-005",
+          "question": "Which statement correctly describes chain conveyor?",
           "options": [
-            "Only gravity and no drive",
-            "A suspended hook",
-            "Driven rollers to propel loads",
-            "A bucket elevator chain"
+            "loose liquid transport",
+            "random routes changing continuously",
+            "positive movement of heavy loads or fixtures",
+            "pumping material"
           ],
           "answer": 2,
-          "explanation": "Powered rollers provide controlled movement of unit loads.",
+          "explanation": "Positive movement of heavy loads or fixtures. This is the relevant material-handling concept for chain conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-006",
-          "question": "A chain conveyor is useful when:",
+          "id": "mh-conveyors-006",
+          "question": "Which statement correctly describes gravity roller conveyor?",
           "options": [
-            "Loads are heavy or need positive engagement",
-            "Only loose fine powders are moved",
-            "The load must float freely",
-            "There is no defined route"
+            "gravity movement of suitable unit loads on rollers",
+            "screw conveying",
+            "bucket elevation",
+            "enclosed belt movement"
           ],
           "answer": 0,
-          "explanation": "Chains provide positive traction and can carry heavy or rugged loads.",
+          "explanation": "Gravity movement of suitable unit loads on rollers. This is the relevant material-handling concept for gravity roller conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-007",
-          "question": "A screw conveyor moves material using:",
+          "id": "mh-conveyors-007",
+          "question": "Which statement correctly describes belt capacity?",
           "options": [
-            "A continuous fabric belt",
-            "Free-hanging hooks",
-            "A series of gravity rollers",
-            "A rotating helical flight in a trough or tube"
+            "operator shoe size",
+            "lighting level",
+            "number of purchase orders",
+            "belt speed, loading cross-section and material density"
           ],
           "answer": 3,
-          "explanation": "The rotating screw flight advances bulk material through a casing or trough.",
+          "explanation": "Belt speed, loading cross-section and material density. This is the relevant material-handling concept for belt capacity.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-008",
-          "question": "A bucket elevator is mainly used for:",
+          "id": "mh-conveyors-008",
+          "question": "Which statement correctly describes belt support?",
           "options": [
-            "Horizontal movement of flat cartons only",
-            "Vertical or steep lifting of bulk materials",
-            "Moving vehicles across a yard",
-            "Handling people in a lift"
+            "screw flight",
+            "idler rollers",
+            "elevator bucket",
+            "crane trolley"
           ],
           "answer": 1,
-          "explanation": "Buckets attached to a belt or chain lift bulk material vertically.",
+          "explanation": "Idler rollers. This is the relevant material-handling concept for belt support.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-009",
-          "question": "Which conveyor is often selected for enclosed handling of powders?",
+          "id": "mh-conveyors-009",
+          "question": "Which statement correctly describes screw conveyor application?",
           "options": [
-            "Screw conveyor",
-            "Open roller conveyor",
-            "Overhead monorail",
-            "Pallet truck"
+            "powders and granular materials over suitable distances",
+            "fragile pallets",
+            "passenger transport",
+            "oversized vehicles"
           ],
           "answer": 0,
-          "explanation": "A screw conveyor can be enclosed to contain powders and reduce spillage.",
+          "explanation": "Powders and granular materials over suitable distances. This is the relevant material-handling concept for screw conveyor application.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-010",
-          "question": "A belt conveyor's capacity is influenced by:",
+          "id": "mh-conveyors-010",
+          "question": "Which statement correctly describes screw conveyor limitation?",
           "options": [
-            "Only motor colour",
-            "Only conveyor length",
-            "Belt speed, cross-sectional loading and material bulk density",
-            "Only the number of idlers"
+            "inability to move granular solids",
+            "vertical-only operation",
+            "abrasion, degradation and wear from contact and shear",
+            "absence of moving parts"
           ],
           "answer": 2,
-          "explanation": "Capacity depends on how much material the belt carries per unit length and its speed.",
+          "explanation": "Abrasion, degradation and wear from contact and shear. This is the relevant material-handling concept for screw conveyor limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-011",
-          "question": "Which component supports the carrying side of a belt conveyor?",
+          "id": "mh-conveyors-011",
+          "question": "Which statement correctly describes bucket elevator discharge?",
           "options": [
-            "Screw flight",
-            "Carrying idlers or rollers",
-            "Fork carriage",
-            "Crane hook"
+            "fork truck",
+            "centrifugal action or gravity depending on design",
+            "screw jack",
+            "hydraulic press"
           ],
           "answer": 1,
-          "explanation": "Carrying idlers support the loaded belt run.",
+          "explanation": "Centrifugal action or gravity depending on design. This is the relevant material-handling concept for bucket elevator discharge.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-012",
-          "question": "The main function of a conveyor take-up is to:",
+          "id": "mh-conveyors-012",
+          "question": "Which statement correctly describes apron or chain conveyor?",
           "options": [
-            "Increase material bulk density",
-            "Measure product hardness",
-            "Change the load's centre of gravity",
-            "Maintain appropriate belt tension"
+            "light office papers",
+            "liquids in a pipe",
+            "small parcels on free rollers",
+            "heavy, hot or abrasive materials with suitable design"
           ],
           "answer": 3,
-          "explanation": "A take-up compensates for belt stretch and helps maintain tension.",
+          "explanation": "Heavy, hot or abrasive materials with suitable design. This is the relevant material-handling concept for apron or chain conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-013",
-          "question": "Which conveyor is most suitable for cartons that must accumulate in a buffer zone?",
+          "id": "mh-conveyors-013",
+          "question": "Which statement correctly describes roller conveyor limitation?",
           "options": [
-            "Bucket elevator",
-            "Accumulation roller conveyor",
-            "Screw conveyor",
-            "Open belt with no control"
+            "all goods must be liquids",
+            "small or soft-bottom packages may not bridge roller gaps",
+            "vertical-only operation",
+            "cannot be installed in lines"
           ],
           "answer": 1,
-          "explanation": "Accumulation rollers can buffer packages while controlling contact and flow.",
+          "explanation": "Small or soft-bottom packages may not bridge roller gaps. This is the relevant material-handling concept for roller conveyor limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-014",
-          "question": "A screw conveyor is generally unsuitable for:",
+          "id": "mh-conveyors-014",
+          "question": "Which statement correctly describes conveyor safety?",
           "options": [
-            "Very fragile items that may be damaged by agitation",
-            "Enclosed powder transfer",
-            "Short horizontal bulk transfer",
-            "Metered movement of suitable granular material"
+            "accessible emergency stops and guarded nip points",
+            "unprotected rotating shafts",
+            "loose clothing near drives",
+            "removed guards"
           ],
           "answer": 0,
-          "explanation": "The screw action can crush or damage fragile materials.",
+          "explanation": "Accessible emergency stops and guarded nip points. This is the relevant material-handling concept for conveyor safety.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-015",
-          "question": "Which factor is important when choosing a belt material?",
+          "id": "mh-conveyors-015",
+          "question": "Which statement correctly describes overloading consequence?",
           "options": [
-            "Operator's age",
-            "Product advertising cost",
-            "Temperature, abrasion, chemical exposure and load characteristics",
-            "Office lighting"
+            "guaranteed longer service life",
+            "reduced motor load in every case",
+            "strain, spillage, damage and unsafe operation",
+            "improved belt tracking"
           ],
           "answer": 2,
-          "explanation": "Belt cover and carcass must suit the material and environment.",
+          "explanation": "Strain, spillage, damage and unsafe operation. This is the relevant material-handling concept for overloading consequence.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-016",
-          "question": "A bucket elevator has a belt speed of 2 m/s and runs for 30 s. The belt travels:",
+          "id": "mh-conveyors-016",
+          "question": "In a material-handling system, what is the appropriate understanding of belt conveyor?",
           "options": [
-            "30 m",
-            "45 m",
-            "90 m",
-            "60 m"
+            "vertical passenger lifting",
+            "liquid pumping through pipes",
+            "intermittent hook lifting",
+            "continuous transport of bulk or unit materials on a defined route"
           ],
           "answer": 3,
-          "explanation": "Distance=speed×time=2×30=60 m.",
+          "explanation": "Continuous transport of bulk or unit materials on a defined route. This is the relevant material-handling concept for belt conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-017",
-          "question": "Which device is commonly used to prevent rollback on an inclined conveyor?",
+          "id": "mh-conveyors-017",
+          "question": "In a material-handling system, what is the appropriate understanding of roller conveyor?",
           "options": [
-            "Backstop or holdback",
-            "Screw jack",
-            "Pallet collar",
-            "Fork extension"
+            "packages with a reasonably firm supporting base",
+            "fine powder in sealed pipe",
+            "molten metal in ladle",
+            "suspended crane loads"
           ],
           "answer": 0,
-          "explanation": "A backstop prevents reverse motion when drive power is removed.",
+          "explanation": "Packages with a reasonably firm supporting base. This is the relevant material-handling concept for roller conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-018",
-          "question": "Which conveyor type can follow a complex overhead path while carrying suspended loads?",
+          "id": "mh-conveyors-018",
+          "question": "In a material-handling system, what is the appropriate understanding of screw conveyor?",
           "options": [
-            "Flat belt conveyor",
-            "Overhead chain conveyor",
-            "Screw conveyor",
-            "Gravity roller conveyor"
+            "belt over pulleys",
+            "helical screw rotating inside a trough or tube",
+            "buckets on a vertical chain only",
+            "gravity down an open incline"
           ],
           "answer": 1,
-          "explanation": "Overhead chain systems carry suspended loads along an overhead track.",
+          "explanation": "Helical screw rotating inside a trough or tube. This is the relevant material-handling concept for screw conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-019",
-          "question": "A conveyor's emergency pull-cord is intended to:",
+          "id": "mh-conveyors-019",
+          "question": "In a material-handling system, what is the appropriate understanding of bucket elevator?",
           "options": [
-            "Increase belt speed",
-            "Measure belt tension",
-            "Start automatic lubrication",
-            "Stop the conveyor from accessible points along its length"
+            "horizontal passenger transport",
+            "sharp-corner package routing",
+            "single machine lifting by crane",
+            "vertical or steep-incline lifting of bulk solids"
           ],
           "answer": 3,
-          "explanation": "Pull-cords provide accessible emergency stopping along conveyor routes.",
+          "explanation": "Vertical or steep-incline lifting of bulk solids. This is the relevant material-handling concept for bucket elevator.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-020",
-          "question": "Which maintenance issue can cause belt mistracking?",
+          "id": "mh-conveyors-020",
+          "question": "In a material-handling system, what is the appropriate understanding of chain conveyor?",
           "options": [
-            "Correct belt tension",
-            "Uniform loading",
-            "Misaligned pulleys or idlers",
-            "Properly aligned structure"
+            "loose liquid transport",
+            "random routes changing continuously",
+            "positive movement of heavy loads or fixtures",
+            "pumping material"
           ],
           "answer": 2,
-          "explanation": "Misalignment and uneven loading can cause the belt to run off-centre.",
+          "explanation": "Positive movement of heavy loads or fixtures. This is the relevant material-handling concept for chain conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-021",
-          "question": "A roller conveyor with a 5% slope over 8 m has a vertical drop of approximately:",
+          "id": "mh-conveyors-021",
+          "question": "In a material-handling system, what is the appropriate understanding of gravity roller conveyor?",
           "options": [
-            "0.04 m",
-            "0.4 m",
-            "1.6 m",
-            "4.0 m"
+            "screw conveying",
+            "gravity movement of suitable unit loads on rollers",
+            "bucket elevation",
+            "enclosed belt movement"
           ],
           "answer": 1,
-          "explanation": "Vertical drop=0.05×8=0.4 m.",
+          "explanation": "Gravity movement of suitable unit loads on rollers. This is the relevant material-handling concept for gravity roller conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-022",
-          "question": "Which conveyor is commonly used for grain transfer into a silo?",
+          "id": "mh-conveyors-022",
+          "question": "In a material-handling system, what is the appropriate understanding of belt capacity?",
           "options": [
-            "Bucket elevator",
-            "Flat pallet conveyor",
-            "Overhead monorail",
-            "Hand truck"
+            "belt speed, loading cross-section and material density",
+            "operator shoe size",
+            "lighting level",
+            "number of purchase orders"
           ],
           "answer": 0,
-          "explanation": "Bucket elevators are widely used for vertical bulk-grain handling.",
+          "explanation": "Belt speed, loading cross-section and material density. This is the relevant material-handling concept for belt capacity.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-023",
-          "question": "Which statement about chain conveyors is correct?",
+          "id": "mh-conveyors-023",
+          "question": "In a material-handling system, what is the appropriate understanding of belt support?",
           "options": [
-            "They rely only on gravity",
-            "They are used only for liquids",
-            "They can provide positive drive for heavy loads and fixtures",
-            "They cannot be enclosed"
+            "screw flight",
+            "elevator bucket",
+            "idler rollers",
+            "crane trolley"
           ],
           "answer": 2,
-          "explanation": "Chain engagement provides positive movement for heavy or specially supported loads.",
+          "explanation": "Idler rollers. This is the relevant material-handling concept for belt support.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-024",
-          "question": "What is a key advantage of an enclosed screw conveyor?",
+          "id": "mh-conveyors-024",
+          "question": "In a material-handling system, what is the appropriate understanding of screw conveyor application?",
           "options": [
-            "Unlimited handling of fragile parts",
-            "No need for bearings",
-            "No maintenance requirement",
-            "Containment of dusty or fine bulk material"
+            "fragile pallets",
+            "passenger transport",
+            "oversized vehicles",
+            "powders and granular materials over suitable distances"
           ],
           "answer": 3,
-          "explanation": "Enclosure helps control dust and spillage.",
+          "explanation": "Powders and granular materials over suitable distances. This is the relevant material-handling concept for screw conveyor application.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-025",
-          "question": "Which factor limits conveyor selection for a hot material?",
+          "id": "mh-conveyors-025",
+          "question": "In a material-handling system, what is the appropriate understanding of screw conveyor limitation?",
           "options": [
-            "Paint shade",
-            "Operator uniform",
-            "Belt or component temperature rating",
-            "Number of purchase invoices"
+            "inability to move granular solids",
+            "vertical-only operation",
+            "abrasion, degradation and wear from contact and shear",
+            "absence of moving parts"
           ],
           "answer": 2,
-          "explanation": "The conveyor materials and components must withstand the operating temperature.",
+          "explanation": "Abrasion, degradation and wear from contact and shear. This is the relevant material-handling concept for screw conveyor limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-026",
-          "question": "A belt conveyor carries 20 kg per metre at 1.5 m/s. Its ideal mass flow rate is:",
+          "id": "mh-conveyors-026",
+          "question": "In a material-handling system, what is the appropriate understanding of bucket elevator discharge?",
           "options": [
-            "15 kg/s",
-            "30 kg/s",
-            "20 kg/s",
-            "40 kg/s"
+            "fork truck",
+            "centrifugal action or gravity depending on design",
+            "screw jack",
+            "hydraulic press"
           ],
           "answer": 1,
-          "explanation": "Mass flow=20 kg/m×1.5 m/s=30 kg/s.",
+          "explanation": "Centrifugal action or gravity depending on design. This is the relevant material-handling concept for bucket elevator discharge.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-027",
-          "question": "Which device transfers material from one conveyor to another?",
+          "id": "mh-conveyors-027",
+          "question": "In a material-handling system, what is the appropriate understanding of apron or chain conveyor?",
           "options": [
-            "Transfer chute",
-            "Crane runway",
-            "Forklift mast",
-            "Pallet collar"
+            "heavy, hot or abrasive materials with suitable design",
+            "light office papers",
+            "liquids in a pipe",
+            "small parcels on free rollers"
           ],
           "answer": 0,
-          "explanation": "A transfer chute guides material between conveyor sections.",
+          "explanation": "Heavy, hot or abrasive materials with suitable design. This is the relevant material-handling concept for apron or chain conveyor.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-028",
-          "question": "Which is a common cause of spillage at a conveyor transfer point?",
+          "id": "mh-conveyors-028",
+          "question": "In a material-handling system, what is the appropriate understanding of roller conveyor limitation?",
           "options": [
-            "Correct skirt sealing",
-            "Controlled feed rate",
-            "Suitable belt speed",
-            "Poor chute design or misaligned loading"
+            "all goods must be liquids",
+            "vertical-only operation",
+            "cannot be installed in lines",
+            "small or soft-bottom packages may not bridge roller gaps"
           ],
           "answer": 3,
-          "explanation": "Poorly designed transfer geometry can cause material to miss the receiving belt.",
+          "explanation": "Small or soft-bottom packages may not bridge roller gaps. This is the relevant material-handling concept for roller conveyor limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-029",
-          "question": "Which conveyor is most appropriate for moving individual pallets through a fixed production route?",
+          "id": "mh-conveyors-029",
+          "question": "In a material-handling system, what is the appropriate understanding of conveyor safety?",
           "options": [
-            "Fine-powder screw conveyor",
-            "Heavy-duty roller or chain pallet conveyor",
-            "Bucket elevator",
-            "Loose-material chute"
+            "unprotected rotating shafts",
+            "accessible emergency stops and guarded nip points",
+            "loose clothing near drives",
+            "removed guards"
           ],
           "answer": 1,
-          "explanation": "Pallet conveyors use rollers or chains to carry unit loads.",
+          "explanation": "Accessible emergency stops and guarded nip points. This is the relevant material-handling concept for conveyor safety.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-conveyor-030",
-          "question": "A conveyor system should include guarding primarily to:",
+          "id": "mh-conveyors-030",
+          "question": "In a material-handling system, what is the appropriate understanding of overloading consequence?",
           "options": [
-            "Increase bulk density",
-            "Reduce product quality",
-            "Prevent contact with moving parts and nip points",
-            "Replace emergency stops"
+            "guaranteed longer service life",
+            "reduced motor load in every case",
+            "strain, spillage, damage and unsafe operation",
+            "improved belt tracking"
           ],
           "answer": 2,
-          "explanation": "Guards protect workers from belts, rollers, chains and drive components.",
+          "explanation": "Strain, spillage, damage and unsafe operation. This is the relevant material-handling concept for overloading consequence.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
