@@ -323,12 +323,12 @@
           "id": "ppc-johnson-025",
           "question": "For sequence A-B-C with M1 times 2,5,4 and M2 times 6,3,5, when does A finish on M2?",
           "options": [
+            "8",
             "6",
             "9",
-            "8",
             "11"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "A completes M1 at 2; M2 starts at 2 and processes A for 6, finishing at 8. The keyed correct value is 8.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -349,12 +349,12 @@
           "id": "ppc-johnson-027",
           "question": "For sequence A-B-C with M1 times 2,5,4 and M2 times 6,3,5, the makespan is:",
           "options": [
+            "16",
             "17",
             "15",
-            "16",
             "18"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "M1 completion times are 2,7,11. M2: A 2–8, B 8–11, C 11–16, so makespan is 16.",
           "source": "Original practice question; not a verified previous-year question."
         },
