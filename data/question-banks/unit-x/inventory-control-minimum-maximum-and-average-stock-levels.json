@@ -104,10 +104,10 @@
           "options": [
             "250 units",
             "350 units",
-            "400 units",
-            "650 units"
+            "650 units",
+            "400 units"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Average stock = minimum stock + order quantity/2 = 150+500/2=400 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
