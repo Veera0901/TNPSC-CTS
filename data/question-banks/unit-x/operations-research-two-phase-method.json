@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "operations-research",
+  "subtopic_id": "operations-research-two-phase-method",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "or-twophase-001",
+          "question": "The two-phase method is used when:",
+          "options": [
+            "Artificial variables are required to obtain an initial feasible basis",
+            "All constraints already have a slack basis",
+            "The model has no constraints",
+            "The objective is nonlinear"
+          ],
+          "answer": 0,
+          "explanation": "Two-phase uses artificial variables to find a feasible basis before optimising the original objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-002",
+          "question": "The objective of Phase I is to:",
+          "options": [
+            "Maximise the original profit",
+            "Minimise all slack variables",
+            "Minimise the sum of artificial variables",
+            "Maximise the number of basic variables"
+          ],
+          "answer": 2,
+          "explanation": "Phase I seeks a feasible solution by driving artificial variables to zero.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-003",
+          "question": "If the optimal Phase I objective is positive, the original LP is:",
+          "options": [
+            "Feasible and bounded",
+            "Infeasible",
+            "Unbounded",
+            "Degenerate but feasible"
+          ],
+          "answer": 1,
+          "explanation": "A positive minimum sum of artificial variables means at least one remains positive, so original feasibility fails.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-004",
+          "question": "If the Phase I optimum is zero:",
+          "options": [
+            "The original objective is automatically optimal",
+            "The model is unbounded",
+            "All decision variables must be zero",
+            "A feasible basis for the original problem has been found"
+          ],
+          "answer": 3,
+          "explanation": "Zero artificial-variable sum indicates feasibility, after removing artificial variables where possible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-005",
+          "question": "Phase II uses:",
+          "options": [
+            "The Phase I artificial-variable objective",
+            "A new random objective",
+            "The original objective function",
+            "No objective function"
+          ],
+          "answer": 2,
+          "explanation": "Once feasibility is established, Phase II optimises the original objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-006",
+          "question": "Which variables are introduced for Phase I?",
+          "options": [
+            "Artificial variables",
+            "Only surplus variables",
+            "Only decision variables",
+            "Only unrestricted variables"
+          ],
+          "answer": 0,
+          "explanation": "Artificial variables provide a starting basis where slack variables are insufficient.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-007",
+          "question": "For x+y=8, a Phase I equation may include:",
+          "options": [
+            "x+y+s=8 only",
+            "x+y−a=0",
+            "x+y=0",
+            "x+y+a=8"
+          ],
+          "answer": 3,
+          "explanation": "An artificial variable a supplies an initial basic column for the equality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-008",
+          "question": "For 2x+y≥10, the equality form before Phase I is:",
+          "options": [
+            "2x+y+s=10",
+            "2x+y−s+a=10",
+            "2x+y+a=0",
+            "2x+y−s=0"
+          ],
+          "answer": 1,
+          "explanation": "A surplus variable is subtracted and an artificial variable is added.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-009",
+          "question": "The Phase I objective for two artificial variables a1 and a2 is:",
+          "options": [
+            "Minimise W=a1+a2",
+            "Maximise W=a1+a2",
+            "Minimise W=x+y",
+            "Maximise W=−x−y"
+          ],
+          "answer": 0,
+          "explanation": "Phase I minimises the sum of artificial variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-010",
+          "question": "Artificial variables should be:",
+          "options": [
+            "Kept positive to improve the original objective",
+            "Treated as actual production quantities",
+            "Removed from the basis or kept at zero before Phase II",
+            "Converted into objective coefficients"
+          ],
+          "answer": 2,
+          "explanation": "Artificial variables are computational devices and must not remain positive in a feasible original solution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-011",
+          "question": "Which is an advantage of two-phase over Big-M?",
+          "options": [
+            "It avoids all pivot operations",
+            "It avoids selecting a very large M coefficient",
+            "It needs no artificial variables",
+            "It solves nonlinear models"
+          ],
+          "answer": 1,
+          "explanation": "Two-phase uses a separate feasibility objective instead of a large penalty coefficient.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-012",
+          "question": "If an artificial variable is basic at zero at the end of Phase I, it may:",
+          "options": [
+            "Be treated as a positive production quantity",
+            "Be assigned an arbitrary positive value",
+            "Make the original problem unbounded",
+            "Need a pivot out of the basis if possible before Phase II"
+          ],
+          "answer": 3,
+          "explanation": "Zero artificial basics may need removal or careful handling to establish a basis of original variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-013",
+          "question": "A Phase I minimum W=0 indicates:",
+          "options": [
+            "At least one artificial variable must be positive",
+            "All artificial variables can be zero in a feasible solution",
+            "The original objective is maximised",
+            "The feasible region is unbounded"
+          ],
+          "answer": 1,
+          "explanation": "A zero minimum sum establishes feasibility.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-014",
+          "question": "A Phase I minimum W=4 indicates:",
+          "options": [
+            "The original constraints are infeasible",
+            "The original problem is optimally solved",
+            "The objective has multiple optima",
+            "All resources are unused"
+          ],
+          "answer": 0,
+          "explanation": "A positive minimum artificial sum proves no solution satisfies the original constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-015",
+          "question": "Which phase determines the final optimum of the original objective?",
+          "options": [
+            "Phase I only",
+            "Neither phase",
+            "Phase II",
+            "A separate graphical phase"
+          ],
+          "answer": 2,
+          "explanation": "Phase II optimises the original objective after feasibility is obtained.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-016",
+          "question": "The two-phase method is applicable to:",
+          "options": [
+            "Only integer nonlinear models",
+            "Only transportation problems",
+            "Only queueing systems",
+            "Linear programming problems requiring artificial variables"
+          ],
+          "answer": 3,
+          "explanation": "It is a simplex-based LP procedure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-017",
+          "question": "Why is the Phase I objective not the original business objective?",
+          "options": [
+            "It is only a computational device to find feasibility",
+            "It represents actual profit",
+            "It represents the purchase cost",
+            "It is a new resource constraint"
+          ],
+          "answer": 0,
+          "explanation": "Phase I minimises artificial variables, not the original profit or cost measure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-018",
+          "question": "During Phase I, the original objective row is:",
+          "options": [
+            "Maximised together with artificial variables",
+            "Set aside while the auxiliary feasibility objective is optimised",
+            "Deleted permanently",
+            "Used as the only constraint"
+          ],
+          "answer": 1,
+          "explanation": "Phase I focuses on feasibility; the original objective is restored in Phase II.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-019",
+          "question": "Which statement about a zero Phase I optimum is most accurate?",
+          "options": [
+            "It proves the original objective is zero",
+            "It proves unboundedness",
+            "It proves every constraint is redundant",
+            "It indicates feasibility, but Phase II is still needed for optimality"
+          ],
+          "answer": 3,
+          "explanation": "Feasibility is established, but the original objective still needs optimisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-020",
+          "question": "If an artificial variable remains positive at the end of Phase I:",
+          "options": [
+            "The original model has multiple optima",
+            "The model is necessarily bounded",
+            "No feasible solution exists for the original model",
+            "The original objective is maximised"
+          ],
+          "answer": 2,
+          "explanation": "Positive artificial value means the original constraints cannot all be satisfied.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-021",
+          "question": "Which variable is subtracted from a ≥ constraint before adding an artificial variable?",
+          "options": [
+            "Slack variable",
+            "Surplus variable",
+            "Decision variable",
+            "Binary variable"
+          ],
+          "answer": 1,
+          "explanation": "A surplus variable converts the ≥ inequality into equality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-022",
+          "question": "Which variable is added to a ≤ constraint to obtain an initial basis?",
+          "options": [
+            "Slack variable",
+            "Artificial variable in every case",
+            "Surplus variable",
+            "Unrestricted variable"
+          ],
+          "answer": 0,
+          "explanation": "A non-negative slack variable often provides a natural initial basic variable for ≤ constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-023",
+          "question": "The Phase I problem can be viewed as:",
+          "options": [
+            "The original cost-minimisation problem",
+            "A nonlinear penalty problem",
+            "An auxiliary LP that searches for a feasible solution",
+            "A sensitivity analysis"
+          ],
+          "answer": 2,
+          "explanation": "The auxiliary objective drives artificial variables out.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-024",
+          "question": "After Phase I, a redundant equality may leave:",
+          "options": [
+            "A positive artificial variable in a feasible solution",
+            "No constraints",
+            "An automatically optimal original objective",
+            "An artificial basic variable at zero that needs special handling"
+          ],
+          "answer": 3,
+          "explanation": "Redundant rows can require removal when the artificial variable is zero but remains basic.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-025",
+          "question": "Which result invalidates proceeding to Phase II?",
+          "options": [
+            "A zero Phase I optimum",
+            "All artificial variables at zero",
+            "A strictly positive minimum sum of artificial variables",
+            "A feasible basis"
+          ],
+          "answer": 2,
+          "explanation": "A positive Phase I optimum proves infeasibility.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-026",
+          "question": "The original decision variables in Phase I:",
+          "options": [
+            "Are all fixed to zero",
+            "Remain subject to the original constraints",
+            "Are removed permanently",
+            "Become objective coefficients"
+          ],
+          "answer": 1,
+          "explanation": "Phase I retains the original model constraints while adding artificial variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-027",
+          "question": "Which is the correct order of the two-phase method?",
+          "options": [
+            "Find feasibility, then optimise the original objective",
+            "Optimise original objective, then test feasibility",
+            "Perform sensitivity analysis, then formulate",
+            "Find integer solution, then remove constraints"
+          ],
+          "answer": 0,
+          "explanation": "Phase I establishes feasibility; Phase II performs the original optimisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-028",
+          "question": "A feasible basis found in Phase I must satisfy:",
+          "options": [
+            "Only the Phase I objective",
+            "Only non-negativity of artificial variables",
+            "No resource restrictions",
+            "All original constraints with artificial variables zero"
+          ],
+          "answer": 3,
+          "explanation": "The basis must satisfy the original model once artificial variables are zero.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-029",
+          "question": "Why must artificial variables be excluded from the final reported decision?",
+          "options": [
+            "They are always profitable",
+            "They do not represent real activities or resources",
+            "They are physical inventory items",
+            "They are the objective function"
+          ],
+          "answer": 1,
+          "explanation": "Artificial variables are mathematical devices and have no physical interpretation in the original decision.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-twophase-030",
+          "question": "The main purpose of the two-phase method is to:",
+          "options": [
+            "Calculate inventory turnover",
+            "Find project duration",
+            "Handle LPs without an obvious initial feasible basis",
+            "Solve nonlinear differential equations"
+          ],
+          "answer": 2,
+          "explanation": "It provides a systematic feasibility search before simplex optimisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
