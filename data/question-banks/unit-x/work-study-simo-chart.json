@@ -12,12 +12,12 @@
           "id": "ws-simo-001",
           "question": "What does SIMO stand for in work study?",
           "options": [
-            "Simultaneous Motion Cycle Chart",
             "Standard Inspection and Measurement Operation",
             "Sequential Input and Machine Output",
+            "Simultaneous Motion Cycle Chart",
             "Systematic Inventory Movement Order"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "SIMO is the Simultaneous Motion Cycle Chart used in micromotion study.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-simo-002",
           "question": "A SIMO chart records:",
           "options": [
-            "Only the main operations and inspections of a product",
-            "The movement of material between departments",
-            "Therbligs or elemental motions of an operator's body parts against a time scale",
-            "The annual utilisation of factory buildings"
+            "Therbligs or elemental motions of body parts recorded against a time scale",
+            "Principal operations and inspections arranged in process sequence",
+            "Movement frequency between pairs of work locations",
+            "Working and idle periods of an operator and machine"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "The chart records detailed motions in relation to a time scale.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-simo-003",
           "question": "Which technique is most closely associated with preparing a SIMO chart?",
           "options": [
-            "Inventory analysis",
-            "Micromotion study",
-            "Value engineering",
-            "Production scheduling"
+            "Work sampling",
+            "Time study using a continuous stopwatch",
+            "Operation process charting",
+            "Micromotion study"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "SIMO charting is associated with micromotion analysis of detailed movements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-simo-004",
           "question": "Which information is commonly shown in a SIMO chart?",
           "options": [
-            "The selling price of each component",
-            "The annual wage of the operator",
-            "The floor area of each department",
-            "The sequence and duration of therbligs performed by body parts"
+            "The number of operations and inspections in a product",
+            "The sequence and duration of therbligs performed by body parts",
+            "The movement frequency between workstations",
+            "The total idle time of each machine in a department"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "The chart shows elemental motions, their timing and the body parts or machine elements involved.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -64,12 +64,12 @@
           "id": "ws-simo-005",
           "question": "Why does a SIMO chart use a time scale?",
           "options": [
-            "To show the product's annual demand",
-            "To calculate storage capacity",
+            "To determine the order of major manufacturing operations",
             "To compare the simultaneous timing and duration of elemental motions",
-            "To replace the need for a motion sequence"
+            "To measure the distance between the operator and each tool",
+            "To estimate the proportion of a shift spent in each activity"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "A time scale enables motion timing and simultaneity to be examined.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-simo-006",
           "question": "Which type of activity is a SIMO chart especially useful for analysing?",
           "options": [
-            "Short, repetitive manual cycles with fine movements",
-            "Long-term factory expansion projects",
-            "Annual inventory audits",
-            "One-time delivery routes"
+            "Long-distance movement of materials between departments",
+            "Random observation of equipment utilisation over a shift",
+            "A sequence of major production operations and inspections",
+            "Short, repetitive manual cycles with fine movements"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Fine repetitive movements are suitable for detailed micromotion analysis.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,12 +90,12 @@
           "id": "ws-simo-007",
           "question": "How does a SIMO chart relate to a two-handed process chart?",
           "options": [
-            "SIMO records only the machine's downtime",
-            "A two-handed chart records only material flow",
-            "They are unrelated to work study",
-            "SIMO provides a more detailed micromotion record of elemental movements, often for both hands"
+            "SIMO records elemental movements in greater detail, often for both hands",
+            "SIMO records only the total time of the machine cycle",
+            "A two-handed chart records individual therbligs at a finer time scale",
+            "A two-handed chart records only material movement and storage"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Both concern hand activity, but SIMO records smaller elemental motions and timing in greater detail.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -103,12 +103,12 @@
           "id": "ws-simo-008",
           "question": "What does a parallel recording of left- and right-hand motions help identify?",
           "options": [
-            "The workers' salary difference",
+            "The performance rating and standard time of the operator",
+            "The number of operations performed by the machine",
             "Simultaneous motions, delays and opportunities for coordination",
-            "The component's chemical composition",
-            "The factory's annual electricity use"
+            "The route length travelled by each hand during the shift"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Parallel timing allows the analyst to see whether the hands work together or remain idle.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -116,12 +116,12 @@
           "id": "ws-simo-009",
           "question": "Which source of information may be used to construct a detailed SIMO chart?",
           "options": [
-            "A monthly sales report",
-            "A wage register",
-            "A store stock card",
-            "Film or video recording of the work cycle"
+            "Film or video recording of the work cycle",
+            "A from-to chart of material movement",
+            "A layout drawing without a time scale",
+            "A production schedule showing daily output"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Film or video permits repeated examination of very short and simultaneous movements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-simo-010",
           "question": "Which unit or scale may be used for very short motion times?",
           "options": [
-            "A suitable small time unit such as seconds or a finer subdivision",
-            "Only annual working days",
-            "Only calendar months",
-            "Only production batches"
+            "Calendar days divided into production shifts",
+            "Metres of movement divided by cycle count",
+            "A sufficiently fine time unit, such as seconds or a smaller subdivision",
+            "Machine hours recorded only at the end of the shift"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Micromotion requires a time scale fine enough to represent brief elemental movements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,12 +142,12 @@
           "id": "ws-simo-011",
           "question": "What is a key purpose of identifying unnecessary therbligs in a SIMO chart?",
           "options": [
-            "To increase idle periods",
-            "To add more hand searches",
-            "To remove or reduce ineffective motions and improve the sequence",
-            "To increase the number of movements"
+            "To increase the number of motions in each cycle",
+            "To identify and reduce ineffective motions in the elemental sequence",
+            "To assign performance ratings to all hand movements",
+            "To record the quantity of material stored between operations"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Detailed motion analysis looks for opportunities to eliminate ineffective or unnecessary motions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-simo-012",
           "question": "A SIMO chart shows the left hand holding a part throughout a cycle while the right hand performs several operations. What should be considered?",
           "options": [
-            "Whether the left hand should hold the part more tightly",
-            "Whether a fixture can hold the part and free the left hand for useful work",
-            "Whether the right hand should be made idle",
-            "Whether the cycle should be extended"
+            "Whether the left hand should continue holding the part for the entire shift",
+            "Whether the right hand should be prevented from performing multiple operations",
+            "Whether the cycle should be extended to include additional hand movements",
+            "Whether a suitable fixture can hold the part and free the left hand"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "A suitable fixture may remove unnecessary holding and allow better use of both hands.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-simo-013",
           "question": "Which chart is designed to record detailed elemental hand motions rather than only major process events?",
           "options": [
+            "Two-handed process chart",
             "Operation process chart",
-            "SIMO chart",
-            "Travel chart",
-            "Production control chart"
+            "Flow process chart",
+            "SIMO chart"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "SIMO chart records fine movements, while an operation chart shows principal operations and inspections.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-simo-014",
           "question": "What does a SIMO chart usually associate each therblig with?",
           "options": [
-            "The department's overhead rate",
-            "The component's selling price",
-            "The worker's attendance status",
-            "The body part or limb performing it and its time relationship"
+            "The department where each operation is performed",
+            "The body part performing each therblig and its time relationship",
+            "The quantity of material moved between workstations",
+            "The performance rating and allowance of the operator"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "The chart links elemental motions with the relevant body parts and time scale.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,12 +194,12 @@
           "id": "ws-simo-015",
           "question": "Which statement about SIMO chart analysis is correct?",
           "options": [
+            "It establishes the route length for material handling",
+            "It determines the number of workers required for a shift",
             "It can reveal overlapping, unbalanced or idle motions within a short cycle",
-            "It records only one activity for an entire shift",
-            "It cannot record hand movements",
-            "It is a form of inventory classification"
+            "It records only the total time taken by the complete operation"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "The detailed time record exposes the relationship and efficiency of simultaneous motions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-simo-016",
           "question": "A worker repeatedly searches for a small component during assembly. How can SIMO analysis help?",
           "options": [
-            "It automatically changes the component design",
-            "It determines the wage incentive",
-            "It can identify the search motion and support changes to part presentation",
-            "It records only the final inspection"
+            "It can identify search motions and support improved part presentation",
+            "It calculates the material cost of the assembled product",
+            "It establishes the final inspection tolerance",
+            "It replaces the need to observe the work cycle"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "The search can be identified as an elemental motion, leading to improved layout or presentation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,10 +220,10 @@
           "id": "ws-simo-017",
           "question": "Which of the following is not a normal purpose of a SIMO chart?",
           "options": [
-            "Analysing simultaneous motions",
-            "Examining therblig sequence",
+            "Recording the duration of individual therbligs",
+            "Comparing simultaneous motions of the hands",
             "Recording total monthly product sales",
-            "Identifying avoidable hand delays"
+            "Identifying unnecessary motion elements"
           ],
           "answer": 2,
           "explanation": "A SIMO chart is a motion-study record, not a sales reporting tool.",
@@ -233,12 +233,12 @@
           "id": "ws-simo-018",
           "question": "Why should the analyst define the cycle boundaries before preparing a SIMO chart?",
           "options": [
-            "To avoid measuring motion durations",
-            "To ensure the recorded motions cover a complete and comparable cycle",
-            "To include unrelated work from other departments",
-            "To change the operator's task midway"
+            "To exclude all hand movements that occur at the start of the cycle",
+            "To allow different cycle boundaries for each hand",
+            "To avoid defining the task before recording",
+            "To ensure the recorded motions cover a complete and comparable cycle"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Defined cycle boundaries make the motion record complete and comparable.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,12 +246,12 @@
           "id": "ws-simo-019",
           "question": "Which is a suitable application of SIMO charting?",
           "options": [
-            "A study of annual procurement policy",
-            "A study of factory land valuation",
-            "A study of random customer arrivals",
-            "Detailed study of a rapid repetitive assembly performed at a bench"
+            "A study of annual material purchasing and inventory valuation",
+            "Detailed study of a rapid repetitive assembly performed at a bench",
+            "A study of worker travel between distant departments",
+            "A study of random machine idle time across several shifts"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Rapid repetitive bench work is suited to detailed motion recording.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -260,9 +260,9 @@
           "question": "What is the best interpretation of two therbligs recorded at the same time on separate hand lanes?",
           "options": [
             "The two motions occur simultaneously",
-            "The second motion must be an error",
-            "Both hands are necessarily idle",
-            "The chart is a travel chart"
+            "The second motion begins only after the first one ends",
+            "Both hands are necessarily idle during that period",
+            "The recorded motions must be part of the same therblig"
           ],
           "answer": 0,
           "explanation": "Separate lanes on a common time scale can show concurrent hand motions.",
@@ -272,12 +272,12 @@
           "id": "ws-simo-021",
           "question": "A proposed method reduces the number of therbligs but increases unsafe hand positions. What should be done?",
           "options": [
-            "Adopt it because fewer therbligs always means better work",
-            "Revise the method to preserve safety and ergonomic suitability",
-            "Ignore the hand positions",
-            "Remove the time scale"
+            "Adopt it because fewer therbligs always means better performance",
+            "Ignore the hand positions if the cycle time falls",
+            "Increase the performance rating to compensate for the posture",
+            "Revise the method to preserve safety and ergonomic suitability"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Motion economy must not be achieved by creating unsafe or unsuitable postures.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -285,7 +285,7 @@
           "id": "ws-simo-022",
           "question": "Which relationship is most useful when comparing two SIMO charts of the same task?",
           "options": [
-            "Different cycle definitions and unrelated operators",
+            "Different task definitions and observation periods",
             "Different time units without conversion",
             "The same task scope, cycle boundaries and time scale",
             "Different product specifications without noting the changes"
@@ -299,9 +299,9 @@
           "question": "Which item is likely to appear in a SIMO chart?",
           "options": [
             "Therblig sequence with duration and the hand or body part involved",
-            "Only a list of major manufacturing operations",
-            "Only the route between departments",
-            "Only a list of machine capacities"
+            "The number of trips between departments",
+            "The major operations and inspections in the product route",
+            "The machine's total operating hours in a shift"
           ],
           "answer": 0,
           "explanation": "SIMO charts represent detailed motions, timing and the associated body parts.",
@@ -311,12 +311,12 @@
           "id": "ws-simo-024",
           "question": "What is one limitation of a SIMO chart compared with a simple process chart?",
           "options": [
-            "It cannot show time",
-            "It cannot record any movement",
-            "It is only used for storage events",
-            "It requires much more detailed observation and recording"
+            "It cannot show simultaneous activity",
+            "It requires detailed observation and recording of very short motions",
+            "It cannot be used for repetitive work",
+            "It records only the location of workstations"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "Fine motion recording takes more effort and is most suitable where detailed analysis is justified.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-simo-025",
           "question": "Which sequence best illustrates a detailed motion record for a fastening operation?",
           "options": [
-            "Store, inspect, delay, operation, transport",
-            "Select, evaluate, define, install, maintain",
-            "Dispatch, invoice, receive, stock, scrap",
-            "Reach or transport empty, grasp, transport loaded, position, use, release"
+            "Search, find, inspect, rest, avoidable delay, storage",
+            "Reach or transport empty, grasp, transport loaded, position, use, release",
+            "Select, record, examine, develop, evaluate, install",
+            "Operation, inspection, transport, delay, storage, performance rating"
           ],
-          "answer": 3,
+          "answer": 1,
           "explanation": "The sequence follows the hand as it reaches, takes the fastener, moves and positions it, applies the tool and releases it.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-simo-026",
           "question": "Which technology can support modern detailed motion analysis in place of older film-based recording?",
           "options": [
-            "A payroll database",
-            "A product catalogue",
             "Digital video",
-            "A production budget"
+            "Payroll database analysis",
+            "Inventory ledger review",
+            "Production cost accounting"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Digital video can capture short movements and allow repeated playback for analysis.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-simo-027",
           "question": "Why is a SIMO chart not simply a normal flow process chart?",
           "options": [
-            "It records only material cost",
-            "It records micro-motions and their timing rather than only process events such as operation and transport",
-            "It records only inspection results",
-            "It does not use any symbols or time information"
+            "It records only the route travelled by materials",
+            "It measures only machine utilisation at random observation times",
+            "It records micro-motions and their timing rather than only process events",
+            "It records the main operations and inspections of the product"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "SIMO is a micromotion chart with a fine time scale and elemental movement detail.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-simo-028",
           "question": "What is the main purpose of preparing a SIMO chart after identifying a repetitive task?",
           "options": [
-            "To obtain a detailed record that can be critically examined for motion improvement",
-            "To replace the need to select the job",
-            "To determine factory capacity from sales",
-            "To set a wage rate without work measurement"
+            "To determine the annual labour budget from machine capacity",
+            "To calculate the product's selling price from work content",
+            "To establish the distance between departments",
+            "To obtain a detailed record that can be critically examined for motion improvement"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "The chart provides evidence for detailed motion analysis and improvement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,12 +376,12 @@
           "id": "ws-simo-029",
           "question": "Which motion-study element describes the act of finding an object after searching for it?",
           "options": [
-            "Search",
-            "Hold",
             "Find",
-            "Release load"
+            "Search",
+            "Select",
+            "Grasp"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Find is the recognition or location of the sought object; search is the attempt to locate it.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-simo-030",
           "question": "Which statement best summarises a SIMO chart?",
           "options": [
-            "A chart of interdepartmental movement counts",
-            "A chart of machine maintenance intervals",
-            "A chart of production cost variances",
-            "A time-scaled chart of simultaneous elemental motions used for detailed micromotion analysis"
+            "A from-to record of movement quantities between work locations",
+            "A chart of the major operations and inspections in a process",
+            "A time-scaled record of simultaneous elemental motions for micromotion analysis",
+            "A time study sheet for rating worker performance"
           ],
-          "answer": 3,
+          "answer": 2,
           "explanation": "A SIMO chart records elemental motions and their timing for analysis of repetitive work.",
           "source": "Original practice question; not a verified previous-year question."
         }
