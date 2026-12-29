@@ -71,7 +71,7 @@ h4{font-size:14px;margin:0 0 6px}
 .stat span{display:block;color:var(--muted);font-size:11px;margin-top:5px}
 .progress-track{height:7px;border-radius:20px;background:#edf0f5;overflow:hidden}
 .progress-track span{display:block;height:100%;width:0;background:var(--blue);border-radius:20px}
-.chapter-list{display:grid;gap:10px}
+.chapter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}.chapter-card{display:flex;align-items:center;gap:14px;width:100%;min-width:0;padding:18px;border:1px solid var(--line);border-radius:13px;background:var(--surface);color:var(--ink);text-align:left;cursor:pointer;box-shadow:var(--shadow)}.chapter-card:hover{border-color:#b8c8fa}.chapter-card-copy{min-width:0}.chapter-card-copy strong{display:block;font-size:16px}.chapter-card-copy small{display:block;color:var(--muted);margin-top:4px}.chapter-card-arrow{margin-left:auto;color:var(--blue);font-size:20px;flex:none}
 .chapter{overflow:hidden}
 .chapter-heading{padding:16px 18px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
 .chapter-index{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#f0f3f8;color:#3d506d;font-weight:800;flex:none}
@@ -204,10 +204,16 @@ h4{font-size:14px;margin:0 0 6px}
       <div class="stat"><strong id="unitPractisedCount">0</strong><span>Subtopics practiced</span></div>
       <div class="stat"><strong id="unitAccuracy">—</strong><span>Overall accuracy</span></div>
     </div>
-    <div class="section-heading"><div><h2>Chapters and subtopics</h2><p>Open a chapter, then select one subtopic to practice its own question bank.</p></div></div>
-    <div class="filter-bar"><label for="topicSearch">Find a chapter or subtopic</label><input id="topicSearch" type="search" placeholder="Search syllabus topics"><span id="topicSearchCount" class="muted small"></span><button class="btn" id="clearTopicSearch" type="button">Clear</button></div>
-    <div id="chapterList" class="chapter-list"></div>
+    <div class="section-heading"><div><h2>Chapters</h2><p>Select a chapter to view its subtopics on a separate page.</p></div></div>
+    <div class="filter-bar"><label for="chapterSearch">Find a chapter</label><input id="chapterSearch" type="search" placeholder="Search chapters"><span id="chapterSearchCount" class="muted small"></span><button class="btn" id="clearChapterSearch" type="button">Clear</button></div>
+    <div id="chapterList" class="chapter-grid"></div>
     <div id="unitError" class="error-note hidden" role="alert"></div>
+  </section>
+
+  <section class="screen" id="chapterView" hidden>
+    <div class="page-heading"><div><div class="kicker" id="chapterKicker">CHAPTER</div><h1 id="chapterTitle"></h1><p class="lead" id="chapterDescription">Choose a subtopic to open its independent test.</p></div></div>
+    <div class="filter-bar"><label for="topicSearch">Find a subtopic</label><input id="topicSearch" type="search" placeholder="Search subtopics"><span id="topicSearchCount" class="muted small"></span><button class="btn" id="clearTopicSearch" type="button">Clear</button></div>
+    <div id="chapterSubtopicGrid" class="subtopic-grid"></div>
   </section>
 
   <section class="screen" id="subtopicView" hidden>
@@ -304,7 +310,7 @@ h4{font-size:14px;margin:0 0 6px}
 
 <script>
 const $ = function(id){return document.getElementById(id)};
-const screenIds = ["homeView","unitView","subtopicView","testView","resultView","reviewView","historyView"];
+const screenIds = ["homeView","unitView","chapterView","subtopicView","testView","resultView","reviewView","historyView"];
 const storageKey = "tnpsc-cts-progress-v2";
 let registry = [], activeUnit = null, activeChapter = null, activeSubtopic = null, activeBank = null;
 let activeSet = null, activeQuestions = [], selectedAnswers = {}, reviewMarks = new Set(), currentQuestion = 0;
@@ -425,7 +431,8 @@ function goBack(){
   }
   if(!$("testView").hidden){exitCurrentSession();return}
   if(!$("reviewView").hidden || !$("historyView").hidden){openSubtopic(activeChapter,activeSubtopic);return}
-  if(!$("subtopicView").hidden){openUnit(activeUnit);return}
+  if(!$("subtopicView").hidden){openChapter(activeChapter.id);return}
+  if(!$("chapterView").hidden){openUnit(activeUnit);return}
   if(!$("unitView").hidden){goHome();return}
   goHome();
 }
@@ -519,7 +526,7 @@ function renderUnit(){
   const practiced = subtopicIds.filter(function(id){return (getUnitTopicProgress(id).attempts || []).length > 0}).length;
   $("unitKicker").textContent = "PAPER II · " + (activeUnit.paper || "MECHANICAL ENGINEERING");
   $("unitTitle").textContent = activeUnit.title;
-  $("unitDescription").textContent = activeUnit.description || "Select a chapter and then an individual subtopic.";
+  $("unitDescription").textContent = activeUnit.description || "Select a chapter to view its subtopics.";
   $("unitChapterCount").textContent = topics.length;
   $("unitSubtopicCount").textContent = subtopicIds.length;
   $("unitPractisedCount").textContent = practiced;
@@ -528,54 +535,75 @@ function renderUnit(){
   $("unitAccuracy").textContent = totalAttempts ? Math.round(totalCorrect / totalAttempts * 100) + "%" : "—";
   const host = $("chapterList");
   host.innerHTML = "";
-  topics.forEach(function(chapter,chapterIndex){
-    const details = document.createElement("section");
-    details.className = "panel chapter";
-    details.dataset.chapterId = chapter.id;
-    details.dataset.chapterName = chapter.name.toLocaleLowerCase();
-    const summary = document.createElement("div");
-    summary.className = "chapter-heading";
-    const index = document.createElement("span");
-    index.className = "chapter-index";
-    index.textContent = String(chapterIndex + 1).padStart(2,"0");
-    const titleWrap = document.createElement("span");
-    titleWrap.className = "chapter-title";
+  topics.forEach(function(chapter,index){
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "chapter-card";
+    card.dataset.searchText = chapter.name.toLocaleLowerCase();
+    const number = document.createElement("span");
+    number.className = "chapter-index";
+    number.textContent = String(index + 1).padStart(2,"0");
+    const copy = document.createElement("span");
+    copy.className = "chapter-card-copy";
     const title = document.createElement("strong");
     title.textContent = chapter.name;
-    const subcount = document.createElement("small");
-    subcount.textContent = chapter.subtopics.length + " individual subtopics";
-    titleWrap.append(title,subcount);
-    summary.append(index,titleWrap);
-    const grid = document.createElement("div");
-    grid.className = "subtopic-grid";
-    chapter.subtopics.forEach(function(topic,topicIndex){
-      const topicProgress = getUnitTopicProgress(topic.id);
-      const attempts = topicProgress.attempts || [];
-      const best = attempts.length ? Math.max.apply(null,attempts.map(function(attempt){return attempt.percent || 0})) + "% best" : "Not started";
-      const card = document.createElement("button");
-      card.type = "button";
-      card.className = "subtopic-card";
-      card.dataset.searchText = (chapter.name + " " + topic.name).toLocaleLowerCase();
-      const contentWrap = document.createElement("span");
-      const name = document.createElement("span");
-      name.className = "subtopic-name";
-      name.textContent = (chapterIndex + 1) + "." + (topicIndex + 1) + "  " + topic.name;
-      const meta = document.createElement("span");
-      meta.className = "subtopic-meta";
-      meta.textContent = attempts.length + " attempts · " + best;
-      contentWrap.append(name,meta);
-      const foot = document.createElement("span");
-      foot.className = "subtopic-card-foot";
-      const cta = document.createElement("span");
-      cta.className = "subtopic-cta";
-      cta.textContent = "Open Test →";
-      foot.append(cta);
-      card.append(contentWrap,foot);
-      card.addEventListener("click",function(){openSubtopic(chapter,topic)});
-      grid.append(card);
-    });
-    details.append(summary,grid);
-    host.append(details);
+    const count = document.createElement("small");
+    count.textContent = chapter.subtopics.length + " subtopics";
+    copy.append(title,count);
+    const arrow = document.createElement("span");
+    arrow.className = "chapter-card-arrow";
+    arrow.textContent = "→";
+    card.append(number,copy,arrow);
+    card.addEventListener("click",function(){openChapter(chapter.id)});
+    host.append(card);
+  });
+  $("chapterSearch").value = "";
+  filterChapters();
+}
+function filterChapters(){
+  const query = $("chapterSearch").value.trim().toLocaleLowerCase();
+  let visible = 0;
+  $("chapterList").querySelectorAll(".chapter-card").forEach(function(card){
+    const matches = !query || card.dataset.searchText.includes(query);
+    card.hidden = !matches;
+    if(matches)visible++;
+  });
+  $("chapterSearchCount").textContent = query ? visible + " matching chapters" : visible + " chapters";
+}
+$("chapterSearch").addEventListener("input",filterChapters);
+$("clearChapterSearch").addEventListener("click",function(){$("chapterSearch").value="";filterChapters();});
+function renderChapter(){
+  if(!activeChapter)return;
+  $("chapterKicker").textContent = "UNIT " + activeUnit.unit_number + " · CHAPTER";
+  $("chapterTitle").textContent = activeChapter.name;
+  const host = $("chapterSubtopicGrid");
+  host.innerHTML = "";
+  const progress = readProgress();
+  activeChapter.subtopics.forEach(function(topic,index){
+    const topicProgress = progress[activeUnit.id + "::" + topic.id] || (activeUnit.id === "unit-x" ? progress[topic.id] : null) || {attempts:[]};
+    const attempts = topicProgress.attempts || [];
+    const best = attempts.length ? Math.max.apply(null,attempts.map(function(attempt){return attempt.percent || 0})) + "% best" : "Not started";
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "subtopic-card";
+    card.dataset.searchText = topic.name.toLocaleLowerCase();
+    const copy = document.createElement("span");
+    const name = document.createElement("span");
+    name.className = "subtopic-name";
+    name.textContent = (activeUnit.catalogData.topics.indexOf(activeChapter)+1) + "." + (index+1) + "  " + topic.name;
+    const meta = document.createElement("span");
+    meta.className = "subtopic-meta";
+    meta.textContent = attempts.length + " attempts · " + best;
+    copy.append(name,meta);
+    const foot = document.createElement("span");
+    foot.className = "subtopic-card-foot";
+    const cta = document.createElement("span");
+    cta.className = "subtopic-cta";
+    cta.textContent = "Open Test →";
+    foot.append(cta);
+    card.append(copy,foot);
+    card.addEventListener("click",function(){openSubtopic(activeChapter,topic)});
+    host.append(card);
   });
   $("topicSearch").value = "";
   filterTopics();
@@ -583,16 +611,10 @@ function renderUnit(){
 function filterTopics(){
   const query = $("topicSearch").value.trim().toLocaleLowerCase();
   let visible = 0;
-  Array.from($("chapterList").children).forEach(function(details){
-    const chapterMatches = !query || (details.dataset.chapterName || "").includes(query);
-    let chapterVisible = 0;
-    details.querySelectorAll(".subtopic-card").forEach(function(row){
-      const matches = chapterMatches || (row.dataset.searchText || "").includes(query);
-      row.hidden = !matches;
-      if(matches)chapterVisible++;
-    });
-    details.hidden = chapterVisible === 0;
-    visible += chapterVisible;
+  $("chapterSubtopicGrid").querySelectorAll(".subtopic-card").forEach(function(card){
+    const matches = !query || card.dataset.searchText.includes(query);
+    card.hidden = !matches;
+    if(matches)visible++;
   });
   $("topicSearchCount").textContent = query ? visible + " matching subtopics" : visible + " subtopics";
 }
@@ -614,9 +636,9 @@ function openChapter(chapterId){
   const chapter = activeUnit.catalogData.topics.find(function(item){return item.id === chapterId});
   if(!chapter)return;
   activeChapter = chapter;
-  renderUnit();
+  renderChapter();
   chapterBreadcrumb();
-  showScreen("unitView");
+  showScreen("chapterView");
   window.scrollTo({top:0,behavior:"smooth"});
 }
 function updateSubtopicStats(){
