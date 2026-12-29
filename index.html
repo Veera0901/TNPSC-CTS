@@ -375,7 +375,7 @@ function subtopicBreadcrumb(extraLabel){
     {label:"Home",action:goHome},
     {label:"Unit " + activeUnit.unit_number,action:function(){openUnit(activeUnit)}},
     {label:activeChapter.name,action:function(){openChapter(activeChapter.id)}},
-    {label:activeSubtopic.name}
+    {label:activeSubtopic.name,action:extraLabel ? function(){openSubtopic(activeChapter,activeSubtopic)} : null}
   ];
   if(extraLabel)items.push({label:extraLabel});
   renderBreadcrumb(items);
@@ -389,6 +389,7 @@ function clearTimerDisplay(){
   $("timerLabel").classList.add("hidden");
 }
 function goHome(){
+  subtopicLoadToken++;
   if(!$("testView").hidden && !testSubmitted){
     if(!confirm("Leave this session? Your current responses will be discarded."))return;
   }
@@ -475,6 +476,8 @@ function validateCatalog(catalog){
   });
 }
 async function openUnit(unit){
+  subtopicLoadToken++;
+  if(activeUnit && activeUnit.id !== unit.id)activeChapter = null;
   activeUnit = unit;
   setContext("Unit " + unit.unit_number);
   $("unitError").classList.add("hidden");
@@ -512,7 +515,7 @@ function renderUnit(){
     const details = document.createElement("details");
     details.className = "panel chapter";
     details.dataset.chapterId = chapter.id;
-    details.open = chapterIndex === 0 || (activeChapter && activeChapter.id === chapter.id);
+    details.open = activeChapter ? activeChapter.id === chapter.id : chapterIndex === 0;
     const summary = document.createElement("summary");
     const index = document.createElement("span");
     index.className = "chapter-index";
