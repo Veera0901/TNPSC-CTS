@@ -12,12 +12,12 @@
           "id": "am-balancedandunbal-001",
           "question": "A balanced assignment matrix has:",
           "options": [
-            "Equal numbers of agents and jobs",
-            "Equal cost entries",
             "A zero in every row",
-            "Equal row totals"
+            "Equal row totals",
+            "Equal numbers of agents and jobs",
+            "Equal cost entries"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "A square matrix represents equal numbers of agents and jobs.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "am-balancedandunbal-002",
           "question": "More jobs than agents is balanced by adding a:",
           "options": [
+            "New destination",
             "Dummy agent",
             "Dummy job",
-            "Real agent",
-            "New destination"
+            "Real agent"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "A dummy agent represents a job left unassigned.",
           "source": "Original practice question; not a verified previous-year question."
         },
