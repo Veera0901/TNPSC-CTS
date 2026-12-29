@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "assignment-model",
+  "subtopic_id": "assignment-model-hungarian-method-minimisation",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "am-hungarianmethodm-001",
+          "question": "Row reduction subtracts from each row:",
+          "options": [
+            "Its smallest element",
+            "Its largest element",
+            "Its average",
+            "Its diagonal element"
+          ],
+          "answer": 0,
+          "explanation": "Subtracting the row minimum creates at least one zero in each row.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "am-hungarianmethodm-002",
+          "question": "Column reduction subtracts from each column:",
+          "options": [
+            "Its smallest element",
+            "Its largest element",
+            "Its sum",
+            "Its first element"
+          ],
+          "answer": 0,
+          "explanation": "Column reduction creates at least one zero in each column.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "am-hungarianmethodm-003",
+          "question": "If the minimum number of lines covering all zeros is less than matrix order, the next step is to:",
+          "options": [
+            "Adjust the matrix using the smallest uncovered value",
+            "Declare optimality",
+            "Delete the row with most zeros",
+            "Multiply all entries by two"
+          ],
+          "answer": 0,
+          "explanation": "Subtract the smallest uncovered value from uncovered entries and add it at intersections.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
