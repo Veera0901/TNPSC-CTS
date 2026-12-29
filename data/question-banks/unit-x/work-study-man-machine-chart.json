@@ -1,0 +1,405 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "work-study",
+  "subtopic_id": "work-study-man-machine-chart",
+  "sets": [
+    {
+      "title": "Practice Set 1 — Man-Machine Chart",
+      "duration_minutes": 30,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "ws-mm-001",
+          "question": "What is the main purpose of a man-machine chart?",
+          "options": [
+            "Record the travel route of material",
+            "Measure the diameter of a component",
+            "Calculate annual labour turnover",
+            "Show working and idle periods of an operator and machine on a common time scale"
+          ],
+          "answer": 3,
+          "explanation": "A man-machine chart shows the time relationship between operator and machine, including working and idle periods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-002",
+          "question": "A man-machine chart is a specialised form of:",
+          "options": [
+            "Operation process chart",
+            "Multiple activity chart",
+            "String diagram",
+            "Learning curve"
+          ],
+          "answer": 1,
+          "explanation": "It is a type of multiple activity chart focused on a worker-machine relationship.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-003",
+          "question": "Which situation is especially suitable for a man-machine chart?",
+          "options": [
+            "One operator tending a machine with automatic running time",
+            "A product's component assembly tree only",
+            "Random observation of office attendance",
+            "The route of a trolley between buildings"
+          ],
+          "answer": 0,
+          "explanation": "The chart analyses how operator time relates to machine operating and idle periods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-004",
+          "question": "Why is a common time scale important in a man-machine chart?",
+          "options": [
+            "It shows their relative salaries",
+            "It replaces the need to measure the cycle",
+            "It makes simultaneous operator and machine activities visible",
+            "It records only the machine's age"
+          ],
+          "answer": 2,
+          "explanation": "A common time scale aligns activities so overlaps and idle periods can be identified.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-005",
+          "question": "When a machine runs automatically and the operator waits, the operator's time is classified as:",
+          "options": [
+            "Idle or unoccupied time",
+            "Machine setup time",
+            "Machine inspection time",
+            "Product storage time"
+          ],
+          "answer": 0,
+          "explanation": "If the operator has no other assigned activity, that interval is operator idle time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-006",
+          "question": "When an operator loads a machine, the operator is:",
+          "options": [
+            "Idle",
+            "In storage",
+            "Working",
+            "On delay regardless of activity"
+          ],
+          "answer": 2,
+          "explanation": "Loading is an active operator task and is recorded as working time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-007",
+          "question": "When the operator unloads a finished component, the machine is stopped and cannot produce. The machine is:",
+          "options": [
+            "Running automatically",
+            "In storage",
+            "Under inspection automatically",
+            "Idle"
+          ],
+          "answer": 3,
+          "explanation": "During unloading, the machine is not performing its operating cycle and is recorded as idle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-008",
+          "question": "What is one objective of analysing a man-machine chart?",
+          "options": [
+            "Increasing both operator and machine idle time",
+            "Reducing avoidable idle time of the operator or machine",
+            "Eliminating all maintenance periods",
+            "Increasing product transport distance"
+          ],
+          "answer": 1,
+          "explanation": "The chart reveals unused time and opportunities to improve task allocation and sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-009",
+          "question": "An operator can attend a second machine during automatic running of the first. What should be checked?",
+          "options": [
+            "Whether the operator can ignore the first machine",
+            "Cycle times, walking time, safety and attention requirements",
+            "Whether the second machine has a different colour",
+            "Whether both machines have identical serial numbers"
+          ],
+          "answer": 1,
+          "explanation": "Multiple-machine assignment must account for travel, service time, cycle requirements and safe operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-010",
+          "question": "Which chart information helps estimate machine utilisation during a cycle?",
+          "options": [
+            "The operator's wage grade",
+            "The total value of raw materials",
+            "The number of drawings in the office",
+            "The proportion of the time scale during which the machine operates"
+          ],
+          "answer": 3,
+          "explanation": "Operating and idle blocks can be compared with total cycle time to estimate utilisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-011",
+          "question": "A machine has 6 minutes of automatic running and 2 minutes of service in an 8-minute cycle. What fraction of the cycle is running?",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "80%"
+          ],
+          "answer": 2,
+          "explanation": "Running fraction = 6 ÷ 8 = 0.75 or 75%; the remaining 25% is service or stopped time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-012",
+          "question": "An operator spends 2 minutes loading, 5 minutes during automatic running and 1 minute unloading. If no other task is assigned, how much operator idle time is shown?",
+          "options": [
+            "5 minutes",
+            "2 minutes",
+            "1 minute",
+            "8 minutes"
+          ],
+          "answer": 0,
+          "explanation": "The 5-minute automatic period is operator idle if no other assigned work is performed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-013",
+          "question": "What does overlapping operator and machine activity indicate?",
+          "options": [
+            "Both are necessarily idle",
+            "The chart has been drawn incorrectly",
+            "The operator and machine are active at the same time",
+            "The machine is in storage"
+          ],
+          "answer": 2,
+          "explanation": "Overlapping bars show simultaneous activity on the shared time scale.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-014",
+          "question": "Which improvement may reduce operator idle time during automatic running?",
+          "options": [
+            "Assigning a compatible secondary task or tending another machine",
+            "Increasing the waiting period",
+            "Making the operator watch continuously when not needed",
+            "Adding unnecessary inspections"
+          ],
+          "answer": 0,
+          "explanation": "A compatible task can use otherwise unoccupied operator time, subject to cycle and safety constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-015",
+          "question": "Which improvement may reduce machine idle time?",
+          "options": [
+            "Delaying loading until the next shift",
+            "Preparing the next component during automatic running, where safe and feasible",
+            "Increasing operator paperwork",
+            "Storing the machine after every cycle"
+          ],
+          "answer": 1,
+          "explanation": "Preparation during automatic time can reduce the gap between completion and the next machine start.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-016",
+          "question": "Why should a man-machine chart record the actual cycle sequence?",
+          "options": [
+            "To determine product market share",
+            "To replace machine safety instructions",
+            "To calculate annual leave",
+            "To identify where activities overlap or leave avoidable gaps"
+          ],
+          "answer": 3,
+          "explanation": "Sequence and timing show opportunities to rearrange tasks and reduce idle periods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-017",
+          "question": "Which statement about multiple-machine tending is correct?",
+          "options": [
+            "One operator may tend more than one machine when workload and safety conditions allow it",
+            "One operator can always tend any number of machines",
+            "Machines must always operate in separate shifts",
+            "Automatic time must never be used for another task"
+          ],
+          "answer": 0,
+          "explanation": "Feasibility depends on service times, automatic cycle durations, travel and safety.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-018",
+          "question": "A man-machine chart shows the operator fully occupied but the machine idle while waiting for manual loading. What should be investigated?",
+          "options": [
+            "The operator's annual increment only",
+            "The machine's paint specification",
+            "The operator's task sequence and whether preparation can be improved",
+            "The product's advertising plan"
+          ],
+          "answer": 2,
+          "explanation": "Improving the sequence or preparation may reduce machine waiting without unsafe overload.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-019",
+          "question": "Which is the correct interpretation of a machine's automatic time?",
+          "options": [
+            "The machine is switched off",
+            "The machine performs its programmed cycle without continuous manual attendance",
+            "The operator must remain idle in every case",
+            "The machine is being stored"
+          ],
+          "answer": 1,
+          "explanation": "Automatic time is machine operating time that may not require continuous direct operator intervention.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-020",
+          "question": "Which diagram is most appropriate to analyse one worker and one machine through a complete cycle?",
+          "options": [
+            "String diagram",
+            "Travel chart",
+            "Operation process chart",
+            "Man-machine chart"
+          ],
+          "answer": 3,
+          "explanation": "A man-machine chart shows the time relationship between operator and machine.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-021",
+          "question": "A machine cycle takes 10 minutes: operator service is 3 minutes and automatic running is 7 minutes. If no other task is assigned, what is operator idle time?",
+          "options": [
+            "3 minutes",
+            "10 minutes",
+            "0 minutes",
+            "7 minutes"
+          ],
+          "answer": 3,
+          "explanation": "If the operator works only during the 3-minute service period, the remaining 7 minutes are unoccupied.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-022",
+          "question": "Using the same 10-minute cycle, what is machine utilisation if it runs for 7 minutes and is stopped for 3 minutes?",
+          "options": [
+            "30%",
+            "7%",
+            "70%",
+            "100%"
+          ],
+          "answer": 2,
+          "explanation": "Machine utilisation = 7 ÷ 10 × 100 = 70%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-023",
+          "question": "A proposed two-machine arrangement requires 40 seconds of travel while the available unattended interval is 25 seconds. What is the main concern?",
+          "options": [
+            "Travel time exceeds the available unattended interval",
+            "The automatic interval is always too long",
+            "The machines must have the same cycle time",
+            "Walking time is irrelevant"
+          ],
+          "answer": 0,
+          "explanation": "The operator cannot complete the required travel within the available interval without disrupting a cycle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-024",
+          "question": "Why might the man-machine chart be redrawn after changing the work sequence?",
+          "options": [
+            "To alter product specification",
+            "To compare operator and machine idle time under the revised arrangement",
+            "To remove the time scale",
+            "To change the machine identification number"
+          ],
+          "answer": 1,
+          "explanation": "A revised chart shows whether the arrangement improves utilisation and reduces waiting.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-025",
+          "question": "Which is not a normal element recorded on a man-machine chart?",
+          "options": [
+            "Operator working time",
+            "Machine running time",
+            "Annual depreciation rate of the factory building",
+            "Operator and machine idle time"
+          ],
+          "answer": 2,
+          "explanation": "The chart records time-related work and idle states, not accounting depreciation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-026",
+          "question": "A machine finishes its cycle but remains idle until the operator completes work at another machine. What is this machine period?",
+          "options": [
+            "Machine automatic time",
+            "Machine idle time",
+            "Operator working time only",
+            "Material storage time"
+          ],
+          "answer": 1,
+          "explanation": "The machine has completed its cycle and is waiting for the operator, so it is idle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-027",
+          "question": "A worker unloads one machine while another runs automatically. What does this indicate?",
+          "options": [
+            "Both machines must be stopped",
+            "The first machine is necessarily defective",
+            "The worker is in storage",
+            "The operator's activity overlaps with the second machine's running time"
+          ],
+          "answer": 3,
+          "explanation": "The common time scale reveals simultaneous activities across the operator and machines.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-028",
+          "question": "Which factor should not be ignored when seeking to increase machine utilisation?",
+          "options": [
+            "Safe access, quality checks and necessary service requirements",
+            "Only the number of machines purchased",
+            "Only the operator's walking speed",
+            "The machine's external colour"
+          ],
+          "answer": 0,
+          "explanation": "Utilisation improvements must not omit necessary service, quality and safety activities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-029",
+          "question": "What is the best use of a man-machine chart when an operator tends several machines?",
+          "options": [
+            "Assume all machines can be loaded simultaneously",
+            "Check whether service can be performed without conflicting demands or excessive idle time",
+            "Ignore travel between machines",
+            "Use only machine purchase prices"
+          ],
+          "answer": 1,
+          "explanation": "The chart helps test timing and feasibility of a proposed multi-machine arrangement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-mm-030",
+          "question": "Which statement best describes a man-machine chart?",
+          "options": [
+            "A chart that records only inspection results",
+            "A diagram of material paths only",
+            "A time-scaled record of the interrelationship between operator and machine activities",
+            "A statistical chart of random quality defects"
+          ],
+          "answer": 2,
+          "explanation": "It shows how worker and machine time are allocated through the work cycle.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
