@@ -168,11 +168,11 @@
           "question": "A firm has average daily usage 30 units and average lead time 5 days. Maximum usage is 40/day and maximum lead time is 7 days. Safety stock using max-minus-normal lead-time demand is:",
           "options": [
             "50 units",
-            "100 units",
             "130 units",
+            "100 units",
             "280 units"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Maximum lead-time demand = 40×7=280; normal lead-time demand = 30×5=150; safety stock = 280−150=130 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
