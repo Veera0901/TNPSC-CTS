@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-abc-ved-matrix",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-abcv-001",
+          "question": "An ABC–VED matrix combines classification by:",
+          "options": [
+            "Annual consumption value and operational criticality",
+            "Unit price and movement frequency",
+            "Procurement difficulty and current stock value",
+            "Lead time and order quantity"
+          ],
+          "answer": 0,
+          "explanation": "ABC measures annual consumption value; VED measures the consequences of non-availability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-002",
+          "question": "In an ABC–VED matrix, the first letter identifies:",
+          "options": [
+            "Criticality class",
+            "Movement class",
+            "Annual consumption-value class",
+            "Procurement class"
+          ],
+          "answer": 2,
+          "explanation": "The ABC letter records annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-003",
+          "question": "In an ABC–VED code, the second letter identifies:",
+          "options": [
+            "Unit-price band",
+            "Criticality category",
+            "Stock movement rate",
+            "Current inventory value"
+          ],
+          "answer": 1,
+          "explanation": "The V, E or D letter represents the item's criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-004",
+          "question": "An item classified AV is:",
+          "options": [
+            "Low annual consumption value and vital",
+            "High unit price and desirable",
+            "Fast-moving and easy to procure",
+            "High annual consumption value and vital"
+          ],
+          "answer": 3,
+          "explanation": "A combines high annual value with V, meaning vital criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-005",
+          "question": "An item classified CV is:",
+          "options": [
+            "High annual value and vital",
+            "Medium annual value and desirable",
+            "Low annual consumption value but vital",
+            "Low unit price and non-moving"
+          ],
+          "answer": 2,
+          "explanation": "C is low annual consumption value; V means vital. Such an item may still need strong protection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-006",
+          "question": "Why is the ABC–VED matrix more informative than ABC alone?",
+          "options": [
+            "It adds the operational consequence of non-availability to the value view",
+            "It replaces consumption data with unit price",
+            "It measures only movement rate",
+            "It eliminates the need for item records"
+          ],
+          "answer": 0,
+          "explanation": "The matrix combines financial value with criticality, helping avoid neglecting low-value but essential items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-007",
+          "question": "Which combination would normally warrant the strongest managerial attention?",
+          "options": [
+            "CD",
+            "CZ",
+            "BD",
+            "AV"
+          ],
+          "answer": 3,
+          "explanation": "AV combines high annual consumption value with vital criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-008",
+          "question": "A low-cost safety relay has low annual consumption value but its absence stops a process. Its combined class is most likely:",
+          "options": [
+            "AV",
+            "CV",
+            "AE",
+            "CD"
+          ],
+          "answer": 1,
+          "explanation": "It is C by annual value and V by criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-009",
+          "question": "An expensive but non-critical decorative spare may be classified as:",
+          "options": [
+            "AD",
+            "CV",
+            "BE",
+            "BV"
+          ],
+          "answer": 0,
+          "explanation": "A denotes high annual consumption value; D denotes desirable criticality, provided the item's annual usage value is high.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-010",
+          "question": "Which control response is appropriate for vital items regardless of ABC class?",
+          "options": [
+            "Apply the least stringent control because value is low",
+            "Ignore lead time",
+            "Protect availability and review shortage risk closely",
+            "Eliminate the stock record"
+          ],
+          "answer": 2,
+          "explanation": "Vitality reflects the consequence of shortage, so strong availability control may be justified even for C items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-011",
+          "question": "Which statement about an ABC–VED matrix is correct?",
+          "options": [
+            "An item can belong to only one of the two methods",
+            "An item retains an ABC class and a VED class simultaneously",
+            "VED replaces the annual value calculation",
+            "ABC determines whether a stockout is dangerous"
+          ],
+          "answer": 1,
+          "explanation": "The matrix cross-classifies an item on two independent dimensions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-012",
+          "question": "A component has annual usage value in the B band and is essential. Its code is:",
+          "options": [
+            "BV",
+            "BD",
+            "CE",
+            "BE"
+          ],
+          "answer": 3,
+          "explanation": "B identifies medium annual consumption value and E identifies essential criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-013",
+          "question": "A low annual-value item whose absence causes only minor inconvenience is:",
+          "options": [
+            "CV",
+            "CD",
+            "AV",
+            "BE"
+          ],
+          "answer": 1,
+          "explanation": "C represents low annual value and D represents desirable criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-014",
+          "question": "Which dimension should be used to determine whether a low-value item is still vital?",
+          "options": [
+            "VED assessment",
+            "HML analysis",
+            "FSN analysis",
+            "XYZ analysis"
+          ],
+          "answer": 0,
+          "explanation": "VED assesses operational or service consequences when the item is unavailable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-015",
+          "question": "What is a key benefit of cross-classifying inventory?",
+          "options": [
+            "All items receive the same stock level",
+            "Annual demand no longer needs to be measured",
+            "Control policies can reflect more than one risk dimension",
+            "The matrix calculates EOQ automatically"
+          ],
+          "answer": 2,
+          "explanation": "Cross-classification helps combine financial exposure and shortage criticality when deciding control effort.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-016",
+          "question": "A high-value item is desirable rather than vital. Which code is appropriate?",
+          "options": [
+            "AV",
+            "CD",
+            "CV",
+            "AD"
+          ],
+          "answer": 3,
+          "explanation": "A is high annual value and D is desirable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-017",
+          "question": "Which code represents medium annual value and vital criticality?",
+          "options": [
+            "BV",
+            "BE",
+            "BD",
+            "AV"
+          ],
+          "answer": 0,
+          "explanation": "B denotes medium annual consumption value; V denotes vital.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-018",
+          "question": "A matrix is being used to allocate review effort. Which item should not be downgraded solely because its annual value is low?",
+          "options": [
+            "A CD decorative component",
+            "A CV safety-critical spare",
+            "A CZ non-critical standard item",
+            "A low-value item with an approved immediate substitute"
+          ],
+          "answer": 1,
+          "explanation": "A CV item is vital even though it has low annual consumption value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-019",
+          "question": "Which method supplies the V, E and D categories in the matrix?",
+          "options": [
+            "ABC analysis",
+            "HML analysis",
+            "FSN analysis",
+            "VED analysis"
+          ],
+          "answer": 3,
+          "explanation": "VED supplies the criticality classification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-020",
+          "question": "Which method supplies the A, B and C categories in the matrix?",
+          "options": [
+            "VED analysis",
+            "SDE analysis",
+            "ABC analysis",
+            "XYZ analysis"
+          ],
+          "answer": 2,
+          "explanation": "ABC supplies the annual consumption-value classification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-021",
+          "question": "A stock item is classified AE. Which interpretation is correct?",
+          "options": [
+            "High annual value and vital criticality",
+            "High annual value and essential criticality",
+            "Low annual value and essential criticality",
+            "Medium annual value and desirable criticality"
+          ],
+          "answer": 1,
+          "explanation": "A indicates high annual value; E indicates essential.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-022",
+          "question": "Which statement best describes a CV item?",
+          "options": [
+            "It may be inexpensive in annual usage but still critical to availability",
+            "It is always low in unit price and easy to obtain",
+            "It has no shortage consequence",
+            "It is necessarily obsolete"
+          ],
+          "answer": 0,
+          "explanation": "A CV item has low annual value but vital criticality and must not be overlooked.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-023",
+          "question": "Why may a company set different review policies for AV, BD and CD items?",
+          "options": [
+            "Their product dimensions must differ",
+            "They all have the same demand",
+            "Their combined value and criticality profiles differ",
+            "The matrix determines the supplier's country"
+          ],
+          "answer": 2,
+          "explanation": "Different combinations of value and criticality justify different levels of control and review.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-024",
+          "question": "Which information is needed to build an ABC–VED matrix?",
+          "options": [
+            "Only unit price and issue date",
+            "Only closing inventory value",
+            "Only supplier lead time",
+            "Annual consumption value and a documented criticality assessment"
+          ],
+          "answer": 3,
+          "explanation": "The matrix needs ABC data and operational criticality classification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-025",
+          "question": "A critical spare has low annual usage value but a long procurement lead time. Which additional method can complement ABC–VED?",
+          "options": [
+            "HML alone",
+            "XYZ alone",
+            "SDE analysis",
+            "Gantt chart"
+          ],
+          "answer": 2,
+          "explanation": "SDE adds procurement-difficulty information that ABC–VED does not directly measure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-026",
+          "question": "Which is a limitation of an ABC–VED matrix when used alone?",
+          "options": [
+            "It cannot reflect annual value",
+            "It may not capture movement rate or procurement difficulty",
+            "It cannot reflect criticality",
+            "It cannot distinguish A from C"
+          ],
+          "answer": 1,
+          "explanation": "Movement and sourcing risk may require FSN or SDE as additional classifications.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-027",
+          "question": "A company changes a component's process role so that its shortage now causes a plant shutdown. Which part of the matrix should be reviewed?",
+          "options": [
+            "VED category",
+            "ABC class only",
+            "Unit-price category only",
+            "FSN class only"
+          ],
+          "answer": 0,
+          "explanation": "A changed shortage consequence can change the item's vital/essential/desirable assessment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-028",
+          "question": "An item with high annual consumption value is not critical to operations. Its likely combination is:",
+          "options": [
+            "AV",
+            "CV",
+            "CE",
+            "AD"
+          ],
+          "answer": 3,
+          "explanation": "High annual value is A; low criticality is D.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-029",
+          "question": "Which policy is most reasonable for a CD item, assuming no other risks?",
+          "options": [
+            "The same intensive review as AV in every case",
+            "Simpler control than a vital/high-value item, with routine availability monitoring",
+            "No record or stock review",
+            "Emergency procurement after every issue"
+          ],
+          "answer": 1,
+          "explanation": "Low-value desirable items generally justify simpler controls, subject to demand and sourcing conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-abcv-030",
+          "question": "Which is the principal purpose of the ABC–VED matrix?",
+          "options": [
+            "Calculate production cycle time",
+            "Determine supplier payment terms",
+            "Prioritise inventory control by combining financial value with criticality",
+            "Measure inventory movement only"
+          ],
+          "answer": 2,
+          "explanation": "It provides a more balanced control priority by combining annual value and shortage impact.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
