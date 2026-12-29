@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-priority-sequencing-rules",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-priority-001",
+          "question": "Which priority rule processes the job that arrived first?",
+          "options": [
+            "First Come, First Served (FCFS)",
+            "Shortest Processing Time (SPT)",
+            "Earliest Due Date (EDD)",
+            "Critical Ratio (CR)"
+          ],
+          "answer": 0,
+          "explanation": "FCFS gives priority according to arrival order, independent of processing time or due date.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-002",
+          "question": "A single machine has jobs with processing times 7, 3, 5 and 9 hours. Under SPT, which job is processed first?",
+          "options": [
+            "The 7-hour job",
+            "The 5-hour job",
+            "The 3-hour job",
+            "The 9-hour job"
+          ],
+          "answer": 2,
+          "explanation": "Shortest Processing Time selects the job with the smallest processing duration, here 3 hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-003",
+          "question": "Which rule orders jobs by increasing due date?",
+          "options": [
+            "LPT",
+            "EDD",
+            "FCFS",
+            "SPT"
+          ],
+          "answer": 1,
+          "explanation": "Earliest Due Date gives priority to the job with the earliest due date.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-004",
+          "question": "Which rule tends to reduce average flow time on a single machine under standard assumptions?",
+          "options": [
+            "Longest Processing Time",
+            "Latest Due Date",
+            "Random selection",
+            "Shortest Processing Time"
+          ],
+          "answer": 3,
+          "explanation": "SPT is optimal for minimising average flow time on a single machine when jobs are available together and other assumptions hold.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-005",
+          "question": "Which rule is most directly aimed at minimising maximum lateness on a single machine?",
+          "options": [
+            "LPT",
+            "EDD",
+            "FCFS",
+            "Largest slack first"
+          ],
+          "answer": 1,
+          "explanation": "EDD is optimal for minimising maximum lateness in the basic single-machine setting.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-006",
+          "question": "A job has 12 hours until its due date and requires 8 hours of processing. Its critical ratio is:",
+          "options": [
+            "0.67",
+            "1.00",
+            "1.50",
+            "2.00"
+          ],
+          "answer": 0,
+          "explanation": "Critical ratio = time remaining until due date / remaining processing time = 12/8 = 1.5, so the correct value is 1.50.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-007",
+          "question": "A job's due-date time remaining is 6 days and its remaining processing time is 9 days. A critical ratio below 1 indicates that the job is:",
+          "options": [
+            "Ahead of schedule",
+            "On schedule",
+            "Behind schedule",
+            "Completed"
+          ],
+          "answer": 2,
+          "explanation": "CR = 6/9 = 0.67; a value below 1 indicates insufficient time relative to remaining work and hence a late-risk job.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-008",
+          "question": "Which dispatching priority generally selects the job with the least time remaining before its due date after subtracting remaining work?",
+          "options": [
+            "LPT",
+            "FCFS",
+            "Maximum Slack",
+            "Minimum Slack"
+          ],
+          "answer": 3,
+          "explanation": "Minimum Slack selects the smallest due-date allowance after remaining processing time is considered.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-009",
+          "question": "Slack time for a job is commonly calculated as:",
+          "options": [
+            "Time to due date − remaining processing time",
+            "Processing time − time to due date",
+            "Completion time + due date",
+            "Waiting time ÷ processing time"
+          ],
+          "answer": 0,
+          "explanation": "Slack = due-date time remaining minus remaining processing time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-010",
+          "question": "A job is due in 10 days and needs 7 days of work. Its slack is:",
+          "options": [
+            "−3 days",
+            "3 days",
+            "0 days",
+            "17 days"
+          ],
+          "answer": 1,
+          "explanation": "Slack = 10 − 7 = 3 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-011",
+          "question": "Under LPT, which job is selected first?",
+          "options": [
+            "The job with the earliest due date",
+            "The job with the shortest processing time",
+            "The job that arrived first",
+            "The job with the longest processing time"
+          ],
+          "answer": 3,
+          "explanation": "Longest Processing Time gives priority to the largest processing duration.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-012",
+          "question": "Which priority rule is especially useful when customer due dates dominate the scheduling objective?",
+          "options": [
+            "LPT",
+            "SPT",
+            "EDD",
+            "Random order"
+          ],
+          "answer": 2,
+          "explanation": "EDD prioritises the earliest due date and is associated with minimising maximum lateness in the basic single-machine case.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-013",
+          "question": "A single machine has three jobs: A=4 h due day 9, B=2 h due day 8, C=6 h due day 12. Which job is first under EDD?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "A and C tie"
+          ],
+          "answer": 1,
+          "explanation": "Job B has the earliest due date, day 8.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-014",
+          "question": "For the jobs in the previous question, which job is first under SPT?",
+          "options": [
+            "B",
+            "A",
+            "C",
+            "B and A tie"
+          ],
+          "answer": 0,
+          "explanation": "Job B has the shortest processing time at 2 hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-015",
+          "question": "Which statement about FCFS is correct?",
+          "options": [
+            "It always minimises average flow time",
+            "It always minimises maximum lateness",
+            "It selects the job with the highest critical ratio",
+            "It is easy to implement but may not optimise due-date performance"
+          ],
+          "answer": 3,
+          "explanation": "FCFS is simple and transparent, but other rules can perform better for specific objectives.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-016",
+          "question": "If two jobs have equal processing times under SPT, the next decision may be based on:",
+          "options": [
+            "The product's selling price in every case",
+            "The machine's colour",
+            "An explicitly stated secondary rule such as due date",
+            "A random change to operation precedence"
+          ],
+          "answer": 2,
+          "explanation": "A tie-breaking rule such as EDD or arrival order can be applied consistently when primary priorities tie.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-017",
+          "question": "Which rule uses both due-date information and the remaining work content of a job?",
+          "options": [
+            "Critical Ratio",
+            "FCFS",
+            "LPT only",
+            "Random sequencing"
+          ],
+          "answer": 0,
+          "explanation": "Critical Ratio compares time remaining to due date with remaining processing time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-018",
+          "question": "A job has CR = 1.4. Under the usual interpretation, it is:",
+          "options": [
+            "Behind schedule",
+            "Ahead of schedule relative to remaining work",
+            "Exactly on schedule",
+            "Already completed"
+          ],
+          "answer": 1,
+          "explanation": "A CR greater than 1 means the time remaining exceeds the work remaining, indicating relative schedule slack.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-019",
+          "question": "A job has a due date 15 days away and 5 days of remaining work. Its CR is:",
+          "options": [
+            "0.33",
+            "1.00",
+            "3.00",
+            "2.00"
+          ],
+          "answer": 2,
+          "explanation": "CR = 15/5 = 3.0.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-020",
+          "question": "A job has slack of −2 days. What does this indicate under the usual slack definition?",
+          "options": [
+            "It has 2 days of spare time",
+            "It is exactly on schedule",
+            "It is completed 2 days early",
+            "Its remaining work exceeds the time available by 2 days"
+          ],
+          "answer": 3,
+          "explanation": "Negative slack means the remaining processing requirement exceeds the time until the due date.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-021",
+          "question": "Which rule would normally select a 10-hour job before a 4-hour job?",
+          "options": [
+            "SPT",
+            "EDD irrespective of due date",
+            "LPT",
+            "FCFS irrespective of arrival order"
+          ],
+          "answer": 2,
+          "explanation": "LPT selects the longest processing-time job first.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-022",
+          "question": "Which objective is most directly associated with the SPT rule?",
+          "options": [
+            "Minimising average flow time",
+            "Minimising maximum lateness",
+            "Preserving arrival order",
+            "Maximising machine changeovers"
+          ],
+          "answer": 0,
+          "explanation": "For a single machine with all jobs available, SPT minimises mean completion/flow time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-023",
+          "question": "A job's due date is day 18, current time is day 10, and remaining processing time is 6 days. Its slack is:",
+          "options": [
+            "−2 days",
+            "2 days",
+            "6 days",
+            "8 days"
+          ],
+          "answer": 1,
+          "explanation": "Time until due date = 8 days; slack = 8 − 6 = 2 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-024",
+          "question": "A job has a critical ratio of 0.75. If no corrective action is taken, the most likely interpretation is:",
+          "options": [
+            "It has more time than needed",
+            "It has no processing remaining",
+            "It is ahead by 25%",
+            "It is at greater risk of missing its due date"
+          ],
+          "answer": 3,
+          "explanation": "A CR below 1 indicates remaining processing time exceeds the time available before the due date.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-025",
+          "question": "Which is a limitation of using a single priority rule in all production situations?",
+          "options": [
+            "Priority rules cannot consider processing times",
+            "Different rules optimise different performance measures",
+            "All rules always produce the same sequence",
+            "Rules eliminate the need for capacity planning"
+          ],
+          "answer": 1,
+          "explanation": "No single rule optimises every measure; mean flow time, lateness, WIP and fairness can lead to different choices.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-026",
+          "question": "Under FCFS, jobs arrive in the order C, A, B. What is the processing order?",
+          "options": [
+            "A, B, C",
+            "B, C, A",
+            "C, A, B",
+            "C, B, A"
+          ],
+          "answer": 2,
+          "explanation": "FCFS preserves the arrival order: C, then A, then B.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-027",
+          "question": "Which measure is calculated as completion time minus release time?",
+          "options": [
+            "Flow time",
+            "Lateness",
+            "Slack",
+            "Critical ratio"
+          ],
+          "answer": 0,
+          "explanation": "Flow time measures elapsed time in the system from job release/arrival to completion.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-028",
+          "question": "A machine processes jobs of 2 h, 4 h and 6 h in SPT order, all available at time zero. The sum of their completion times is:",
+          "options": [
+            "12 h",
+            "16 h",
+            "18 h",
+            "20 h"
+          ],
+          "answer": 3,
+          "explanation": "SPT sequence gives completion times 2, 6 and 12 hours; the sum is 20 hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-029",
+          "question": "A job has a due date on day 20 and remaining work of 8 days. At day 14, its CR is:",
+          "options": [
+            "1.00",
+            "1.25",
+            "0.75",
+            "1.50"
+          ],
+          "answer": 2,
+          "explanation": "Time remaining = 20 − 14 = 6 days; CR = 6/8 = 0.75.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-priority-030",
+          "question": "Which rule should be selected when the explicit policy is to process jobs in order of customer due dates, regardless of processing duration?",
+          "options": [
+            "SPT",
+            "EDD",
+            "LPT",
+            "FCFS"
+          ],
+          "answer": 1,
+          "explanation": "EDD is the rule that orders jobs by due dates, without weighting by processing duration.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
