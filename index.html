@@ -375,9 +375,9 @@ function chapterBreadcrumb(){
 function subtopicBreadcrumb(extraLabel){
   const items = [
     {label:"Home",action:goHome},
-    {label:"Unit " + activeUnit.unit_number,action:function(){openUnit(activeUnit)}},
-    {label:activeChapter.name,action:function(){openChapter(activeChapter.id)}},
-    {label:activeSubtopic.name,action:extraLabel ? function(){openSubtopic(activeChapter,activeSubtopic)} : null}
+    {label:"Unit " + activeUnit.unit_number,action:function(){navigateAwayFromSession(function(){openUnit(activeUnit)})}},
+    {label:activeChapter.name,action:function(){navigateAwayFromSession(function(){openChapter(activeChapter.id)})}},
+    {label:activeSubtopic.name,action:extraLabel ? function(){navigateAwayFromSession(function(){openSubtopic(activeChapter,activeSubtopic)})} : null}
   ];
   if(extraLabel)items.push({label:extraLabel});
   renderBreadcrumb(items);
@@ -406,6 +406,15 @@ function goHome(){
   homeBreadcrumb();
   showScreen("homeView");
   window.scrollTo({top:0,behavior:"smooth"});
+}
+function navigateAwayFromSession(action){
+  if(!$("testView").hidden && !testSubmitted){
+    if(!confirm("Leave this session? Your current responses will not be saved as an attempt."))return;
+    stopTimer();
+    clearTimerDisplay();
+    testSubmitted = true;
+  }
+  action();
 }
 function goBack(){
   if(!$("resultView").hidden){
