@@ -12,12 +12,12 @@
           "id": "tm-rohibitedrou-001",
           "question": "How may a prohibited route be represented in a minimisation model?",
           "options": [
-            "A sufficiently large penalty cost or an explicit prohibition",
-            "Zero cost",
             "Average route cost",
-            "Negative demand"
+            "Negative demand",
+            "A sufficiently large penalty cost or an explicit prohibition",
+            "Zero cost"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "A large penalty discourages selection; explicit prohibition is preferable when supported.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-rohibitedrou-002",
           "question": "What must be true of a prohibited route's final allocation?",
           "options": [
+            "It must be selected once",
             "Shipment is zero",
             "Shipment is maximum",
-            "Cost is average",
-            "It must be selected once"
+            "Cost is average"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "No quantity can be shipped on a prohibited route.",
           "source": "Original practice question; not a verified previous-year question."
         },
