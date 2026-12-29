@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-gantt-charts",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-gantt-001",
+          "question": "A Gantt chart represents activities primarily against:",
+          "options": [
+            "Material value",
+            "Time",
+            "Product dimensions",
+            "Employee age"
+          ],
+          "answer": 1,
+          "explanation": "A Gantt chart displays tasks or resource loads over a time scale.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-002",
+          "question": "A production progress Gantt chart is mainly used to compare:",
+          "options": [
+            "Planned and actual progress over time",
+            "Purchase price and selling price",
+            "Material density and hardness",
+            "Employee salary and grade"
+          ],
+          "answer": 0,
+          "explanation": "Progress charts show scheduled work and actual completion so deviations can be seen.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-003",
+          "question": "A machine-loading Gantt chart displays:",
+          "options": [
+            "The annual demand of each product",
+            "The route sequence of every component only",
+            "The value of inventory held",
+            "Work assigned to a machine across time periods"
+          ],
+          "answer": 3,
+          "explanation": "A load chart uses a time scale to show when and how much work is assigned to a resource.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-004",
+          "question": "Which is a common limitation of a simple Gantt chart for a large project with many interdependencies?",
+          "options": [
+            "It cannot show time",
+            "It cannot represent planned durations",
+            "Complex precedence relationships may be difficult to display clearly",
+            "It cannot compare tasks"
+          ],
+          "answer": 2,
+          "explanation": "A basic bar chart may become cluttered and may not make complex dependency networks obvious.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-005",
+          "question": "In a Gantt chart, the horizontal length of a task bar normally represents:",
+          "options": [
+            "The planned duration of the activity",
+            "The product's weight",
+            "The number of operators permanently assigned",
+            "The machine's purchase value"
+          ],
+          "answer": 0,
+          "explanation": "The bar extends along the time scale for the activity's planned duration.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-006",
+          "question": "If an activity bar is scheduled from day 3 to day 8, its elapsed duration under a continuous day-count convention is:",
+          "options": [
+            "3 days",
+            "5 days",
+            "6 days",
+            "8 days"
+          ],
+          "answer": 1,
+          "explanation": "The elapsed interval from day 3 to day 8 is 5 days; discrete inclusive counting conventions should be stated separately.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-007",
+          "question": "A vertical line on a Gantt chart often represents:",
+          "options": [
+            "The product's centre line",
+            "The machine's rated power",
+            "A reference date or current reporting date",
+            "The inventory reorder quantity"
+          ],
+          "answer": 2,
+          "explanation": "A reporting-date line helps compare planned progress with status as of a particular date.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-008",
+          "question": "A progress bar is shaded to show work completed up to the reporting date. This allows the user to:",
+          "options": [
+            "Calculate EOQ directly",
+            "Determine a product's tolerance",
+            "Select an ABC class",
+            "Compare actual completion with the planned bar"
+          ],
+          "answer": 3,
+          "explanation": "Shading or a separate actual bar indicates the completed portion and reveals schedule variance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-009",
+          "question": "A chart shows a task planned to finish by Friday but actual progress indicates only 60% completion on Friday. What does it reveal?",
+          "options": [
+            "The task is complete",
+            "The task is behind its planned progress",
+            "The task has zero duration",
+            "The resource is underloaded by definition"
+          ],
+          "answer": 1,
+          "explanation": "Actual progress below the planned completion point indicates a schedule shortfall.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-010",
+          "question": "Which chart is more directly suited to visualising the load assigned to individual machines over a period?",
+          "options": [
+            "Machine-loading Gantt chart",
+            "Product layout diagram",
+            "VED matrix",
+            "Pareto chart"
+          ],
+          "answer": 0,
+          "explanation": "A machine-loading chart plots assigned machine work against time, highlighting overloaded or idle periods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-011",
+          "question": "A Gantt chart shows two jobs allocated to the same single machine at overlapping times. What should be investigated?",
+          "options": [
+            "An incorrect inventory valuation",
+            "A product-design tolerance",
+            "A resource conflict or infeasible schedule",
+            "A supplier's credit limit"
+          ],
+          "answer": 2,
+          "explanation": "Overlapping assignments on a single-capacity resource are normally infeasible unless one assignment uses a separate capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-012",
+          "question": "Which information is needed to prepare a basic production Gantt chart?",
+          "options": [
+            "Only purchase prices",
+            "Only product weights",
+            "Only annual financial statements",
+            "Tasks, planned start dates, durations and status"
+          ],
+          "answer": 3,
+          "explanation": "A time-based activity chart requires task identity, timing and usually duration and progress.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-013",
+          "question": "Why is a common time scale essential when comparing several jobs on a Gantt chart?",
+          "options": [
+            "It changes their processing times",
+            "It eliminates precedence constraints",
+            "It allows their timing and overlaps to be interpreted consistently",
+            "It converts job-shop production into continuous production"
+          ],
+          "answer": 2,
+          "explanation": "A shared time scale makes the relative start, finish and overlap of activities visible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-014",
+          "question": "A Gantt chart is updated every shift with actual completion. This practice supports:",
+          "options": [
+            "Only product design",
+            "Production monitoring and control",
+            "Inventory valuation only",
+            "Annual capacity investment only"
+          ],
+          "answer": 1,
+          "explanation": "Frequent actual-status updates make the chart a useful control and communication tool.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-015",
+          "question": "Which statement about Gantt charts is correct?",
+          "options": [
+            "They are visual scheduling and progress-control tools",
+            "They automatically optimise every job sequence",
+            "They replace all routing documents",
+            "They guarantee that capacity constraints are satisfied"
+          ],
+          "answer": 0,
+          "explanation": "Gantt charts visualise timing and status, but the feasibility and optimisation of the schedule must be established separately.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-016",
+          "question": "A machine has an 8-hour shift and a Gantt chart shows 6 hours of assigned work. The visible unassigned interval is:",
+          "options": [
+            "1 h",
+            "6 h",
+            "14 h",
+            "2 h"
+          ],
+          "answer": 3,
+          "explanation": "The unassigned time is 8 − 6 = 2 hours, assuming no other scheduled activity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-017",
+          "question": "If a task's actual bar extends beyond its planned finish, the chart indicates:",
+          "options": [
+            "A delay relative to the plan",
+            "A reduction in planned duration",
+            "An automatic capacity increase",
+            "A completed inventory cycle"
+          ],
+          "answer": 0,
+          "explanation": "The extension beyond the scheduled finish visually represents tardiness.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-018",
+          "question": "Which feature is most useful for tracking several operations of one order?",
+          "options": [
+            "A single stock-value number",
+            "Only a product photograph",
+            "Separate bars or rows for each operation with time relationships",
+            "A list of employee grades"
+          ],
+          "answer": 2,
+          "explanation": "Showing individual operations enables users to see sequence, timing and progress at each stage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-019",
+          "question": "A Gantt chart is less suitable as the sole tool when:",
+          "options": [
+            "Only a few independent activities require simple timing",
+            "A large number of complex task dependencies must be analysed",
+            "A machine load needs visual display",
+            "Planned and actual dates are compared"
+          ],
+          "answer": 1,
+          "explanation": "Complex precedence and critical-path analysis are better handled with network methods in addition to or instead of a simple Gantt chart.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-020",
+          "question": "A chart is prepared with planned dates but no actual progress information. It is primarily a:",
+          "options": [
+            "Completed progress chart",
+            "Quality control chart",
+            "Inventory ledger",
+            "Planning or schedule chart"
+          ],
+          "answer": 3,
+          "explanation": "Without actual-status data, the chart communicates the plan rather than current progress.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-021",
+          "question": "What is a major advantage of a Gantt chart for shop-floor communication?",
+          "options": [
+            "It calculates every standard time automatically",
+            "Its time-based visual display is easy to interpret",
+            "It removes the need for resource information",
+            "It predicts all machine failures"
+          ],
+          "answer": 1,
+          "explanation": "The visual bars and dates provide a readily understood view of task timing and progress.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-022",
+          "question": "A Gantt chart shows a machine idle for a long interval between two jobs. What can the planner investigate?",
+          "options": [
+            "Whether product tolerances should be removed",
+            "Whether inventory should be valued by LIFO",
+            "Whether sequencing or loading can use the idle interval",
+            "Whether the due date can be ignored"
+          ],
+          "answer": 2,
+          "explanation": "Idle gaps may indicate opportunities to resequence suitable jobs, subject to readiness, priority and setup constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-023",
+          "question": "Which of the following is not normally conveyed by a basic Gantt chart?",
+          "options": [
+            "The exact statistical distribution of processing-time variation",
+            "Planned task start and finish",
+            "Task duration",
+            "Actual progress at a reporting date"
+          ],
+          "answer": 0,
+          "explanation": "A basic bar chart shows timing and progress but not a statistical distribution of processing-time variability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-024",
+          "question": "Two tasks are shown on parallel rows with overlapping time bars. This means:",
+          "options": [
+            "They must use the same machine",
+            "They are necessarily sequential",
+            "One task has zero duration",
+            "They are planned to occur during overlapping periods"
+          ],
+          "answer": 3,
+          "explanation": "Parallel bars indicate temporal overlap; whether resources permit it depends on the resources assigned.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-025",
+          "question": "The planned finish date is day 20 and the updated forecast finish date is day 23. The forecast delay is:",
+          "options": [
+            "2 days",
+            "20 days",
+            "3 days",
+            "43 days"
+          ],
+          "answer": 2,
+          "explanation": "Forecast delay = 23 − 20 = 3 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-026",
+          "question": "A Gantt chart is useful for short-term shop scheduling because:",
+          "options": [
+            "It makes job timing and resource assignments visible over a selected horizon",
+            "It establishes long-term product strategy",
+            "It calculates supplier quality indices",
+            "It replaces demand forecasting"
+          ],
+          "answer": 0,
+          "explanation": "Gantt charts give a clear view of near-term activities and their timing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-027",
+          "question": "Which practice improves the reliability of a production Gantt chart?",
+          "options": [
+            "Keeping the original plan unchanged for the whole year",
+            "Estimating progress from the sales forecast alone",
+            "Removing all task identifiers",
+            "Updating actual start, finish and remaining duration using verified shop-floor data"
+          ],
+          "answer": 3,
+          "explanation": "A chart remains useful only when its status information is current and based on actual production data.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-028",
+          "question": "A Gantt chart shows that a job has completed all planned operations but final inspection is not shown. What is a likely shortcoming?",
+          "options": [
+            "The job must be considered delivered",
+            "The chart may omit a required activity from the production plan",
+            "The machine capacity is automatically correct",
+            "The product is exempt from quality requirements"
+          ],
+          "answer": 1,
+          "explanation": "A chart is only as complete as the activities represented; required inspection and release stages should be included.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-029",
+          "question": "Which of the following is a typical difference between a Gantt chart and a network diagram?",
+          "options": [
+            "A Gantt chart emphasises time bars; a network diagram emphasises precedence relationships",
+            "A Gantt chart shows no time while a network diagram shows time only",
+            "Both are identical in representation",
+            "A network diagram cannot show dependencies"
+          ],
+          "answer": 0,
+          "explanation": "Gantt charts display activities on a calendar scale, while network diagrams focus on logical dependency structure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-gantt-030",
+          "question": "A chart is used to compare the load on three machines for each day of a week. Its primary purpose is:",
+          "options": [
+            "Material classification by criticality",
+            "Finished-goods stock valuation",
+            "Visual capacity and load monitoring",
+            "Employee performance rating"
+          ],
+          "answer": 2,
+          "explanation": "Machine-loading charts help identify uneven workloads, idle time and periods of overload.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
