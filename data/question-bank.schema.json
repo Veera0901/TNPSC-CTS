@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TNPSC CTS Subtopic Question Bank",
+  "type": "object",
+  "required": [
+    "unit_id",
+    "chapter_id",
+    "subtopic_id",
+    "sets",
+    "pyq_sets"
+  ],
+  "properties": {
+    "unit_id": {
+      "type": "string",
+      "description": "Must match the id in data/units.json"
+    },
+    "chapter_id": {
+      "type": "string"
+    },
+    "subtopic_id": {
+      "type": "string",
+      "description": "Must match exactly one catalog subtopic id; never share banks across subtopics"
+    },
+    "sets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/set"
+      }
+    },
+    "pyq_sets": {
+      "type": "array",
+      "description": "Verified previous-year questions only; kept separate from practice sets",
+      "items": {
+        "$ref": "#/$defs/set"
+      }
+    }
+  },
+  "$defs": {
+    "set": {
+      "type": "object",
+      "required": [
+        "title",
+        "questions"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "duration_minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "instant_feedback": {
+          "type": "boolean",
+          "default": false
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "question",
+              "options",
+              "answer"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "question": {
+                "type": "string"
+              },
+              "options": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "answer": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 3
+              },
+              "explanation": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              },
+              "year": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
