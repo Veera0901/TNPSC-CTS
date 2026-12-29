@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-production-systems-and-types-of-production",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-systems-001",
+          "question": "A plant makes customised turbine casings in very small quantities, with each order following a different route. Which production system best fits this situation?",
+          "options": [
+            "Job production",
+            "Mass production",
+            "Continuous production",
+            "Line production"
+          ],
+          "answer": 0,
+          "explanation": "Job production handles low-volume, high-variety work, with routes and processing requirements varying by order.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-002",
+          "question": "A factory manufactures 500 identical pumps in one lot, changes tooling, and then produces another model. This is best classified as:",
+          "options": [
+            "Continuous production",
+            "Project production",
+            "Batch production",
+            "Pure mass production"
+          ],
+          "answer": 2,
+          "explanation": "Batch production processes a specified quantity of one product before changing over to another product or batch.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-003",
+          "question": "Which feature most strongly distinguishes mass production from job production?",
+          "options": [
+            "Each order follows a unique process route",
+            "Output is made in large quantities with standardised operations",
+            "Resources are arranged only by function",
+            "Products are completed at a fixed site"
+          ],
+          "answer": 1,
+          "explanation": "Mass production uses standardised products and repetitive, usually line-oriented operations to obtain high output.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-004",
+          "question": "A refinery processes crude oil through an uninterrupted sequence of interconnected stages. The production type is:",
+          "options": [
+            "Project",
+            "Job",
+            "Intermittent batch",
+            "Continuous-process"
+          ],
+          "answer": 3,
+          "explanation": "Continuous-process production operates through a largely uninterrupted flow, typical of refineries and chemical plants.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-005",
+          "question": "In project production, which arrangement is most usual?",
+          "options": [
+            "Product moves continuously past fixed machines",
+            "The product remains at a fixed location while resources move to it",
+            "Identical units are produced on a transfer line",
+            "Work is grouped into economic batches"
+          ],
+          "answer": 1,
+          "explanation": "Large, immovable or one-off outputs are commonly produced at a fixed site; labour, equipment and materials move to the project.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-006",
+          "question": "A machine shop groups all drilling machines in one department and all milling machines in another. This is a:",
+          "options": [
+            "Process (functional) layout",
+            "Product layout",
+            "Fixed-position layout",
+            "Straight-line layout"
+          ],
+          "answer": 0,
+          "explanation": "A process layout groups similar processes or equipment together, allowing varied routes through departments.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-007",
+          "question": "A vehicle assembly line places workstations in the order of assembly operations. This is a:",
+          "options": [
+            "Process layout",
+            "Fixed-position layout",
+            "Random layout",
+            "Product (line) layout"
+          ],
+          "answer": 3,
+          "explanation": "A product layout arranges facilities according to the sequence of operations for a product or product family.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-008",
+          "question": "Which combination is most commonly associated with job production?",
+          "options": [
+            "High volume and low variety",
+            "High volume and high standardisation",
+            "Low volume and high variety",
+            "Continuous flow and dedicated equipment"
+          ],
+          "answer": 2,
+          "explanation": "Job production is suited to varied, often customised work in comparatively small quantities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-009",
+          "question": "A plant produces 40 identical gearboxes each week using similar equipment and a repeated routing. Which system is most appropriate?",
+          "options": [
+            "Batch production",
+            "Project production",
+            "Continuous production",
+            "Pure jobbing"
+          ],
+          "answer": 0,
+          "explanation": "A repeated lot of identical products is characteristic of batch production.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-010",
+          "question": "Which production system generally requires the greatest product-specific equipment dedication?",
+          "options": [
+            "Job production",
+            "Mass/line production",
+            "Project production",
+            "Repair-shop production"
+          ],
+          "answer": 1,
+          "explanation": "Mass production often uses specialised fixtures, transfer equipment and dedicated workstations to support high-volume repetition.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-011",
+          "question": "Which factor most directly supports the choice between job and mass production?",
+          "options": [
+            "Only the colour of the finished product",
+            "Only the number of supervisors",
+            "The volume-variety pattern and required flexibility",
+            "The accounting method used"
+          ],
+          "answer": 2,
+          "explanation": "Volume, variety and flexibility requirements are central when selecting a production system.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-012",
+          "question": "A ship is assembled at a dock, with workers and equipment brought to the vessel. The layout is:",
+          "options": [
+            "Product layout",
+            "Process layout",
+            "Cellular layout",
+            "Fixed-position layout"
+          ],
+          "answer": 3,
+          "explanation": "In fixed-position layout, the product stays in one place because moving it is difficult or impractical.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-013",
+          "question": "Cellular manufacturing typically groups machines to:",
+          "options": [
+            "Perform unrelated operations for all products",
+            "Eliminate all material handling",
+            "Process a family of parts with similar processing requirements",
+            "Make every product follow an identical routing"
+          ],
+          "answer": 2,
+          "explanation": "Cells group different machine types to process part families with similar routes, often reducing movement and lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-014",
+          "question": "Which statement about intermittent production is most accurate?",
+          "options": [
+            "It produces different jobs or batches with gaps or changes between runs",
+            "It always operates without interruption",
+            "It is limited to liquids and gases",
+            "It requires one dedicated line for each product"
+          ],
+          "answer": 0,
+          "explanation": "Intermittent systems switch among jobs or batches, so setup, routing and scheduling vary.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-015",
+          "question": "A bakery makes standard bread continuously through mixing, proofing and baking stages. The production system is closest to:",
+          "options": [
+            "Project production",
+            "Continuous or flow production",
+            "Pure job production",
+            "Repair production"
+          ],
+          "answer": 1,
+          "explanation": "A stable, repetitive flow through successive stages is flow/continuous-style production.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-016",
+          "question": "Which condition generally favours a process layout over a product layout?",
+          "options": [
+            "Very high volume of one standard product",
+            "Low variety with a fixed sequence",
+            "A stable transfer-line cycle time",
+            "High product variety with differing operation routes"
+          ],
+          "answer": 3,
+          "explanation": "A process layout offers routing flexibility for a diverse mix of products.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-017",
+          "question": "Which disadvantage is commonly associated with a functional process layout?",
+          "options": [
+            "No flexibility to process varied work",
+            "Higher movement and scheduling complexity between departments",
+            "Inability to use general-purpose machines",
+            "Necessity of a single product design"
+          ],
+          "answer": 1,
+          "explanation": "Different routes through functional departments can increase material movement, work-in-process and scheduling complexity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-018",
+          "question": "Which is a typical advantage of a product layout when demand is sufficiently high and stable?",
+          "options": [
+            "Easy accommodation of every customised routing",
+            "Low initial investment in all cases",
+            "Shorter throughput time and smooth material flow",
+            "No effect from breakdowns at any workstation"
+          ],
+          "answer": 2,
+          "explanation": "A balanced product line can provide smooth flow and short throughput time, although interruptions may affect the line.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-019",
+          "question": "What is the main purpose of classifying products into part families for cellular production?",
+          "options": [
+            "To group items with similar design or processing characteristics",
+            "To avoid production planning",
+            "To ensure every item has the same selling price",
+            "To replace quality inspection"
+          ],
+          "answer": 0,
+          "explanation": "Part-family formation enables similar components to share a cell and common process sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-020",
+          "question": "A construction company builds a bridge to a unique specification over several years. It represents:",
+          "options": [
+            "Mass production",
+            "Batch production",
+            "Continuous production",
+            "Project production"
+          ],
+          "answer": 3,
+          "explanation": "A bridge is a unique, large-scale output managed as a project at a fixed site.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-021",
+          "question": "Which system is generally most suitable for highly standardised high-volume consumer goods?",
+          "options": [
+            "Job production",
+            "Project production",
+            "Mass production",
+            "Repair-shop production"
+          ],
+          "answer": 2,
+          "explanation": "High and stable demand for standardised goods supports repetitive mass production.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-022",
+          "question": "In batch production, why are setup times important?",
+          "options": [
+            "They determine customer demand",
+            "They occur when equipment is changed from one batch or product to another",
+            "They replace processing time",
+            "They are counted only after dispatch"
+          ],
+          "answer": 1,
+          "explanation": "Setup and changeover time reduce available productive capacity between batches and should be included in planning.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-023",
+          "question": "Which production type typically has the highest routing flexibility?",
+          "options": [
+            "Continuous production",
+            "Dedicated transfer-line production",
+            "Mass production",
+            "Job production"
+          ],
+          "answer": 3,
+          "explanation": "Job shops use general-purpose resources and can route different orders through different operations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-024",
+          "question": "A plant uses a sequence of dedicated stations and each unit advances at a nearly constant rate. The system is:",
+          "options": [
+            "Product/flow line",
+            "Functional job shop",
+            "Fixed-position project",
+            "Intermittent repair shop"
+          ],
+          "answer": 0,
+          "explanation": "A flow line is organised around the sequence required by the product and supports repetitive movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-025",
+          "question": "Which statement best describes a hybrid production system?",
+          "options": [
+            "It is always a continuous chemical process",
+            "It excludes batch processing",
+            "It combines features of more than one production approach",
+            "It uses only fixed-position layout"
+          ],
+          "answer": 2,
+          "explanation": "Many real plants combine, for example, batch fabrication with an assembly line or cells feeding a final line.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-026",
+          "question": "A high-mix, low-volume component shop is considering a dedicated transfer line. What is the key risk?",
+          "options": [
+            "Excess flexibility",
+            "High capital and poor utilisation if product mix or volume changes",
+            "Excessively low setup time",
+            "Elimination of process planning"
+          ],
+          "answer": 1,
+          "explanation": "Dedicated lines can be uneconomic when variety is high or demand is insufficient or unstable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-027",
+          "question": "Which relationship is generally correct?",
+          "options": [
+            "Batch production: moderate volume with repeated lots",
+            "Job production: low variety, very high volume",
+            "Mass production: high variety, low volume",
+            "Project production: continuous flow of many identical units"
+          ],
+          "answer": 0,
+          "explanation": "Batch production commonly occupies the middle ground, making repeated lots of products.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-028",
+          "question": "In a process layout, machines are arranged primarily by:",
+          "options": [
+            "The order of operations for one product",
+            "The product's physical dimensions",
+            "The date of customer order",
+            "The function or process performed"
+          ],
+          "answer": 3,
+          "explanation": "Functional departments group similar machines or operations, rather than following one product's sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-029",
+          "question": "Which production arrangement is most likely to use a paced assembly line?",
+          "options": [
+            "Project production",
+            "Mass production",
+            "Job shop production",
+            "One-off repair work"
+          ],
+          "answer": 1,
+          "explanation": "Paced assembly lines are associated with repetitive, high-volume production of standardised products.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-systems-030",
+          "question": "A workshop receives individual repair orders for machines, each requiring a different combination of operations. Which system is appropriate?",
+          "options": [
+            "Continuous production",
+            "Mass production",
+            "Job production",
+            "Dedicated line production"
+          ],
+          "answer": 2,
+          "explanation": "Repair work is highly varied and order-specific, so job production is the closest fit.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
