@@ -239,5 +239,29 @@
         "Relevant Indian industrial safety legislation and standards"
       ]
     }
-  ]
+  ],
+  "platform_structure": {
+    "hierarchy": [
+      "Unit",
+      "Chapter",
+      "Subtopic",
+      "MCQ Practice Set"
+    ],
+    "question_set_default_size": 30,
+    "question_count_limit": null,
+    "notes": "30 is the default number of questions in a practice set, not a maximum. Each subtopic can have multiple sets and an unlimited question bank. Reuse this exact hierarchy for every future TNPSC-CTS unit.",
+    "future_units_supported": true
+  },
+  "unit_number": 10,
+  "unit_title": "Industrial Engineering and Management",
+  "chapter_label": "Chapter",
+  "subtopic_label": "Subtopic",
+  "mcq_policy": {
+    "default_questions_per_set": 30,
+    "hard_limit": null,
+    "multiple_sets_per_subtopic": true,
+    "separate_pyq_bank": true,
+    "separate_full_unit_mock": true,
+    "topic_practice_must_not_mix_subtopics": true
+  }
 }
