@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-perpetual-inventory-system-and-cycle-counting",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-perpetual-001",
+          "question": "A perpetual inventory system updates stock records:",
+          "options": [
+            "Continuously after each recorded receipt and issue",
+            "Only once at the financial year-end",
+            "Only after a stockout",
+            "Only when a supplier changes price"
+          ],
+          "answer": 0,
+          "explanation": "A perpetual system maintains a running record of inventory transactions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-002",
+          "question": "The main purpose of cycle counting is to:",
+          "options": [
+            "Replace all transaction records",
+            "Count only finished goods at year-end",
+            "Verify selected inventory records through repeated counts during the year",
+            "Calculate supplier lead time"
+          ],
+          "answer": 2,
+          "explanation": "Cycle counting checks physical quantities on a planned rolling basis and supports record accuracy.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-003",
+          "question": "Which record is commonly maintained by the storekeeper to show quantities received, issued and in balance at a storage location?",
+          "options": [
+            "Purchase ledger",
+            "Bin card",
+            "Sales invoice",
+            "Route sheet"
+          ],
+          "answer": 1,
+          "explanation": "A bin card records quantities of a specific item at its storage location.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-004",
+          "question": "A stores ledger commonly records:",
+          "options": [
+            "Only machine processing times",
+            "Only the last issue date",
+            "Only supplier contact details",
+            "Quantities and monetary values of receipts, issues and balances"
+          ],
+          "answer": 3,
+          "explanation": "The stores ledger records both quantity and value information for inventory transactions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-005",
+          "question": "Which statement distinguishes perpetual records from physical stocktaking?",
+          "options": [
+            "Physical counting is the same as recording a purchase order",
+            "Perpetual records eliminate the need for any physical verification",
+            "Perpetual records update book balances; physical counts verify actual stock",
+            "Physical stocktaking determines annual demand"
+          ],
+          "answer": 2,
+          "explanation": "A running record cannot replace physical checks; counts are used to verify and reconcile actual balances.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-006",
+          "question": "A stock ledger shows 250 units but physical count finds 243. The difference is:",
+          "options": [
+            "A shortage of 7 units",
+            "An excess of 7 units",
+            "A shortage of 243 units",
+            "An excess of 250 units"
+          ],
+          "answer": 0,
+          "explanation": "Book quantity exceeds physical quantity by 250−243=7 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-007",
+          "question": "Which is a likely cause of discrepancy between perpetual records and physical stock?",
+          "options": [
+            "A correct and timely transaction entry",
+            "A valid stock count",
+            "A matched goods-received note",
+            "Unrecorded issue or receipt"
+          ],
+          "answer": 3,
+          "explanation": "Missing or incorrect transaction entries can cause book and physical balances to differ.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-008",
+          "question": "ABC-based cycle counting commonly gives the highest count frequency to:",
+          "options": [
+            "C-class items",
+            "A-class items",
+            "All classes equally",
+            "Items with no stock"
+          ],
+          "answer": 1,
+          "explanation": "A items represent a large share of annual value and often receive more frequent verification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-009",
+          "question": "Why should cycle-count results be investigated rather than simply adjusted?",
+          "options": [
+            "The underlying process cause should be corrected to prevent recurrence",
+            "Adjustments make transaction control unnecessary",
+            "All differences are caused by theft",
+            "A count result automatically changes annual demand"
+          ],
+          "answer": 0,
+          "explanation": "Root-cause review can identify receiving, issue, recording, unit-of-measure or location errors.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-010",
+          "question": "Which document supports recording that a supplier delivery has been physically received?",
+          "options": [
+            "Move ticket",
+            "Time card",
+            "Goods received note",
+            "Job route sheet"
+          ],
+          "answer": 2,
+          "explanation": "A goods received note records receipt and provides evidence for stock-entry and invoice matching.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-011",
+          "question": "In a well-controlled perpetual system, an issue to production should be recorded:",
+          "options": [
+            "Only when the production order is closed",
+            "At or promptly after the transaction",
+            "Only at the end of the quarter",
+            "Only if stock falls below reorder point"
+          ],
+          "answer": 1,
+          "explanation": "Timely transaction posting keeps the running balance accurate.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-012",
+          "question": "Which is an advantage of cycle counting over relying only on an annual full stocktake?",
+          "options": [
+            "It guarantees zero counting cost",
+            "It removes all warehouse movements",
+            "It eliminates the need for inventory records",
+            "Discrepancies can be detected and corrected throughout the year"
+          ],
+          "answer": 3,
+          "explanation": "Rolling counts allow errors to be found sooner and spread counting effort over time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-013",
+          "question": "A physical count is higher than the book balance. This is recorded as:",
+          "options": [
+            "A stock shortage",
+            "A stock surplus",
+            "A backorder",
+            "A purchase discount"
+          ],
+          "answer": 1,
+          "explanation": "Physical quantity greater than book quantity is an excess or surplus.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-014",
+          "question": "Which condition is important before reconciling a physical count?",
+          "options": [
+            "Pause or control movements for the item during the count",
+            "Continue uncontrolled receipts and issues",
+            "Change the unit of measure during counting",
+            "Discard all supporting documents"
+          ],
+          "answer": 0,
+          "explanation": "Movement should be controlled or recorded so counted quantities can be reconciled to a clear cut-off time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-015",
+          "question": "Which record is more likely to include the value of inventory transactions?",
+          "options": [
+            "Bin card",
+            "Physical location label",
+            "Stores ledger",
+            "Move ticket"
+          ],
+          "answer": 2,
+          "explanation": "Stores ledgers commonly maintain quantity and value balances.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-016",
+          "question": "A cycle-count programme counts A items monthly, B items quarterly and C items annually. This illustrates:",
+          "options": [
+            "A uniform annual stocktake",
+            "VED classification only",
+            "Two-bin replenishment",
+            "Risk- or value-based count frequency"
+          ],
+          "answer": 3,
+          "explanation": "Higher-value A items receive more frequent verification under a selective cycle-count schedule.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-017",
+          "question": "Which action should follow a confirmed inventory-record discrepancy?",
+          "options": [
+            "Trace the transaction history, determine the cause and authorise a correction",
+            "Change the quantity without investigation",
+            "Delete the item's stock record",
+            "Ignore the difference until next year"
+          ],
+          "answer": 0,
+          "explanation": "Corrections should be supported by investigation and authorised documentation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-018",
+          "question": "Which statement about perpetual inventory is correct?",
+          "options": [
+            "It guarantees the physical quantity without counting",
+            "It provides a continuously updated book balance, not a guarantee of physical accuracy",
+            "It is a method of pricing finished goods only",
+            "It records only purchase orders"
+          ],
+          "answer": 1,
+          "explanation": "Perpetual records reflect transactions, but physical verification is still needed to detect errors or losses.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-019",
+          "question": "A goods receipt is posted twice in the stores ledger. The resulting book balance is likely to:",
+          "options": [
+            "Fall below physical stock",
+            "Remain unchanged",
+            "Equal annual consumption",
+            "Exceed physical stock"
+          ],
+          "answer": 3,
+          "explanation": "Duplicate receipt posting overstates the recorded balance relative to actual inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-020",
+          "question": "An issue of 20 units is omitted from records. The book balance will be:",
+          "options": [
+            "20 units lower than actual stock",
+            "Equal to actual stock",
+            "20 units higher than actual stock",
+            "Negative in every case"
+          ],
+          "answer": 2,
+          "explanation": "The physical stock falls while the book balance remains unadjusted, so the record overstates by 20.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-021",
+          "question": "Which control best supports accuracy of a perpetual system?",
+          "options": [
+            "Allowing verbal issues without record",
+            "Authorised documents and timely posting for every receipt and issue",
+            "Posting transactions once a year",
+            "Using estimated balances only"
+          ],
+          "answer": 1,
+          "explanation": "Documented, authorised and prompt transaction posting maintains reliable stock balances.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-022",
+          "question": "Why may cycle counts be scheduled by item risk rather than equal count frequency?",
+          "options": [
+            "The financial and operational consequences of record error differ across items",
+            "All items have equal value",
+            "Only C items can be miscounted",
+            "Counts are unrelated to control priorities"
+          ],
+          "answer": 0,
+          "explanation": "Selective counting directs effort toward high-value or high-risk items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-023",
+          "question": "A bin card shows a balance of 60 units. A physical count finds 60, but the stores ledger shows 58. Which conclusion is correct?",
+          "options": [
+            "The physical count is necessarily wrong",
+            "Both records are necessarily correct",
+            "The bin card agrees with physical stock; the ledger requires reconciliation",
+            "No further check is required"
+          ],
+          "answer": 2,
+          "explanation": "The verified quantity matches the bin card, while the ledger balance differs by two units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-024",
+          "question": "Which is a normal purpose of a stock adjustment note?",
+          "options": [
+            "To replace the supplier's invoice",
+            "To set the item's criticality class",
+            "To calculate EOQ",
+            "To document an authorised correction to the recorded balance"
+          ],
+          "answer": 3,
+          "explanation": "A stock adjustment records an authorised correction after a discrepancy or approved adjustment is identified.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-025",
+          "question": "A company records receipts and issues continuously but counts each SKU only once in ten years. Which weakness remains?",
+          "options": [
+            "The system is not perpetual",
+            "The annual purchase price cannot be recorded",
+            "Physical discrepancies may remain undetected for long periods",
+            "EOQ becomes invalid"
+          ],
+          "answer": 2,
+          "explanation": "Perpetual transaction records still require periodic physical verification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-026",
+          "question": "Which is a key difference between continuous stocktaking and a single annual count?",
+          "options": [
+            "Continuous stocktaking records no transactions",
+            "Continuous stocktaking spreads physical verification through the year",
+            "Annual counting updates each receipt immediately",
+            "Both guarantee no discrepancy"
+          ],
+          "answer": 1,
+          "explanation": "Continuous stocktaking checks physical quantities on a rolling schedule rather than relying solely on one annual count.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-027",
+          "question": "Which transaction most directly reduces a perpetual raw-material balance?",
+          "options": [
+            "An authorised issue to production",
+            "A supplier quotation",
+            "A purchase requisition not yet received",
+            "A planned production forecast"
+          ],
+          "answer": 0,
+          "explanation": "The issue of stock from stores reduces on-hand raw-material quantity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-028",
+          "question": "A stock record is updated only after the monthly report is prepared. Compared with timely posting, this creates:",
+          "options": [
+            "Automatic real-time accuracy",
+            "Lower lead time",
+            "A guaranteed reduction in stockouts",
+            "A delay in visibility and a higher risk of control errors"
+          ],
+          "answer": 3,
+          "explanation": "Delayed posting means the book balance may not represent the current physical position.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-029",
+          "question": "Which item of evidence helps reconcile a receipt discrepancy?",
+          "options": [
+            "Employee attendance sheet",
+            "Purchase order, goods received note and supplier delivery record",
+            "Gantt chart",
+            "Machine loading report"
+          ],
+          "answer": 1,
+          "explanation": "Matching the order, receipt and delivery evidence helps identify quantity or documentation discrepancies.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-perpetual-030",
+          "question": "The key objective of combining perpetual records with cycle counting is to:",
+          "options": [
+            "Eliminate all inventory cost",
+            "Replace demand forecasting",
+            "Maintain current records and verify their physical accuracy",
+            "Use the same order quantity for every item"
+          ],
+          "answer": 2,
+          "explanation": "The running record supplies visibility, while cycle counts test and improve its accuracy.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
