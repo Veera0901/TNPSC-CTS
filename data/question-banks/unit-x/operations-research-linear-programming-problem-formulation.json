@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes linear programming?",
           "options": [
             "optimises a linear objective subject to linear constraints",
-            "optimises a nonlinear objective only",
-            "requires all variables to be binary",
-            "has no resource restrictions"
+            "represents a controllable activity level",
+            "prevents decision variables from taking negative values when quantities cannot be negative",
+            "holds as equality at the optimum or solution under consideration"
           ],
           "answer": 0,
           "explanation": "Optimises a linear objective subject to linear constraints. This is the relevant OR concept for linear programming.",
@@ -24,10 +24,10 @@
           "id": "or-lpp-002",
           "question": "Which statement correctly describes objective function?",
           "options": [
-            "lists only variable bounds",
-            "defines the feasible region alone",
+            "represents a controllable activity level",
+            "prevents decision variables from taking negative values when quantities cannot be negative",
             "expresses the quantity to maximise or minimise",
-            "states the model assumptions"
+            "holds as equality at the optimum or solution under consideration"
           ],
           "answer": 2,
           "explanation": "Expresses the quantity to maximise or minimise. This is the relevant OR concept for objective function.",
@@ -37,10 +37,10 @@
           "id": "or-lpp-003",
           "question": "Which statement correctly describes decision variable?",
           "options": [
-            "represents a fixed coefficient",
+            "prevents decision variables from taking negative values when quantities cannot be negative",
             "represents a controllable activity level",
-            "is always the objective value",
-            "is a random disturbance"
+            "holds as equality at the optimum or solution under consideration",
+            "measures excess above a minimum requirement in a greater-than-or-equal constraint"
           ],
           "answer": 1,
           "explanation": "Represents a controllable activity level. This is the relevant OR concept for decision variable.",
@@ -50,9 +50,9 @@
           "id": "or-lpp-004",
           "question": "Which statement correctly describes resource constraint?",
           "options": [
-            "defines product selling price only",
-            "sets the optimal solution directly",
-            "removes non-negativity",
+            "prevents decision variables from taking negative values when quantities cannot be negative",
+            "holds as equality at the optimum or solution under consideration",
+            "measures excess above a minimum requirement in a greater-than-or-equal constraint",
             "limits use of an available resource"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "or-lpp-005",
           "question": "Which statement correctly describes non-negativity restriction?",
           "options": [
-            "forces all variables to be positive integers",
-            "sets every variable equal to zero",
+            "holds as equality at the optimum or solution under consideration",
+            "measures excess above a minimum requirement in a greater-than-or-equal constraint",
             "prevents decision variables from taking negative values when quantities cannot be negative",
-            "replaces capacity constraints"
+            "selects quantities of products subject to resource and demand constraints"
           ],
           "answer": 2,
           "explanation": "Prevents decision variables from taking negative values when quantities cannot be negative. This is the relevant OR concept for non-negativity restriction.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes feasible region?",
           "options": [
             "set of all points satisfying every constraint",
-            "set of points violating at least one constraint",
-            "objective-function line only",
-            "the coordinate axes only"
+            "holds as equality at the optimum or solution under consideration",
+            "measures excess above a minimum requirement in a greater-than-or-equal constraint",
+            "selects quantities of products subject to resource and demand constraints"
           ],
           "answer": 0,
           "explanation": "Set of all points satisfying every constraint. This is the relevant OR concept for feasible region.",
@@ -89,9 +89,9 @@
           "id": "or-lpp-007",
           "question": "Which statement correctly describes binding constraint?",
           "options": [
-            "has positive unused slack",
-            "is always redundant",
-            "does not restrict any solution",
+            "measures excess above a minimum requirement in a greater-than-or-equal constraint",
+            "selects quantities of products subject to resource and demand constraints",
+            "has no point satisfying all constraints simultaneously",
             "holds as equality at the optimum or solution under consideration"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "or-lpp-008",
           "question": "Which statement correctly describes slack variable?",
           "options": [
-            "measures excess over a minimum requirement",
+            "measures excess above a minimum requirement in a greater-than-or-equal constraint",
             "measures unused resource in a less-than-or-equal constraint",
-            "is an objective coefficient",
-            "is always a decision variable in the original problem"
+            "selects quantities of products subject to resource and demand constraints",
+            "has no point satisfying all constraints simultaneously"
           ],
           "answer": 1,
           "explanation": "Measures unused resource in a less-than-or-equal constraint. This is the relevant OR concept for slack variable.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes surplus variable?",
           "options": [
             "measures excess above a minimum requirement in a greater-than-or-equal constraint",
-            "measures unused capacity in a ≤ constraint",
-            "is the objective value",
-            "is a non-negativity restriction"
+            "selects quantities of products subject to resource and demand constraints",
+            "has no point satisfying all constraints simultaneously",
+            "contribution and resource use vary linearly with activity level"
           ],
           "answer": 0,
           "explanation": "Measures excess above a minimum requirement in a greater-than-or-equal constraint. This is the relevant OR concept for surplus variable.",
@@ -128,10 +128,10 @@
           "id": "or-lpp-010",
           "question": "Which statement correctly describes linear expression?",
           "options": [
-            "contains squared decision variables",
-            "contains products of two variables",
+            "selects quantities of products subject to resource and demand constraints",
+            "has no point satisfying all constraints simultaneously",
             "has variables only to the first power and no variable products",
-            "contains exponential decision terms"
+            "contribution and resource use vary linearly with activity level"
           ],
           "answer": 2,
           "explanation": "Has variables only to the first power and no variable products. This is the relevant OR concept for linear expression.",
@@ -141,10 +141,10 @@
           "id": "or-lpp-011",
           "question": "Which statement correctly describes product mix model?",
           "options": [
-            "assigns workers to jobs only",
+            "has no point satisfying all constraints simultaneously",
             "selects quantities of products subject to resource and demand constraints",
-            "finds shortest route only",
-            "calculates queue waiting time"
+            "contribution and resource use vary linearly with activity level",
+            "expresses the quantity to maximise or minimise"
           ],
           "answer": 1,
           "explanation": "Selects quantities of products subject to resource and demand constraints. This is the relevant OR concept for product mix model.",
@@ -154,9 +154,9 @@
           "id": "or-lpp-012",
           "question": "Which statement correctly describes unbounded LP?",
           "options": [
-            "has no feasible point",
-            "has exactly one feasible point",
-            "has all constraints binding",
+            "has no point satisfying all constraints simultaneously",
+            "contribution and resource use vary linearly with activity level",
+            "expresses the quantity to maximise or minimise",
             "has feasible solutions with objective improving without finite limit"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "or-lpp-013",
           "question": "Which statement correctly describes infeasible LP?",
           "options": [
-            "has infinitely many optimal points",
+            "contribution and resource use vary linearly with activity level",
             "has no point satisfying all constraints simultaneously",
-            "has a finite optimum",
-            "has a redundant objective"
+            "expresses the quantity to maximise or minimise",
+            "limits use of an available resource"
           ],
           "answer": 1,
           "explanation": "Has no point satisfying all constraints simultaneously. This is the relevant OR concept for infeasible LP.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes multiple optimum?",
           "options": [
             "more than one feasible solution gives the same optimal objective value",
-            "no feasible solution exists",
-            "objective is unbounded",
-            "all variables are fixed"
+            "contribution and resource use vary linearly with activity level",
+            "expresses the quantity to maximise or minimise",
+            "limits use of an available resource"
           ],
           "answer": 0,
           "explanation": "More than one feasible solution gives the same optimal objective value. This is the relevant OR concept for multiple optimum.",
@@ -193,10 +193,10 @@
           "id": "or-lpp-015",
           "question": "Which statement correctly describes proportionality assumption?",
           "options": [
-            "returns to scale change nonlinearly",
-            "variables must be integer",
+            "expresses the quantity to maximise or minimise",
+            "limits use of an available resource",
             "contribution and resource use vary linearly with activity level",
-            "coefficients are random"
+            "set of all points satisfying every constraint"
           ],
           "answer": 2,
           "explanation": "Contribution and resource use vary linearly with activity level. This is the relevant OR concept for proportionality assumption.",
@@ -206,9 +206,9 @@
           "id": "or-lpp-016",
           "question": "In operations research, what is the correct interpretation of linear programming?",
           "options": [
-            "optimises a nonlinear objective only",
-            "requires all variables to be binary",
-            "has no resource restrictions",
+            "expresses the quantity to maximise or minimise",
+            "limits use of an available resource",
+            "set of all points satisfying every constraint",
             "optimises a linear objective subject to linear constraints"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In operations research, what is the correct interpretation of objective function?",
           "options": [
             "expresses the quantity to maximise or minimise",
-            "lists only variable bounds",
-            "defines the feasible region alone",
-            "states the model assumptions"
+            "limits use of an available resource",
+            "set of all points satisfying every constraint",
+            "measures unused resource in a less-than-or-equal constraint"
           ],
           "answer": 0,
           "explanation": "Expresses the quantity to maximise or minimise. This is the relevant OR concept for objective function.",
@@ -232,10 +232,10 @@
           "id": "or-lpp-018",
           "question": "In operations research, what is the correct interpretation of decision variable?",
           "options": [
-            "represents a fixed coefficient",
+            "limits use of an available resource",
             "represents a controllable activity level",
-            "is always the objective value",
-            "is a random disturbance"
+            "set of all points satisfying every constraint",
+            "measures unused resource in a less-than-or-equal constraint"
           ],
           "answer": 1,
           "explanation": "Represents a controllable activity level. This is the relevant OR concept for decision variable.",
@@ -245,9 +245,9 @@
           "id": "or-lpp-019",
           "question": "In operations research, what is the correct interpretation of resource constraint?",
           "options": [
-            "defines product selling price only",
-            "sets the optimal solution directly",
-            "removes non-negativity",
+            "set of all points satisfying every constraint",
+            "measures unused resource in a less-than-or-equal constraint",
+            "has variables only to the first power and no variable products",
             "limits use of an available resource"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "or-lpp-020",
           "question": "In operations research, what is the correct interpretation of non-negativity restriction?",
           "options": [
-            "forces all variables to be positive integers",
-            "sets every variable equal to zero",
+            "set of all points satisfying every constraint",
+            "measures unused resource in a less-than-or-equal constraint",
             "prevents decision variables from taking negative values when quantities cannot be negative",
-            "replaces capacity constraints"
+            "has variables only to the first power and no variable products"
           ],
           "answer": 2,
           "explanation": "Prevents decision variables from taking negative values when quantities cannot be negative. This is the relevant OR concept for non-negativity restriction.",
@@ -271,10 +271,10 @@
           "id": "or-lpp-021",
           "question": "In operations research, what is the correct interpretation of feasible region?",
           "options": [
-            "set of points violating at least one constraint",
+            "measures unused resource in a less-than-or-equal constraint",
             "set of all points satisfying every constraint",
-            "objective-function line only",
-            "the coordinate axes only"
+            "has variables only to the first power and no variable products",
+            "has feasible solutions with objective improving without finite limit"
           ],
           "answer": 1,
           "explanation": "Set of all points satisfying every constraint. This is the relevant OR concept for feasible region.",
@@ -285,9 +285,9 @@
           "question": "In operations research, what is the correct interpretation of binding constraint?",
           "options": [
             "holds as equality at the optimum or solution under consideration",
-            "has positive unused slack",
-            "is always redundant",
-            "does not restrict any solution"
+            "measures unused resource in a less-than-or-equal constraint",
+            "has variables only to the first power and no variable products",
+            "has feasible solutions with objective improving without finite limit"
           ],
           "answer": 0,
           "explanation": "Holds as equality at the optimum or solution under consideration. This is the relevant OR concept for binding constraint.",
@@ -297,10 +297,10 @@
           "id": "or-lpp-023",
           "question": "In operations research, what is the correct interpretation of slack variable?",
           "options": [
-            "measures excess over a minimum requirement",
-            "is an objective coefficient",
+            "has variables only to the first power and no variable products",
+            "has feasible solutions with objective improving without finite limit",
             "measures unused resource in a less-than-or-equal constraint",
-            "is always a decision variable in the original problem"
+            "more than one feasible solution gives the same optimal objective value"
           ],
           "answer": 2,
           "explanation": "Measures unused resource in a less-than-or-equal constraint. This is the relevant OR concept for slack variable.",
@@ -310,9 +310,9 @@
           "id": "or-lpp-024",
           "question": "In operations research, what is the correct interpretation of surplus variable?",
           "options": [
-            "measures unused capacity in a ≤ constraint",
-            "is the objective value",
-            "is a non-negativity restriction",
+            "has variables only to the first power and no variable products",
+            "has feasible solutions with objective improving without finite limit",
+            "more than one feasible solution gives the same optimal objective value",
             "measures excess above a minimum requirement in a greater-than-or-equal constraint"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "or-lpp-025",
           "question": "In operations research, what is the correct interpretation of linear expression?",
           "options": [
-            "contains squared decision variables",
-            "contains products of two variables",
+            "has feasible solutions with objective improving without finite limit",
+            "more than one feasible solution gives the same optimal objective value",
             "has variables only to the first power and no variable products",
-            "contains exponential decision terms"
+            "optimises a linear objective subject to linear constraints"
           ],
           "answer": 2,
           "explanation": "Has variables only to the first power and no variable products. This is the relevant OR concept for linear expression.",
@@ -336,10 +336,10 @@
           "id": "or-lpp-026",
           "question": "In operations research, what is the correct interpretation of product mix model?",
           "options": [
-            "assigns workers to jobs only",
+            "has feasible solutions with objective improving without finite limit",
             "selects quantities of products subject to resource and demand constraints",
-            "finds shortest route only",
-            "calculates queue waiting time"
+            "more than one feasible solution gives the same optimal objective value",
+            "optimises a linear objective subject to linear constraints"
           ],
           "answer": 1,
           "explanation": "Selects quantities of products subject to resource and demand constraints. This is the relevant OR concept for product mix model.",
@@ -350,9 +350,9 @@
           "question": "In operations research, what is the correct interpretation of unbounded LP?",
           "options": [
             "has feasible solutions with objective improving without finite limit",
-            "has no feasible point",
-            "has exactly one feasible point",
-            "has all constraints binding"
+            "more than one feasible solution gives the same optimal objective value",
+            "optimises a linear objective subject to linear constraints",
+            "represents a controllable activity level"
           ],
           "answer": 0,
           "explanation": "Has feasible solutions with objective improving without finite limit. This is the relevant OR concept for unbounded LP.",
@@ -362,9 +362,9 @@
           "id": "or-lpp-028",
           "question": "In operations research, what is the correct interpretation of infeasible LP?",
           "options": [
-            "has infinitely many optimal points",
-            "has a finite optimum",
-            "has a redundant objective",
+            "more than one feasible solution gives the same optimal objective value",
+            "optimises a linear objective subject to linear constraints",
+            "represents a controllable activity level",
             "has no point satisfying all constraints simultaneously"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "or-lpp-029",
           "question": "In operations research, what is the correct interpretation of multiple optimum?",
           "options": [
-            "no feasible solution exists",
+            "optimises a linear objective subject to linear constraints",
             "more than one feasible solution gives the same optimal objective value",
-            "objective is unbounded",
-            "all variables are fixed"
+            "represents a controllable activity level",
+            "prevents decision variables from taking negative values when quantities cannot be negative"
           ],
           "answer": 1,
           "explanation": "More than one feasible solution gives the same optimal objective value. This is the relevant OR concept for multiple optimum.",
@@ -388,10 +388,10 @@
           "id": "or-lpp-030",
           "question": "In operations research, what is the correct interpretation of proportionality assumption?",
           "options": [
-            "returns to scale change nonlinearly",
-            "variables must be integer",
+            "optimises a linear objective subject to linear constraints",
+            "represents a controllable activity level",
             "contribution and resource use vary linearly with activity level",
-            "coefficients are random"
+            "prevents decision variables from taking negative values when quantities cannot be negative"
           ],
           "answer": 2,
           "explanation": "Contribution and resource use vary linearly with activity level. This is the relevant OR concept for proportionality assumption.",
