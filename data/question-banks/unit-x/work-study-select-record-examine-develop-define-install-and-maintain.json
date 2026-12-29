@@ -12,12 +12,12 @@
           "id": "ws-sred-001",
           "question": "When selecting a job for method study, which factor normally gives a strong reason for priority?",
           "options": [
-            "A job title with few letters",
-            "High cost, bottleneck, excessive movement or recurring delay",
-            "The worker has the longest service",
-            "The process uses the newest machine"
+            "A stable operation with low cost and no recurring delays",
+            "A recently installed process with no identified performance issue",
+            "High cost, bottleneck conditions, excessive movement or recurring delay",
+            "A task selected only because it is easy to observe"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Selection should focus on jobs with significant improvement potential or important operational problems.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "ws-sred-002",
           "question": "What should be established when limiting the scope of a study?",
           "options": [
-            "The final wage rate of every worker",
-            "The colour code of each machine",
-            "The annual sales target",
-            "The start and end points and boundaries of the process under investigation"
+            "The start and end points and boundaries of the process under study",
+            "The performance rating and allowance for each operator",
+            "The list of all alternative methods before recording begins",
+            "The final standard time for the proposed method"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "A clearly bounded study prevents unrelated activities being included or relevant steps omitted.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "ws-sred-003",
           "question": "Which record is most useful when investigating movement of material through several departments?",
           "options": [
-            "A material-type flow process chart",
-            "A personal attendance register",
-            "A wage analysis sheet",
-            "A machine depreciation schedule"
+            "A worker-type flow process chart",
+            "An equipment-type flow process chart",
+            "A two-handed process chart",
+            "A material-type flow process chart"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "A material-type flow process chart follows the material and records its sequence of activities.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -51,12 +51,12 @@
           "id": "ws-sred-004",
           "question": "During recording, why should facts be collected clearly and concisely?",
           "options": [
-            "They make critical examination unnecessary",
-            "They prove the proposed method is already correct",
-            "They become evidence for critical examination and method development",
-            "They replace evaluation of alternatives"
+            "They eliminate the need to question the existing method",
+            "They provide factual evidence for critical examination and method development",
+            "They establish the final standard time before rating",
+            "They confirm that the proposed method is already optimal"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Accurate records form the basis of subsequent analysis and improvement.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -65,11 +65,11 @@
           "question": "Which question belongs to the purpose category in critical examination?",
           "options": [
             "Where is the activity performed?",
-            "When is the activity performed?",
             "What is achieved by this activity?",
+            "When is the activity performed?",
             "Who performs the activity?"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Purpose questions challenge the reason for doing an activity: what is achieved and why it is necessary.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -77,12 +77,12 @@
           "id": "ws-sred-006",
           "question": "Which question belongs to the place category?",
           "options": [
-            "Where should the activity be carried out?",
             "Why is the activity necessary?",
-            "Who should perform the activity?",
-            "How should the activity be performed?"
+            "When should the activity be performed?",
+            "How should the activity be carried out?",
+            "Where should the activity be carried out?"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Place questions examine where the work is done and whether that location is appropriate.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -90,12 +90,12 @@
           "id": "ws-sred-007",
           "question": "Which question belongs to the sequence category?",
           "options": [
-            "Why is the activity necessary?",
-            "Where should the tool be stored?",
-            "Who should perform the operation?",
-            "When should the activity be performed?"
+            "When should the activity be performed?",
+            "What result does the activity achieve?",
+            "Where should the activity be performed?",
+            "How should the activity be carried out?"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Sequence questions examine when the activity takes place and its order relative to others.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -103,12 +103,12 @@
           "id": "ws-sred-008",
           "question": "Which question belongs to the means category?",
           "options": [
-            "What is its purpose?",
+            "What result does the activity achieve?",
+            "Where should the activity be performed?",
             "How should the activity be performed?",
-            "Where should it be located?",
-            "When should it be performed?"
+            "When should the activity be performed?"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Means questions challenge the way or method by which the activity is carried out.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -116,12 +116,12 @@
           "id": "ws-sred-009",
           "question": "A critical examination finds that an inspection is repeated at two adjacent stations. What is the most appropriate first question?",
           "options": [
-            "Which employee has the highest salary?",
-            "What colour is the inspection station?",
-            "How many years has the machine been installed?",
-            "Why is the inspection repeated, and is each inspection necessary?"
+            "Why is the inspection repeated, and is each check necessary?",
+            "Where could the inspection be located to suit the process flow?",
+            "When should the inspection be scheduled in the sequence?",
+            "Who is responsible for carrying out the inspection?"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "The necessity and purpose of the duplicate inspection should be challenged before deciding whether to eliminate or combine it.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -129,12 +129,12 @@
           "id": "ws-sred-010",
           "question": "What is the main objective of developing an improved method after examination?",
           "options": [
-            "Reproduce every step of the existing method",
+            "Record the existing method and its operating conditions",
+            "Evaluate the alternatives against cost, safety and quality",
             "Eliminate unnecessary activities and simplify or combine necessary ones",
-            "Increase the number of transfers",
-            "Preserve all delays as a control measure"
+            "Define the selected method for installation"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The development stage uses examination findings to create a more efficient and practical method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -142,12 +142,12 @@
           "id": "ws-sred-011",
           "question": "When comparing alternative methods, which criteria are most suitable?",
           "options": [
-            "Speed only",
-            "Initial capital cost only",
+            "Cycle time alone, irrespective of quality and safety",
             "Safety, quality, cost, time, resource use and feasibility",
-            "Convenience of the investigator alone"
+            "Initial purchase cost without considering operating cost",
+            "Operator preference without checking technical suitability"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "A balanced assessment considers operational, economic and human factors.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -155,12 +155,12 @@
           "id": "ws-sred-012",
           "question": "What is the main purpose of defining the selected method?",
           "options": [
-            "Specify the method and operating conditions clearly",
-            "Keep the method confidential",
-            "Record only the operator's name",
-            "Remove the need for standard instructions"
+            "Record all observed times from the original method",
+            "Select the job and establish the scope of the study",
+            "Compare the developed alternatives before choosing one",
+            "Specify the selected method and its operating conditions clearly"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "A definition communicates the selected method in enough detail for consistent implementation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -168,12 +168,12 @@
           "id": "ws-sred-013",
           "question": "Which document can help communicate a defined method to operators and supervisors?",
           "options": [
-            "A method sheet or standard operating instruction",
-            "A sales invoice",
-            "A recruitment advertisement",
-            "A purchase ledger"
+            "A flow process chart of the original method",
+            "A time-study observation sheet",
+            "A travel chart showing the material route",
+            "A method sheet or standard operating instruction"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Method sheets or standard instructions describe the approved sequence, tools, conditions and responsibilities.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -181,12 +181,12 @@
           "id": "ws-sred-014",
           "question": "Which activity is most directly part of installing a new method?",
           "options": [
-            "Selecting another unrelated job",
-            "Recording the old method indefinitely",
-            "Preparing equipment, training people and controlling the changeover",
-            "Removing all performance checks"
+            "Comparing the selected method with the original method",
+            "Preparing equipment, training people and managing the changeover",
+            "Recording the existing sequence and workplace layout",
+            "Reviewing continued compliance after the change"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Installation includes practical preparation, communication, training and managed introduction.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -194,12 +194,12 @@
           "id": "ws-sred-015",
           "question": "Why should changeover to an improved method be controlled?",
           "options": [
-            "To ensure no one can report a problem",
-            "To identify and correct problems while the new method is introduced",
-            "To prevent comparison with the old method",
-            "To keep the old method running permanently"
+            "To prevent operators from reporting practical difficulties",
+            "To keep the original method in use during production",
+            "To identify and resolve problems during introduction of the revised method",
+            "To postpone training until after the new method is established"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "A controlled changeover helps resolve practical difficulties and ensure the new method works as intended.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -207,12 +207,12 @@
           "id": "ws-sred-016",
           "question": "Which action is an example of maintaining an installed method?",
           "options": [
-            "Deleting the method sheet after training",
-            "Stopping all supervision immediately",
-            "Allowing uncontrolled variations between operators",
-            "Periodically checking that instructions are followed and conditions remain suitable"
+            "Periodically checking that instructions are followed and conditions remain suitable",
+            "Repeating the initial job-selection exercise",
+            "Reconstructing the original method without observing it",
+            "Removing all follow-up after the first successful cycle"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Follow-up sustains the method and identifies deterioration or the need for revision.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -220,12 +220,12 @@
           "id": "ws-sred-017",
           "question": "A proposed method is faster but requires an unsafe lift. Which stage should identify this before adoption?",
           "options": [
-            "Record only",
+            "Examine",
+            "Develop",
             "Evaluate",
-            "Select only",
-            "Maintain only"
+            "Maintain"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Evaluation should consider safety and ergonomic suitability before definition and installation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -233,12 +233,12 @@
           "id": "ws-sred-018",
           "question": "A process is selected because it has high material travel distance. Which recording information is especially useful?",
           "options": [
-            "The route, distance, sequence and handling events",
-            "Only the operator's date of birth",
-            "Only the final product selling price",
-            "Only the department manager's name"
+            "The worker's attendance, wage grade and service record",
+            "The final product price and annual sales volume",
+            "The machine's depreciation and replacement cost",
+            "The route, distance, sequence and handling events"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Movement and distance data help explain material flow and identify layout opportunities.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -246,12 +246,12 @@
           "id": "ws-sred-019",
           "question": "Which is an example of a recording error?",
           "options": [
-            "Using a consistent symbol for each activity",
-            "Noting the direction of material movement",
+            "Using a consistent symbol for each recorded activity",
             "Omitting a delay that occurs during the observed cycle",
-            "Recording the workstation where an operation occurs"
+            "Recording the direction of material movement",
+            "Identifying the workstation where an operation occurs"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "Incomplete records distort analysis because relevant activities and delays are missing.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -259,12 +259,12 @@
           "id": "ws-sred-020",
           "question": "Why examine both the chart and the layout diagram where appropriate?",
           "options": [
-            "Both documents contain exactly the same information",
-            "The diagram replaces all process records",
-            "The chart is used only to estimate wages",
-            "The chart records activity sequence while the diagram makes spatial movement and routes visible"
+            "The chart records event sequence while the diagram shows spatial routes and layout",
+            "Both documents record exactly the same event and movement details",
+            "The layout diagram replaces the need to record process events",
+            "The process chart is used only to estimate worker wages"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "Charts and diagrams complement each other by showing process events and physical paths.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -272,12 +272,12 @@
           "id": "ws-sred-021",
           "question": "Which is the correct order for the seven stages named in this subtopic?",
           "options": [
-            "Record, select, define, examine, maintain, develop and install",
-            "Select, examine, record, install, define, maintain and develop",
-            "Select, record, examine, develop, define, install and maintain",
-            "Develop, select, record, maintain, examine, define and install"
+            "Record, select, examine, develop, define, install and maintain",
+            "Select, record, develop, examine, define, install and maintain",
+            "Select, examine, record, develop, install, define and maintain",
+            "Select, record, examine, develop, define, install and maintain"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "The sequence starts by selecting and recording, then examines and develops before defining, installing and maintaining.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -286,11 +286,11 @@
           "question": "In the full eight-step procedure, which stage occurs between develop and define?",
           "options": [
             "Record",
-            "Evaluate",
             "Select",
+            "Evaluate",
             "Maintain"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Evaluation follows development and precedes formal definition of the selected method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -298,12 +298,12 @@
           "id": "ws-sred-023",
           "question": "An analyst has generated three alternatives but has not compared them. What should happen next?",
           "options": [
-            "Install all three alternatives at once",
-            "Skip definition and start production",
-            "Return immediately to job selection",
-            "Evaluate the alternatives against agreed criteria"
+            "Evaluate the alternatives against agreed technical and operational criteria",
+            "Install each alternative in sequence and compare after production",
+            "Define one alternative before checking its feasibility",
+            "Return to job selection and repeat the original scope definition"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "The developed alternatives must be assessed before choosing and defining a method for installation.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -311,12 +311,12 @@
           "id": "ws-sred-024",
           "question": "Which question most directly tests whether an activity can be eliminated?",
           "options": [
+            "Where else could this activity be performed?",
             "What would happen if this activity were not done?",
-            "Which worker is fastest?",
-            "How old is the equipment?",
-            "What is the annual rent?"
+            "When else could this activity be carried out?",
+            "How could the activity be performed differently?"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Critical examination challenges necessity; considering the consequence of omission helps determine whether an activity is essential.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -324,12 +324,12 @@
           "id": "ws-sred-025",
           "question": "Which change best illustrates combining operations?",
           "options": [
-            "Performing two compatible machining or checking tasks in one setup where technically acceptable",
-            "Separating one operation into three transfers",
-            "Moving a component to storage after every small step",
-            "Repeating a completed inspection at the next station"
+            "Remove an activity that is no longer required by the specification",
+            "Perform two compatible activities in one setup where technically acceptable",
+            "Change the order of two dependent operations",
+            "Reduce the effort required for a necessary activity"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Combining compatible tasks can reduce separate setups and movements without compromising requirements.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -337,12 +337,12 @@
           "id": "ws-sred-026",
           "question": "Which change best illustrates rearranging work sequence?",
           "options": [
-            "Adding a return trip to stores",
-            "Delaying a tool issue until after the operation",
-            "Repeating the same assembly step at two stations",
-            "Performing a required subassembly before the final assembly stage that uses it"
+            "Perform a required subassembly before the final stage that uses it",
+            "Combine two compatible checks at a single workstation",
+            "Remove a duplicate transfer that adds no value",
+            "Use a fixture to reduce manual positioning"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "A better sequence places dependent activities in an order that avoids waiting and backtracking.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -350,12 +350,12 @@
           "id": "ws-sred-027",
           "question": "A method is defined but operators were not consulted or trained before launch. What is the likely weakness?",
           "options": [
-            "Incomplete job selection",
+            "Incomplete selection of the job for study",
+            "Inadequate recording of the original method",
             "Poor installation and change management",
-            "Excessive recording accuracy",
-            "Overly detailed evaluation"
+            "Insufficient evaluation of proposed alternatives"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Installation requires communication and preparation of the people who will use the method.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -363,12 +363,12 @@
           "id": "ws-sred-028",
           "question": "After installation, an audit finds that the approved sequence is not consistently followed. What should management do first?",
           "options": [
-            "Ignore the deviation because the method was once approved",
-            "Delete all performance records",
-            "Investigate the cause and reinforce training or revise the method as justified",
-            "Immediately select a different product"
+            "Repeat the original job-selection process",
+            "Redraw the original process chart without checking the workplace",
+            "Increase the performance rating to account for non-compliance",
+            "Investigate the cause and reinforce training or revise the method as justified"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Maintenance requires follow-up and corrective action where the method is not sustained.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -376,12 +376,12 @@
           "id": "ws-sred-029",
           "question": "A method improvement is successful in one area. Before applying it elsewhere, what should be done?",
           "options": [
-            "Assume every workplace has identical conditions",
-            "Copy it without considering safety",
-            "Remove all local work instructions",
-            "Check whether job conditions and constraints are sufficiently similar"
+            "Check whether the job conditions, resources and constraints are sufficiently similar",
+            "Assume the same method is suitable for every workplace",
+            "Transfer the method without checking safety or quality",
+            "Replace local instructions with the original study notes"
           ],
-          "answer": 3,
+          "answer": 0,
           "explanation": "A method should be transferred only after checking equipment, layout, materials, quality and working conditions.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -389,12 +389,12 @@
           "id": "ws-sred-030",
           "question": "Which statement best describes the relationship between recording and developing?",
           "options": [
-            "Recording and developing are interchangeable terms",
-            "Recording supplies facts; developing uses examined facts to design an improved method",
-            "Developing must occur before the existing method is observed",
-            "Recording is unnecessary when a method sheet exists"
+            "Recording evaluates alternatives; development selects the original method",
+            "Recording installs the new method; development maintains it",
+            "Recording supplies facts; development uses examined facts to design an improved method",
+            "Recording defines the standard time; development determines allowances"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Development depends on an accurate understanding of the existing work.",
           "source": "Original practice question; not a verified previous-year question."
         }
