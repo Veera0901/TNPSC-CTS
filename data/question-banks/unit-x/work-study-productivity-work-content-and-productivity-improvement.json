@@ -285,26 +285,26 @@
           "id": "ws-prod-022",
           "question": "Which management action most directly reduces ineffective time caused by frequent machine breakdowns?",
           "options": [
-            "Increase post-breakdown inspection and repair staffing only",
-            "Plan and carry out preventive maintenance",
-            "Increase work-in-process to protect output",
-            "Reduce operator training time"
+            "Increase the stock of spare parts without changing the maintenance plan",
+            "Introduce planned preventive maintenance at defined intervals",
+            "Increase the number of technicians assigned only to emergency repairs",
+            "Inspect machines more frequently but continue to omit scheduled servicing"
           ],
           "answer": 1,
-          "explanation": "Planned preventive maintenance reduces avoidable failures and unplanned stoppages. This addresses ineffective time caused by equipment-management shortcomings.",
+          "explanation": "Planned preventive maintenance addresses the neglected servicing that is causing repeated breakdowns and reduces avoidable machine idle time.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "ws-prod-023",
           "question": "A process produces many defective parts that must be remade. Which improvement is most likely to improve productivity?",
           "options": [
-            "Increase final inspection frequency without changing the process",
-            "Increase the production rate while accepting the same defect causes",
-            "Identify and eliminate the causes of defects and rework",
-            "Separate defective parts for repeated rework without correcting causes"
+            "Increase final inspection coverage while leaving the process unchanged",
+            "Route defective parts through a separate rework station after production",
+            "Use root-cause analysis and process control to prevent recurring defects",
+            "Increase the production rate while retaining the causes of defects"
           ],
           "answer": 2,
-          "explanation": "Defects and rework consume labour, materials and machine time without adding acceptable output. Correcting the root causes improves the ratio of acceptable output to input.",
+          "explanation": "Preventing the causes of defects reduces scrap and rework, so labour, materials and machine time contribute more effectively to acceptable output.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -337,13 +337,13 @@
           "id": "ws-prod-026",
           "question": "A new work method is introduced, but workers make avoidable mistakes because they have not been trained to use it. Which action is most appropriate?",
           "options": [
-            "Increase the target cycle rate before workers are familiar with the method",
-            "Train workers in the defined method and verify their understanding",
-            "Relax product acceptance criteria to accommodate the mistakes",
-            "Add inspection after every hand movement as the only corrective action"
+            "Increase supervisory checking while leaving the new method unexplained",
+            "Provide hands-on training and verify understanding of the defined method",
+            "Increase inspection of every unit without addressing the operator's unfamiliarity",
+            "Allow each operator to develop an individual version of the new method"
           ],
           "answer": 1,
-          "explanation": "Training helps workers understand and apply the improved method consistently. It can reduce avoidable errors, rework and time losses.",
+          "explanation": "Training and verification help workers understand and apply the revised method consistently, reducing avoidable errors and rework.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -389,13 +389,13 @@
           "id": "ws-prod-030",
           "question": "When comparing productivity before and after a process improvement, which approach gives the most meaningful comparison?",
           "options": [
-            "Compare total output only, even if the input boundary changes",
-            "Compare labour-hours alone without considering output quality or mix",
-            "Compare sales value before the change with employee count afterwards",
-            "Use consistent output and input definitions and account for changes in mix and quality"
+            "Compare gross output at both stages without adjusting for input changes",
+            "Compare labour-hours alone while ignoring changes in product quality and mix",
+            "Compare total unit cost without checking whether the input boundary changed",
+            "Use consistent output and input definitions and account for product mix and quality"
           ],
           "answer": 3,
-          "explanation": "A valid comparison uses consistent measurement boundaries and definitions. Changes in product mix, acceptable quality, working hours or input categories should be accounted for so that the result reflects a genuine productivity change.",
+          "explanation": "A valid comparison uses consistent measurement boundaries and definitions. Changes in product mix and acceptable quality must be accounted for so the result reflects a genuine productivity change.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
