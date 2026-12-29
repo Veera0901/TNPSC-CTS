@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-degeneracy-and-its-resolution",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-egeneracyand-001",
+          "question": "A non-degenerate basic feasible solution has how many independent basic cells?",
+          "options": [
+            "m+n−1",
+            "mn",
+            "m+n",
+            "m−n"
+          ],
+          "answer": 0,
+          "explanation": "A transportation basis contains m+n−1 independent basic variables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-egeneracyand-002",
+          "question": "Degeneracy occurs when the number of independent occupied cells is:",
+          "options": [
+            "Less than m+n−1",
+            "Exactly mn",
+            "Greater than mn",
+            "Always m+n"
+          ],
+          "answer": 0,
+          "explanation": "Fewer than m+n−1 independent basic allocations indicates degeneracy.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-egeneracyand-003",
+          "question": "A common degeneracy treatment is to place:",
+          "options": [
+            "A small ε in a suitable independent empty cell",
+            "A large penalty in every cell",
+            "A negative shipment in an occupied cell",
+            "A dummy source in every row"
+          ],
+          "answer": 0,
+          "explanation": "An infinitesimal ε restores the required basis count without materially changing shipments.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
