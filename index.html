@@ -1,88 +1,1007 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14213d"><title>TNPSC CTS | Test Practice</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17243d">
+<meta name="description" content="TNPSC Combined Technical Services Mechanical Engineering practice portal">
+<title>TNPSC CTS | Mechanical Engineering Practice</title>
 <style>
-:root{--navy:#14213d;--blue:#2457d6;--bg:#f4f6fb;--ink:#182235;--muted:#66738a;--line:#e4e9f1;--green:#16834a;--red:#c93636;--purple:#7856c8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px Inter,system-ui,-apple-system,Segoe UI,Arial}button{font:inherit;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.top{height:62px;background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(18px,calc((100% - 1200px)/2));position:sticky;top:0;z-index:5}.brand{font-size:17px;font-weight:800}.brand small{display:block;font-size:11px;color:#b9c6dc;font-weight:500}.topright{display:flex;gap:8px;align-items:center}.navbtn{border:1px solid #52617c;background:transparent;color:#fff;border-radius:8px;padding:7px 10px;font-weight:650}.navbtn:hover{background:#263b60}.crumb{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.crumb button{border:0;background:transparent;color:#2457d6;padding:2px 0;font:inherit;cursor:pointer}.crumb button:hover{text-decoration:underline}.crumb .sep{color:#9aa5b5}.crumb .current{color:var(--muted);font-weight:650}.pill{border:1px solid #52617c;border-radius:8px;padding:7px 10px;font-weight:700}.wrap{max-width:1200px;margin:22px auto;padding:0 16px}.crumb{color:var(--muted);font-size:12px;margin:0 0 14px}.hero{background:linear-gradient(120deg,#14213d,#254b91);color:#fff;border-radius:14px;padding:24px;margin-bottom:18px}.hero .eyebrow{font-size:11px;letter-spacing:1px;color:#c7d6f2}.hero h1{font-size:25px;margin:7px 0}.hero p{color:#dce6f7;margin:0}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 0 12px}.sectionhead h2{font-size:18px;margin:0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:16px}.unitcard{display:flex;gap:12px;align-items:flex-start;cursor:pointer;transition:.15s}.unitcard:hover,.subrow:hover{border-color:#a9bdf0;background:#fbfcff}.num{width:34px;height:34px;border-radius:9px;background:#edf2ff;color:#244fc0;display:grid;place-items:center;font-weight:800;flex:none}.card h3{font-size:15px;margin:0 0 7px}.card p{margin:0 0 12px;line-height:1.5}.btn{border:1px solid var(--line);background:white;border-radius:8px;padding:9px 13px;font-weight:650;color:var(--ink)}.btn.primary{background:var(--blue);border-color:var(--blue);color:white}.btn.dark{background:var(--navy);border-color:var(--navy);color:white}.btn.lightblue{background:#edf3ff;border-color:#d8e3ff;color:#214ab2}.btnrow{display:flex;gap:8px;flex-wrap:wrap}.hidden{display:none!important}.layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:14px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.panelhead{padding:14px 17px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}.panelbody{padding:18px}.chapter{margin-bottom:10px}.chapter summary{padding:15px;cursor:pointer;font-weight:750;list-style:none}.chapter summary:after{content:'＋';float:right;color:var(--muted)}.chapter[open] summary:after{content:'−'}.sublist{padding:0 12px 12px}.subrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px;border:1px solid transparent;border-top:1px solid var(--line);border-radius:7px;cursor:pointer}.subrow b{font-size:13px}.tag{font-size:11px;padding:4px 7px;border-radius:20px;background:#f0f2f6;color:#647084;white-space:nowrap}.tag.ready{background:#e8f7ee;color:#167543}.tag.pyq{background:#fff4df;color:#94620b}.progress{height:7px;background:#edf0f5;border-radius:8px;overflow:hidden}.progress span{display:block;height:100%;background:#2c65dc;width:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.stat{background:#f7f9fc;border:1px solid var(--line);border-radius:9px;padding:12px}.stat b{display:block;font-size:21px}.testgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.testcard{border:1px solid var(--line);border-radius:10px;padding:14px}.testcard h4{margin:0 0 6px}.testcard p{margin:0 0 12px}.qmeta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}.question{font-size:19px;line-height:1.55;margin:20px 0}.option{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;padding:13px;margin:9px 0;border:1px solid #d7dee8;border-radius:9px;background:white;color:var(--ink)}.option:hover{border-color:#93b4f8;background:#f8fbff}.option.selected{border:2px solid var(--blue);background:#eff6ff;padding:12px}.letter{width:27px;height:27px;border:1px solid #cbd5e1;border-radius:50%;display:grid;place-items:center;font-weight:750;flex:none}.option.correct{border-color:var(--green);background:#ecfdf3}.option.wrong{border-color:var(--red);background:#fff1f2}.feedback{display:none;margin-top:14px;padding:14px;border-radius:9px;background:#f1f5ff;border:1px solid #cbd8fb;line-height:1.55}.feedback.show{display:block}.actions{display:flex;gap:8px;flex-wrap:wrap;padding:14px 17px;border-top:1px solid var(--line);background:#fafbfd}.spacer{flex:1}.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.pbtn{height:37px;border:1px solid #dbe2ea;background:#f8fafc;border-radius:7px;font-weight:700}.pbtn.current{outline:2px solid var(--blue)}.pbtn.answered{background:#16a34a;color:#fff;border-color:#16a34a}.pbtn.review{background:#8b5cf6;color:#fff;border-color:#8b5cf6}.pbtn.ar{background:#0f766e;color:#fff;border-color:#0f766e}.legend{font-size:11px;color:var(--muted);line-height:2;margin:12px 0}.resultgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.resultgrid .stat b{font-size:23px}.reviewitem{padding:14px;border-bottom:1px solid var(--line)}.reviewitem:last-child{border:0}.mobileonly{display:none}
-@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr}.sidebar{order:2}.wrap{margin:13px auto;padding:0 10px}.hero{padding:18px}.hero h1{font-size:21px}.question{font-size:17px}.mobileonly{display:inline-flex}.desktoponly{display:none}.resultgrid{grid-template-columns:repeat(2,1fr)}.top{padding:0 12px}}
-@media(max-width:480px){.brand{font-size:15px}.brand small{font-size:10px}.topright{gap:5px}.navbtn{padding:6px 8px;font-size:12px}.pill{padding:6px 8px;font-size:11px}.grid{grid-template-columns:1fr}.testgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}.stat{padding:9px}.subrow{align-items:flex-start}.subrow .tag{white-space:normal;text-align:center}}
-</style></head><body>
-<header class="top"><div class="brand">TNPSC CTS <small>Mechanical Engineering · Test Series</small></div><div class="topright"><button class="navbtn" id="navHome" type="button">Home</button><button class="navbtn" id="navBack" type="button">← Back</button><span id="headerUnit" class="pill">Choose unit</span><span id="clock" class="pill hidden">00:00</span></div></header>
-<main class="wrap">
-<div class="crumb" id="crumb">Home / Units</div>
-<section id="home">
-<div class="hero"><div class="eyebrow">COMPETITIVE EXAM PRACTICE</div><h1>Prepare. Practise. Improve.</h1><p>Unit-wise syllabus, independent subtopic question banks, PYQs and mock tests.</p></div>
-<div class="sectionhead"><h2>Select a unit</h2><span class="muted">Your progress is saved on this device</span></div><div id="unitGrid" class="grid"></div>
-</section>
-<section id="unitView" class="hidden">
-<div class="hero"><div class="eyebrow" id="unitEyebrow">PAPER II · MECHANICAL</div><h1 id="unitTitle"></h1><p id="unitDesc">Select a chapter, then choose one independent subtopic.</p></div>
-<div class="stats"><div class="stat"><b id="unitSubCount">0</b><span class="muted">Subtopics</span></div><div class="stat"><b id="unitDone">0</b><span class="muted">Practised</span></div><div class="stat"><b id="unitAccuracy">—</b><span class="muted">Accuracy</span></div></div>
-<div class="sectionhead"><h2>Chapters &amp; subtopics</h2><button class="btn" id="unitMock">Unit mock test</button></div>
-<div id="chapterList"></div>
-</section>
-<section id="subtopicView" class="hidden">
-<div class="card" style="margin-bottom:14px"><div class="muted" id="subCrumb"></div><h2 id="subTitle" style="margin:8px 0"></h2><p class="muted" id="subDesc">Independent question bank. Questions from other subtopics are never mixed here.</p><div class="stats"><div class="stat"><b id="subAttempts">0</b><span class="muted">Attempts</span></div><div class="stat"><b id="subBest">—</b><span class="muted">Best score</span></div><div class="stat"><b id="subAcc">—</b><span class="muted">Accuracy</span></div></div><div class="progress"><span id="subProgress"></span></div></div>
-<div class="sectionhead"><h2>Practice sets</h2><span class="tag">30 questions / set by default</span></div>
-<div id="setList" class="testgrid"></div>
-<div class="sectionhead"><h2>Previous-year questions</h2><span class="tag pyq">Separate PYQ bank</span></div><div id="pyqList" class="testgrid"></div>
-<div class="sectionhead"><h2>Review &amp; progress</h2></div><div class="card"><p class="muted">Incorrect answers and completed attempts are tracked for this subtopic only.</p><div class="btnrow"><button class="btn" id="reviewWrong">Review incorrect questions</button><button class="btn" id="viewHistory">Attempt history</button></div></div>
-</section>
-<section id="testView" class="hidden">
-<div class="sectionhead"><div><h2 id="testTitle" style="margin:0"></h2><span class="muted" id="testSubTitle"></span></div><button class="btn" id="exitTest">Exit test</button></div>
-<div class="layout"><section class="panel"><div class="panelhead"><b id="questionLabel">Question 1</b><span class="tag" id="questionType">Practice</span></div><div class="panelbody"><div class="qmeta"><span id="qNumber">Question 1 of 30</span><span id="qStatus">Not answered</span></div><div id="qText" class="question"></div><div id="optionList"></div><div id="explanation" class="feedback"></div></div><div class="actions"><button class="btn" id="clearAnswer">Clear</button><button class="btn" id="markReview">Mark for review</button><span class="spacer"></span><button class="btn" id="previous">Previous</button><button class="btn primary" id="saveNext">Save &amp; Next</button></div></section>
-<aside class="panel sidebar"><div class="panelhead"><b>Question palette</b><span class="muted" id="answeredCount">0/0</span></div><div class="panelbody"><div class="stats"><div class="stat"><b id="answeredStat">0</b><span class="muted">Answered</span></div><div class="stat"><b id="remainingStat">0</b><span class="muted">Left</span></div></div><div id="questionPalette" class="palette"></div><div class="legend">🟩 Answered　⬜ Not answered<br>🟪 Marked for review　🟦 Answered + review</div><button class="btn dark" style="width:100%" id="submitTest">Submit test</button></div></aside></div>
-</section>
-<section id="resultView" class="hidden">
-<div class="card"><div class="eyebrow muted">TEST SUMMARY</div><h2 id="resultTitle">Test submitted</h2><div class="resultgrid" id="resultStats"></div><div class="sectionhead"><h2>Answer analysis</h2></div><div id="resultReview"></div><div class="btnrow" style="margin-top:16px"><button class="btn primary" id="retryTest">Reattempt</button><button class="btn" id="backSub">Back to subtopic</button></div></div>
-</section>
-<section id="genericView" class="hidden"><div class="card"><h2 id="genericTitle"></h2><div id="genericContent"></div><button class="btn" id="genericBack">Back</button></div></section>
+:root{--ink:#17243a;--muted:#66758b;--navy:#17243d;--navy-2:#243754;--blue:#315ee8;--blue-soft:#edf2ff;--page:#f4f6fa;--surface:#fff;--line:#e1e7ef;--green:#16834a;--green-soft:#eaf7ef;--red:#c43d48;--red-soft:#fff0f1;--amber:#95640b;--amber-soft:#fff6df;--purple:#7250bd;--purple-soft:#f2edff;--shadow:0 8px 24px rgba(23,36,61,.055)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+button{font:inherit;cursor:pointer}
+button:disabled{opacity:.48;cursor:not-allowed}
+button:focus-visible,summary:focus-visible{outline:3px solid rgba(49,94,232,.3);outline-offset:2px}
+.topbar{position:sticky;top:0;z-index:20;min-height:68px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(18px,calc((100% - 1220px)/2));box-shadow:0 2px 12px rgba(15,28,49,.14)}
+.brand{display:flex;align-items:center;gap:11px;min-width:0;font-weight:800;font-size:16px;letter-spacing:.1px}
+.brandmark{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:#fff;color:var(--navy);font-weight:900;font-size:13px;flex:none}
+.brand small{display:block;color:#bdc9db;font-weight:500;font-size:11px;letter-spacing:0}
+.top-actions{display:flex;align-items:center;gap:8px}
+.topbtn{border:1px solid #52637f;border-radius:8px;background:transparent;color:#fff;padding:8px 11px;font-weight:650}
+.topbtn:hover:not(:disabled){background:#2b3c59}
+.context-pill,.timer-pill{padding:7px 10px;border:1px solid #52637f;border-radius:8px;color:#e7edf7;font-weight:650;font-size:12px;white-space:nowrap}
+.timer-pill{background:#fff;color:var(--navy);border-color:#fff;font-variant-numeric:tabular-nums}
+.container{max-width:1220px;margin:0 auto;padding:22px 18px 48px}
+.breadcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 18px;color:var(--muted);font-size:12px}
+.breadcrumb button{border:0;background:transparent;color:var(--blue);padding:1px 0;font:inherit;font-weight:650}
+.breadcrumb button:hover{text-decoration:underline}
+.breadcrumb .separator{color:#a4afbf}
+.breadcrumb .current{color:var(--muted);font-weight:600}
+.screen[hidden]{display:none!important}
+.page-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:4px 0 18px}
+.kicker{color:var(--blue);font-size:11px;text-transform:uppercase;letter-spacing:1.2px;font-weight:800}
+h1,h2,h3,h4,p{margin-top:0}
+h1{font-size:28px;line-height:1.2;letter-spacing:-.55px;margin:5px 0 7px}
+h2{font-size:19px;letter-spacing:-.2px;margin:0}
+h3{font-size:16px;margin:0 0 6px}
+h4{font-size:14px;margin:0 0 6px}
+.lead{color:var(--muted);margin:0;max-width:760px}
+.hero{background:linear-gradient(115deg,#17243d 0%,#263e68 100%);color:#fff;border-radius:16px;padding:30px 32px;margin-bottom:20px;box-shadow:var(--shadow)}
+.hero .kicker{color:#b9ccff}
+.hero h1{font-size:30px;margin:8px 0 10px}
+.hero p{color:#d5deec;max-width:720px;margin:0}
+.hero-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.hero-chip{padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:20px;font-size:12px;color:#e5ebf5}
+.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:24px 0 12px}
+.section-heading p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card,.panel{background:var(--surface);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}
+.card{padding:18px}
+.unit-card{display:flex;gap:14px;align-items:flex-start;min-height:132px;transition:border-color .15s,transform .15s}
+.unit-card:hover{border-color:#b4c4f5;transform:translateY(-1px)}
+.unit-number{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:var(--blue-soft);color:#254dc4;font-weight:850;font-size:14px;flex:none}
+.unit-card-body{min-width:0;flex:1}
+.unit-card h3{margin:2px 0 6px}
+.unit-card p{font-size:12px;color:var(--muted);margin:0 0 13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 13px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-weight:650;text-decoration:none;transition:background .15s,border-color .15s}
+.btn:hover:not(:disabled){background:#f8faff;border-color:#bdcafa}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover:not(:disabled){background:#244fd4}
+.btn.subtle{background:var(--blue-soft);border-color:#dce5ff;color:#244cc1}
+.btn.danger{color:var(--red);border-color:#f0cbd0;background:#fff}
+.btn.full{width:100%}
+.btn-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:16px 0 20px}
+.stat{padding:14px 15px;background:#fff;border:1px solid var(--line);border-radius:11px}
+.stat strong{display:block;font-size:22px;line-height:1.15;font-variant-numeric:tabular-nums}
+.stat span{display:block;color:var(--muted);font-size:11px;margin-top:5px}
+.progress-track{height:7px;border-radius:20px;background:#edf0f5;overflow:hidden}
+.progress-track span{display:block;height:100%;width:0;background:var(--blue);border-radius:20px}
+.chapter-list{display:grid;gap:10px}
+.chapter{overflow:hidden}
+.chapter summary{list-style:none;padding:16px 18px;display:flex;align-items:center;gap:12px;cursor:pointer}
+.chapter summary::-webkit-details-marker{display:none}
+.chapter summary:after{content:"+";margin-left:auto;color:var(--muted);font-size:20px;font-weight:400}
+.chapter[open] summary:after{content:"−"}
+.chapter-index{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#f0f3f8;color:#3d506d;font-weight:800;flex:none}
+.chapter-title{min-width:0}
+.chapter-title strong{display:block;font-size:14px}
+.chapter-title small{color:var(--muted);font-size:11px}
+.subtopic-list{border-top:1px solid var(--line);padding:4px 12px 12px}
+.subtopic-item{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:12px 10px;border:0;border-bottom:1px solid #edf0f4;background:transparent;text-align:left;color:var(--ink)}
+.subtopic-item:last-child{border-bottom:0}
+.subtopic-item:hover{background:#f8faff}
+.subtopic-main{min-width:0}
+.subtopic-name{display:block;font-weight:650;font-size:13px}
+.subtopic-meta{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.subtopic-cta{color:var(--blue);font-size:12px;font-weight:700;white-space:nowrap}
+.content-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:15px;align-items:start}
+.content-stack{display:grid;gap:15px}
+.panel-heading{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.panel-body{padding:17px 18px}
+.panel-heading p{font-size:12px;color:var(--muted);margin:3px 0 0}
+.badge{display:inline-flex;align-items:center;padding:4px 8px;border-radius:20px;background:#f0f2f6;color:#526176;font-size:11px;font-weight:700;white-space:nowrap}
+.badge.pyq{background:var(--amber-soft);color:var(--amber)}
+.badge.ready{background:var(--green-soft);color:var(--green)}
+.set-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.set-card{border:1px solid var(--line);border-radius:11px;padding:15px;background:#fff}
+.set-card p{font-size:12px;color:var(--muted);margin:0 0 13px}
+.set-card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.empty-state{padding:19px;border:1px dashed #cfd7e3;border-radius:11px;background:#fafbfd}
+.empty-state strong{display:block;font-size:13px;margin-bottom:4px}
+.empty-state p{color:var(--muted);font-size:12px;margin:0}
+.performance-card .stat-grid{margin:0 0 14px}
+.performance-actions{display:grid;gap:8px}
+.error-note{padding:11px 13px;border:1px solid #f0cbd0;border-radius:9px;background:var(--red-soft);color:#9d2934;font-size:12px;margin:12px 0}
+.test-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin:2px 0 16px}
+.test-heading h1{font-size:23px}
+.test-heading p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.test-layout{display:grid;grid-template-columns:minmax(0,1fr) 294px;gap:15px;align-items:start}
+.question-panel{overflow:hidden}
+.question-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;border-bottom:1px solid var(--line)}
+.question-top strong{font-size:13px}
+.question-body{padding:21px 22px 23px;min-height:330px}
+.question-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px}
+.question-text{font-size:19px;font-weight:650;line-height:1.55;letter-spacing:-.1px;margin:22px 0}
+.option-list{display:grid;gap:9px}
+.option{display:flex;align-items:flex-start;gap:12px;width:100%;padding:12px 13px;border:1px solid #dce2eb;border-radius:9px;background:#fff;color:var(--ink);text-align:left;line-height:1.45}
+.option:hover:not(:disabled){border-color:#a8bbf4;background:#f9fbff}
+.option.selected{border:2px solid var(--blue);padding:11px 12px;background:var(--blue-soft)}
+.option.correct{border-color:var(--green);background:var(--green-soft)}
+.option.incorrect{border-color:var(--red);background:var(--red-soft)}
+.option-letter{display:grid;place-items:center;width:25px;height:25px;border:1px solid #d2d9e4;border-radius:50%;font-size:11px;font-weight:800;flex:none}
+.option.selected .option-letter{border-color:var(--blue);color:var(--blue)}
+.feedback{display:none;margin-top:15px;padding:12px 14px;border-radius:9px;background:#f3f6ff;border:1px solid #dbe4ff;font-size:12px;line-height:1.55}
+.feedback.show{display:block}
+.question-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:13px 16px;border-top:1px solid var(--line);background:#fafbfd}
+.push{flex:1}
+.navigator-panel{position:sticky;top:84px}
+.navigator-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:13px}
+.navigator-stat{padding:9px;border-radius:8px;background:#f6f8fb}
+.navigator-stat strong{display:block;font-size:17px}
+.navigator-stat span{font-size:10px;color:var(--muted)}
+.question-palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.palette-btn{height:36px;border:1px solid #dfe5ed;border-radius:7px;background:#f8fafc;color:var(--ink);font-weight:700;font-size:12px}
+.palette-btn.current{outline:2px solid var(--blue);outline-offset:1px}
+.palette-btn.answered{background:#16834a;border-color:#16834a;color:#fff}
+.palette-btn.review{background:var(--purple);border-color:var(--purple);color:#fff}
+.palette-btn.answered-review{background:#147a83;border-color:#147a83;color:#fff}
+.palette-legend{display:grid;gap:6px;margin:13px 0 15px;color:var(--muted);font-size:11px}
+.legend-item{display:flex;align-items:center;gap:7px}
+.legend-swatch{width:10px;height:10px;border-radius:3px;background:#e9edf3;border:1px solid #dfe5ed}
+.legend-swatch.answered{background:#16834a;border-color:#16834a}
+.legend-swatch.review{background:var(--purple);border-color:var(--purple)}
+.legend-swatch.answered-review{background:#147a83;border-color:#147a83}
+.result-hero{padding:22px;background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);margin-bottom:15px}
+.result-hero h1{font-size:24px}
+.result-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:15px 0}
+.result-stat{padding:13px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.result-stat strong{display:block;font-size:21px}
+.result-stat span{font-size:11px;color:var(--muted)}
+.result-list{display:grid;gap:9px}
+.result-question{padding:15px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.result-question h4{line-height:1.5;margin:0 0 10px}
+.answer-line{font-size:12px;margin:5px 0}
+.answer-line.correct{color:var(--green)}
+.answer-line.incorrect{color:var(--red)}
+.answer-explanation{padding:9px 11px;background:#f6f8fb;border-radius:7px;color:var(--muted);font-size:12px;margin-top:9px}
+.history-list,.wrong-list{display:grid;gap:10px}
+.history-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.history-meta strong{display:block;font-size:13px}
+.history-meta span{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.wrong-card{padding:15px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.wrong-card h3{font-size:14px;line-height:1.5}
+.wrong-card .answer-explanation{margin-top:10px}
+.hidden{display:none!important}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.content-grid,.test-layout{grid-template-columns:minmax(0,1fr)}.navigator-panel{position:static}.result-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.topbar{min-height:60px;padding:8px 11px;gap:8px}.brand{font-size:14px;gap:8px}.brandmark{width:32px;height:32px}.brand small{font-size:9px}.top-actions{gap:5px}.topbtn{padding:7px 8px;font-size:11px}.context-pill{display:none}.timer-pill{padding:6px 8px;font-size:11px}.container{padding:14px 11px 34px}.breadcrumb{margin-bottom:13px}.hero{padding:22px 19px;border-radius:13px}.hero h1{font-size:24px}.page-heading{align-items:flex-start;flex-direction:column;gap:7px}h1{font-size:24px}.section-heading{align-items:flex-start}.grid{grid-template-columns:1fr}.stat-grid{gap:7px}.stat{padding:10px}.stat strong{font-size:19px}.stat span{font-size:10px}.chapter summary{padding:13px}.subtopic-list{padding:4px 8px 9px}.subtopic-item{padding:11px 7px}.subtopic-cta{font-size:11px}.set-list{grid-template-columns:1fr}.panel-body{padding:14px}.panel-heading{padding:13px 14px}.test-heading{align-items:flex-start}.test-heading h1{font-size:20px}.question-body{padding:17px 15px;min-height:300px}.question-text{font-size:17px;margin:19px 0}.question-actions{padding:11px;gap:6px}.question-actions .btn{padding:8px 9px;font-size:11px}.question-actions .push{display:none}.question-actions #previous{margin-left:auto}.question-palette{grid-template-columns:repeat(6,minmax(0,1fr))}.result-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.result-stat{padding:10px}.result-stat strong{font-size:19px}.history-item{align-items:flex-start}.history-item .btn{padding:7px 9px;font-size:11px}}
+@media(max-width:360px){.nav-back-label{display:none}.top-actions .topbtn{padding:7px}.brand small{max-width:150px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.question-actions{display:grid;grid-template-columns:1fr 1fr}.question-actions #previous{margin:0}.question-actions #saveNext{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brandmark" aria-hidden="true">TC</div><div>TNPSC CTS<small>Mechanical Engineering · Practice Portal</small></div></div>
+  <div class="top-actions">
+    <button class="topbtn" id="navHome" type="button">Home</button>
+    <button class="topbtn" id="navBack" type="button" disabled>← <span class="nav-back-label">Back</span></button>
+    <span class="context-pill" id="contextLabel">Select a unit</span>
+    <span class="timer-pill hidden" id="timerLabel" aria-live="off">00:00</span>
+  </div>
+</header>
+
+<main class="container">
+  <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb"></nav>
+
+  <section class="screen" id="homeView">
+    <div class="hero">
+      <div class="kicker">TNPSC · Combined Technical Services</div>
+      <h1>Mechanical Engineering Practice</h1>
+      <p>Prepare topic by topic with syllabus-based chapters, independent subtopic practice, separate previous-year questions and performance tracking.</p>
+      <div class="hero-meta"><span class="hero-chip">Syllabus-led learning</span><span class="hero-chip">Independent topic banks</span><span class="hero-chip">Practice and PYQ modes</span></div>
+    </div>
+    <div class="section-heading"><div><h2>Select a syllabus unit</h2><p>Choose a unit to view its chapters and individual subtopics.</p></div></div>
+    <div id="unitGrid" class="grid"></div>
+    <div id="homeError" class="error-note hidden" role="alert"></div>
+  </section>
+
+  <section class="screen" id="unitView" hidden>
+    <div class="page-heading"><div><div class="kicker" id="unitKicker">PAPER II · MECHANICAL ENGINEERING</div><h1 id="unitTitle"></h1><p class="lead" id="unitDescription"></p></div></div>
+    <div class="stat-grid">
+      <div class="stat"><strong id="unitChapterCount">0</strong><span>Chapters</span></div>
+      <div class="stat"><strong id="unitSubtopicCount">0</strong><span>Individual subtopics</span></div>
+      <div class="stat"><strong id="unitPractisedCount">0</strong><span>Subtopics practiced</span></div>
+    </div>
+    <div class="section-heading"><div><h2>Chapters and subtopics</h2><p>Open a chapter, then select one subtopic to practice its own question bank.</p></div></div>
+    <div id="chapterList" class="chapter-list"></div>
+    <div id="unitError" class="error-note hidden" role="alert"></div>
+  </section>
+
+  <section class="screen" id="subtopicView" hidden>
+    <div class="page-heading"><div><div class="kicker" id="subtopicPath"></div><h1 id="subtopicTitle"></h1><p class="lead">Practice questions in this subtopic are kept separate from every other subtopic.</p></div></div>
+    <div class="stat-grid">
+      <div class="stat"><strong id="subtopicAttempts">0</strong><span>Attempts</span></div>
+      <div class="stat"><strong id="subtopicBest">—</strong><span>Best score</span></div>
+      <div class="stat"><strong id="subtopicAccuracy">—</strong><span>Overall accuracy</span></div>
+    </div>
+    <div class="content-grid">
+      <div class="content-stack">
+        <section class="panel">
+          <div class="panel-heading"><div><h2>Practice sets</h2><p>Topic-specific MCQs · 30 questions per set by default</p></div><span class="badge" id="practiceSetCount">0 sets</span></div>
+          <div class="panel-body"><div id="practiceSetList" class="set-list"></div></div>
+        </section>
+        <section class="panel">
+          <div class="panel-heading"><div><h2>Previous-Year Questions (PYQs)</h2><p>Verified questions from previous examinations</p></div><span class="badge pyq" id="pyqSetCount">0 sets</span></div>
+          <div class="panel-body"><div id="pyqSetList" class="set-list"></div></div>
+        </section>
+      </div>
+      <aside class="panel performance-card">
+        <div class="panel-heading"><div><h2>Performance and review</h2><p>Progress for this subtopic only</p></div></div>
+        <div class="panel-body">
+          <div class="stat-grid"><div class="stat"><strong id="subtopicQuestionsAttempted">0</strong><span>Questions attempted</span></div><div class="stat"><strong id="subtopicQuestionsCorrect">0</strong><span>Correct answers</span></div><div class="stat"><strong id="subtopicWrongCount">0</strong><span>Incorrect answers</span></div></div>
+          <div class="progress-track" aria-label="Subtopic practice progress"><span id="subtopicProgress"></span></div>
+          <div class="performance-actions" style="margin-top:15px">
+            <button class="btn subtle full" id="reviewIncorrect">Review incorrect responses</button>
+            <button class="btn full" id="viewAttemptHistory">View attempt history</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <div id="subtopicError" class="error-note hidden" role="alert"></div>
+  </section>
+
+  <section class="screen" id="testView" hidden>
+    <div class="test-heading"><div><div class="kicker" id="testModeLabel">PRACTICE SESSION</div><h1 id="testTitle"></h1><p id="testSubtitle"></p></div><button class="btn" id="exitTest" type="button">Exit session</button></div>
+    <div class="test-layout">
+      <section class="panel question-panel" aria-label="Question">
+        <div class="question-top"><strong id="questionPosition">Question 1</strong><span class="badge" id="questionStatus">Not answered</span></div>
+        <div class="question-body">
+          <div class="question-meta"><span id="questionCountLabel">Question 1 of 30</span><span id="questionTypeLabel">Practice</span></div>
+          <div class="question-text" id="questionText"></div>
+          <div id="optionList" class="option-list"></div>
+          <div class="feedback" id="instantFeedback" aria-live="polite"></div>
+        </div>
+        <div class="question-actions">
+          <button class="btn" id="clearResponse" type="button">Clear response</button>
+          <button class="btn" id="toggleReview" type="button">Mark for review</button>
+          <span class="push"></span>
+          <button class="btn" id="previousQuestion" type="button">Previous</button>
+          <button class="btn primary" id="saveNext" type="button">Save &amp; Next</button>
+        </div>
+      </section>
+      <aside class="panel navigator-panel">
+        <div class="panel-heading"><div><h2>Question navigator</h2><p>Select a number to move to that question.</p></div><span class="badge" id="answeredCount">0 / 0</span></div>
+        <div class="panel-body">
+          <div class="navigator-stats"><div class="navigator-stat"><strong id="answeredStat">0</strong><span>Answered</span></div><div class="navigator-stat"><strong id="remainingStat">0</strong><span>Not answered</span></div></div>
+          <div id="questionPalette" class="question-palette"></div>
+          <div class="palette-legend">
+            <div class="legend-item"><span class="legend-swatch answered"></span>Answered</div>
+            <div class="legend-item"><span class="legend-swatch"></span>Not answered</div>
+            <div class="legend-item"><span class="legend-swatch review"></span>Marked for review</div>
+            <div class="legend-item"><span class="legend-swatch answered-review"></span>Answered + review</div>
+          </div>
+          <button class="btn primary full" id="submitTest" type="button">Submit session</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="screen" id="resultView" hidden>
+    <div class="result-hero"><div class="kicker">SESSION SUMMARY</div><h1 id="resultTitle">Practice completed</h1><p class="lead" id="resultSubtitle"></p></div>
+    <div id="resultStats" class="result-stats"></div>
+    <div class="section-heading"><div><h2>Question-wise review</h2><p>Compare your responses with the correct answers and explanations.</p></div></div>
+    <div id="resultReview" class="result-list"></div>
+    <div class="btn-row" style="margin-top:17px">
+      <button class="btn primary" id="retryTest" type="button">Reattempt set</button>
+      <button class="btn" id="returnHistory" type="button">Back to history</button>
+      <button class="btn" id="backToSubtopic" type="button">Return to subtopic</button>
+    </div>
+  </section>
+
+  <section class="screen" id="reviewView" hidden>
+    <div class="page-heading"><div><div class="kicker">SUBTOPIC PERFORMANCE</div><h1>Incorrect response review</h1><p class="lead" id="reviewSubtitle"></p></div></div>
+    <div id="wrongList" class="wrong-list"></div>
+  </section>
+
+  <section class="screen" id="historyView" hidden>
+    <div class="page-heading"><div><div class="kicker">SUBTOPIC PERFORMANCE</div><h1>Attempt history</h1><p class="lead" id="historySubtitle"></p></div></div>
+    <div id="historyList" class="history-list"></div>
+  </section>
 </main>
+
 <script>
-const $=id=>document.getElementById(id), screens=["home","unitView","subtopicView","testView","resultView","genericView"];
-let registry=[],activeUnit=null,activeChapter=null,activeSub=null,activeBank=null,activeSet=null,questions=[],answers={},marked=new Set(),current=0,seconds=0,tick=null,lastTest=null,mode="practice";
-const storeKey="tnpsc-cts-progress-v2";
-const readProgress=()=>{try{return JSON.parse(localStorage.getItem(storeKey)||"{}")}catch{return {}}};
-const saveProgress=x=>localStorage.setItem(storeKey,JSON.stringify(x));
-function show(id){screens.forEach(s=>$(s).classList.toggle("hidden",s!==id));}
-function setCrumb(parts){
- const host=$("crumb");host.innerHTML="";
- parts.forEach((part,i)=>{if(i){const sep=document.createElement("span");sep.className="sep";sep.textContent="›";host.append(sep)}
- const b=document.createElement("button");b.type="button";b.textContent=part;b.className=i===parts.length-1?"current":"";
- b.disabled=i===parts.length-1;b.onclick=()=>{if(i===0)goHome();else if(i===1&&activeUnit)openUnit(activeUnit);else if(i===2&&activeUnit){const ch=(activeUnit.catalogData.topics||[]).find(x=>x.name===part);if(ch)openChapter(ch)}else if(i===3&&activeChapter&&activeSub)openSubtopic(activeChapter,activeSub)};host.append(b)});
+const $ = function(id){return document.getElementById(id)};
+const screenIds = ["homeView","unitView","subtopicView","testView","resultView","reviewView","historyView"];
+const storageKey = "tnpsc-cts-progress-v2";
+let registry = [], activeUnit = null, activeChapter = null, activeSubtopic = null, activeBank = null;
+let activeSet = null, activeQuestions = [], selectedAnswers = {}, reviewMarks = new Set(), currentQuestion = 0;
+let sessionMode = "practice", timerId = null, secondsRemaining = 0, testSubmitted = false, latestAttempt = null;
+let resultReturnScreen = "subtopicView", subtopicLoadToken = 0;
+
+function safe(value){
+  return String(value == null ? "" : value).replace(/[&<>"']/g,function(char){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char];
+  });
 }
-function goHome(){if(!$("testView").classList.contains("hidden")){if(!confirm("Leave this test? Your current attempt will not be submitted."))return;clearInterval(tickInterval)}
- clearInterval(tickInterval);$("clock").classList.add("hidden");activeUnit=null;activeChapter=null;activeSub=null;activeBank=null;$("headerUnit").textContent="Choose unit";setCrumb(["Home","Units"]);show("home");}
-function goBack(){if(!$("resultView").classList.contains("hidden")){if(activeSub)openSubtopic(activeChapter,activeSub);else openUnit(activeUnit);return}
- if(!$("testView").classList.contains("hidden")){$("exitTest").click();return}
- if(!$("subtopicView").classList.contains("hidden")){openUnit(activeUnit);return}
- if(!$("unitView").classList.contains("hidden")){goHome();return}
- if(!$("genericView").classList.contains("hidden")){if(activeSub)show("subtopicView");else openUnit(activeUnit);return}
- goHome();
+function readProgress(){
+  try{return JSON.parse(localStorage.getItem(storageKey) || "{}") || {}}
+  catch(error){return {}}
 }
-function openChapter(ch){activeChapter=ch;const d=[...$("chapterList").children].find(el=>el.querySelector("summary")?.textContent.includes(ch.name));if(d){d.open=true;d.scrollIntoView({behavior:"smooth",block:"start"})}setCrumb(["Home","Unit "+activeUnit.unit_number,ch.name]);show("unitView");}
-$("navHome").onclick=goHome;$("navBack").onclick=goBack;
-function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function progressFor(id){return readProgress()[id]||{attempts:[],wrong:[]}}
-function updateProgress(id,attempt){const p=readProgress();p[id]??={attempts:[],wrong:[]};p[id].attempts.push(attempt);p[id].wrong=[...new Set([...p[id].wrong,...attempt.wrongIds])];saveProgress(p)}
-async function loadRegistry(){try{const r=await fetch("./data/units.json");if(!r.ok)throw Error();registry=await r.json();renderUnits()}catch{$("unitGrid").innerHTML='<div class="card">Could not load unit registry. Check GitHub Pages deployment and refresh.</div>'}}
-function renderUnits(){const host=$("unitGrid");host.innerHTML="";registry.forEach((u,i)=>{const c=document.createElement("article");c.className="card unitcard";c.innerHTML='<div class="num">'+String(u.unit_number).padStart(2,"0")+'</div><div><h3>'+safe(u.title)+'</h3><p class="muted">'+safe(u.description||"Syllabus-aligned chapters and practice")+'</p><button class="btn primary">Open unit →</button></div>';c.querySelector("button").onclick=()=>openUnit(u);host.append(c)})}
-async function openUnit(u){activeUnit=u;try{const r=await fetch("./"+u.catalog);if(!r.ok)throw Error();activeUnit.catalogData=await r.json();}catch{$("chapterList").textContent="Unable to load this unit catalog.";show("unitView");return}
-$("headerUnit").textContent="Unit "+u.unit_number;$("unitTitle").textContent=u.title;$("unitEyebrow").textContent="PAPER II · "+(u.paper||"MECHANICAL");const topics=activeUnit.catalogData.topics||[];$("unitSubCount").textContent=topics.reduce((n,t)=>n+t.subtopics.length,0);
-const ids=topics.flatMap(t=>t.subtopics.map(s=>s.id));const ps=readProgress();const done=ids.filter(id=>(ps[id]?.attempts||[]).length).length;$("unitDone").textContent=done;const all=ids.flatMap(id=>ps[id]?.attempts||[]);const total=all.reduce((n,a)=>n+a.total,0),correct=all.reduce((n,a)=>n+a.correct,0);$("unitAccuracy").textContent=total?Math.round(correct/total*100)+"%":"—";
-const host=$("chapterList");host.innerHTML="";topics.forEach((t,i)=>{const d=document.createElement("details");d.className="panel chapter";d.open=i===0;const sum=document.createElement("summary");sum.textContent="Chapter "+(i+1)+" · "+t.name+" ("+t.subtopics.length+" subtopics)";sum.addEventListener("click",()=>{activeChapter=t;setCrumb(["Home","Unit "+activeUnit.unit_number,t.name])});const list=document.createElement("div");list.className="sublist";t.subtopics.forEach((s,j)=>{const p=progressFor(s.id),attempts=p.attempts||[];const row=document.createElement("div");row.className="subrow";const left=document.createElement("div");left.innerHTML="<b>"+(i+1)+"."+(j+1)+" "+safe(s.name)+"</b><div class='muted' style='font-size:11px;margin-top:4px'>"+attempts.length+" attempts · "+(attempts.length?Math.max(...attempts.map(a=>a.percent))+"% best":"Not attempted")+"</div>";const tag=document.createElement("span");tag.className="tag";tag.textContent="Open practice →";row.append(left,tag);row.onclick=()=>openSubtopic(t,s);list.append(row)});d.append(sum,list);host.append(d)});$("unitMock").onclick=()=>showGeneric("Unit mock test","Unit-level mixed mock tests will use only approved question sets from this unit. This is separate from independent subtopic practice.");setCrumb(["Home","Unit "+u.unit_number]);show("unitView")}
-async function openSubtopic(ch,s){activeChapter=ch;activeSub=s;const p=progressFor(s.id),a=p.attempts||[];$("subTitle").textContent=s.name;$("subCrumb").textContent=activeUnit.title+" / "+ch.name;$("subAttempts").textContent=a.length;$("subBest").textContent=a.length?Math.max(...a.map(x=>x.percent))+"%":"—";const total=a.reduce((n,x)=>n+x.total,0),correct=a.reduce((n,x)=>n+x.correct,0);$("subAcc").textContent=total?Math.round(correct/total*100)+"%":"—";$("subProgress").style.width=Math.min(100,a.length?100:0)+"%";
-$("setList").innerHTML="";$("pyqList").innerHTML="";try{const r=await fetch("./data/question-banks/"+activeUnit.id+"/"+s.id+".json");if(r.ok){activeBank=await r.json();renderSets(activeBank.sets||[],"setList","practice");renderSets(activeBank.pyq_sets||[],"pyqList","pyq")}else activeBank=null}catch{activeBank=null}
-if(!activeBank||(!(activeBank.sets||[]).length&&!(activeBank.pyq_sets||[]).length)){$("setList").innerHTML='<div class="card"><b>Question bank is being prepared</b><p class="muted">This subtopic is already separated and selectable. Its MCQs will appear here once reviewed questions and explanations are added. The default set size is 30; additional sets are unlimited.</p></div>';$("pyqList").innerHTML='<div class="card"><b>PYQ bank not added yet</b><p class="muted">Verified previous-year questions will be listed separately from practice MCQs.</p></div>'}
-setCrumb(["Home","Unit "+activeUnit.unit_number,ch.name,s.name]);show("subtopicView")}
-function renderSets(sets,hostId,type){const host=$(hostId);if(!sets.length){host.innerHTML='<div class="card"><p class="muted">No '+(type==="pyq"?"verified PYQ sets":"practice sets")+' published yet.</p></div>';return}sets.forEach((set,i)=>{const c=document.createElement("div");c.className="testcard";c.innerHTML="<h4>"+safe(set.title||("Set "+(i+1)))+"</h4><p class='muted'>"+(set.questions?.length||0)+" questions · "+(type==="pyq"?"Previous-year questions":"Independent subtopic practice")+"</p><button class='btn primary'>Start test</button>";const b=c.querySelector("button");b.disabled=!(set.questions||[]).length;b.onclick=()=>startTest(set,type);host.append(c)})}
-function startTest(set,type){if(!set.questions?.length)return;activeSet=set;questions=set.questions;mode=type;answers={};marked=new Set();current=0;seconds=0;lastTest={set,type};$("testTitle").textContent=set.title||activeSub.name;$("testSubTitle").textContent=activeSub.name+" · "+(type==="pyq"?"Verified PYQ practice":"Subtopic practice");$("clock").classList.remove("hidden");clearInterval(tick);tick=set.duration_minutes?set.duration_minutes*60:0;if(tick){seconds=tick;timerStart()}else{$("clock").textContent="Untimed"}renderQuestion();setCrumb(["Home","Unit "+activeUnit.unit_number,activeChapter.name,activeSub.name,"Test"]);show("testView")}
-function timerStart(){clearInterval(tickInterval);tickInterval=setInterval(()=>{seconds=Math.max(0,seconds-1);$("clock").textContent=Math.floor(seconds/60).toString().padStart(2,"0")+":"+String(seconds%60).padStart(2,"0");if(seconds===0){clearInterval(tickInterval);submitTest(true)}},1000)}
-let tickInterval=null;
-function renderQuestion(){const q=questions[current];$("questionLabel").textContent="Question "+(current+1);$("qNumber").textContent="Question "+(current+1)+" of "+questions.length;$("questionType").textContent=mode==="pyq"?"PYQ":"Practice";$("qText").textContent=q.question;$("qStatus").textContent=answers[current]===undefined?"Not answered":"Answered";const host=$("optionList");host.innerHTML="";q.options.forEach((op,i)=>{const b=document.createElement("button");b.className="option"+(answers[current]===i?" selected":"");b.innerHTML='<span class="letter">'+String.fromCharCode(65+i)+'</span><span>'+safe(op)+'</span>';b.onclick=()=>{answers[current]=i;renderQuestion()};host.append(b)});$("explanation").classList.remove("show");$("explanation").textContent="";if(q.explanation&&answers[current]!==undefined&&activeSet.instant_feedback){$("explanation").textContent=q.explanation;$("explanation").classList.add("show")}$("previous").disabled=current===0;$("saveNext").textContent=current===questions.length-1?"Review & Submit":"Save & Next";renderPalette()}
-function renderPalette(){const host=$("questionPalette");host.innerHTML="";let count=0;questions.forEach((q,i)=>{const b=document.createElement("button");b.className="pbtn"+(answers[i]!==undefined?" answered":"")+(marked.has(i)?" "+(answers[i]!==undefined?"ar":"review"):"")+(i===current?" current":"");b.textContent=i+1;b.onclick=()=>{current=i;renderQuestion()};host.append(b);if(answers[i]!==undefined)count++});$("answeredCount").textContent=count+"/"+questions.length;$("answeredStat").textContent=count;$("remainingStat").textContent=questions.length-count}
-$("clearAnswer").onclick=()=>{delete answers[current];renderQuestion()};$("markReview").onclick=()=>{marked.has(current)?marked.delete(current):marked.add(current);renderPalette()};$("previous").onclick=()=>{if(current>0){current--;renderQuestion()}};$("saveNext").onclick=()=>{if(current<questions.length-1){current++;renderQuestion()}else{const unanswered=questions.length-Object.keys(answers).length;if(confirm("Review complete. Submit this test? "+unanswered+" question(s) are unanswered."))submitTest(false)}};$("exitTest").onclick=()=>{if(confirm("Exit this test? Your current attempt will not be submitted.")){clearInterval(tickInterval);$("clock").classList.add("hidden");openSubtopic(activeChapter,activeSub)}};
-$("submitTest").onclick=()=>{const unanswered=questions.length-Object.keys(answers).length;if(confirm("Submit this test? "+unanswered+" question(s) are unanswered."))submitTest(false)};
-function submitTest(auto){clearInterval(tickInterval);const correct=questions.reduce((n,q,i)=>n+(answers[i]===q.answer?1:0),0),wrongIds=questions.filter((q,i)=>answers[i]!==undefined&&answers[i]!==q.answer).map(q=>q.id);const attempt={date:new Date().toISOString(),total:questions.length,correct,percent:Math.round(correct/questions.length*100),wrongIds,answers:{...answers},set:activeSet.title||"Set"};if(activeSub)updateProgress(activeSub.id,attempt);lastTest={set:activeSet,type:mode,answers:{...answers},attempt};$("clock").classList.add("hidden");$("resultTitle").textContent=auto?"Time is up · Test submitted":"Test submitted";$("resultStats").innerHTML=[["Score",correct+"/"+questions.length],["Accuracy",attempt.percent+"%"],["Correct",correct],["Incorrect",questions.length-correct]].map(x=>'<div class="stat"><b>'+x[1]+'</b><span class="muted">'+x[0]+'</span></div>').join("");const review=$("resultReview");review.innerHTML="";questions.forEach((q,i)=>{const ok=answers[i]===q.answer;const item=document.createElement("div");item.className="reviewitem";item.innerHTML="<b>Q"+(i+1)+". "+safe(q.question)+"</b><p class='muted'>Your answer: "+(answers[i]===undefined?"Not answered":safe(q.options[answers[i]]))+"</p><p style='color:"+(ok?"#16834a":"#c93636")+"'>Correct answer: "+safe(q.options[q.answer])+"</p><p class='muted'>"+safe(q.explanation||"Explanation will be added.")+"</p>";review.append(item)});$("retryTest").onclick=()=>startTest(lastTest.set,lastTest.type);$("backSub").onclick=()=>openSubtopic(activeChapter,activeSub);setCrumb(["Home","Unit "+activeUnit.unit_number,activeChapter.name,activeSub.name,"Results"]);show("resultView")}
-$("reviewWrong").onclick=()=>{const p=progressFor(activeSub.id);showGeneric("Incorrect question review",p.wrong?.length?p.wrong.length+" incorrect question IDs are saved for this subtopic. A review set will be available once the question bank includes the corresponding items.":"No incorrect answers recorded for this subtopic yet.")};$("viewHistory").onclick=()=>{const a=progressFor(activeSub.id).attempts||[];showGeneric("Attempt history",a.length?a.map((x,i)=>"Attempt "+(i+1)+": "+x.correct+"/"+x.total+" ("+x.percent+"%)").join("<br>"):"No attempts yet.")};
-function showGeneric(title,content){$("genericTitle").textContent=title;$("genericContent").innerHTML="<p>"+content+"</p>";$("genericBack").onclick=goBack;setCrumb(activeSub?["Home","Unit "+activeUnit.unit_number,activeChapter.name,activeSub.name,title]:["Home","Unit "+activeUnit.unit_number,title]);show("genericView")}
-$("genericBack").onclick=()=>show("unitView");loadRegistry();
-</script></body></html>
+function writeProgress(value){
+  try{localStorage.setItem(storageKey,JSON.stringify(value));return true}
+  catch(error){return false}
+}
+function progressFor(subtopicId){
+  const progress = readProgress();
+  return progress[subtopicId] || {attempts:[],wrong:[]};
+}
+function showScreen(id){
+  screenIds.forEach(function(screenId){$(screenId).hidden = screenId !== id});
+  $("navBack").disabled = id === "homeView";
+}
+function renderBreadcrumb(items){
+  const host = $("breadcrumb");
+  host.innerHTML = "";
+  items.forEach(function(item,index){
+    if(index){
+      const separator = document.createElement("span");
+      separator.className = "separator";
+      separator.textContent = "›";
+      host.append(separator);
+    }
+    if(item.action){
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = item.label;
+      button.addEventListener("click",item.action);
+      host.append(button);
+    }else{
+      const current = document.createElement("span");
+      current.className = "current";
+      current.textContent = item.label;
+      current.setAttribute("aria-current","page");
+      host.append(current);
+    }
+  });
+}
+function homeBreadcrumb(){
+  renderBreadcrumb([{label:"Home",action:goHome},{label:"Units"}]);
+}
+function unitBreadcrumb(){
+  renderBreadcrumb([{label:"Home",action:goHome},{label:"Unit " + activeUnit.unit_number}]);
+}
+function chapterBreadcrumb(){
+  renderBreadcrumb([
+    {label:"Home",action:goHome},
+    {label:"Unit " + activeUnit.unit_number,action:function(){openUnit(activeUnit)}},
+    {label:activeChapter.name}
+  ]);
+}
+function subtopicBreadcrumb(extraLabel){
+  const items = [
+    {label:"Home",action:goHome},
+    {label:"Unit " + activeUnit.unit_number,action:function(){openUnit(activeUnit)}},
+    {label:activeChapter.name,action:function(){openChapter(activeChapter.id)}},
+    {label:activeSubtopic.name}
+  ];
+  if(extraLabel)items.push({label:extraLabel});
+  renderBreadcrumb(items);
+}
+function setContext(label){$("contextLabel").textContent = label || "Select a unit"}
+function stopTimer(){
+  if(timerId){clearInterval(timerId);timerId = null}
+}
+function clearTimerDisplay(){
+  stopTimer();
+  $("timerLabel").classList.add("hidden");
+}
+function goHome(){
+  if(!$("testView").hidden && !testSubmitted){
+    if(!confirm("Leave this session? Your current responses will be discarded."))return;
+  }
+  stopTimer();
+  clearTimerDisplay();
+  activeUnit = null;
+  activeChapter = null;
+  activeSubtopic = null;
+  activeBank = null;
+  latestAttempt = null;
+  setContext("Select a unit");
+  homeBreadcrumb();
+  showScreen("homeView");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function goBack(){
+  if(!$("resultView").hidden){
+    if(resultReturnScreen === "historyView"){showHistory();return}
+    openSubtopic(activeChapter,activeSubtopic);return;
+  }
+  if(!$("testView").hidden){exitCurrentSession();return}
+  if(!$("reviewView").hidden || !$("historyView").hidden){openSubtopic(activeChapter,activeSubtopic);return}
+  if(!$("subtopicView").hidden){openUnit(activeUnit);return}
+  if(!$("unitView").hidden){goHome();return}
+  goHome();
+}
+$("navHome").addEventListener("click",goHome);
+$("navBack").addEventListener("click",goBack);
+
+function validateRegistry(data){
+  return Array.isArray(data) && data.every(function(unit){
+    return unit && typeof unit.id === "string" && typeof unit.title === "string" &&
+      typeof unit.unit_number === "number" && typeof unit.catalog === "string";
+  });
+}
+async function loadRegistry(){
+  try{
+    const response = await fetch("./data/units.json");
+    if(!response.ok)throw new Error("Unit registry could not be loaded.");
+    const data = await response.json();
+    if(!validateRegistry(data))throw new Error("The unit registry has an invalid structure.");
+    registry = data;
+    renderUnits();
+  }catch(error){
+    $("homeError").textContent = error.message + " Refresh the page or check the published data files.";
+    $("homeError").classList.remove("hidden");
+  }
+}
+function renderUnits(){
+  const host = $("unitGrid");
+  host.innerHTML = "";
+  if(!registry.length){
+    host.innerHTML = '<div class="empty-state"><strong>No units are available yet.</strong><p>Published syllabus units will appear here.</p></div>';
+    return;
+  }
+  registry.forEach(function(unit){
+    const card = document.createElement("article");
+    card.className = "card unit-card";
+    const body = document.createElement("div");
+    body.className = "unit-card-body";
+    const number = document.createElement("div");
+    number.className = "unit-number";
+    number.textContent = String(unit.unit_number).padStart(2,"0");
+    const title = document.createElement("h3");
+    title.textContent = unit.title;
+    const description = document.createElement("p");
+    description.textContent = unit.description || "Syllabus-aligned topics and independent practice.";
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "btn primary";
+    button.textContent = "View chapters";
+    button.addEventListener("click",function(){openUnit(unit)});
+    body.append(title,description,button);
+    card.append(number,body);
+    host.append(card);
+  });
+}
+function validateCatalog(catalog){
+  return catalog && Array.isArray(catalog.topics) && catalog.topics.every(function(chapter){
+    return chapter && typeof chapter.id === "string" && typeof chapter.name === "string" &&
+      Array.isArray(chapter.subtopics) && chapter.subtopics.every(function(topic){
+        return topic && typeof topic.id === "string" && typeof topic.name === "string";
+      });
+  });
+}
+async function openUnit(unit){
+  activeUnit = unit;
+  setContext("Unit " + unit.unit_number);
+  $("unitError").classList.add("hidden");
+  try{
+    const response = await fetch("./" + unit.catalog);
+    if(!response.ok)throw new Error("The syllabus catalog could not be loaded.");
+    const catalog = await response.json();
+    if(!validateCatalog(catalog))throw new Error("The syllabus catalog does not match the expected structure.");
+    activeUnit.catalogData = catalog;
+    renderUnit();
+    unitBreadcrumb();
+    showScreen("unitView");
+    window.scrollTo({top:0,behavior:"smooth"});
+  }catch(error){
+    $("unitError").textContent = error.message + " Please try again after refreshing.";
+    $("unitError").classList.remove("hidden");
+    showScreen("unitView");
+  }
+}
+function renderUnit(){
+  const topics = activeUnit.catalogData.topics;
+  const progress = readProgress();
+  const subtopicIds = [];
+  topics.forEach(function(chapter){chapter.subtopics.forEach(function(topic){subtopicIds.push(topic.id)})});
+  const practiced = subtopicIds.filter(function(id){return (progress[id]?.attempts || []).length > 0}).length;
+  $("unitKicker").textContent = "PAPER II · " + (activeUnit.paper || "MECHANICAL ENGINEERING");
+  $("unitTitle").textContent = activeUnit.title;
+  $("unitDescription").textContent = activeUnit.description || "Select a chapter and then an individual subtopic.";
+  $("unitChapterCount").textContent = topics.length;
+  $("unitSubtopicCount").textContent = subtopicIds.length;
+  $("unitPractisedCount").textContent = practiced;
+  const host = $("chapterList");
+  host.innerHTML = "";
+  topics.forEach(function(chapter,chapterIndex){
+    const details = document.createElement("details");
+    details.className = "panel chapter";
+    details.dataset.chapterId = chapter.id;
+    details.open = chapterIndex === 0 || (activeChapter && activeChapter.id === chapter.id);
+    const summary = document.createElement("summary");
+    const index = document.createElement("span");
+    index.className = "chapter-index";
+    index.textContent = String(chapterIndex + 1).padStart(2,"0");
+    const titleWrap = document.createElement("span");
+    titleWrap.className = "chapter-title";
+    const title = document.createElement("strong");
+    title.textContent = chapter.name;
+    const subcount = document.createElement("small");
+    subcount.textContent = chapter.subtopics.length + " individual subtopics";
+    titleWrap.append(title,subcount);
+    summary.append(index,titleWrap);
+    summary.addEventListener("click",function(){
+      activeChapter = chapter;
+      chapterBreadcrumb();
+    });
+    const list = document.createElement("div");
+    list.className = "subtopic-list";
+    chapter.subtopics.forEach(function(topic,topicIndex){
+      const topicProgress = progress[topic.id] || {attempts:[]};
+      const attempts = topicProgress.attempts || [];
+      const best = attempts.length ? Math.max.apply(null,attempts.map(function(attempt){return attempt.percent || 0})) + "% best" : "Not started";
+      const row = document.createElement("button");
+      row.type = "button";
+      row.className = "subtopic-item";
+      const main = document.createElement("span");
+      main.className = "subtopic-main";
+      const name = document.createElement("span");
+      name.className = "subtopic-name";
+      name.textContent = (chapterIndex + 1) + "." + (topicIndex + 1) + "  " + topic.name;
+      const meta = document.createElement("span");
+      meta.className = "subtopic-meta";
+      meta.textContent = attempts.length + " attempts · " + best;
+      main.append(name,meta);
+      const cta = document.createElement("span");
+      cta.className = "subtopic-cta";
+      cta.textContent = "Open topic →";
+      row.append(main,cta);
+      row.addEventListener("click",function(){openSubtopic(chapter,topic)});
+      list.append(row);
+    });
+    details.append(summary,list);
+    host.append(details);
+  });
+}
+function openChapter(chapterId){
+  if(!activeUnit || !activeUnit.catalogData)return;
+  const chapter = activeUnit.catalogData.topics.find(function(item){return item.id === chapterId});
+  if(!chapter)return;
+  activeChapter = chapter;
+  renderUnit();
+  const details = $("chapterList").querySelector('[data-chapter-id="' + chapterId + '"]');
+  if(details)details.open = true;
+  chapterBreadcrumb();
+  showScreen("unitView");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function updateSubtopicStats(){
+  const progress = progressFor(activeSubtopic.id);
+  const attempts = progress.attempts || [];
+  const totalQuestions = attempts.reduce(function(sum,item){return sum + (item.total || 0)},0);
+  const totalCorrect = attempts.reduce(function(sum,item){return sum + (item.correct || 0)},0);
+  const totalWrong = attempts.reduce(function(sum,item){return sum + (item.wrongIds || []).length},0);
+  const best = attempts.length ? Math.max.apply(null,attempts.map(function(item){return item.percent || 0})) : null;
+  $("subtopicAttempts").textContent = attempts.length;
+  $("subtopicBest").textContent = best === null ? "—" : best + "%";
+  $("subtopicAccuracy").textContent = totalQuestions ? Math.round(totalCorrect / totalQuestions * 100) + "%" : "—";
+  $("subtopicQuestionsAttempted").textContent = attempts.reduce(function(sum,item){return sum + (item.answered || 0)},0);
+  $("subtopicQuestionsCorrect").textContent = totalCorrect;
+  $("subtopicWrongCount").textContent = totalWrong;
+  $("subtopicProgress").style.width = totalQuestions ? Math.round(totalCorrect / totalQuestions * 100) + "%" : "0%";
+}
+function validateQuestion(question){
+  return question && typeof question.id === "string" && typeof question.question === "string" &&
+    Array.isArray(question.options) && question.options.length === 4 &&
+    Number.isInteger(question.answer) && question.answer >= 0 && question.answer <= 3;
+}
+function validateSet(set){
+  return set && typeof set.title === "string" && Array.isArray(set.questions) &&
+    set.questions.length > 0 && set.questions.every(validateQuestion);
+}
+function showEmpty(host,messageTitle,messageBody){
+  host.innerHTML = "";
+  const empty = document.createElement("div");
+  empty.className = "empty-state";
+  const title = document.createElement("strong");
+  title.textContent = messageTitle;
+  const body = document.createElement("p");
+  body.textContent = messageBody;
+  empty.append(title,body);
+  host.append(empty);
+}
+function renderSets(sets,hostId,type){
+  const host = $(hostId);
+  host.innerHTML = "";
+  if(!sets.length){
+    showEmpty(host,type === "pyq" ? "No verified PYQ sets published yet." : "No practice sets published yet.",
+      type === "pyq" ? "Verified previous-year questions will appear here when they are added to this subtopic." : "Reviewed practice questions will appear here. Each set contains 30 questions by default; additional sets can be added without a fixed limit.");
+    return;
+  }
+  sets.forEach(function(set,index){
+    const card = document.createElement("article");
+    card.className = "set-card";
+    const title = document.createElement("h3");
+    title.textContent = set.title || ((type === "pyq" ? "PYQ Set " : "Practice Set ") + (index + 1));
+    const count = Array.isArray(set.questions) ? set.questions.length : 0;
+    const meta = document.createElement("p");
+    meta.textContent = count + " questions" + (set.duration_minutes ? " · " + set.duration_minutes + " minutes" : " · Untimed") +
+      (type === "pyq" ? " · Previous-year questions" : " · Subtopic practice");
+    const foot = document.createElement("div");
+    foot.className = "set-card-foot";
+    const badge = document.createElement("span");
+    badge.className = "badge" + (type === "pyq" ? " pyq" : "");
+    badge.textContent = type === "pyq" ? "PYQ" : "Practice";
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "btn primary";
+    button.textContent = "Start";
+    const valid = validateSet(set);
+    button.disabled = !valid;
+    button.title = valid ? "Start this set" : "This set has incomplete or invalid question data.";
+    button.addEventListener("click",function(){if(valid)startSession(set,type)});
+    foot.append(badge,button);
+    card.append(title,meta,foot);
+    host.append(card);
+  });
+}
+async function openSubtopic(chapter,topic){
+  activeChapter = chapter;
+  activeSubtopic = topic;
+  activeBank = null;
+  const token = ++subtopicLoadToken;
+  setContext("Unit " + activeUnit.unit_number);
+  $("subtopicPath").textContent = "UNIT " + activeUnit.unit_number + "  /  " + chapter.name;
+  $("subtopicTitle").textContent = topic.name;
+  $("subtopicError").classList.add("hidden");
+  updateSubtopicStats();
+  renderSets([],"practiceSetList","practice");
+  renderSets([],"pyqSetList","pyq");
+  $("practiceSetCount").textContent = "Loading";
+  $("pyqSetCount").textContent = "Loading";
+  subtopicBreadcrumb();
+  showScreen("subtopicView");
+  window.scrollTo({top:0,behavior:"smooth"});
+  try{
+    const url = "./data/question-banks/" + encodeURIComponent(activeUnit.id) + "/" + encodeURIComponent(topic.id) + ".json";
+    const response = await fetch(url);
+    if(token !== subtopicLoadToken)return;
+    if(response.status === 404){
+      activeBank = {sets:[],pyq_sets:[]};
+    }else{
+      if(!response.ok)throw new Error("The question bank could not be loaded.");
+      const bank = await response.json();
+      if(bank.unit_id !== activeUnit.id || bank.subtopic_id !== topic.id)throw new Error("This question bank is mapped to a different unit or subtopic.");
+      if(!Array.isArray(bank.sets) || !Array.isArray(bank.pyq_sets))throw new Error("The question bank is missing its practice or PYQ collection.");
+      activeBank = bank;
+    }
+    if(token !== subtopicLoadToken)return;
+    renderSets(activeBank.sets,"practiceSetList","practice");
+    renderSets(activeBank.pyq_sets,"pyqSetList","pyq");
+    $("practiceSetCount").textContent = activeBank.sets.length + (activeBank.sets.length === 1 ? " set" : " sets");
+    $("pyqSetCount").textContent = activeBank.pyq_sets.length + (activeBank.pyq_sets.length === 1 ? " set" : " sets");
+  }catch(error){
+    if(token !== subtopicLoadToken)return;
+    activeBank = null;
+    $("subtopicError").textContent = error.message + " Please retry by reopening this subtopic.";
+    $("subtopicError").classList.remove("hidden");
+    showEmpty($("practiceSetList"),"Practice sets are temporarily unavailable.","The question bank could not be read.");
+    showEmpty($("pyqSetList"),"PYQ sets are temporarily unavailable.","The question bank could not be read.");
+  }
+  updateSubtopicStats();
+  $("reviewIncorrect").disabled = !(progressFor(activeSubtopic.id).wrong || []).length;
+  $("viewAttemptHistory").disabled = !(progressFor(activeSubtopic.id).attempts || []).length;
+}
+function formatDuration(seconds){
+  return Math.floor(seconds / 60).toString().padStart(2,"0") + ":" + String(seconds % 60).padStart(2,"0");
+}
+function startSession(set,type){
+  if(!validateSet(set))return;
+  stopTimer();
+  activeSet = set;
+  activeQuestions = set.questions.slice();
+  sessionMode = type;
+  selectedAnswers = {};
+  reviewMarks = new Set();
+  currentQuestion = 0;
+  testSubmitted = false;
+  secondsRemaining = set.duration_minutes ? set.duration_minutes * 60 : 0;
+  $("testTitle").textContent = set.title;
+  $("testSubtitle").textContent = activeSubtopic.name + " · " + (type === "pyq" ? "Previous-Year Questions" : "Subtopic practice") + " · " + activeQuestions.length + " questions";
+  $("testModeLabel").textContent = type === "pyq" ? "PREVIOUS-YEAR QUESTION SESSION" : "PRACTICE SESSION";
+  if(secondsRemaining > 0){
+    $("timerLabel").classList.remove("hidden");
+    $("timerLabel").textContent = formatDuration(secondsRemaining);
+    timerId = setInterval(function(){
+      secondsRemaining = Math.max(0,secondsRemaining - 1);
+      $("timerLabel").textContent = formatDuration(secondsRemaining);
+      if(secondsRemaining === 0){stopTimer();submitSession(true)}
+    },1000);
+  }else{
+    $("timerLabel").classList.add("hidden");
+  }
+  renderQuestion();
+  subtopicBreadcrumb(set.title);
+  showScreen("testView");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function renderQuestion(){
+  const question = activeQuestions[currentQuestion];
+  if(!question)return;
+  $("questionPosition").textContent = "Question " + (currentQuestion + 1);
+  $("questionCountLabel").textContent = "Question " + (currentQuestion + 1) + " of " + activeQuestions.length;
+  $("questionStatus").textContent = selectedAnswers[currentQuestion] === undefined ? "Not answered" : "Answered";
+  $("questionTypeLabel").textContent = sessionMode === "pyq" ? "PYQ" : "Practice";
+  $("questionText").textContent = question.question;
+  const optionHost = $("optionList");
+  optionHost.innerHTML = "";
+  question.options.forEach(function(option,index){
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "option" + (selectedAnswers[currentQuestion] === index ? " selected" : "");
+    if(activeSet.instant_feedback === true && selectedAnswers[currentQuestion] !== undefined){
+      if(index === question.answer)button.classList.add("correct");
+      else if(index === selectedAnswers[currentQuestion])button.classList.add("incorrect");
+    }
+    const letter = document.createElement("span");
+    letter.className = "option-letter";
+    letter.textContent = String.fromCharCode(65 + index);
+    const label = document.createElement("span");
+    label.textContent = option;
+    button.append(letter,label);
+    button.setAttribute("aria-pressed",selectedAnswers[currentQuestion] === index ? "true" : "false");
+    button.addEventListener("click",function(){
+      selectedAnswers[currentQuestion] = index;
+      renderQuestion();
+    });
+    optionHost.append(button);
+  });
+  const feedback = $("instantFeedback");
+  feedback.classList.remove("show");
+  feedback.textContent = "";
+  if(activeSet.instant_feedback === true && selectedAnswers[currentQuestion] !== undefined){
+    feedback.textContent = (selectedAnswers[currentQuestion] === question.answer ? "Correct. " : "Not quite. ") +
+      (question.explanation || "The correct option is " + String.fromCharCode(65 + question.answer) + ".");
+    feedback.classList.add("show");
+  }
+  $("previousQuestion").disabled = currentQuestion === 0;
+  $("saveNext").textContent = currentQuestion === activeQuestions.length - 1 ? "Review & submit" : "Save & Next";
+  $("toggleReview").textContent = reviewMarks.has(currentQuestion) ? "Remove review mark" : "Mark for review";
+  renderQuestionPalette();
+}
+function renderQuestionPalette(){
+  const host = $("questionPalette");
+  host.innerHTML = "";
+  let answered = 0;
+  activeQuestions.forEach(function(question,index){
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "palette-btn";
+    if(selectedAnswers[index] !== undefined){button.classList.add("answered");answered++}
+    if(reviewMarks.has(index))button.classList.add(selectedAnswers[index] !== undefined ? "answered-review" : "review");
+    if(index === currentQuestion)button.classList.add("current");
+    button.textContent = index + 1;
+    button.setAttribute("aria-label","Go to question " + (index + 1) + (selectedAnswers[index] !== undefined ? ", answered" : ", not answered") + (reviewMarks.has(index) ? ", marked for review" : ""));
+    button.addEventListener("click",function(){currentQuestion = index;renderQuestion()});
+    host.append(button);
+  });
+  $("answeredCount").textContent = answered + " / " + activeQuestions.length;
+  $("answeredStat").textContent = answered;
+  $("remainingStat").textContent = activeQuestions.length - answered;
+}
+function moveToNextQuestion(){
+  if(currentQuestion < activeQuestions.length - 1){
+    currentQuestion++;
+    renderQuestion();
+    window.scrollTo({top:0,behavior:"smooth"});
+  }else{
+    const unanswered = activeQuestions.length - Object.keys(selectedAnswers).length;
+    if(confirm("You have reached the final question. Submit this session now? " + unanswered + " question(s) are unanswered."))submitSession(false);
+  }
+}
+$("clearResponse").addEventListener("click",function(){
+  delete selectedAnswers[currentQuestion];
+  renderQuestion();
+});
+$("toggleReview").addEventListener("click",function(){
+  if(reviewMarks.has(currentQuestion))reviewMarks.delete(currentQuestion);
+  else reviewMarks.add(currentQuestion);
+  renderQuestionPalette();
+  $("toggleReview").textContent = reviewMarks.has(currentQuestion) ? "Remove review mark" : "Mark for review";
+});
+$("previousQuestion").addEventListener("click",function(){
+  if(currentQuestion > 0){currentQuestion--;renderQuestion();window.scrollTo({top:0,behavior:"smooth"})}
+});
+$("saveNext").addEventListener("click",moveToNextQuestion);
+function exitCurrentSession(){
+  if(testSubmitted){openSubtopic(activeChapter,activeSubtopic);return}
+  if(!confirm("Exit this session? Your current responses will not be saved as an attempt."))return;
+  stopTimer();
+  clearTimerDisplay();
+  openSubtopic(activeChapter,activeSubtopic);
+}
+$("exitTest").addEventListener("click",exitCurrentSession);
+$("submitTest").addEventListener("click",function(){
+  const unanswered = activeQuestions.length - Object.keys(selectedAnswers).length;
+  if(confirm("Submit this session? " + unanswered + " question(s) are unanswered."))submitSession(false);
+});
+function saveAttempt(attempt){
+  const progress = readProgress();
+  if(!progress[activeSubtopic.id])progress[activeSubtopic.id] = {attempts:[],wrong:[]};
+  progress[activeSubtopic.id].attempts = progress[activeSubtopic.id].attempts || [];
+  progress[activeSubtopic.id].wrong = progress[activeSubtopic.id].wrong || [];
+  progress[activeSubtopic.id].attempts.push(attempt);
+  progress[activeSubtopic.id].wrong = Array.from(new Set(progress[activeSubtopic.id].wrong.concat(attempt.wrongIds)));
+  if(!writeProgress(progress)){
+    $("subtopicError").textContent = "This attempt was scored, but browser storage is full. Clear some browser storage to save new progress.";
+    $("subtopicError").classList.remove("hidden");
+  }
+}
+function submitSession(timedOut){
+  if(testSubmitted)return;
+  testSubmitted = true;
+  stopTimer();
+  const correct = activeQuestions.reduce(function(total,question,index){
+    return total + (selectedAnswers[index] === question.answer ? 1 : 0);
+  },0);
+  const wrongIds = activeQuestions.filter(function(question,index){
+    return selectedAnswers[index] !== undefined && selectedAnswers[index] !== question.answer;
+  }).map(function(question){return question.id});
+  const answered = Object.keys(selectedAnswers).length;
+  const attempt = {
+    date:new Date().toISOString(),
+    total:activeQuestions.length,
+    answered:answered,
+    correct:correct,
+    percent:Math.round(correct / activeQuestions.length * 100),
+    wrongIds:wrongIds,
+    answers:Object.assign({},selectedAnswers),
+    reviewMarks:Array.from(reviewMarks),
+    set:activeSet.title || "Practice set",
+    mode:sessionMode,
+    timedOut:!!timedOut,
+    questionSnapshots:activeQuestions.map(function(question){return {
+      id:question.id,question:question.question,options:question.options.slice(),answer:question.answer,
+      explanation:question.explanation || "",source:question.source || "",year:question.year || ""
+    }})
+  };
+  saveAttempt(attempt);
+  latestAttempt = attempt;
+  resultReturnScreen = "subtopicView";
+  renderResult(attempt,false);
+}
+function renderResult(attempt,historical){
+  const title = attempt.set || "Practice set";
+  $("resultTitle").textContent = attempt.timedOut ? "Time completed" : historical ? "Attempt details" : "Session completed";
+  $("resultSubtitle").textContent = title + " · " + (attempt.mode === "pyq" ? "Previous-Year Questions" : "Practice") +
+    " · " + new Date(attempt.date).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"});
+  const stats = [
+    ["Score",attempt.correct + " / " + attempt.total],
+    ["Accuracy",attempt.percent + "%"],
+    ["Correct",attempt.correct],
+    ["Incorrect",attempt.wrongIds.length],
+    ["Unanswered",attempt.total - attempt.answered]
+  ];
+  $("resultStats").innerHTML = "";
+  stats.forEach(function(item){
+    const card = document.createElement("div");
+    card.className = "result-stat";
+    const strong = document.createElement("strong");
+    strong.textContent = item[1];
+    const label = document.createElement("span");
+    label.textContent = item[0];
+    card.append(strong,label);
+    $("resultStats").append(card);
+  });
+  const list = $("resultReview");
+  list.innerHTML = "";
+  (attempt.questionSnapshots || []).forEach(function(question,index){
+    const selected = attempt.answers[index];
+    const isCorrect = selected === question.answer;
+    const item = document.createElement("article");
+    item.className = "result-question";
+    const heading = document.createElement("h4");
+    heading.textContent = "Q" + (index + 1) + ". " + question.question;
+    const yourAnswer = document.createElement("p");
+    yourAnswer.className = "answer-line " + (isCorrect ? "correct" : "incorrect");
+    yourAnswer.textContent = "Your response: " + (selected === undefined ? "Not answered" : String.fromCharCode(65 + selected) + ". " + question.options[selected]);
+    const correctAnswer = document.createElement("p");
+    correctAnswer.className = "answer-line correct";
+    correctAnswer.textContent = "Correct answer: " + String.fromCharCode(65 + question.answer) + ". " + question.options[question.answer];
+    item.append(heading,yourAnswer,correctAnswer);
+    if(question.explanation){
+      const explanation = document.createElement("div");
+      explanation.className = "answer-explanation";
+      explanation.textContent = question.explanation;
+      item.append(explanation);
+    }
+    list.append(item);
+  });
+  $("retryTest").classList.toggle("hidden",historical);
+  $("returnHistory").classList.toggle("hidden",!historical);
+  resultReturnScreen = historical ? "historyView" : "subtopicView";
+  subtopicBreadcrumb("Results");
+  showScreen("resultView");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+$("retryTest").addEventListener("click",function(){if(activeSet)startSession(activeSet,sessionMode)});
+$("returnHistory").addEventListener("click",showHistory);
+$("backToSubtopic").addEventListener("click",function(){openSubtopic(activeChapter,activeSubtopic)});
+function showWrongReview(){
+  const progress = progressFor(activeSubtopic.id);
+  const attempts = (progress.attempts || []).slice().reverse();
+  const seen = new Set();
+  const records = [];
+  attempts.forEach(function(attempt){
+    (attempt.questionSnapshots || []).forEach(function(question,index){
+      if((attempt.wrongIds || []).includes(question.id) && !seen.has(question.id)){
+        seen.add(question.id);
+        records.push({question:question,selected:attempt.answers[index],date:attempt.date});
+      }
+    });
+  });
+  const host = $("wrongList");
+  host.innerHTML = "";
+  if(!records.length){
+    showEmpty(host,"No incorrect responses available.","Incorrect questions from saved attempts will appear here with their correct answers and explanations.");
+  }else{
+    records.forEach(function(record,index){
+      const card = document.createElement("article");
+      card.className = "wrong-card";
+      const heading = document.createElement("h3");
+      heading.textContent = (index + 1) + ". " + record.question.question;
+      const your = document.createElement("p");
+      your.className = "answer-line incorrect";
+      your.textContent = "Your response: " + (record.selected === undefined ? "Not answered" : String.fromCharCode(65 + record.selected) + ". " + record.question.options[record.selected]);
+      const correct = document.createElement("p");
+      correct.className = "answer-line correct";
+      correct.textContent = "Correct answer: " + String.fromCharCode(65 + record.question.answer) + ". " + record.question.options[record.question.answer];
+      card.append(heading,your,correct);
+      if(record.question.explanation){
+        const explanation = document.createElement("div");
+        explanation.className = "answer-explanation";
+        explanation.textContent = record.question.explanation;
+        card.append(explanation);
+      }
+      host.append(card);
+    });
+  }
+  $("reviewSubtitle").textContent = activeSubtopic.name + " · " + records.length + " unique incorrect question(s) from saved attempts.";
+  subtopicBreadcrumb("Incorrect response review");
+  showScreen("reviewView");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+$("reviewIncorrect").addEventListener("click",showWrongReview);
+function showHistory(){
+  const attempts = (progressFor(activeSubtopic.id).attempts || []).slice().reverse();
+  const host = $("historyList");
+  host.innerHTML = "";
+  if(!attempts.length){
+    showEmpty(host,"No attempts recorded yet.","Complete a practice or PYQ set to build your attempt history.");
+  }else{
+    attempts.forEach(function(attempt,index){
+      const item = document.createElement("article");
+      item.className = "history-item";
+      const meta = document.createElement("div");
+      meta.className = "history-meta";
+      const heading = document.createElement("strong");
+      heading.textContent = attempt.set + " · " + attempt.correct + "/" + attempt.total + " (" + attempt.percent + "%)";
+      const detail = document.createElement("span");
+      detail.textContent = new Date(attempt.date).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}) +
+        " · " + (attempt.mode === "pyq" ? "PYQ" : "Practice") + " · " + (attempt.total - attempt.answered) + " unanswered";
+      meta.append(heading,detail);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "btn";
+      button.textContent = "View review";
+      button.disabled = !(attempt.questionSnapshots || []).length;
+      button.addEventListener("click",function(){renderResult(attempt,true)});
+      item.append(meta,button);
+      host.append(item);
+    });
+  }
+  $("historySubtitle").textContent = activeSubtopic.name + " · " + attempts.length + " saved attempt(s).";
+  subtopicBreadcrumb("Attempt history");
+  showScreen("historyView");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+$("viewAttemptHistory").addEventListener("click",showHistory);
+loadRegistry();
+</script>
+</body>
+</html>
