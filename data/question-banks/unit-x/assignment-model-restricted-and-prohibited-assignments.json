@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "assignment-model",
+  "subtopic_id": "assignment-model-restricted-and-prohibited-assignments",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "am-restrictedandpro-001",
+          "question": "A prohibited pairing in a minimisation assignment matrix is often represented by:",
+          "options": [
+            "A sufficiently large M cost",
+            "Zero cost",
+            "The row minimum",
+            "The column average"
+          ],
+          "answer": 0,
+          "explanation": "A large penalty discourages a forbidden pairing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "am-restrictedandpro-002",
+          "question": "A fixed agent-job assignment can be handled by:",
+          "options": [
+            "Fixing the pairing and removing its row and column from the residual problem",
+            "Doubling its cost",
+            "Ignoring the fixed pairing",
+            "Adding a dummy row for each agent"
+          ],
+          "answer": 0,
+          "explanation": "Once fixed, that agent and job are removed from the remaining assignment choices.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "am-restrictedandpro-003",
+          "question": "After solving with M penalties, what must be checked?",
+          "options": [
+            "No prohibited pairing was selected",
+            "Every M cell was selected",
+            "All row costs are equal",
+            "The objective is zero"
+          ],
+          "answer": 0,
+          "explanation": "The final assignment must comply with all original restrictions.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
