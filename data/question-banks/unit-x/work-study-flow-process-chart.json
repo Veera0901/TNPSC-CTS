@@ -1,0 +1,405 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "work-study",
+  "subtopic_id": "work-study-flow-process-chart",
+  "sets": [
+    {
+      "title": "Practice Set 1 — Flow Process Chart",
+      "duration_minutes": 30,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "ws-fpc-001",
+          "question": "Which five standard event types are recorded in a flow process chart?",
+          "options": [
+            "Operation, rating, allowance, timing and sampling",
+            "Planning, costing, dispatching, selling and storage",
+            "Assembly, disassembly, repair, rejection and packing",
+            "Operation, inspection, transport, delay and storage"
+          ],
+          "answer": 3,
+          "explanation": "The flow process chart records operation, inspection, transport, delay and storage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-002",
+          "question": "Which symbol represents transport in a flow process chart?",
+          "options": [
+            "Circle",
+            "Arrow",
+            "Square",
+            "Inverted triangle"
+          ],
+          "answer": 1,
+          "explanation": "An arrow denotes movement from one place to another.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-003",
+          "question": "Which symbol represents delay?",
+          "options": [
+            "D-shaped symbol",
+            "Circle",
+            "Square",
+            "Arrow"
+          ],
+          "answer": 0,
+          "explanation": "The delay symbol indicates a temporary stop or waiting period.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-004",
+          "question": "Which symbol represents storage?",
+          "options": [
+            "Circle",
+            "Square",
+            "Inverted triangle",
+            "Arrow"
+          ],
+          "answer": 2,
+          "explanation": "The inverted triangle represents controlled storage or retention.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-005",
+          "question": "Which chart follows the activities of a material through a process?",
+          "options": [
+            "Material-type flow process chart",
+            "Worker-type flow process chart",
+            "Equipment-type flow process chart",
+            "Two-handed process chart"
+          ],
+          "answer": 0,
+          "explanation": "The material-type chart follows the material or product through the process.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-006",
+          "question": "Which chart records the activities performed by a worker?",
+          "options": [
+            "Material-type flow process chart",
+            "Equipment-type flow process chart",
+            "Worker-type flow process chart",
+            "Operation process chart only"
+          ],
+          "answer": 2,
+          "explanation": "The worker-type chart follows the activities of the person doing the work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-007",
+          "question": "Which chart records how a machine or equipment is used?",
+          "options": [
+            "Worker-type flow process chart",
+            "Material-type flow process chart",
+            "String diagram",
+            "Equipment-type flow process chart"
+          ],
+          "answer": 3,
+          "explanation": "The equipment-type chart follows the events and use of the selected equipment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-008",
+          "question": "A component is carried from a lathe to a drilling machine. Which event is this?",
+          "options": [
+            "Operation",
+            "Transport",
+            "Inspection",
+            "Storage"
+          ],
+          "answer": 1,
+          "explanation": "Movement between locations is transport, represented by an arrow.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-009",
+          "question": "A part remains in a marked buffer area until the next production order is released. Which event is this?",
+          "options": [
+            "Operation",
+            "Storage",
+            "Inspection",
+            "Transport"
+          ],
+          "answer": 1,
+          "explanation": "A controlled buffer or store is represented by the storage symbol.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-010",
+          "question": "A worker waits because the next machine is still occupied. Which event is this?",
+          "options": [
+            "Operation",
+            "Inspection",
+            "Storage",
+            "Delay"
+          ],
+          "answer": 3,
+          "explanation": "Waiting for a resource or the next activity is a delay.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-011",
+          "question": "A material-type flow process chart should primarily follow:",
+          "options": [
+            "The supervisor's daily activities",
+            "The maintenance department's records",
+            "The material or product through the sequence",
+            "The machine operator's wage payments"
+          ],
+          "answer": 2,
+          "explanation": "The chart perspective is defined by the subject being followed: here, the material.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-012",
+          "question": "Which event is represented by a circle in a flow process chart?",
+          "options": [
+            "Operation",
+            "Inspection",
+            "Transport",
+            "Delay"
+          ],
+          "answer": 0,
+          "explanation": "The circle is the standard operation symbol.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-013",
+          "question": "Which event is represented by a square?",
+          "options": [
+            "Operation",
+            "Transport",
+            "Inspection",
+            "Storage"
+          ],
+          "answer": 2,
+          "explanation": "The square is the standard inspection symbol.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-014",
+          "question": "Which event is represented by an inverted triangle?",
+          "options": [
+            "Storage",
+            "Transport",
+            "Delay",
+            "Inspection"
+          ],
+          "answer": 0,
+          "explanation": "The inverted triangle is used for storage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-015",
+          "question": "What additional information is commonly recorded in a detailed flow process chart?",
+          "options": [
+            "Worker's home address",
+            "Distance and time associated with activities where relevant",
+            "Product selling price only",
+            "Annual tax rate"
+          ],
+          "answer": 1,
+          "explanation": "Time and distance columns can quantify movement and delay and compare methods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-016",
+          "question": "Why is a flow process chart more detailed than an operation process chart?",
+          "options": [
+            "It records only major operations",
+            "It excludes inspection",
+            "It records only work performed by machines",
+            "It includes transport, delay and storage as well as operations and inspections"
+          ],
+          "answer": 3,
+          "explanation": "The flow chart records all five event types, while an outline chart concentrates on operations and inspections.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-017",
+          "question": "A worker checks a shaft with a micrometer. Which symbol should be used?",
+          "options": [
+            "Square",
+            "Circle",
+            "Arrow",
+            "Inverted triangle"
+          ],
+          "answer": 0,
+          "explanation": "Checking a dimension is an inspection and uses a square.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-018",
+          "question": "A machine cuts a keyway in a shaft. Which symbol should be used?",
+          "options": [
+            "Square",
+            "Arrow",
+            "Circle",
+            "D-shaped delay"
+          ],
+          "answer": 2,
+          "explanation": "Cutting changes the workpiece and is an operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-019",
+          "question": "A trolley moves a batch from the store to assembly. Which event should be recorded?",
+          "options": [
+            "Storage",
+            "Transport",
+            "Inspection",
+            "Delay"
+          ],
+          "answer": 1,
+          "explanation": "Movement of material from one location to another is transport.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-020",
+          "question": "A batch is kept in a locked store awaiting a production order. Which event should be recorded?",
+          "options": [
+            "Delay",
+            "Operation",
+            "Inspection",
+            "Storage"
+          ],
+          "answer": 3,
+          "explanation": "Controlled retention in a store is storage, rather than temporary waiting at a workstation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-021",
+          "question": "A part waits beside a machine because the operator is completing another job. Which event is this?",
+          "options": [
+            "Storage",
+            "Operation",
+            "Inspection",
+            "Delay"
+          ],
+          "answer": 3,
+          "explanation": "Temporary waiting in the process is classified as delay.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-022",
+          "question": "Which type of flow process chart is suitable to study a machine's utilisation and idle events?",
+          "options": [
+            "Material-type",
+            "Worker-type",
+            "Equipment-type",
+            "Operation process"
+          ],
+          "answer": 2,
+          "explanation": "An equipment-type chart tracks events experienced by the machine or equipment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-023",
+          "question": "Why might a worker-type chart and a material-type chart be prepared for the same process?",
+          "options": [
+            "They provide different perspectives on the worker's activities and the material's route",
+            "They must contain identical events in the same columns",
+            "One replaces all need for direct observation",
+            "They are required only to calculate wages"
+          ],
+          "answer": 0,
+          "explanation": "Different chart perspectives can reveal losses not obvious from a single viewpoint.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-024",
+          "question": "Which activity is not a standard flow process chart event category?",
+          "options": [
+            "Operation",
+            "Performance rating",
+            "Inspection",
+            "Transport"
+          ],
+          "answer": 1,
+          "explanation": "Performance rating is part of work measurement, not one of the five chart events.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-025",
+          "question": "What is the main purpose of summarising the number of events in a flow process chart?",
+          "options": [
+            "To determine the worker's age",
+            "To calculate product demand",
+            "To compare the original and improved methods quantitatively",
+            "To identify the machine's purchase date"
+          ],
+          "answer": 2,
+          "explanation": "An event summary shows whether an improved method reduces unnecessary operations, inspections, movement, delays or storage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-026",
+          "question": "A revised method reduces transport events from eight to three. What does this suggest?",
+          "options": [
+            "The number of inspections must have increased",
+            "The method may have reduced unnecessary movement",
+            "The standard time is automatically zero",
+            "The product quality has necessarily decreased"
+          ],
+          "answer": 1,
+          "explanation": "Fewer transport events can indicate less movement, though distance, time and safety should also be checked.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-027",
+          "question": "Why should a flow process chart identify the subject being followed?",
+          "options": [
+            "To avoid recording any event symbols",
+            "To ensure only operation symbols are used",
+            "To eliminate the need for a process boundary",
+            "To distinguish worker, material and equipment perspectives"
+          ],
+          "answer": 3,
+          "explanation": "The subject type determines which activities are recorded and how the chart is interpreted.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-028",
+          "question": "Which record best helps identify repeated handling of the same component?",
+          "options": [
+            "Material-type flow process chart",
+            "Payroll sheet",
+            "Organisation chart",
+            "Machine maintenance ledger"
+          ],
+          "answer": 0,
+          "explanation": "Following the material through its route makes repeated handling and movement visible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-029",
+          "question": "An analyst wants to understand the sequence of operations, inspections, movements and waiting for one operator. Which chart is most suitable?",
+          "options": [
+            "Material-type flow process chart",
+            "Worker-type flow process chart",
+            "Equipment-type flow process chart",
+            "Learning curve"
+          ],
+          "answer": 1,
+          "explanation": "A worker-type flow process chart records the sequence of activities experienced by the operator.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-fpc-030",
+          "question": "A flow process chart shows many long transport distances between adjacent operations. What should the analyst investigate?",
+          "options": [
+            "An increase in buffer storage",
+            "More paperwork at each station",
+            "Layout and sequence changes to reduce travel",
+            "A higher machine speed without layout review"
+          ],
+          "answer": 2,
+          "explanation": "Long travel distances suggest an opportunity to improve layout, route and sequence.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
