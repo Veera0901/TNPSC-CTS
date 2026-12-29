@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-unit-load-concept-and-palletisation",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-unitload-001",
+          "question": "A unit load is:",
+          "options": [
+            "A group of items arranged and secured for handling as one load",
+            "A single item that cannot be grouped",
+            "The maximum annual demand",
+            "A type of overhead crane"
+          ],
+          "answer": 0,
+          "explanation": "A unit load combines items into one handling unit.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-002",
+          "question": "The main advantage of unit-load handling is:",
+          "options": [
+            "More separate trips for each item",
+            "Higher unpacking frequency",
+            "Fewer individual handling operations",
+            "Elimination of all storage equipment"
+          ],
+          "answer": 2,
+          "explanation": "Grouping items reduces repeated handling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-003",
+          "question": "A pallet is primarily used to:",
+          "options": [
+            "Measure conveyor speed",
+            "Support a load for lifting, movement and storage",
+            "Control machine temperature",
+            "Determine production sequence"
+          ],
+          "answer": 1,
+          "explanation": "A pallet provides a stable base for handling and storage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-004",
+          "question": "Which factor is important when designing a unit load?",
+          "options": [
+            "Only the product's selling price",
+            "Only the colour of the wrapping",
+            "The operator's shift length",
+            "Load stability and compatibility with handling equipment"
+          ],
+          "answer": 3,
+          "explanation": "The load must remain stable and fit the equipment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-005",
+          "question": "Palletisation can improve:",
+          "options": [
+            "Material deterioration by design",
+            "The need for every item to be moved separately",
+            "Handling speed and compatibility across storage and transport",
+            "The number of manual lifts"
+          ],
+          "answer": 2,
+          "explanation": "Pallets enable mechanised movement of grouped goods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-006",
+          "question": "Which is a limitation of excessively large unit loads?",
+          "options": [
+            "They may exceed equipment capacity or reduce manoeuvrability",
+            "They always reduce storage density",
+            "They cannot be secured",
+            "They eliminate load stability concerns"
+          ],
+          "answer": 0,
+          "explanation": "Oversized loads can exceed rated capacity or obstruct aisles.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-007",
+          "question": "A two-way pallet permits fork entry from:",
+          "options": [
+            "All four sides",
+            "One side only",
+            "No side",
+            "Two opposite sides"
+          ],
+          "answer": 3,
+          "explanation": "Two-way pallets have fork openings on two opposing sides.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-008",
+          "question": "A four-way pallet provides:",
+          "options": [
+            "Fork access from one side only",
+            "Fork access from all four sides",
+            "No fork access",
+            "Only overhead lifting access"
+          ],
+          "answer": 1,
+          "explanation": "Four-way entry improves approach flexibility.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-009",
+          "question": "Which material is commonly used to make pallets?",
+          "options": [
+            "Wood, plastic or metal",
+            "Only glass",
+            "Only paper",
+            "Only rubber"
+          ],
+          "answer": 0,
+          "explanation": "Pallets are commonly made from wood, plastic or metal.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-010",
+          "question": "Which method helps secure goods on a pallet?",
+          "options": [
+            "Leaving the load loose",
+            "Stacking heavy items on an unsupported edge",
+            "Stretch wrapping or strapping",
+            "Removing corner support"
+          ],
+          "answer": 2,
+          "explanation": "Wrapping and strapping restrain goods during movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-011",
+          "question": "The load centre of gravity should ideally be:",
+          "options": [
+            "High and outside the pallet edge",
+            "Low and appropriately centred within the support footprint",
+            "Unrelated to the pallet base",
+            "Shifted to one corner"
+          ],
+          "answer": 1,
+          "explanation": "A low, centred centre of gravity improves stability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-012",
+          "question": "Which issue can arise from poor pallet condition?",
+          "options": [
+            "Automatic increase in pallet life",
+            "Lower risk during lifting",
+            "Improved load distribution",
+            "Load collapse, product damage or handling accidents"
+          ],
+          "answer": 3,
+          "explanation": "Damaged pallets may fail under load.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-013",
+          "question": "A pallet load must be compatible with:",
+          "options": [
+            "Only the supplier's logo",
+            "Pallet dimensions, rated capacity, fork spacing and storage clearances",
+            "Only annual inventory value",
+            "Only product colour"
+          ],
+          "answer": 1,
+          "explanation": "Physical and capacity compatibility is essential.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-014",
+          "question": "Which is a likely benefit of standard pallet dimensions?",
+          "options": [
+            "Interoperability between handling, storage and transport systems",
+            "Need for more customised forks",
+            "Reduced compatibility",
+            "More manual repacking"
+          ],
+          "answer": 0,
+          "explanation": "Standard dimensions support common interfaces.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-015",
+          "question": "Which statement about unit loads is correct?",
+          "options": [
+            "A unit load can exceed rated capacity if travel is slow",
+            "Unit loads eliminate the need for securing",
+            "The unit load should be stable and within equipment capacity",
+            "Unit loads are always the same size"
+          ],
+          "answer": 2,
+          "explanation": "Safe unit-load design considers stability and rated capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-016",
+          "question": "A pallet carries 800 kg of goods and the pallet itself weighs 25 kg. Total lifted mass is:",
+          "options": [
+            "775 kg",
+            "800 kg",
+            "850 kg",
+            "825 kg"
+          ],
+          "answer": 3,
+          "explanation": "Total lifted mass includes goods plus pallet: 800+25=825 kg.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-017",
+          "question": "Why should pallet mass be included in lifting calculations?",
+          "options": [
+            "The handling equipment supports the pallet and goods together",
+            "Pallet mass is never lifted",
+            "Only product value matters",
+            "Pallet mass reduces the load on forks"
+          ],
+          "answer": 0,
+          "explanation": "The equipment carries the pallet, packaging and contents.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-018",
+          "question": "Which loading arrangement is generally preferable?",
+          "options": [
+            "Heavy items at one unsupported edge",
+            "Heavy items low with weight distributed evenly",
+            "All mass concentrated at one corner",
+            "Unsecured layers with gaps"
+          ],
+          "answer": 1,
+          "explanation": "Low, evenly distributed loading improves stability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-019",
+          "question": "What is overhang in pallet loading?",
+          "options": [
+            "Goods fully contained within the footprint",
+            "A pallet with four-way entry",
+            "The pallet's tare mass",
+            "Goods extending beyond the pallet footprint"
+          ],
+          "answer": 3,
+          "explanation": "Overhang occurs when goods project beyond pallet edges.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-020",
+          "question": "Which is a risk of excessive pallet overhang?",
+          "options": [
+            "Automatic increase in rated capacity",
+            "Improved rack clearance",
+            "Damage to goods and reduced load stability",
+            "Reduced chance of snagging"
+          ],
+          "answer": 2,
+          "explanation": "Overhang exposes goods to impact and can compromise stability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-021",
+          "question": "Which pallet feature is important for rack storage?",
+          "options": [
+            "Colour matching the floor",
+            "Structural strength compatible with rack-beam support",
+            "Low price regardless of capacity",
+            "No bottom support"
+          ],
+          "answer": 1,
+          "explanation": "Rack pallets must safely span beam spacing and carry the load.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-022",
+          "question": "A unit load is 1.2 m long and 1.0 m wide. Its footprint area is:",
+          "options": [
+            "1.2 m²",
+            "0.8 m²",
+            "1.0 m²",
+            "2.2 m²"
+          ],
+          "answer": 0,
+          "explanation": "Area=1.2×1.0=1.2 m².",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-023",
+          "question": "Which practice helps prevent unit-load damage during forklift handling?",
+          "options": [
+            "Lift with fork tips only",
+            "Travel with the load raised high",
+            "Insert forks fully and keep the load stable",
+            "Turn sharply with an unsecured load"
+          ],
+          "answer": 2,
+          "explanation": "Full fork engagement and stable positioning reduce slipping and impact.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-024",
+          "question": "Which load may need special support before palletisation?",
+          "options": [
+            "Uniform cartons with stable bases",
+            "Wrapped bags with stable bases",
+            "Standard boxes with even weight",
+            "Long flexible sections that can sag or roll"
+          ],
+          "answer": 3,
+          "explanation": "Long flexible or rolling items may need cradles or racks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-025",
+          "question": "Which factor can limit pallet stacking height?",
+          "options": [
+            "Only pallet colour",
+            "Only supplier count",
+            "Load strength, stability, headroom and fire-safety requirements",
+            "Only annual purchase budget"
+          ],
+          "answer": 2,
+          "explanation": "Stack height is constrained by structural and building safety.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-026",
+          "question": "A pallet collar is used to:",
+          "options": [
+            "Increase forklift engine power",
+            "Create a retaining wall around a pallet load",
+            "Measure pallet moisture",
+            "Replace all load restraints"
+          ],
+          "answer": 1,
+          "explanation": "Collars contain items and form a reusable box-like load.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-027",
+          "question": "A slip sheet may be selected to:",
+          "options": [
+            "Reduce tare weight where compatible push-pull equipment is available",
+            "Provide rigid fork entry for any forklift",
+            "Increase pallet mass",
+            "Avoid all special attachments"
+          ],
+          "answer": 0,
+          "explanation": "Slip sheets reduce tare and cube but require compatible attachments.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-028",
+          "question": "The principal purpose of unit-load standardisation is to:",
+          "options": [
+            "Make every product identical",
+            "Increase load instability",
+            "Prevent mechanised handling",
+            "Improve compatibility and reduce handling variation"
+          ],
+          "answer": 3,
+          "explanation": "Standardised dimensions simplify equipment, storage and transport.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-029",
+          "question": "Which check should be made before lifting a palletised load?",
+          "options": [
+            "Check only pallet colour",
+            "Confirm load security, pallet condition, mass and equipment capacity",
+            "Assume wrapping guarantees safety",
+            "Ignore centre of gravity"
+          ],
+          "answer": 1,
+          "explanation": "Pre-lift checks confirm load and equipment suitability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-unitload-030",
+          "question": "A 600 kg payload is placed on a 30 kg pallet. If equipment capacity is 650 kg, the remaining rated capacity is:",
+          "options": [
+            "10 kg",
+            "30 kg",
+            "20 kg",
+            "50 kg"
+          ],
+          "answer": 2,
+          "explanation": "Total lifted mass is 630 kg; remaining capacity is 650−630=20 kg.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
