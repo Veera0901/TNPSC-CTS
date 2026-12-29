@@ -1,0 +1,405 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "work-study",
+  "subtopic_id": "work-study-two-handed-process-chart",
+  "sets": [
+    {
+      "title": "Practice Set 1 — Two-Handed Process Chart",
+      "duration_minutes": 30,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "ws-twohand-001",
+          "question": "What does a two-handed process chart record?",
+          "options": [
+            "The travel path of material between departments",
+            "Only the machine's running time",
+            "The activities of a complete production team",
+            "The activities of an operator's left and right hands in relation to each other"
+          ],
+          "answer": 3,
+          "explanation": "The chart records the two hands or limbs in relation to one another, often against a time scale.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-002",
+          "question": "For which work is a two-handed process chart particularly useful?",
+          "options": [
+            "Long-distance transport between factories",
+            "Repetitive work at a fixed workplace, such as bench assembly",
+            "Random office attendance monitoring",
+            "Annual machine maintenance planning"
+          ],
+          "answer": 1,
+          "explanation": "It is normally used for repetitive operations where one complete cycle can be recorded in detail.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-003",
+          "question": "In a two-handed chart, movement of a hand towards a tool is generally recorded as:",
+          "options": [
+            "Transport",
+            "Hold",
+            "Storage",
+            "Inspection only"
+          ],
+          "answer": 0,
+          "explanation": "Transport represents movement of a hand or limb to or from work, a tool or material.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-004",
+          "question": "In a two-handed chart, holding a component steady is represented by:",
+          "options": [
+            "Storage",
+            "Delay",
+            "Hold",
+            "Inspection"
+          ],
+          "answer": 2,
+          "explanation": "The storage symbol is redesignated as hold to show a hand holding an item.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-005",
+          "question": "In a two-handed chart, a hand waiting while the other hand works is recorded as:",
+          "options": [
+            "Delay",
+            "Operation",
+            "Transport",
+            "Storage"
+          ],
+          "answer": 0,
+          "explanation": "Delay records the period during which the particular hand is idle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-006",
+          "question": "Grasping, positioning, using or releasing a tool is generally classified as:",
+          "options": [
+            "Transport",
+            "Delay",
+            "Operation",
+            "Hold"
+          ],
+          "answer": 2,
+          "explanation": "These purposeful hand activities are recorded as operations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-007",
+          "question": "Why are the two hands recorded opposite each other on a common time scale?",
+          "options": [
+            "To compare their wages",
+            "To calculate material density",
+            "To show a component's factory route",
+            "To compare simultaneous activities and identify unbalanced or idle periods"
+          ],
+          "answer": 3,
+          "explanation": "Opposed entries on a common time scale reveal coordination, simultaneous movement and idle time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-008",
+          "question": "Which improvement is a likely objective of analysing a two-handed process chart?",
+          "options": [
+            "Increasing one hand's idle time",
+            "Reducing unnecessary hand movements and balancing the work of both hands",
+            "Adding more tool searches",
+            "Making each hand wait for the other"
+          ],
+          "answer": 1,
+          "explanation": "The chart helps simplify and coordinate hand activities and reduce avoidable movement and delay.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-009",
+          "question": "Which activity may be shown separately from actual assembly when useful?",
+          "options": [
+            "Moving a finished batch to a warehouse",
+            "Positioning a small screw in line with the driver",
+            "Dispatching a production order",
+            "Changing the factory layout"
+          ],
+          "answer": 1,
+          "explanation": "Detailed hand analysis may record positioning separately from the actual joining operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-010",
+          "question": "What does a two-handed chart record compared with a flow process chart?",
+          "options": [
+            "Fewer details and only main process stages",
+            "Only material storage events",
+            "Only machine breakdown time",
+            "More detailed elemental activities of each hand"
+          ],
+          "answer": 3,
+          "explanation": "A two-handed chart breaks a broad operation into detailed activities of both hands.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-011",
+          "question": "Which statement about the two-handed chart's hold symbol is correct?",
+          "options": [
+            "It represents material held in a central warehouse",
+            "It represents a machine breakdown",
+            "It represents a hand holding work, a tool or material",
+            "It represents a quality inspection only"
+          ],
+          "answer": 2,
+          "explanation": "For this chart, the inverted-triangle symbol is called hold rather than storage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-012",
+          "question": "An operator picks up a nut with the right hand while the left hand holds a bolt. How should the activities be recorded?",
+          "options": [
+            "Right hand: transport or grasp operation; left hand: hold",
+            "Both hands: storage",
+            "Both hands: delay",
+            "Right hand: inspection; left hand: transport only"
+          ],
+          "answer": 0,
+          "explanation": "The chart records each hand separately and uses transport, operation and hold according to the activity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-013",
+          "question": "Which condition makes a two-handed chart especially useful?",
+          "options": [
+            "A one-off process lasting months with no repeated sequence",
+            "A study of annual inventory value",
+            "A repetitive cycle with detailed hand movements",
+            "A study of customer demand"
+          ],
+          "answer": 2,
+          "explanation": "Repetitive cycles allow the detailed hand sequence to be recorded and improved.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-014",
+          "question": "If the left hand remains idle while the right hand performs a long operation, what should the analyst consider?",
+          "options": [
+            "Whether work can be rearranged so both hands perform useful compatible activities",
+            "Whether to extend the idle period",
+            "Whether to move the operator to another department",
+            "Whether to remove all tools from the bench"
+          ],
+          "answer": 0,
+          "explanation": "The chart reveals imbalance and prompts examination of how the work can be coordinated.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-015",
+          "question": "Which job is a suitable application of two-handed charting?",
+          "options": [
+            "Bulk transport by truck over a highway",
+            "Small-part assembly at a bench",
+            "Monthly financial closing",
+            "Warehouse stock valuation"
+          ],
+          "answer": 1,
+          "explanation": "Bench assembly often contains short, repetitive hand motions suited to detailed analysis.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-016",
+          "question": "A hand moves empty from the component bin to the fixture. Which event is this?",
+          "options": [
+            "Hold",
+            "Delay",
+            "Storage",
+            "Transport"
+          ],
+          "answer": 3,
+          "explanation": "The hand is moving to obtain a component, so the movement is transport.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-017",
+          "question": "A hand keeps a workpiece steady while the other hand tightens a fastener. Which event is this for the holding hand?",
+          "options": [
+            "Hold",
+            "Delay",
+            "Transport",
+            "Inspection"
+          ],
+          "answer": 0,
+          "explanation": "The hand is actively holding the workpiece; this is hold, not idle delay.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-018",
+          "question": "A hand remains idle because it has no useful activity during part of the cycle. Which event is this?",
+          "options": [
+            "Hold",
+            "Operation",
+            "Delay",
+            "Transport"
+          ],
+          "answer": 2,
+          "explanation": "An idle hand is recorded as delay even if the other hand is working.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-019",
+          "question": "Which charting feature helps reveal whether the two hands are working simultaneously?",
+          "options": [
+            "A single list without times",
+            "Parallel columns or lanes on a common time scale",
+            "A warehouse route map",
+            "A weekly production bar chart"
+          ],
+          "answer": 1,
+          "explanation": "Parallel recording makes simultaneous and non-simultaneous activities visible.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-020",
+          "question": "Why should unnecessary hand movements be eliminated where possible?",
+          "options": [
+            "They always improve quality",
+            "They are required for accurate timing",
+            "They increase basic work content",
+            "They consume time and effort without adding necessary value"
+          ],
+          "answer": 3,
+          "explanation": "Removing unnecessary movement can reduce work content and fatigue without affecting the task result.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-021",
+          "question": "Which is the most suitable first step before improving a repetitive bench operation?",
+          "options": [
+            "Change the tools without studying the job",
+            "Time the whole shift without recording activities",
+            "Remove the operator's work instructions",
+            "Observe and record both hands over a representative cycle"
+          ],
+          "answer": 3,
+          "explanation": "A factual chart of the existing hand activities is needed before critical examination.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-022",
+          "question": "Which statement distinguishes hold from delay?",
+          "options": [
+            "Hold and delay both mean transporting an item",
+            "Hold means a machine is stopped; delay means material is stored",
+            "Hold means the hand supports or retains an item; delay means the hand is idle",
+            "Hold is inspection and delay is operation"
+          ],
+          "answer": 2,
+          "explanation": "Hold is an active supporting state, whereas delay is hand inactivity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-023",
+          "question": "Which improvement best demonstrates use of a two-handed chart?",
+          "options": [
+            "Positioning components so each hand can reach the next item without crossing or searching",
+            "Adding separate tool searches for each hand",
+            "Making one hand hold an item throughout the cycle unnecessarily",
+            "Alternating long waiting periods between hands"
+          ],
+          "answer": 0,
+          "explanation": "Better component and tool placement can shorten movements and coordinate both hands.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-024",
+          "question": "Why is a two-handed chart not normally the best tool for recording a worker's path around a large factory?",
+          "options": [
+            "It cannot record any movement",
+            "It focuses on detailed hand or limb activities at a workplace",
+            "It records only material costs",
+            "It is designed only for random sampling"
+          ],
+          "answer": 1,
+          "explanation": "A flow diagram or string diagram is more appropriate for large-scale travel paths.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-025",
+          "question": "What is the main purpose of recording a complete cycle?",
+          "options": [
+            "To estimate annual production forecast",
+            "To calculate worker attendance percentage",
+            "To capture the recurring sequence of hand activities for analysis",
+            "To determine machine depreciation"
+          ],
+          "answer": 2,
+          "explanation": "A complete representative cycle shows the recurring pattern that can be critically examined.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-026",
+          "question": "If both hands wait during a machine's automatic cycle, what should be investigated?",
+          "options": [
+            "Whether the machine should be stopped permanently",
+            "Whether the operator can safely perform another compatible task during that time",
+            "Whether both hands should do unnecessary work",
+            "Whether the cycle should be extended"
+          ],
+          "answer": 1,
+          "explanation": "Idle time may be used for another task if the sequence, safety and machine requirements permit.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-027",
+          "question": "Which activity is commonly represented as an operation on a two-handed chart?",
+          "options": [
+            "Walking to another department",
+            "Waiting for a material delivery",
+            "Storing a batch in a warehouse",
+            "Releasing a tool after completing a fastening task"
+          ],
+          "answer": 3,
+          "explanation": "Release is one of the purposeful hand activities classified as operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-028",
+          "question": "What is the best way to compare original and improved methods using a two-handed chart?",
+          "options": [
+            "Compare hand movements, delays, holds and cycle sequence on the same basis",
+            "Compare only the title of each chart",
+            "Ignore changes in work quality",
+            "Compare the operators' personal characteristics"
+          ],
+          "answer": 0,
+          "explanation": "The chart allows original and improved hand sequences to be compared for movement, balance and idle time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-029",
+          "question": "Which should not be assumed when analysing a two-handed chart?",
+          "options": [
+            "That both hands should be examined",
+            "That every delay can be eliminated without considering method and safety",
+            "That repetitive cycles can be recorded",
+            "That hand activities can be compared over time"
+          ],
+          "answer": 1,
+          "explanation": "Some waiting may be unavoidable or necessary for safe, correct work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-twohand-030",
+          "question": "Which chart is most suitable for detailed analysis of both hands performing a screwdriver assembly?",
+          "options": [
+            "Material-type flow process chart",
+            "Travel chart",
+            "Two-handed process chart",
+            "Work sampling chart"
+          ],
+          "answer": 2,
+          "explanation": "The two-handed process chart is suited to detailed simultaneous activities of both hands.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
