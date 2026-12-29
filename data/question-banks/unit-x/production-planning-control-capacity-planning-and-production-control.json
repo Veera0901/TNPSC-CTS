@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-capacity-planning-and-production-control",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-capacity-001",
+          "question": "Design capacity refers to:",
+          "options": [
+            "The maximum theoretical output under ideal conditions",
+            "The output actually achieved in a normal period",
+            "The inventory stored at the start of a shift",
+            "The number of purchase orders received"
+          ],
+          "answer": 0,
+          "explanation": "Design capacity is the theoretical maximum output under specified ideal conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-002",
+          "question": "Effective capacity is generally lower than design capacity because it allows for:",
+          "options": [
+            "The selling price of the product",
+            "The firm's share capital",
+            "Planned constraints such as product mix, maintenance and operating arrangements",
+            "Unrelated customer credit terms"
+          ],
+          "answer": 2,
+          "explanation": "Effective capacity reflects realistic operating conditions and planned losses or constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-003",
+          "question": "Capacity utilisation is commonly calculated as:",
+          "options": [
+            "Design capacity ÷ actual output × 100",
+            "Actual output ÷ design capacity × 100",
+            "Actual output ÷ effective capacity × 100",
+            "Available hours ÷ inventory value"
+          ],
+          "answer": 1,
+          "explanation": "Utilisation measures the proportion of design capacity represented by actual output.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-004",
+          "question": "Capacity efficiency is commonly calculated as:",
+          "options": [
+            "Actual output ÷ design capacity × 100",
+            "Effective capacity ÷ design capacity × 100",
+            "Design capacity ÷ available hours",
+            "Actual output ÷ effective capacity × 100"
+          ],
+          "answer": 3,
+          "explanation": "Efficiency compares actual output with effective capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-005",
+          "question": "A plant has design capacity of 1,000 units per week and actual output of 800 units. Its utilisation is:",
+          "options": [
+            "60%",
+            "80%",
+            "70%",
+            "125%"
+          ],
+          "answer": 1,
+          "explanation": "Utilisation = 800/1,000 × 100 = 80%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-006",
+          "question": "A plant's effective capacity is 900 units and actual output is 810 units. Its efficiency is:",
+          "options": [
+            "90%",
+            "80%",
+            "85%",
+            "110%"
+          ],
+          "answer": 0,
+          "explanation": "Efficiency = 810/900 × 100 = 90%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-007",
+          "question": "A capacity cushion is:",
+          "options": [
+            "The inventory held to meet a reorder point",
+            "The difference between selling price and cost",
+            "Capacity kept in reserve above expected demand",
+            "The time spent on inspection"
+          ],
+          "answer": 2,
+          "explanation": "A capacity cushion is reserve capacity intended to absorb demand variability or disruptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-008",
+          "question": "A high capacity cushion is more likely to be appropriate when:",
+          "options": [
+            "Demand is perfectly stable and equipment is never interrupted",
+            "Capacity is permanently unused by design",
+            "The product has no processing requirement",
+            "Demand is highly variable and rapid response is important"
+          ],
+          "answer": 3,
+          "explanation": "Uncertain demand or service requirements may justify more reserve capacity to protect responsiveness.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-009",
+          "question": "Which situation is a long-term capacity-planning decision?",
+          "options": [
+            "Adding a new production line",
+            "Moving one job to another machine for today's shift",
+            "Changing the sequence of two waiting orders",
+            "Issuing a move ticket"
+          ],
+          "answer": 0,
+          "explanation": "Adding a production line changes the facility's capacity base and is a strategic, long-term decision.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-010",
+          "question": "Which situation is a short-term capacity adjustment?",
+          "options": [
+            "Building a new factory",
+            "Authorising overtime for the current week's bottleneck",
+            "Purchasing and installing a new plant",
+            "Relocating the manufacturing facility"
+          ],
+          "answer": 1,
+          "explanation": "Overtime is a short-term way of adjusting available capacity without a major structural investment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-011",
+          "question": "A bottleneck is the resource that:",
+          "options": [
+            "Has the highest purchase price",
+            "Stores the largest quantity of inventory",
+            "Always has the lowest utilisation",
+            "Limits the throughput of the system"
+          ],
+          "answer": 3,
+          "explanation": "The bottleneck is the constraint whose capacity limits overall system throughput.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-012",
+          "question": "If the bottleneck can process 40 units per hour while all other stages can process 60 units per hour, the maximum steady system output is limited to:",
+          "options": [
+            "20 units/hour",
+            "50 units/hour",
+            "40 units/hour",
+            "60 units/hour"
+          ],
+          "answer": 2,
+          "explanation": "The system throughput cannot exceed the capacity of its limiting stage, 40 units per hour.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-013",
+          "question": "Which action is most likely to improve throughput when a bottleneck is identified?",
+          "options": [
+            "Increase work-in-process before every station",
+            "Reduce avoidable downtime at the bottleneck",
+            "Keep the bottleneck waiting for materials",
+            "Schedule non-critical work on the bottleneck first"
+          ],
+          "answer": 1,
+          "explanation": "Protecting and improving the constraint's productive time can raise system throughput.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-014",
+          "question": "Production control uses actual performance data primarily to:",
+          "options": [
+            "Compare results with plans and initiate corrective action",
+            "Determine the company's ownership structure",
+            "Replace process routing",
+            "Set national product standards"
+          ],
+          "answer": 0,
+          "explanation": "Control monitors actual output, timing and quality against the production plan and responds to deviations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-015",
+          "question": "A capacity requirement plan estimates:",
+          "options": [
+            "Only the selling price of each product",
+            "The annual wage tax",
+            "The product's market share",
+            "The resource capacity needed to meet planned production"
+          ],
+          "answer": 3,
+          "explanation": "Capacity requirements planning translates planned orders into required work-centre capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-016",
+          "question": "A work centre needs 120 standard machine-hours to meet planned orders, but only 100 hours are available. The capacity shortfall is:",
+          "options": [
+            "10 h",
+            "100 h",
+            "20 h",
+            "220 h"
+          ],
+          "answer": 2,
+          "explanation": "Shortfall = required 120 − available 100 = 20 machine-hours.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-017",
+          "question": "Which is a legitimate way to address a short-term capacity shortage?",
+          "options": [
+            "Overtime, alternate routing or subcontracting where suitable",
+            "Ignoring the capacity requirement",
+            "Reducing inspection below approved standards",
+            "Releasing more work into the same queue without a plan"
+          ],
+          "answer": 0,
+          "explanation": "Temporary capacity gaps can be addressed through overtime, alternate resources, subcontracting or controlled rescheduling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-018",
+          "question": "Which factor can reduce effective capacity without changing the machine's design rating?",
+          "options": [
+            "The company's logo",
+            "Product mix and planned setup or maintenance time",
+            "The supplier's invoice format",
+            "The employee's home address"
+          ],
+          "answer": 1,
+          "explanation": "Setup, maintenance, product mix and operating policy affect usable capacity even when the rated design capacity is unchanged.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-019",
+          "question": "If design capacity is 500 units and effective capacity is 400 units, the effective-to-design capacity ratio is:",
+          "options": [
+            "60%",
+            "70%",
+            "80%",
+            "90%"
+          ],
+          "answer": 2,
+          "explanation": "400/500 × 100 = 80%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-020",
+          "question": "Actual output is 360 units, design capacity 450 units and effective capacity 400 units. Which pair is correct?",
+          "options": [
+            "Utilisation 90%; efficiency 80%",
+            "Utilisation 75%; efficiency 80%",
+            "Utilisation 90%; efficiency 100%",
+            "Utilisation 80%; efficiency 90%"
+          ],
+          "answer": 3,
+          "explanation": "Utilisation = 360/450 = 80%; efficiency = 360/400 = 90%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-021",
+          "question": "Aggregate capacity planning is generally concerned with:",
+          "options": [
+            "Sequencing one operator's jobs within an hour",
+            "Choosing the colour of a machine",
+            "Matching overall capacity with forecast demand over a medium-term horizon",
+            "Counting finished products in one bin"
+          ],
+          "answer": 2,
+          "explanation": "Aggregate planning compares medium-term demand and capacity at a broad product-family or resource level.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-022",
+          "question": "A plant chooses to build inventory before a seasonal demand peak. This is an example of:",
+          "options": [
+            "A level-capacity strategy using inventory to absorb demand variation",
+            "A pure chase strategy with no inventory",
+            "A dispatching document",
+            "A machine-loading priority rule"
+          ],
+          "answer": 0,
+          "explanation": "A level strategy keeps production relatively stable and uses inventory to buffer demand fluctuations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-023",
+          "question": "A chase-capacity strategy attempts to:",
+          "options": [
+            "Keep output constant and build stock",
+            "Adjust output or capacity to follow changes in demand",
+            "Eliminate all temporary capacity",
+            "Keep demand constant through inventory accounting"
+          ],
+          "answer": 1,
+          "explanation": "A chase approach changes production rate or available capacity to match demand more closely.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-024",
+          "question": "Which statement about capacity planning is correct?",
+          "options": [
+            "It is based only on the number of machines purchased",
+            "It is independent of product mix",
+            "It is unnecessary after a plant is commissioned",
+            "It should consider demand, process times, resource availability and variability"
+          ],
+          "answer": 3,
+          "explanation": "Capacity planning integrates demand and the time and resources required to meet it.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-025",
+          "question": "A work centre has 10 machines, each available for 6 productive hours per day. Its daily gross machine capacity is:",
+          "options": [
+            "16 machine-hours",
+            "60 machine-hours",
+            "100 machine-hours",
+            "600 machine-hours"
+          ],
+          "answer": 1,
+          "explanation": "Gross capacity = 10 × 6 = 60 machine-hours per day.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-026",
+          "question": "A plant produces 720 units in a 9-hour shift. Its average output rate is:",
+          "options": [
+            "60 units/hour",
+            "70 units/hour",
+            "80 units/hour",
+            "90 units/hour"
+          ],
+          "answer": 2,
+          "explanation": "Output rate = 720/9 = 80 units per hour.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-027",
+          "question": "A machine's actual output is 450 units against an effective capacity of 500 units. The unused effective capacity is:",
+          "options": [
+            "50 units",
+            "25 units",
+            "40 units",
+            "950 units"
+          ],
+          "answer": 0,
+          "explanation": "Unused effective capacity = 500 − 450 = 50 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-028",
+          "question": "Which production-control action is most appropriate when actual output persistently falls below plan due to repeated material shortages?",
+          "options": [
+            "Increase the theoretical machine rating",
+            "Remove material requirements from the route sheet",
+            "Record the planned output as actual",
+            "Coordinate material replenishment and revise the near-term production plan"
+          ],
+          "answer": 3,
+          "explanation": "Repeated shortages require corrective coordination with purchasing/stores and a feasible schedule update.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-029",
+          "question": "Which statement best describes capacity planning and production control together?",
+          "options": [
+            "Capacity planning only issues job tickets; control selects the plant location",
+            "They are both inventory valuation methods",
+            "Capacity planning provides a feasible resource base; control monitors and adjusts execution",
+            "Control makes capacity constraints irrelevant"
+          ],
+          "answer": 2,
+          "explanation": "Capacity planning aligns resources with expected workload, while production control tracks and corrects actual execution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-capacity-030",
+          "question": "A process has a planned bottleneck capacity of 50 units per hour, but frequent starvation reduces actual throughput to 38. Which improvement should be examined first?",
+          "options": [
+            "Increase output targets without changing inputs",
+            "Ensure the bottleneck receives materials and work continuously",
+            "Keep upstream work centres idle",
+            "Increase WIP without monitoring"
+          ],
+          "answer": 1,
+          "explanation": "Starvation means the constraint lacks work or inputs; protecting its supply can recover throughput before adding capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
