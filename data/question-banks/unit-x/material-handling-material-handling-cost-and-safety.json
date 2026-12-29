@@ -12,9 +12,9 @@
           "question": "Which is normally included in material-handling cost?",
           "options": [
             "Equipment depreciation, labour, energy and maintenance",
-            "Only raw-material purchase price",
-            "Only employee training cost",
-            "Only building rent"
+            "₹5",
+            "Energy consumed during equipment use",
+            "Its life cycle"
           ],
           "answer": 0,
           "explanation": "Handling cost includes ownership and operating expenses.",
@@ -24,10 +24,10 @@
           "id": "mh-costsafe-002",
           "question": "Cost per unit handled is calculated as:",
           "options": [
-            "Quantity handled divided by total cost",
-            "Equipment cost multiplied by travel distance",
+            "₹5",
+            "Energy consumed during equipment use",
             "Total handling cost divided by quantity handled",
-            "Labour hours divided by unit price"
+            "Its life cycle"
           ],
           "answer": 2,
           "explanation": "Cost per unit relates total handling cost to the volume handled.",
@@ -37,10 +37,10 @@
           "id": "mh-costsafe-003",
           "question": "A handling system costs ₹60,000 per month and moves 12,000 units. Cost per unit is:",
           "options": [
-            "₹2",
+            "Energy consumed during equipment use",
             "₹5",
-            "₹10",
-            "₹20"
+            "Its life cycle",
+            "Eliminate or mechanise the lift where practicable"
           ],
           "answer": 1,
           "explanation": "60,000/12,000=₹5 per unit.",
@@ -50,9 +50,9 @@
           "id": "mh-costsafe-004",
           "question": "Which cost is an ownership cost of handling equipment?",
           "options": [
-            "Electricity consumed during operation",
-            "Routine operator overtime",
-            "Damage to one shipment",
+            "Energy consumed during equipment use",
+            "Its life cycle",
+            "Eliminate or mechanise the lift where practicable",
             "Depreciation"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-costsafe-005",
           "question": "Which is an operating cost?",
           "options": [
-            "Initial purchase price",
-            "Capital interest at acquisition",
+            "Its life cycle",
+            "Eliminate or mechanise the lift where practicable",
             "Energy consumed during equipment use",
-            "Residual value"
+            "Segregated walkways, crossings and visibility controls"
           ],
           "answer": 2,
           "explanation": "Energy is incurred while operating the equipment.",
@@ -77,9 +77,9 @@
           "question": "Which is a hidden cost of poor material handling?",
           "options": [
             "Product damage, delay and excess work-in-process",
-            "Only the equipment purchase price",
-            "Only the operator's uniform",
-            "Only the warehouse signboard"
+            "Its life cycle",
+            "Eliminate or mechanise the lift where practicable",
+            "Segregated walkways, crossings and visibility controls"
           ],
           "answer": 0,
           "explanation": "Damage and delay create indirect costs beyond equipment and labour.",
@@ -89,9 +89,9 @@
           "id": "mh-costsafe-007",
           "question": "A system's total cost should ideally be assessed over:",
           "options": [
-            "Only the first day",
-            "Only the purchase transaction",
-            "Only the warranty period",
+            "Eliminate or mechanise the lift where practicable",
+            "Segregated walkways, crossings and visibility controls",
+            "Fixed or interlocked guarding",
             "Its life cycle"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-costsafe-008",
           "question": "Which safety hazard is associated with manual handling?",
           "options": [
-            "Low annual consumption value",
+            "Eliminate or mechanise the lift where practicable",
             "Musculoskeletal strain from awkward or heavy lifting",
-            "Incorrect pallet colour",
-            "Supplier lead time"
+            "Segregated walkways, crossings and visibility controls",
+            "Fixed or interlocked guarding"
           ],
           "answer": 1,
           "explanation": "Manual lifting can cause back and other musculoskeletal injuries.",
@@ -116,9 +116,9 @@
           "question": "Which control is most effective for reducing manual lifting exposure?",
           "options": [
             "Eliminate or mechanise the lift where practicable",
-            "Increase the load weight",
-            "Require twisting while lifting",
-            "Carry loads further"
+            "Segregated walkways, crossings and visibility controls",
+            "Fixed or interlocked guarding",
+            "Allowing people beneath the suspended load"
           ],
           "answer": 0,
           "explanation": "Elimination and engineering controls reduce exposure more effectively than relying only on worker technique.",
@@ -128,10 +128,10 @@
           "id": "mh-costsafe-010",
           "question": "Which hierarchy-of-controls approach is preferred?",
           "options": [
-            "PPE, then ignore all other controls",
-            "Warning signs only",
+            "Segregated walkways, crossings and visibility controls",
+            "Fixed or interlocked guarding",
             "Elimination, substitution, engineering, administrative controls, PPE",
-            "Training only"
+            "Allowing people beneath the suspended load"
           ],
           "answer": 2,
           "explanation": "The hierarchy prioritises controls that remove or reduce hazards at source.",
@@ -141,10 +141,10 @@
           "id": "mh-costsafe-011",
           "question": "Which is a safe forklift-pedestrian control?",
           "options": [
-            "Shared narrow aisles without markings",
+            "Fixed or interlocked guarding",
             "Segregated walkways, crossings and visibility controls",
-            "Pedestrians walking behind reversing trucks",
-            "Storage at blind intersections"
+            "Allowing people beneath the suspended load",
+            "Control ignition sources and use compatible equipment and procedures"
           ],
           "answer": 1,
           "explanation": "Segregation and controlled crossings reduce struck-by risks.",
@@ -154,9 +154,9 @@
           "id": "mh-costsafe-012",
           "question": "Why should loads be secured during transport?",
           "options": [
-            "To increase load centre",
-            "To make the vehicle unstable",
-            "To eliminate the need for rated capacity",
+            "Fixed or interlocked guarding",
+            "Allowing people beneath the suspended load",
+            "Control ignition sources and use compatible equipment and procedures",
             "To prevent shifting, falling and damage"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-costsafe-013",
           "question": "Which is an appropriate control for conveyor nip points?",
           "options": [
-            "Loose clothing near rollers",
+            "Allowing people beneath the suspended load",
             "Fixed or interlocked guarding",
-            "Removing emergency stops",
-            "Manual clearing while running"
+            "Control ignition sources and use compatible equipment and procedures",
+            "Completion of inspections and corrective actions"
           ],
           "answer": 1,
           "explanation": "Guards prevent access to dangerous moving parts and nip points.",
@@ -181,9 +181,9 @@
           "question": "An emergency stop on a conveyor should be:",
           "options": [
             "Accessible and clearly identifiable along the operating area",
-            "Hidden behind stored materials",
-            "Used as a routine speed control",
-            "Disconnected during production"
+            "Allowing people beneath the suspended load",
+            "Control ignition sources and use compatible equipment and procedures",
+            "Completion of inspections and corrective actions"
           ],
           "answer": 0,
           "explanation": "Emergency stops must be accessible and functional.",
@@ -193,10 +193,10 @@
           "id": "mh-costsafe-015",
           "question": "Which practice is unsafe when lifting a load with a crane?",
           "options": [
-            "Checking the rigging",
-            "Using a rated lifting point",
+            "Control ignition sources and use compatible equipment and procedures",
+            "Completion of inspections and corrective actions",
             "Allowing people beneath the suspended load",
-            "Communicating with the signal person"
+            "Energy use, noise, emissions and packaging waste"
           ],
           "answer": 2,
           "explanation": "People must be kept clear of suspended loads.",
@@ -206,9 +206,9 @@
           "id": "mh-costsafe-016",
           "question": "Which is a suitable control for dust generated during bulk handling?",
           "options": [
-            "Increase drop height",
-            "Remove all covers",
-            "Use compressed air to disperse dust",
+            "Control ignition sources and use compatible equipment and procedures",
+            "Completion of inspections and corrective actions",
+            "Energy use, noise, emissions and packaging waste",
             "Enclosure and local dust extraction where appropriate"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "Which safety measure is important for handling flammable materials?",
           "options": [
             "Control ignition sources and use compatible equipment and procedures",
-            "Allow sparks near the material",
-            "Mix incompatible substances",
-            "Ignore ventilation"
+            "Completion of inspections and corrective actions",
+            "Energy use, noise, emissions and packaging waste",
+            "Labour, equipment, energy, maintenance, safety and throughput"
           ],
           "answer": 0,
           "explanation": "Flammable materials require ignition control and suitable equipment.",
@@ -232,10 +232,10 @@
           "id": "mh-costsafe-018",
           "question": "A handling route crosses an emergency exit. The correct action is to:",
           "options": [
-            "Store pallets temporarily in the exit",
+            "Completion of inspections and corrective actions",
             "Keep the exit and access route unobstructed and redesign the flow",
-            "Narrow the exit with barriers",
-            "Use the exit as a permanent staging area"
+            "Energy use, noise, emissions and packaging waste",
+            "Labour, equipment, energy, maintenance, safety and throughput"
           ],
           "answer": 1,
           "explanation": "Emergency exits and routes must remain clear.",
@@ -245,9 +245,9 @@
           "id": "mh-costsafe-019",
           "question": "Which is a useful leading safety indicator?",
           "options": [
-            "Number of injuries only after they occur",
-            "Annual sales value",
-            "Inventory turnover",
+            "Energy use, noise, emissions and packaging waste",
+            "Labour, equipment, energy, maintenance, safety and throughput",
+            "Keep floors clean, dry and routes unobstructed",
             "Completion of inspections and corrective actions"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-costsafe-020",
           "question": "A handling incident occurs. The investigation should:",
           "options": [
-            "Assign blame without evidence",
-            "Ignore near misses",
+            "Energy use, noise, emissions and packaging waste",
+            "Labour, equipment, energy, maintenance, safety and throughput",
             "Identify immediate and root causes and implement corrective actions",
-            "Change the report date"
+            "Keep floors clean, dry and routes unobstructed"
           ],
           "answer": 2,
           "explanation": "Root-cause analysis helps prevent recurrence.",
@@ -271,10 +271,10 @@
           "id": "mh-costsafe-021",
           "question": "Which is a common environmental impact of material handling?",
           "options": [
-            "Only product colour",
+            "Labour, equipment, energy, maintenance, safety and throughput",
             "Energy use, noise, emissions and packaging waste",
-            "Only inventory classification",
-            "Only employee shift pattern"
+            "Keep floors clean, dry and routes unobstructed",
+            "It does not remove the hazard and depends on correct selection and use"
           ],
           "answer": 1,
           "explanation": "Handling systems affect energy, noise, emissions and waste.",
@@ -285,9 +285,9 @@
           "question": "Which change may reduce handling energy consumption?",
           "options": [
             "Reduce empty travel and use efficient drives",
-            "Increase unnecessary transfers",
-            "Run conveyors unloaded continuously",
-            "Use oversized equipment without need"
+            "Labour, equipment, energy, maintenance, safety and throughput",
+            "Keep floors clean, dry and routes unobstructed",
+            "It does not remove the hazard and depends on correct selection and use"
           ],
           "answer": 0,
           "explanation": "Reducing empty movement and improving drive efficiency cuts energy use.",
@@ -297,10 +297,10 @@
           "id": "mh-costsafe-023",
           "question": "A company compares manual and automated handling. Which factor should be included?",
           "options": [
-            "Only hourly wage",
-            "Only equipment purchase cost",
+            "Keep floors clean, dry and routes unobstructed",
+            "It does not remove the hazard and depends on correct selection and use",
             "Labour, equipment, energy, maintenance, safety and throughput",
-            "Only maximum speed"
+            "Cost breakdown by labour, equipment, energy, space, maintenance and damage"
           ],
           "answer": 2,
           "explanation": "A fair comparison includes direct and indirect life-cycle effects.",
@@ -310,9 +310,9 @@
           "id": "mh-costsafe-024",
           "question": "A lifting device has a rated capacity of 1,000 kg. A 920 kg load and 60 kg attachment are used. Remaining capacity is:",
           "options": [
-            "10 kg",
-            "40 kg",
-            "80 kg",
+            "Keep floors clean, dry and routes unobstructed",
+            "It does not remove the hazard and depends on correct selection and use",
+            "Cost breakdown by labour, equipment, energy, space, maintenance and damage",
             "20 kg"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-costsafe-025",
           "question": "Which practice helps reduce slips and trips in material-handling areas?",
           "options": [
-            "Leave packaging in aisles",
-            "Allow oil spills to remain",
+            "It does not remove the hazard and depends on correct selection and use",
+            "Cost breakdown by labour, equipment, energy, space, maintenance and damage",
             "Keep floors clean, dry and routes unobstructed",
-            "Route cables across walkways"
+            "Equipment depreciation, labour, energy and maintenance"
           ],
           "answer": 2,
           "explanation": "Housekeeping and clear routes reduce slip and trip hazards.",
@@ -336,10 +336,10 @@
           "id": "mh-costsafe-026",
           "question": "Which PPE may be required when handling sharp-edged materials?",
           "options": [
-            "Loose gloves near rotating machinery",
+            "It does not remove the hazard and depends on correct selection and use",
             "Suitable cut-resistant gloves, selected for the task",
-            "No protection under any conditions",
-            "Only hearing protection"
+            "Cost breakdown by labour, equipment, energy, space, maintenance and damage",
+            "Equipment depreciation, labour, energy and maintenance"
           ],
           "answer": 1,
           "explanation": "Cut-resistant gloves can protect against sharp edges when compatible with the task and machinery risks.",
@@ -350,9 +350,9 @@
           "question": "Why must PPE not be treated as the only control?",
           "options": [
             "It does not remove the hazard and depends on correct selection and use",
-            "It always eliminates risk completely",
-            "It replaces machine guarding",
-            "It makes training unnecessary"
+            "Cost breakdown by labour, equipment, energy, space, maintenance and damage",
+            "Equipment depreciation, labour, energy and maintenance",
+            "₹5"
           ],
           "answer": 0,
           "explanation": "PPE is the last line of defence after higher-level controls.",
@@ -362,9 +362,9 @@
           "id": "mh-costsafe-028",
           "question": "Which cost may result from damaged materials during handling?",
           "options": [
-            "Only lower equipment depreciation",
-            "Only reduced electricity use",
-            "No financial impact",
+            "Cost breakdown by labour, equipment, energy, space, maintenance and damage",
+            "Equipment depreciation, labour, energy and maintenance",
+            "₹5",
             "Scrap, rework, replacement and customer-delay costs"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-costsafe-029",
           "question": "Which method can help identify the major sources of handling cost?",
           "options": [
-            "Only a list of equipment colours",
+            "Equipment depreciation, labour, energy and maintenance",
             "Cost breakdown by labour, equipment, energy, space, maintenance and damage",
-            "Only annual leave records",
-            "Only supplier count"
+            "₹5",
+            "Energy consumed during equipment use"
           ],
           "answer": 1,
           "explanation": "A cost breakdown reveals which components contribute most to total handling cost.",
@@ -388,10 +388,10 @@
           "id": "mh-costsafe-030",
           "question": "The main objective of safe and economical material handling is to:",
           "options": [
-            "Minimise purchase cost regardless of risk",
-            "Maximise handling frequency",
+            "Equipment depreciation, labour, energy and maintenance",
+            "₹5",
             "Provide required movement and storage at minimum total cost and acceptable risk",
-            "Eliminate all inspections"
+            "Energy consumed during equipment use"
           ],
           "answer": 2,
           "explanation": "Effective handling balances service, cost, productivity and safety.",
