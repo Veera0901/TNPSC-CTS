@@ -9,392 +9,392 @@
       "questions": [
         {
           "id": "or-twophase-001",
-          "question": "The two-phase method is used when:",
+          "question": "Which statement correctly describes two-phase method?",
           "options": [
-            "Artificial variables are required to obtain an initial feasible basis",
-            "All constraints already have a slack basis",
-            "The model has no constraints",
-            "The objective is nonlinear"
+            "first finds a feasible basis, then optimises the original objective",
+            "optimises original objective before checking feasibility",
+            "uses two unrelated objective functions",
+            "solves only two-variable models"
           ],
           "answer": 0,
-          "explanation": "Two-phase uses artificial variables to find a feasible basis before optimising the original objective.",
+          "explanation": "First finds a feasible basis, then optimises the original objective. This is the relevant OR concept for two-phase method.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-002",
-          "question": "The objective of Phase I is to:",
+          "question": "Which statement correctly describes Phase I objective?",
           "options": [
-            "Maximise the original profit",
-            "Minimise all slack variables",
-            "Minimise the sum of artificial variables",
-            "Maximise the number of basic variables"
+            "maximise the original profit immediately",
+            "minimise all slack variables",
+            "minimise the sum of artificial variables",
+            "maximise total RHS"
           ],
           "answer": 2,
-          "explanation": "Phase I seeks a feasible solution by driving artificial variables to zero.",
+          "explanation": "Minimise the sum of artificial variables. This is the relevant OR concept for Phase I objective.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-003",
-          "question": "If the optimal Phase I objective is positive, the original LP is:",
+          "question": "Which statement correctly describes Phase I optimum?",
           "options": [
-            "Feasible and bounded",
-            "Infeasible",
-            "Unbounded",
-            "Degenerate but feasible"
+            "positive sum proves optimality",
+            "zero sum of artificial variables indicates a feasible basis for the original constraints",
+            "negative sum proves unboundedness",
+            "any value is acceptable"
           ],
           "answer": 1,
-          "explanation": "A positive minimum sum of artificial variables means at least one remains positive, so original feasibility fails.",
+          "explanation": "Zero sum of artificial variables indicates a feasible basis for the original constraints. This is the relevant OR concept for Phase I optimum.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-004",
-          "question": "If the Phase I optimum is zero:",
+          "question": "Which statement correctly describes positive Phase I optimum?",
           "options": [
-            "The original objective is automatically optimal",
-            "The model is unbounded",
-            "All decision variables must be zero",
-            "A feasible basis for the original problem has been found"
+            "indicates multiple optima",
+            "proves the original objective is unbounded",
+            "means every variable is basic",
+            "indicates the original LP is infeasible"
           ],
           "answer": 3,
-          "explanation": "Zero artificial-variable sum indicates feasibility, after removing artificial variables where possible.",
+          "explanation": "Indicates the original LP is infeasible. This is the relevant OR concept for positive Phase I optimum.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-005",
-          "question": "Phase II uses:",
+          "question": "Which statement correctly describes Phase II?",
           "options": [
-            "The Phase I artificial-variable objective",
-            "A new random objective",
-            "The original objective function",
-            "No objective function"
+            "introduce new artificial variables without reason",
+            "discard all original constraints",
+            "restore and optimise the original objective using the feasible basis",
+            "minimise the number of variables"
           ],
           "answer": 2,
-          "explanation": "Once feasibility is established, Phase II optimises the original objective.",
+          "explanation": "Restore and optimise the original objective using the feasible basis. This is the relevant OR concept for Phase II.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-006",
-          "question": "Which variables are introduced for Phase I?",
+          "question": "Which statement correctly describes artificial variables in Phase II?",
           "options": [
-            "Artificial variables",
-            "Only surplus variables",
-            "Only decision variables",
-            "Only unrestricted variables"
+            "should be removed from the basis or fixed at zero before continuing",
+            "must remain positive",
+            "become original decision variables",
+            "replace the objective function"
           ],
           "answer": 0,
-          "explanation": "Artificial variables provide a starting basis where slack variables are insufficient.",
+          "explanation": "Should be removed from the basis or fixed at zero before continuing. This is the relevant OR concept for artificial variables in Phase II.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-007",
-          "question": "For x+y=8, a Phase I equation may include:",
+          "question": "Which statement correctly describes why two phases?",
           "options": [
-            "x+y+s=8 only",
-            "x+y−a=0",
-            "x+y=0",
-            "x+y+a=8"
+            "eliminates the need for feasibility checks",
+            "solves nonlinear equations",
+            "removes all constraints",
+            "avoids choosing an extremely large penalty M"
           ],
           "answer": 3,
-          "explanation": "An artificial variable a supplies an initial basic column for the equality.",
+          "explanation": "Avoids choosing an extremely large penalty M. This is the relevant OR concept for why two phases.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-008",
-          "question": "For 2x+y≥10, the equality form before Phase I is:",
+          "question": "Which statement correctly describes Phase I infeasibility?",
           "options": [
-            "2x+y+s=10",
-            "2x+y−s+a=10",
-            "2x+y+a=0",
-            "2x+y−s=0"
+            "is concluded whenever a slack variable is positive",
+            "is concluded when the minimum artificial-variable sum is positive",
+            "occurs only when objective is maximised",
+            "cannot be detected"
           ],
           "answer": 1,
-          "explanation": "A surplus variable is subtracted and an artificial variable is added.",
+          "explanation": "Is concluded when the minimum artificial-variable sum is positive. This is the relevant OR concept for Phase I infeasibility.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-009",
-          "question": "The Phase I objective for two artificial variables a1 and a2 is:",
+          "question": "Which statement correctly describes Phase I basis?",
           "options": [
-            "Minimise W=a1+a2",
-            "Maximise W=a1+a2",
-            "Minimise W=x+y",
-            "Maximise W=−x−y"
+            "uses artificial variables where required to obtain an initial basis",
+            "contains only original decision variables in every model",
+            "requires no constraints",
+            "is already the final optimum"
           ],
           "answer": 0,
-          "explanation": "Phase I minimises the sum of artificial variables.",
+          "explanation": "Uses artificial variables where required to obtain an initial basis. This is the relevant OR concept for Phase I basis.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-010",
-          "question": "Artificial variables should be:",
+          "question": "Which statement correctly describes Phase II objective row?",
           "options": [
-            "Kept positive to improve the original objective",
-            "Treated as actual production quantities",
-            "Removed from the basis or kept at zero before Phase II",
-            "Converted into objective coefficients"
+            "continues minimising artificial-variable sum",
+            "uses arbitrary coefficients",
+            "must represent the original objective consistently with the current basis",
+            "is omitted"
           ],
           "answer": 2,
-          "explanation": "Artificial variables are computational devices and must not remain positive in a feasible original solution.",
+          "explanation": "Must represent the original objective consistently with the current basis. This is the relevant OR concept for Phase II objective row.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-011",
-          "question": "Which is an advantage of two-phase over Big-M?",
+          "question": "Which statement correctly describes two-phase versus Big-M?",
           "options": [
-            "It avoids all pivot operations",
-            "It avoids selecting a very large M coefficient",
-            "It needs no artificial variables",
-            "It solves nonlinear models"
+            "both are graphical procedures",
+            "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective",
+            "Big-M has no artificial variables",
+            "two-phase ignores feasibility"
           ],
           "answer": 1,
-          "explanation": "Two-phase uses a separate feasibility objective instead of a large penalty coefficient.",
+          "explanation": "Two-phase separates feasibility and optimisation; Big-M uses penalties in one objective. This is the relevant OR concept for two-phase versus Big-M.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-012",
-          "question": "If an artificial variable is basic at zero at the end of Phase I, it may:",
+          "question": "Which statement correctly describes equality constraints?",
           "options": [
-            "Be treated as a positive production quantity",
-            "Be assigned an arbitrary positive value",
-            "Make the original problem unbounded",
-            "Need a pivot out of the basis if possible before Phase II"
+            "always use slack variables",
+            "are deleted in Phase I",
+            "cannot enter a simplex model",
+            "may require artificial variables in Phase I"
           ],
           "answer": 3,
-          "explanation": "Zero artificial basics may need removal or careful handling to establish a basis of original variables.",
+          "explanation": "May require artificial variables in Phase I. This is the relevant OR concept for equality constraints.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-013",
-          "question": "A Phase I minimum W=0 indicates:",
+          "question": "Which statement correctly describes surplus constraint?",
           "options": [
-            "At least one artificial variable must be positive",
-            "All artificial variables can be zero in a feasible solution",
-            "The original objective is maximised",
-            "The feasible region is unbounded"
+            "always has a slack variable added",
+            "may require an artificial variable after subtracting surplus",
+            "has no RHS",
+            "must be nonlinear"
           ],
           "answer": 1,
-          "explanation": "A zero minimum sum establishes feasibility.",
+          "explanation": "May require an artificial variable after subtracting surplus. This is the relevant OR concept for surplus constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-014",
-          "question": "A Phase I minimum W=4 indicates:",
+          "question": "Which statement correctly describes degeneracy?",
           "options": [
-            "The original constraints are infeasible",
-            "The original problem is optimally solved",
-            "The objective has multiple optima",
-            "All resources are unused"
+            "can occur during either phase and needs careful pivoting",
+            "is prevented by two phases",
+            "means no feasible solution",
+            "means objective is zero"
           ],
           "answer": 0,
-          "explanation": "A positive minimum artificial sum proves no solution satisfies the original constraints.",
+          "explanation": "Can occur during either phase and needs careful pivoting. This is the relevant OR concept for degeneracy.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-015",
-          "question": "Which phase determines the final optimum of the original objective?",
+          "question": "Which statement correctly describes final feasibility check?",
           "options": [
-            "Phase I only",
-            "Neither phase",
-            "Phase II",
-            "A separate graphical phase"
+            "only Phase I objective needs checking",
+            "ignore original variables",
+            "original constraints and non-negativity must be satisfied",
+            "check only artificial variables"
           ],
           "answer": 2,
-          "explanation": "Phase II optimises the original objective after feasibility is obtained.",
+          "explanation": "Original constraints and non-negativity must be satisfied. This is the relevant OR concept for final feasibility check.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-016",
-          "question": "The two-phase method is applicable to:",
+          "question": "In operations research, what is the correct interpretation of two-phase method?",
           "options": [
-            "Only integer nonlinear models",
-            "Only transportation problems",
-            "Only queueing systems",
-            "Linear programming problems requiring artificial variables"
+            "optimises original objective before checking feasibility",
+            "uses two unrelated objective functions",
+            "solves only two-variable models",
+            "first finds a feasible basis, then optimises the original objective"
           ],
           "answer": 3,
-          "explanation": "It is a simplex-based LP procedure.",
+          "explanation": "First finds a feasible basis, then optimises the original objective. This is the relevant OR concept for two-phase method.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-017",
-          "question": "Why is the Phase I objective not the original business objective?",
+          "question": "In operations research, what is the correct interpretation of Phase I objective?",
           "options": [
-            "It is only a computational device to find feasibility",
-            "It represents actual profit",
-            "It represents the purchase cost",
-            "It is a new resource constraint"
+            "minimise the sum of artificial variables",
+            "maximise the original profit immediately",
+            "minimise all slack variables",
+            "maximise total RHS"
           ],
           "answer": 0,
-          "explanation": "Phase I minimises artificial variables, not the original profit or cost measure.",
+          "explanation": "Minimise the sum of artificial variables. This is the relevant OR concept for Phase I objective.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-018",
-          "question": "During Phase I, the original objective row is:",
+          "question": "In operations research, what is the correct interpretation of Phase I optimum?",
           "options": [
-            "Maximised together with artificial variables",
-            "Set aside while the auxiliary feasibility objective is optimised",
-            "Deleted permanently",
-            "Used as the only constraint"
+            "positive sum proves optimality",
+            "zero sum of artificial variables indicates a feasible basis for the original constraints",
+            "negative sum proves unboundedness",
+            "any value is acceptable"
           ],
           "answer": 1,
-          "explanation": "Phase I focuses on feasibility; the original objective is restored in Phase II.",
+          "explanation": "Zero sum of artificial variables indicates a feasible basis for the original constraints. This is the relevant OR concept for Phase I optimum.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-019",
-          "question": "Which statement about a zero Phase I optimum is most accurate?",
+          "question": "In operations research, what is the correct interpretation of positive Phase I optimum?",
           "options": [
-            "It proves the original objective is zero",
-            "It proves unboundedness",
-            "It proves every constraint is redundant",
-            "It indicates feasibility, but Phase II is still needed for optimality"
+            "indicates multiple optima",
+            "proves the original objective is unbounded",
+            "means every variable is basic",
+            "indicates the original LP is infeasible"
           ],
           "answer": 3,
-          "explanation": "Feasibility is established, but the original objective still needs optimisation.",
+          "explanation": "Indicates the original LP is infeasible. This is the relevant OR concept for positive Phase I optimum.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-020",
-          "question": "If an artificial variable remains positive at the end of Phase I:",
+          "question": "In operations research, what is the correct interpretation of Phase II?",
           "options": [
-            "The original model has multiple optima",
-            "The model is necessarily bounded",
-            "No feasible solution exists for the original model",
-            "The original objective is maximised"
+            "introduce new artificial variables without reason",
+            "discard all original constraints",
+            "restore and optimise the original objective using the feasible basis",
+            "minimise the number of variables"
           ],
           "answer": 2,
-          "explanation": "Positive artificial value means the original constraints cannot all be satisfied.",
+          "explanation": "Restore and optimise the original objective using the feasible basis. This is the relevant OR concept for Phase II.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-021",
-          "question": "Which variable is subtracted from a ≥ constraint before adding an artificial variable?",
+          "question": "In operations research, what is the correct interpretation of artificial variables in Phase II?",
           "options": [
-            "Slack variable",
-            "Surplus variable",
-            "Decision variable",
-            "Binary variable"
+            "must remain positive",
+            "should be removed from the basis or fixed at zero before continuing",
+            "become original decision variables",
+            "replace the objective function"
           ],
           "answer": 1,
-          "explanation": "A surplus variable converts the ≥ inequality into equality.",
+          "explanation": "Should be removed from the basis or fixed at zero before continuing. This is the relevant OR concept for artificial variables in Phase II.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-022",
-          "question": "Which variable is added to a ≤ constraint to obtain an initial basis?",
+          "question": "In operations research, what is the correct interpretation of why two phases?",
           "options": [
-            "Slack variable",
-            "Artificial variable in every case",
-            "Surplus variable",
-            "Unrestricted variable"
+            "avoids choosing an extremely large penalty M",
+            "eliminates the need for feasibility checks",
+            "solves nonlinear equations",
+            "removes all constraints"
           ],
           "answer": 0,
-          "explanation": "A non-negative slack variable often provides a natural initial basic variable for ≤ constraints.",
+          "explanation": "Avoids choosing an extremely large penalty M. This is the relevant OR concept for why two phases.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-023",
-          "question": "The Phase I problem can be viewed as:",
+          "question": "In operations research, what is the correct interpretation of Phase I infeasibility?",
           "options": [
-            "The original cost-minimisation problem",
-            "A nonlinear penalty problem",
-            "An auxiliary LP that searches for a feasible solution",
-            "A sensitivity analysis"
+            "is concluded whenever a slack variable is positive",
+            "occurs only when objective is maximised",
+            "is concluded when the minimum artificial-variable sum is positive",
+            "cannot be detected"
           ],
           "answer": 2,
-          "explanation": "The auxiliary objective drives artificial variables out.",
+          "explanation": "Is concluded when the minimum artificial-variable sum is positive. This is the relevant OR concept for Phase I infeasibility.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-024",
-          "question": "After Phase I, a redundant equality may leave:",
+          "question": "In operations research, what is the correct interpretation of Phase I basis?",
           "options": [
-            "A positive artificial variable in a feasible solution",
-            "No constraints",
-            "An automatically optimal original objective",
-            "An artificial basic variable at zero that needs special handling"
+            "contains only original decision variables in every model",
+            "requires no constraints",
+            "is already the final optimum",
+            "uses artificial variables where required to obtain an initial basis"
           ],
           "answer": 3,
-          "explanation": "Redundant rows can require removal when the artificial variable is zero but remains basic.",
+          "explanation": "Uses artificial variables where required to obtain an initial basis. This is the relevant OR concept for Phase I basis.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-025",
-          "question": "Which result invalidates proceeding to Phase II?",
+          "question": "In operations research, what is the correct interpretation of Phase II objective row?",
           "options": [
-            "A zero Phase I optimum",
-            "All artificial variables at zero",
-            "A strictly positive minimum sum of artificial variables",
-            "A feasible basis"
+            "continues minimising artificial-variable sum",
+            "uses arbitrary coefficients",
+            "must represent the original objective consistently with the current basis",
+            "is omitted"
           ],
           "answer": 2,
-          "explanation": "A positive Phase I optimum proves infeasibility.",
+          "explanation": "Must represent the original objective consistently with the current basis. This is the relevant OR concept for Phase II objective row.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-026",
-          "question": "The original decision variables in Phase I:",
+          "question": "In operations research, what is the correct interpretation of two-phase versus Big-M?",
           "options": [
-            "Are all fixed to zero",
-            "Remain subject to the original constraints",
-            "Are removed permanently",
-            "Become objective coefficients"
+            "both are graphical procedures",
+            "two-phase separates feasibility and optimisation; Big-M uses penalties in one objective",
+            "Big-M has no artificial variables",
+            "two-phase ignores feasibility"
           ],
           "answer": 1,
-          "explanation": "Phase I retains the original model constraints while adding artificial variables.",
+          "explanation": "Two-phase separates feasibility and optimisation; Big-M uses penalties in one objective. This is the relevant OR concept for two-phase versus Big-M.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-027",
-          "question": "Which is the correct order of the two-phase method?",
+          "question": "In operations research, what is the correct interpretation of equality constraints?",
           "options": [
-            "Find feasibility, then optimise the original objective",
-            "Optimise original objective, then test feasibility",
-            "Perform sensitivity analysis, then formulate",
-            "Find integer solution, then remove constraints"
+            "may require artificial variables in Phase I",
+            "always use slack variables",
+            "are deleted in Phase I",
+            "cannot enter a simplex model"
           ],
           "answer": 0,
-          "explanation": "Phase I establishes feasibility; Phase II performs the original optimisation.",
+          "explanation": "May require artificial variables in Phase I. This is the relevant OR concept for equality constraints.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-028",
-          "question": "A feasible basis found in Phase I must satisfy:",
+          "question": "In operations research, what is the correct interpretation of surplus constraint?",
           "options": [
-            "Only the Phase I objective",
-            "Only non-negativity of artificial variables",
-            "No resource restrictions",
-            "All original constraints with artificial variables zero"
+            "always has a slack variable added",
+            "has no RHS",
+            "must be nonlinear",
+            "may require an artificial variable after subtracting surplus"
           ],
           "answer": 3,
-          "explanation": "The basis must satisfy the original model once artificial variables are zero.",
+          "explanation": "May require an artificial variable after subtracting surplus. This is the relevant OR concept for surplus constraint.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-029",
-          "question": "Why must artificial variables be excluded from the final reported decision?",
+          "question": "In operations research, what is the correct interpretation of degeneracy?",
           "options": [
-            "They are always profitable",
-            "They do not represent real activities or resources",
-            "They are physical inventory items",
-            "They are the objective function"
+            "is prevented by two phases",
+            "can occur during either phase and needs careful pivoting",
+            "means no feasible solution",
+            "means objective is zero"
           ],
           "answer": 1,
-          "explanation": "Artificial variables are mathematical devices and have no physical interpretation in the original decision.",
+          "explanation": "Can occur during either phase and needs careful pivoting. This is the relevant OR concept for degeneracy.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
           "id": "or-twophase-030",
-          "question": "The main purpose of the two-phase method is to:",
+          "question": "In operations research, what is the correct interpretation of final feasibility check?",
           "options": [
-            "Calculate inventory turnover",
-            "Find project duration",
-            "Handle LPs without an obvious initial feasible basis",
-            "Solve nonlinear differential equations"
+            "only Phase I objective needs checking",
+            "ignore original variables",
+            "original constraints and non-negativity must be satisfied",
+            "check only artificial variables"
           ],
           "answer": 2,
-          "explanation": "It provides a systematic feasibility search before simplex optimisation.",
+          "explanation": "Original constraints and non-negativity must be satisfied. This is the relevant OR concept for final feasibility check.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
