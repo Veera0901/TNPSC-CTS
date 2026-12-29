@@ -81,8 +81,8 @@
             "1.50",
             "2.00"
           ],
-          "answer": 0,
-          "explanation": "Critical ratio = time remaining until due date / remaining processing time = 12/8 = 1.5, so the correct value is 1.50.",
+          "answer": 2,
+          "explanation": "Critical ratio = time remaining until due date / remaining processing time = 12/8 = 1.50.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
