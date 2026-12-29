@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes industrial truck?",
           "options": [
             "intermittent movement over variable routes",
-            "continuous fixed-route conveying",
-            "vertical passenger lifting only",
-            "fine powder conveying"
+            "horizontal distance from fork face to load centre of gravity",
+            "narrow-aisle pallet storage and retrieval",
+            "shows capacity for specified load centre and attachment configuration"
           ],
           "answer": 0,
           "explanation": "Intermittent movement over variable routes. This is the relevant material-handling concept for industrial truck.",
@@ -24,10 +24,10 @@
           "id": "mh-trucks-002",
           "question": "Which statement correctly describes counterbalance forklift?",
           "options": [
-            "front stabilising rope",
-            "ceiling runway",
+            "horizontal distance from fork face to load centre of gravity",
+            "narrow-aisle pallet storage and retrieval",
             "rear counterweight balances the load moment",
-            "conveyor belt"
+            "shows capacity for specified load centre and attachment configuration"
           ],
           "answer": 2,
           "explanation": "Rear counterweight balances the load moment. This is the relevant material-handling concept for counterbalance forklift.",
@@ -37,10 +37,10 @@
           "id": "mh-trucks-003",
           "question": "Which statement correctly describes forklift load centre?",
           "options": [
-            "rear wheel to mast top",
+            "narrow-aisle pallet storage and retrieval",
             "horizontal distance from fork face to load centre of gravity",
-            "floor to overhead guard",
-            "steering wheel to seat"
+            "shows capacity for specified load centre and attachment configuration",
+            "short-distance floor-level pallet movement"
           ],
           "answer": 1,
           "explanation": "Horizontal distance from fork face to load centre of gravity. This is the relevant material-handling concept for forklift load centre.",
@@ -50,9 +50,9 @@
           "id": "mh-trucks-004",
           "question": "Which statement correctly describes increasing load centre?",
           "options": [
-            "decreases overturning moment",
-            "leaves moment unchanged",
-            "makes moment zero",
+            "narrow-aisle pallet storage and retrieval",
+            "shows capacity for specified load centre and attachment configuration",
+            "short-distance floor-level pallet movement",
             "increases overturning moment at the same load mass"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-trucks-005",
           "question": "Which statement correctly describes reach truck?",
           "options": [
-            "continuous bulk conveying",
-            "molten metal lifting",
+            "shows capacity for specified load centre and attachment configuration",
+            "short-distance floor-level pallet movement",
             "narrow-aisle pallet storage and retrieval",
-            "overhead suspended transport"
+            "follow manufacturer procedure and maintain load stability"
           ],
           "answer": 2,
           "explanation": "Narrow-aisle pallet storage and retrieval. This is the relevant material-handling concept for reach truck.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes safe travel with load?",
           "options": [
             "keep load low, stable and within visibility limits",
-            "raise load high",
-            "tilt forks forward while travelling",
-            "carry passengers on load"
+            "shows capacity for specified load centre and attachment configuration",
+            "short-distance floor-level pallet movement",
+            "follow manufacturer procedure and maintain load stability"
           ],
           "answer": 0,
           "explanation": "Keep load low, stable and within visibility limits. This is the relevant material-handling concept for safe travel with load.",
@@ -89,9 +89,9 @@
           "id": "mh-trucks-007",
           "question": "Which statement correctly describes capacity plate?",
           "options": [
-            "capacity is identical for every load",
-            "shows tyre pressure only",
-            "depends on battery colour",
+            "short-distance floor-level pallet movement",
+            "follow manufacturer procedure and maintain load stability",
+            "requires review of revised capacity and load centre",
             "shows capacity for specified load centre and attachment configuration"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-trucks-008",
           "question": "Which statement correctly describes forklift overturn risk?",
           "options": [
-            "slow travel with low load",
+            "short-distance floor-level pallet movement",
             "sharp turn with raised load",
-            "clear level route",
-            "operation within capacity"
+            "follow manufacturer procedure and maintain load stability",
+            "requires review of revised capacity and load centre"
           ],
           "answer": 1,
           "explanation": "Sharp turn with raised load. This is the relevant material-handling concept for forklift overturn risk.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes pallet truck?",
           "options": [
             "short-distance floor-level pallet movement",
-            "high-rack lifting",
-            "overhead lifting",
-            "vertical bulk elevation"
+            "follow manufacturer procedure and maintain load stability",
+            "requires review of revised capacity and load centre",
+            "segregated routes, controlled crossings and visibility"
           ],
           "answer": 0,
           "explanation": "Short-distance floor-level pallet movement. This is the relevant material-handling concept for pallet truck.",
@@ -128,10 +128,10 @@
           "id": "mh-trucks-010",
           "question": "Which statement correctly describes powered truck?",
           "options": [
-            "has no wheels",
-            "runs only on rails",
+            "follow manufacturer procedure and maintain load stability",
+            "requires review of revised capacity and load centre",
             "uses powered drive or lifting system",
-            "cannot carry unit loads"
+            "segregated routes, controlled crossings and visibility"
           ],
           "answer": 2,
           "explanation": "Uses powered drive or lifting system. This is the relevant material-handling concept for powered truck.",
@@ -141,10 +141,10 @@
           "id": "mh-trucks-011",
           "question": "Which statement correctly describes ramp travel?",
           "options": [
-            "turn across slope at high speed",
+            "requires review of revised capacity and load centre",
             "follow manufacturer procedure and maintain load stability",
-            "raise load above mast",
-            "ignore surface condition"
+            "segregated routes, controlled crossings and visibility",
+            "rear counterweight balances the load moment"
           ],
           "answer": 1,
           "explanation": "Follow manufacturer procedure and maintain load stability. This is the relevant material-handling concept for ramp travel.",
@@ -154,9 +154,9 @@
           "id": "mh-trucks-012",
           "question": "Which statement correctly describes tow tractor?",
           "options": [
-            "lifts pallet to high rack",
-            "elevates grain",
-            "moves packages by gravity",
+            "requires review of revised capacity and load centre",
+            "segregated routes, controlled crossings and visibility",
+            "rear counterweight balances the load moment",
             "pulls a train of trailers on a planned route"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-trucks-013",
           "question": "Which statement correctly describes forklift attachment?",
           "options": [
-            "changes paint only",
+            "segregated routes, controlled crossings and visibility",
             "requires review of revised capacity and load centre",
-            "changes operator shift only",
-            "has no effect on rating"
+            "rear counterweight balances the load moment",
+            "increases overturning moment at the same load mass"
           ],
           "answer": 1,
           "explanation": "Requires review of revised capacity and load centre. This is the relevant material-handling concept for forklift attachment.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes pre-use inspection?",
           "options": [
             "check tyres, brakes, steering, forks, mast and warnings",
-            "check horn only",
-            "check seat cover only",
-            "no inspection if used yesterday"
+            "segregated routes, controlled crossings and visibility",
+            "rear counterweight balances the load moment",
+            "increases overturning moment at the same load mass"
           ],
           "answer": 0,
           "explanation": "Check tyres, brakes, steering, forks, mast and warnings. This is the relevant material-handling concept for pre-use inspection.",
@@ -193,10 +193,10 @@
           "id": "mh-trucks-015",
           "question": "Which statement correctly describes pedestrian safety?",
           "options": [
-            "walk beneath raised forks",
-            "horn replaces all controls",
+            "rear counterweight balances the load moment",
+            "increases overturning moment at the same load mass",
             "segregated routes, controlled crossings and visibility",
-            "blind intersections need no warning"
+            "keep load low, stable and within visibility limits"
           ],
           "answer": 2,
           "explanation": "Segregated routes, controlled crossings and visibility. This is the relevant material-handling concept for pedestrian safety.",
@@ -206,9 +206,9 @@
           "id": "mh-trucks-016",
           "question": "In a material-handling system, what is the appropriate understanding of industrial truck?",
           "options": [
-            "continuous fixed-route conveying",
-            "vertical passenger lifting only",
-            "fine powder conveying",
+            "rear counterweight balances the load moment",
+            "increases overturning moment at the same load mass",
+            "keep load low, stable and within visibility limits",
             "intermittent movement over variable routes"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of counterbalance forklift?",
           "options": [
             "rear counterweight balances the load moment",
-            "front stabilising rope",
-            "ceiling runway",
-            "conveyor belt"
+            "increases overturning moment at the same load mass",
+            "keep load low, stable and within visibility limits",
+            "sharp turn with raised load"
           ],
           "answer": 0,
           "explanation": "Rear counterweight balances the load moment. This is the relevant material-handling concept for counterbalance forklift.",
@@ -232,10 +232,10 @@
           "id": "mh-trucks-018",
           "question": "In a material-handling system, what is the appropriate understanding of forklift load centre?",
           "options": [
-            "rear wheel to mast top",
+            "increases overturning moment at the same load mass",
             "horizontal distance from fork face to load centre of gravity",
-            "floor to overhead guard",
-            "steering wheel to seat"
+            "keep load low, stable and within visibility limits",
+            "sharp turn with raised load"
           ],
           "answer": 1,
           "explanation": "Horizontal distance from fork face to load centre of gravity. This is the relevant material-handling concept for forklift load centre.",
@@ -245,9 +245,9 @@
           "id": "mh-trucks-019",
           "question": "In a material-handling system, what is the appropriate understanding of increasing load centre?",
           "options": [
-            "decreases overturning moment",
-            "leaves moment unchanged",
-            "makes moment zero",
+            "keep load low, stable and within visibility limits",
+            "sharp turn with raised load",
+            "uses powered drive or lifting system",
             "increases overturning moment at the same load mass"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-trucks-020",
           "question": "In a material-handling system, what is the appropriate understanding of reach truck?",
           "options": [
-            "continuous bulk conveying",
-            "molten metal lifting",
+            "keep load low, stable and within visibility limits",
+            "sharp turn with raised load",
             "narrow-aisle pallet storage and retrieval",
-            "overhead suspended transport"
+            "uses powered drive or lifting system"
           ],
           "answer": 2,
           "explanation": "Narrow-aisle pallet storage and retrieval. This is the relevant material-handling concept for reach truck.",
@@ -271,10 +271,10 @@
           "id": "mh-trucks-021",
           "question": "In a material-handling system, what is the appropriate understanding of safe travel with load?",
           "options": [
-            "raise load high",
+            "sharp turn with raised load",
             "keep load low, stable and within visibility limits",
-            "tilt forks forward while travelling",
-            "carry passengers on load"
+            "uses powered drive or lifting system",
+            "pulls a train of trailers on a planned route"
           ],
           "answer": 1,
           "explanation": "Keep load low, stable and within visibility limits. This is the relevant material-handling concept for safe travel with load.",
@@ -285,9 +285,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of capacity plate?",
           "options": [
             "shows capacity for specified load centre and attachment configuration",
-            "capacity is identical for every load",
-            "shows tyre pressure only",
-            "depends on battery colour"
+            "sharp turn with raised load",
+            "uses powered drive or lifting system",
+            "pulls a train of trailers on a planned route"
           ],
           "answer": 0,
           "explanation": "Shows capacity for specified load centre and attachment configuration. This is the relevant material-handling concept for capacity plate.",
@@ -297,10 +297,10 @@
           "id": "mh-trucks-023",
           "question": "In a material-handling system, what is the appropriate understanding of forklift overturn risk?",
           "options": [
-            "slow travel with low load",
-            "clear level route",
+            "uses powered drive or lifting system",
+            "pulls a train of trailers on a planned route",
             "sharp turn with raised load",
-            "operation within capacity"
+            "check tyres, brakes, steering, forks, mast and warnings"
           ],
           "answer": 2,
           "explanation": "Sharp turn with raised load. This is the relevant material-handling concept for forklift overturn risk.",
@@ -310,9 +310,9 @@
           "id": "mh-trucks-024",
           "question": "In a material-handling system, what is the appropriate understanding of pallet truck?",
           "options": [
-            "high-rack lifting",
-            "overhead lifting",
-            "vertical bulk elevation",
+            "uses powered drive or lifting system",
+            "pulls a train of trailers on a planned route",
+            "check tyres, brakes, steering, forks, mast and warnings",
             "short-distance floor-level pallet movement"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-trucks-025",
           "question": "In a material-handling system, what is the appropriate understanding of powered truck?",
           "options": [
-            "has no wheels",
-            "runs only on rails",
+            "pulls a train of trailers on a planned route",
+            "check tyres, brakes, steering, forks, mast and warnings",
             "uses powered drive or lifting system",
-            "cannot carry unit loads"
+            "intermittent movement over variable routes"
           ],
           "answer": 2,
           "explanation": "Uses powered drive or lifting system. This is the relevant material-handling concept for powered truck.",
@@ -336,10 +336,10 @@
           "id": "mh-trucks-026",
           "question": "In a material-handling system, what is the appropriate understanding of ramp travel?",
           "options": [
-            "turn across slope at high speed",
+            "pulls a train of trailers on a planned route",
             "follow manufacturer procedure and maintain load stability",
-            "raise load above mast",
-            "ignore surface condition"
+            "check tyres, brakes, steering, forks, mast and warnings",
+            "intermittent movement over variable routes"
           ],
           "answer": 1,
           "explanation": "Follow manufacturer procedure and maintain load stability. This is the relevant material-handling concept for ramp travel.",
@@ -350,9 +350,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of tow tractor?",
           "options": [
             "pulls a train of trailers on a planned route",
-            "lifts pallet to high rack",
-            "elevates grain",
-            "moves packages by gravity"
+            "check tyres, brakes, steering, forks, mast and warnings",
+            "intermittent movement over variable routes",
+            "horizontal distance from fork face to load centre of gravity"
           ],
           "answer": 0,
           "explanation": "Pulls a train of trailers on a planned route. This is the relevant material-handling concept for tow tractor.",
@@ -362,9 +362,9 @@
           "id": "mh-trucks-028",
           "question": "In a material-handling system, what is the appropriate understanding of forklift attachment?",
           "options": [
-            "changes paint only",
-            "changes operator shift only",
-            "has no effect on rating",
+            "check tyres, brakes, steering, forks, mast and warnings",
+            "intermittent movement over variable routes",
+            "horizontal distance from fork face to load centre of gravity",
             "requires review of revised capacity and load centre"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-trucks-029",
           "question": "In a material-handling system, what is the appropriate understanding of pre-use inspection?",
           "options": [
-            "check horn only",
+            "intermittent movement over variable routes",
             "check tyres, brakes, steering, forks, mast and warnings",
-            "check seat cover only",
-            "no inspection if used yesterday"
+            "horizontal distance from fork face to load centre of gravity",
+            "narrow-aisle pallet storage and retrieval"
           ],
           "answer": 1,
           "explanation": "Check tyres, brakes, steering, forks, mast and warnings. This is the relevant material-handling concept for pre-use inspection.",
@@ -388,10 +388,10 @@
           "id": "mh-trucks-030",
           "question": "In a material-handling system, what is the appropriate understanding of pedestrian safety?",
           "options": [
-            "walk beneath raised forks",
-            "horn replaces all controls",
+            "intermittent movement over variable routes",
+            "horizontal distance from fork face to load centre of gravity",
             "segregated routes, controlled crossings and visibility",
-            "blind intersections need no warning"
+            "narrow-aisle pallet storage and retrieval"
           ],
           "answer": 2,
           "explanation": "Segregated routes, controlled crossings and visibility. This is the relevant material-handling concept for pedestrian safety.",
