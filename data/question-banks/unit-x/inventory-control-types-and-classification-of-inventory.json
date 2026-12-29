@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-types-and-classification-of-inventory",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-types-001",
+          "question": "Steel plates purchased for future fabrication are classified as:",
+          "options": [
+            "Raw material inventory",
+            "Work-in-process inventory",
+            "Finished-goods inventory",
+            "Maintenance inventory"
+          ],
+          "answer": 0,
+          "explanation": "Raw materials are inputs purchased for conversion into products.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-002",
+          "question": "A component that has undergone machining but not final assembly is:",
+          "options": [
+            "Raw material",
+            "Finished goods",
+            "Work-in-process",
+            "Pipeline stock"
+          ],
+          "answer": 2,
+          "explanation": "WIP has entered manufacturing but is not yet a completed product.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-003",
+          "question": "Completed pumps awaiting customer dispatch are:",
+          "options": [
+            "Work-in-process",
+            "Finished-goods inventory",
+            "Raw materials",
+            "Maintenance spares"
+          ],
+          "answer": 1,
+          "explanation": "Finished goods have completed manufacture and are ready for sale or dispatch.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-004",
+          "question": "Lubricants and spare filters used to maintain plant equipment are:",
+          "options": [
+            "Work-in-process",
+            "Finished goods",
+            "Pipeline inventory",
+            "MRO supplies"
+          ],
+          "answer": 3,
+          "explanation": "Maintenance, repair and operating supplies support the facility but are not generally incorporated into the product.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-005",
+          "question": "Goods moving from a supplier to a company's warehouse are:",
+          "options": [
+            "Cycle inventory",
+            "Work-in-process",
+            "Pipeline or transit inventory",
+            "Obsolete inventory"
+          ],
+          "answer": 2,
+          "explanation": "Pipeline inventory is stock in transportation or distribution and is not yet available at the destination.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-006",
+          "question": "Stock held to cover random variation in usage or delivery time is:",
+          "options": [
+            "Safety stock",
+            "Lot-size inventory",
+            "Seasonal stock",
+            "Inspection stock"
+          ],
+          "answer": 0,
+          "explanation": "Safety stock protects against uncertainty in demand or replenishment lead time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-007",
+          "question": "Average stock arising from ordering or producing in lots is called:",
+          "options": [
+            "Obsolete stock",
+            "Transit stock",
+            "Quarantine stock",
+            "Cycle stock"
+          ],
+          "answer": 3,
+          "explanation": "Cycle stock results from replenishment in batches rather than continuously.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-008",
+          "question": "A manufacturer builds stock before a predictable festival-season peak. This is:",
+          "options": [
+            "Pipeline inventory",
+            "Anticipation inventory",
+            "Decoupling inventory",
+            "Non-moving stock"
+          ],
+          "answer": 1,
+          "explanation": "Anticipation stock is accumulated ahead of a known seasonal or planned demand increase.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-009",
+          "question": "Stock kept between production stages to protect one stage from interruptions at another is:",
+          "options": [
+            "Decoupling stock",
+            "Finished-goods stock",
+            "Pipeline stock",
+            "Rejected stock"
+          ],
+          "answer": 0,
+          "explanation": "Decoupling stock buffers linked operations with different rates or interruptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-010",
+          "question": "Purchased nuts and bolts not yet issued to production are:",
+          "options": [
+            "Finished goods",
+            "Work-in-process",
+            "Raw materials and components",
+            "Transit finished orders"
+          ],
+          "answer": 2,
+          "explanation": "Purchased components held before issue are raw-material or component inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-011",
+          "question": "Which statement about MRO inventory is correct?",
+          "options": [
+            "It consists only of saleable finished goods",
+            "It supports maintenance and operations but is not generally incorporated into the finished product",
+            "It excludes spare parts",
+            "It is always classified as work-in-process"
+          ],
+          "answer": 1,
+          "explanation": "MRO includes spare parts, lubricants, tools and operating consumables.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-012",
+          "question": "A company has 2,000 units in transit and 500 units physically available in stores. The in-transit quantity should be:",
+          "options": [
+            "Added to available stock for immediate issue",
+            "Classified as work-in-process",
+            "Treated as obsolete stock",
+            "Recorded separately from immediately available on-hand stock"
+          ],
+          "answer": 3,
+          "explanation": "Pipeline stock may be committed or owned but cannot normally be issued until received and accepted.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-013",
+          "question": "Which is a functional classification of inventory?",
+          "options": [
+            "Finished-goods stock",
+            "Safety stock",
+            "Raw-material stock",
+            "Work-in-process stock"
+          ],
+          "answer": 1,
+          "explanation": "Safety stock is classified by its protective function; the other choices describe production stage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-014",
+          "question": "Which group classifies inventory by its stage in production?",
+          "options": [
+            "Raw materials, WIP and finished goods",
+            "ABC, VED and HML",
+            "Fast, slow and non-moving",
+            "High, medium and low value"
+          ],
+          "answer": 0,
+          "explanation": "Production-stage classification distinguishes inputs, partly processed items and completed outputs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-015",
+          "question": "Which analysis classifies stock according to its issue or movement rate?",
+          "options": [
+            "VED",
+            "HML",
+            "FSN",
+            "SDE"
+          ],
+          "answer": 2,
+          "explanation": "FSN groups inventory into fast-moving, slow-moving and non-moving items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-016",
+          "question": "A spare motor is held for maintenance and is not incorporated into the product. It is:",
+          "options": [
+            "Work-in-process",
+            "Finished goods",
+            "Pipeline inventory",
+            "MRO inventory"
+          ],
+          "answer": 3,
+          "explanation": "A spare motor held to maintain equipment is maintenance and operating inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-017",
+          "question": "A batch of components has been machined and is waiting for assembly. It is:",
+          "options": [
+            "Intermediate or WIP inventory",
+            "Unissued raw material",
+            "Finished-goods stock",
+            "Pipeline stock"
+          ],
+          "answer": 0,
+          "explanation": "Machined components awaiting a later manufacturing step are work-in-process.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-018",
+          "question": "Which is the clearest example of finished-goods inventory?",
+          "options": [
+            "A casting waiting for machining",
+            "A tested electric motor awaiting dispatch",
+            "A steel bar awaiting cutting",
+            "A bearing awaiting issue to assembly"
+          ],
+          "answer": 1,
+          "explanation": "A completed product awaiting dispatch is finished goods.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-019",
+          "question": "What is the key difference between cycle stock and safety stock?",
+          "options": [
+            "Cycle stock is obsolete; safety stock is in transit",
+            "Cycle stock has no carrying cost; safety stock has no purchase cost",
+            "There is no functional difference",
+            "Cycle stock supports normal lot replenishment; safety stock protects against uncertainty"
+          ],
+          "answer": 3,
+          "explanation": "Cycle stock arises from lot size, while safety stock is an extra protective buffer.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-020",
+          "question": "A firm increases production before an announced shutdown to maintain deliveries. The additional stock is:",
+          "options": [
+            "Pipeline stock",
+            "Obsolete stock",
+            "Anticipation stock",
+            "Rejected stock"
+          ],
+          "answer": 2,
+          "explanation": "Anticipation stock is built before a known event that will affect supply or demand.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-021",
+          "question": "Returned products awaiting inspection and disposition should be identified as:",
+          "options": [
+            "Cycle stock",
+            "Returns or quarantine inventory",
+            "Safety stock",
+            "Pipeline stock"
+          ],
+          "answer": 1,
+          "explanation": "Returned items should be segregated until they are inspected, repaired, restocked or disposed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-022",
+          "question": "Which is an example of pipeline inventory?",
+          "options": [
+            "A shipment of bearings on a truck between supplier and plant",
+            "Bearings in a stores bin",
+            "Bearings issued to an assembly line",
+            "A completed gearbox awaiting dispatch"
+          ],
+          "answer": 0,
+          "explanation": "Stock between locations in a supply chain is pipeline or transit inventory.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-023",
+          "question": "Spare seals held for an essential production machine are classified by purpose as:",
+          "options": [
+            "Finished-goods inventory",
+            "Seasonal sales stock",
+            "Maintenance spare inventory",
+            "Work-in-process"
+          ],
+          "answer": 2,
+          "explanation": "Spare seals are held to maintain equipment availability and form part of MRO stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-024",
+          "question": "Which set contains only common production-stage inventory categories?",
+          "options": [
+            "Safety, cycle and pipeline stock",
+            "ABC, VED and FSN",
+            "High, medium and low value",
+            "Raw materials, work-in-process and finished goods"
+          ],
+          "answer": 3,
+          "explanation": "Raw material, WIP and finished goods describe where stock stands in the production cycle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-025",
+          "question": "A component has been issued to a work order and is awaiting its next operation. It should be recorded as:",
+          "options": [
+            "Finished goods",
+            "Pipeline stock",
+            "Work-in-process",
+            "Unissued supplier stock"
+          ],
+          "answer": 2,
+          "explanation": "Once issued into production, the component generally forms part of WIP.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-026",
+          "question": "Which inventory function helps maintain output when connected operations have unequal cycle times?",
+          "options": [
+            "Obsolescence",
+            "Decoupling",
+            "Consignment",
+            "Value classification"
+          ],
+          "answer": 1,
+          "explanation": "Decoupling stock absorbs differences in rates and interruptions between stages.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-027",
+          "question": "A stock quantity equal to the normal replenishment lot, without any uncertainty allowance, is mainly:",
+          "options": [
+            "Cycle stock",
+            "Safety stock",
+            "Anticipation stock",
+            "Obsolete stock"
+          ],
+          "answer": 0,
+          "explanation": "Cycle stock is consumed between successive lot replenishments.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-028",
+          "question": "Which statement about inventory categories is correct?",
+          "options": [
+            "Each item can belong to only one classification system",
+            "MRO stock must be finished goods",
+            "Pipeline stock is immediately available in stores",
+            "An item may be described by both its production stage and its function"
+          ],
+          "answer": 3,
+          "explanation": "Different classification systems describe different dimensions; an item may have both a stage and a functional classification.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-029",
+          "question": "An item has not moved for 18 months. Which analysis most directly studies its movement status?",
+          "options": [
+            "VED analysis",
+            "FSN analysis",
+            "HML analysis",
+            "ABC analysis"
+          ],
+          "answer": 1,
+          "explanation": "FSN uses issue frequency or movement to identify fast-, slow- and non-moving items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-types-030",
+          "question": "A component held because its next operation is temporarily unavailable is best classified as:",
+          "options": [
+            "Finished goods",
+            "Raw material not yet purchased",
+            "WIP or intermediate stock",
+            "Pipeline inventory"
+          ],
+          "answer": 2,
+          "explanation": "The component has entered production and awaits a subsequent operation, so it is WIP.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
