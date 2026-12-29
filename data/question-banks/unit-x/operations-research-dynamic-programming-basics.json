@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "operations-research",
+  "subtopic_id": "operations-research-dynamic-programming-basics",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "or-dynamic-001",
+          "question": "Dynamic programming is particularly useful for:",
+          "options": [
+            "Multistage decision problems with linked stages",
+            "Only single-equation linear models",
+            "Measuring surface roughness",
+            "Continuous bulk conveying"
+          ],
+          "answer": 0,
+          "explanation": "Dynamic programming decomposes multistage decisions into linked subproblems.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-002",
+          "question": "The principle of optimality is associated with:",
+          "options": [
+            "Taylor",
+            "Pareto",
+            "Bellman",
+            "Gantt"
+          ],
+          "answer": 2,
+          "explanation": "Bellman's principle states that an optimal policy has optimal subpolicies for the remaining stages.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-003",
+          "question": "A stage in a dynamic programming model represents:",
+          "options": [
+            "An objective coefficient",
+            "A step or decision period in the process",
+            "A constraint RHS only",
+            "A random error"
+          ],
+          "answer": 1,
+          "explanation": "Stages divide a multistage problem into sequential decision steps.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-004",
+          "question": "A state variable describes:",
+          "options": [
+            "Only the final objective value",
+            "A variable that must be random",
+            "The model's title",
+            "The condition of the system at a stage that affects future decisions"
+          ],
+          "answer": 3,
+          "explanation": "The state summarises relevant information needed to make future decisions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-005",
+          "question": "A decision at a stage is selected based on:",
+          "options": [
+            "Only the previous objective coefficient",
+            "The final state alone",
+            "The current state and feasible actions",
+            "The number of constraints"
+          ],
+          "answer": 2,
+          "explanation": "The decision rule maps the current state to an admissible action.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-006",
+          "question": "A recursive equation in dynamic programming relates:",
+          "options": [
+            "The value at one state to values of possible next states",
+            "Only the objective coefficient to the RHS",
+            "Only two unrelated constraints",
+            "The model to a histogram"
+          ],
+          "answer": 0,
+          "explanation": "Recursion combines immediate return with the optimal value of subsequent states.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-007",
+          "question": "The value function commonly represents:",
+          "options": [
+            "The number of feasible variables",
+            "The average inventory",
+            "The machine's rated capacity",
+            "The best achievable objective from a given state and stage onward"
+          ],
+          "answer": 3,
+          "explanation": "The value function records the optimal future return from a state.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-008",
+          "question": "Backward recursion typically starts from:",
+          "options": [
+            "The first decision without a terminal value",
+            "The final stage or terminal condition",
+            "A random middle stage",
+            "The objective coefficient"
+          ],
+          "answer": 1,
+          "explanation": "Backward induction uses terminal values to compute earlier-stage values.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-009",
+          "question": "Forward recursion proceeds:",
+          "options": [
+            "From initial states toward later stages",
+            "From the final stage to the first",
+            "Without state transitions",
+            "Only through infeasible states"
+          ],
+          "answer": 0,
+          "explanation": "Forward approaches propagate states from the initial condition.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-010",
+          "question": "A state transition describes:",
+          "options": [
+            "The unit price of a product",
+            "The number of constraints",
+            "How a current state changes after an action",
+            "A variable's spelling"
+          ],
+          "answer": 2,
+          "explanation": "The transition function determines the next state from the current state and action.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-011",
+          "question": "Which is a typical application of dynamic programming?",
+          "options": [
+            "Only calculation of a single unit's mass",
+            "Equipment replacement over several years",
+            "Surface finish inspection",
+            "Warehouse pallet labelling"
+          ],
+          "answer": 1,
+          "explanation": "Replacement decisions over time have linked stages and future consequences.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-012",
+          "question": "Dynamic programming can be used for:",
+          "options": [
+            "Only nonlinear regression",
+            "Only inventory valuation",
+            "Only process chart symbols",
+            "Shortest-path and resource-allocation problems"
+          ],
+          "answer": 3,
+          "explanation": "Many shortest-path, allocation and multistage optimisation problems can be formulated using DP.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-013",
+          "question": "The knapsack problem can be approached by dynamic programming because:",
+          "options": [
+            "All item values are identical",
+            "Items can be considered sequentially while tracking remaining capacity",
+            "There are no capacity constraints",
+            "The problem has no decisions"
+          ],
+          "answer": 1,
+          "explanation": "A stage can represent each item and the state can represent remaining capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-014",
+          "question": "In a shortest-path DP, the state may represent:",
+          "options": [
+            "The current node in the network",
+            "The selling price of an edge",
+            "The number of employees",
+            "The total number of constraints"
+          ],
+          "answer": 0,
+          "explanation": "The current node identifies the position from which remaining path decisions are made.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-015",
+          "question": "The optimal substructure property means:",
+          "options": [
+            "Every subproblem is independent of all others",
+            "The objective must be linear",
+            "An optimal overall solution can be built from optimal solutions to relevant subproblems",
+            "All states have the same value"
+          ],
+          "answer": 2,
+          "explanation": "Optimal substructure allows a global optimum to be assembled from optimal subproblem solutions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-016",
+          "question": "Overlapping subproblems occur when:",
+          "options": [
+            "Every state is unique and visited once",
+            "There are no stages",
+            "The objective is constant",
+            "The same subproblem is solved repeatedly in a naive recursion"
+          ],
+          "answer": 3,
+          "explanation": "Memoisation or tabulation avoids repeated solution of the same subproblems.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-017",
+          "question": "Memoisation means:",
+          "options": [
+            "Store results of solved subproblems for reuse",
+            "Discard every computed value",
+            "Round all decisions to integers",
+            "Replace recursion with a graph"
+          ],
+          "answer": 0,
+          "explanation": "Memoisation caches computed values so repeated states need not be solved again.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-018",
+          "question": "Tabulation generally uses:",
+          "options": [
+            "Only verbal reasoning",
+            "A table filled systematically from smaller subproblems",
+            "A random search with no stored values",
+            "A single objective coefficient"
+          ],
+          "answer": 1,
+          "explanation": "Tabulation stores values in a structured table according to a chosen order.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-019",
+          "question": "A terminal condition specifies:",
+          "options": [
+            "The first stage's decision variable only",
+            "The number of constraints",
+            "The machine's operating speed",
+            "The value or admissible outcome at the final stage"
+          ],
+          "answer": 3,
+          "explanation": "Terminal values provide the base case for recursive calculations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-020",
+          "question": "If a decision affects future available resources, the model should include:",
+          "options": [
+            "Only the immediate reward",
+            "Only the stage name",
+            "That resource amount in the state description",
+            "No state variable"
+          ],
+          "answer": 2,
+          "explanation": "Future feasibility depends on the remaining resource, so it must be represented in the state.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-021",
+          "question": "A DP model with stages and states is often called:",
+          "options": [
+            "A single-period accounting model",
+            "A multistage decision model",
+            "A product layout",
+            "A queue discipline"
+          ],
+          "answer": 1,
+          "explanation": "DP structures decisions across stages and system states.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-022",
+          "question": "The main advantage of dynamic programming is:",
+          "options": [
+            "It breaks a complex multistage problem into manageable subproblems",
+            "It removes all constraints",
+            "It always requires fewer calculations than every alternative",
+            "It avoids defining states"
+          ],
+          "answer": 0,
+          "explanation": "Decomposition can make complex sequential decisions tractable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-023",
+          "question": "A limitation of dynamic programming is:",
+          "options": [
+            "It cannot handle stages",
+            "It cannot represent discrete decisions",
+            "The number of states can grow rapidly with problem size",
+            "It has no objective function"
+          ],
+          "answer": 2,
+          "explanation": "State-space growth can cause the curse of dimensionality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-024",
+          "question": "The curse of dimensionality refers to:",
+          "options": [
+            "A decrease in the number of states",
+            "The absence of decision variables",
+            "A linear reduction in computation",
+            "Rapid growth in computational requirements as state dimensions increase"
+          ],
+          "answer": 3,
+          "explanation": "Adding state dimensions can dramatically increase the number of possible states.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-025",
+          "question": "In a finite-horizon DP, the number of stages is:",
+          "options": [
+            "Infinite by definition",
+            "Always one",
+            "Limited and specified",
+            "Unrelated to the decision process"
+          ],
+          "answer": 2,
+          "explanation": "Finite-horizon models have a defined final stage.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-026",
+          "question": "An infinite-horizon DP considers:",
+          "options": [
+            "Exactly two decisions",
+            "An ongoing sequence of stages without a fixed terminal stage",
+            "Only the initial state",
+            "A single one-time choice"
+          ],
+          "answer": 1,
+          "explanation": "Infinite-horizon models represent continuing decisions over an indefinite period.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-027",
+          "question": "A policy in dynamic programming is:",
+          "options": [
+            "A rule specifying an action for each relevant state and stage",
+            "A list of objective coefficients",
+            "A set of resource prices only",
+            "A single fixed action regardless of state"
+          ],
+          "answer": 0,
+          "explanation": "A policy maps states and stages to decisions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-028",
+          "question": "If two actions lead to the same next state, DP compares them using:",
+          "options": [
+            "Only their names",
+            "Only the number of constraints",
+            "Their storage location",
+            "Their immediate returns or costs as well as future value"
+          ],
+          "answer": 3,
+          "explanation": "The best action is selected using immediate contribution and continuation value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-029",
+          "question": "A stage-wise cost minimisation recursion commonly selects:",
+          "options": [
+            "The maximum of all state values",
+            "The minimum of immediate cost plus optimal future cost",
+            "The sum of every infeasible action",
+            "Only the immediate cost"
+          ],
+          "answer": 1,
+          "explanation": "Cost-to-go recursion minimises current cost plus downstream optimal cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-dynamic-030",
+          "question": "A stage-wise reward maximisation recursion commonly selects:",
+          "options": [
+            "The minimum of all future states",
+            "Only the final stage name",
+            "The maximum of immediate reward plus optimal future reward",
+            "The sum of all constraints"
+          ],
+          "answer": 2,
+          "explanation": "Reward recursion maximises current reward plus future optimal value.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
