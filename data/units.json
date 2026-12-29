@@ -1,0 +1,10 @@
+[
+  {
+    "id": "unit-x",
+    "unit_number": 10,
+    "title": "Industrial Engineering & Management",
+    "paper": "Mechanical Engineering",
+    "description": "Unit X · Industrial Engineering and Management",
+    "catalog": "data/unit-x-topic-catalog.json"
+  }
+]
