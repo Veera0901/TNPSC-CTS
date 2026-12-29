@@ -121,7 +121,7 @@
             "180 units"
           ],
           "answer": 0,
-          "explanation": "18×5=90 units.",
+          "explanation": "Lead-time demand = daily usage × lead time = 18×5 = 90 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -199,7 +199,7 @@
             "200 units"
           ],
           "answer": 2,
-          "explanation": "100×1.5=150 units.",
+          "explanation": "Expected lead-time demand = weekly demand × lead time = 100×1.5 = 150 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -264,7 +264,7 @@
             "900 units"
           ],
           "answer": 2,
-          "explanation": "45×10=450 units.",
+          "explanation": "Expected lead-time demand = 45 units/day × 10 days = 450 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
@@ -381,7 +381,7 @@
             "160 units"
           ],
           "answer": 1,
-          "explanation": "20×7=140 units.",
+          "explanation": "Expected lead-time demand = 20 units/day × 7 working days = 140 units.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
