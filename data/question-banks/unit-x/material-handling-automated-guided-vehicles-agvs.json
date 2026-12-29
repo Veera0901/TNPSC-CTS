@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes AGV?",
           "options": [
             "driverless vehicle using guidance or navigation to move materials",
-            "manually pushed pallet truck",
-            "fixed belt conveyor",
-            "suspended crane trolley"
+            "automates repetitive transport and reduces manual movement",
+            "stop or execute an approved safe response",
+            "vehicle dispatch, traffic coordination and task allocation"
           ],
           "answer": 0,
           "explanation": "Driverless vehicle using guidance or navigation to move materials. This is the relevant material-handling concept for AGV.",
@@ -24,10 +24,10 @@
           "id": "mh-agv-002",
           "question": "Which statement correctly describes traditional AGV guidance?",
           "options": [
-            "paper route sheet only",
-            "gravity chute",
+            "automates repetitive transport and reduces manual movement",
+            "stop or execute an approved safe response",
             "wire, magnetic tape or defined path reference",
-            "crane runway"
+            "vehicle dispatch, traffic coordination and task allocation"
           ],
           "answer": 2,
           "explanation": "Wire, magnetic tape or defined path reference. This is the relevant material-handling concept for traditional AGV guidance.",
@@ -37,10 +37,10 @@
           "id": "mh-agv-003",
           "question": "Which statement correctly describes AGV advantage?",
           "options": [
-            "unlimited capacity",
+            "stop or execute an approved safe response",
             "automates repetitive transport and reduces manual movement",
-            "no route planning",
-            "eliminates maintenance"
+            "vehicle dispatch, traffic coordination and task allocation",
+            "sensors detect a magnetic path installed along route"
           ],
           "answer": 1,
           "explanation": "Automates repetitive transport and reduces manual movement. This is the relevant material-handling concept for AGV advantage.",
@@ -50,9 +50,9 @@
           "id": "mh-agv-004",
           "question": "Which statement correctly describes AGV deployment analysis?",
           "options": [
-            "vehicle paint colour",
-            "office headcount",
-            "annual sales",
+            "stop or execute an approved safe response",
+            "vehicle dispatch, traffic coordination and task allocation",
+            "sensors detect a magnetic path installed along route",
             "route layout, traffic, load, charging and integration"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-agv-005",
           "question": "Which statement correctly describes obstacle response?",
           "options": [
-            "continue at full speed",
-            "disable sensors",
+            "vehicle dispatch, traffic coordination and task allocation",
+            "sensors detect a magnetic path installed along route",
             "stop or execute an approved safe response",
-            "push obstacle aside"
+            "duty cycle, battery capacity and vehicle availability"
           ],
           "answer": 2,
           "explanation": "Stop or execute an approved safe response. This is the relevant material-handling concept for obstacle response.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes AGV suitable task?",
           "options": [
             "repeated movement between defined production and storage points",
-            "unplanned lifting of unique structures",
-            "continuous vertical bulk elevation",
-            "manual precision assembly"
+            "vehicle dispatch, traffic coordination and task allocation",
+            "sensors detect a magnetic path installed along route",
+            "duty cycle, battery capacity and vehicle availability"
           ],
           "answer": 0,
           "explanation": "Repeated movement between defined production and storage points. This is the relevant material-handling concept for AGV suitable task.",
@@ -89,9 +89,9 @@
           "id": "mh-agv-007",
           "question": "Which statement correctly describes fleet management?",
           "options": [
-            "metal cutting",
-            "inventory valuation only",
-            "boiler pressure control",
+            "sensors detect a magnetic path installed along route",
+            "duty cycle, battery capacity and vehicle availability",
+            "system should reject or prevent unsafe assignment",
             "vehicle dispatch, traffic coordination and task allocation"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-agv-008",
           "question": "Which statement correctly describes AGV performance constraint?",
           "options": [
-            "clear routes",
+            "sensors detect a magnetic path installed along route",
             "blocked routes and poorly designed intersections",
-            "reliable communication",
-            "suitable load stations"
+            "duty cycle, battery capacity and vehicle availability",
+            "system should reject or prevent unsafe assignment"
           ],
           "answer": 1,
           "explanation": "Blocked routes and poorly designed intersections. This is the relevant material-handling concept for AGV performance constraint.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes magnetic guidance?",
           "options": [
             "sensors detect a magnetic path installed along route",
-            "suspended rail",
-            "bucket elevator",
-            "hydraulic pipeline"
+            "duty cycle, battery capacity and vehicle availability",
+            "system should reject or prevent unsafe assignment",
+            "AGVs traditionally follow defined routes; AMRs navigate more autonomously"
           ],
           "answer": 0,
           "explanation": "Sensors detect a magnetic path installed along route. This is the relevant material-handling concept for magnetic guidance.",
@@ -128,10 +128,10 @@
           "id": "mh-agv-010",
           "question": "Which statement correctly describes fixed-path limitation?",
           "options": [
-            "cannot transport unit loads",
-            "always needs human driver",
+            "duty cycle, battery capacity and vehicle availability",
+            "system should reject or prevent unsafe assignment",
             "route changes may require guidance-path modification",
-            "cannot stop at stations"
+            "AGVs traditionally follow defined routes; AMRs navigate more autonomously"
           ],
           "answer": 2,
           "explanation": "Route changes may require guidance-path modification. This is the relevant material-handling concept for fixed-path limitation.",
@@ -141,10 +141,10 @@
           "id": "mh-agv-011",
           "question": "Which statement correctly describes charging strategy?",
           "options": [
-            "floor colour",
+            "system should reject or prevent unsafe assignment",
             "duty cycle, battery capacity and vehicle availability",
-            "purchase price",
-            "uniform"
+            "AGVs traditionally follow defined routes; AMRs navigate more autonomously",
+            "wire, magnetic tape or defined path reference"
           ],
           "answer": 1,
           "explanation": "Duty cycle, battery capacity and vehicle availability. This is the relevant material-handling concept for charging strategy.",
@@ -154,9 +154,9 @@
           "id": "mh-agv-012",
           "question": "Which statement correctly describes AGV safety?",
           "options": [
-            "open access without warnings",
-            "remove emergency stops",
-            "blind-zone standing",
+            "system should reject or prevent unsafe assignment",
+            "AGVs traditionally follow defined routes; AMRs navigate more autonomously",
+            "wire, magnetic tape or defined path reference",
             "warning devices, speed control, obstacle detection and pedestrian segregation"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-agv-013",
           "question": "Which statement correctly describes overloaded AGV task?",
           "options": [
-            "increase speed",
+            "AGVs traditionally follow defined routes; AMRs navigate more autonomously",
             "system should reject or prevent unsafe assignment",
-            "disable load sensors",
-            "proceed for short route"
+            "wire, magnetic tape or defined path reference",
+            "route layout, traffic, load, charging and integration"
           ],
           "answer": 1,
           "explanation": "System should reject or prevent unsafe assignment. This is the relevant material-handling concept for overloaded AGV task.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes flexible navigation?",
           "options": [
             "laser or natural-feature navigation can support route changes",
-            "fixed gravity chute",
-            "screw conveyor",
-            "unswitched monorail"
+            "AGVs traditionally follow defined routes; AMRs navigate more autonomously",
+            "wire, magnetic tape or defined path reference",
+            "route layout, traffic, load, charging and integration"
           ],
           "answer": 0,
           "explanation": "Laser or natural-feature navigation can support route changes. This is the relevant material-handling concept for flexible navigation.",
@@ -193,10 +193,10 @@
           "id": "mh-agv-015",
           "question": "Which statement correctly describes AGV versus AMR?",
           "options": [
-            "AGVs carry people only",
-            "AGVs are fixed conveyors",
+            "wire, magnetic tape or defined path reference",
+            "route layout, traffic, load, charging and integration",
             "AGVs traditionally follow defined routes; AMRs navigate more autonomously",
-            "there is no navigation distinction"
+            "repeated movement between defined production and storage points"
           ],
           "answer": 2,
           "explanation": "AGVs traditionally follow defined routes; AMRs navigate more autonomously. This is the relevant material-handling concept for AGV versus AMR.",
@@ -206,9 +206,9 @@
           "id": "mh-agv-016",
           "question": "In a material-handling system, what is the appropriate understanding of AGV?",
           "options": [
-            "manually pushed pallet truck",
-            "fixed belt conveyor",
-            "suspended crane trolley",
+            "wire, magnetic tape or defined path reference",
+            "route layout, traffic, load, charging and integration",
+            "repeated movement between defined production and storage points",
             "driverless vehicle using guidance or navigation to move materials"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of traditional AGV guidance?",
           "options": [
             "wire, magnetic tape or defined path reference",
-            "paper route sheet only",
-            "gravity chute",
-            "crane runway"
+            "route layout, traffic, load, charging and integration",
+            "repeated movement between defined production and storage points",
+            "blocked routes and poorly designed intersections"
           ],
           "answer": 0,
           "explanation": "Wire, magnetic tape or defined path reference. This is the relevant material-handling concept for traditional AGV guidance.",
@@ -232,10 +232,10 @@
           "id": "mh-agv-018",
           "question": "In a material-handling system, what is the appropriate understanding of AGV advantage?",
           "options": [
-            "unlimited capacity",
+            "route layout, traffic, load, charging and integration",
             "automates repetitive transport and reduces manual movement",
-            "no route planning",
-            "eliminates maintenance"
+            "repeated movement between defined production and storage points",
+            "blocked routes and poorly designed intersections"
           ],
           "answer": 1,
           "explanation": "Automates repetitive transport and reduces manual movement. This is the relevant material-handling concept for AGV advantage.",
@@ -245,9 +245,9 @@
           "id": "mh-agv-019",
           "question": "In a material-handling system, what is the appropriate understanding of AGV deployment analysis?",
           "options": [
-            "vehicle paint colour",
-            "office headcount",
-            "annual sales",
+            "repeated movement between defined production and storage points",
+            "blocked routes and poorly designed intersections",
+            "route changes may require guidance-path modification",
             "route layout, traffic, load, charging and integration"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-agv-020",
           "question": "In a material-handling system, what is the appropriate understanding of obstacle response?",
           "options": [
-            "continue at full speed",
-            "disable sensors",
+            "repeated movement between defined production and storage points",
+            "blocked routes and poorly designed intersections",
             "stop or execute an approved safe response",
-            "push obstacle aside"
+            "route changes may require guidance-path modification"
           ],
           "answer": 2,
           "explanation": "Stop or execute an approved safe response. This is the relevant material-handling concept for obstacle response.",
@@ -271,10 +271,10 @@
           "id": "mh-agv-021",
           "question": "In a material-handling system, what is the appropriate understanding of AGV suitable task?",
           "options": [
-            "unplanned lifting of unique structures",
+            "blocked routes and poorly designed intersections",
             "repeated movement between defined production and storage points",
-            "continuous vertical bulk elevation",
-            "manual precision assembly"
+            "route changes may require guidance-path modification",
+            "warning devices, speed control, obstacle detection and pedestrian segregation"
           ],
           "answer": 1,
           "explanation": "Repeated movement between defined production and storage points. This is the relevant material-handling concept for AGV suitable task.",
@@ -285,9 +285,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of fleet management?",
           "options": [
             "vehicle dispatch, traffic coordination and task allocation",
-            "metal cutting",
-            "inventory valuation only",
-            "boiler pressure control"
+            "blocked routes and poorly designed intersections",
+            "route changes may require guidance-path modification",
+            "warning devices, speed control, obstacle detection and pedestrian segregation"
           ],
           "answer": 0,
           "explanation": "Vehicle dispatch, traffic coordination and task allocation. This is the relevant material-handling concept for fleet management.",
@@ -297,10 +297,10 @@
           "id": "mh-agv-023",
           "question": "In a material-handling system, what is the appropriate understanding of AGV performance constraint?",
           "options": [
-            "clear routes",
-            "reliable communication",
+            "route changes may require guidance-path modification",
+            "warning devices, speed control, obstacle detection and pedestrian segregation",
             "blocked routes and poorly designed intersections",
-            "suitable load stations"
+            "laser or natural-feature navigation can support route changes"
           ],
           "answer": 2,
           "explanation": "Blocked routes and poorly designed intersections. This is the relevant material-handling concept for AGV performance constraint.",
@@ -310,9 +310,9 @@
           "id": "mh-agv-024",
           "question": "In a material-handling system, what is the appropriate understanding of magnetic guidance?",
           "options": [
-            "suspended rail",
-            "bucket elevator",
-            "hydraulic pipeline",
+            "route changes may require guidance-path modification",
+            "warning devices, speed control, obstacle detection and pedestrian segregation",
+            "laser or natural-feature navigation can support route changes",
             "sensors detect a magnetic path installed along route"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-agv-025",
           "question": "In a material-handling system, what is the appropriate understanding of fixed-path limitation?",
           "options": [
-            "cannot transport unit loads",
-            "always needs human driver",
+            "warning devices, speed control, obstacle detection and pedestrian segregation",
+            "laser or natural-feature navigation can support route changes",
             "route changes may require guidance-path modification",
-            "cannot stop at stations"
+            "driverless vehicle using guidance or navigation to move materials"
           ],
           "answer": 2,
           "explanation": "Route changes may require guidance-path modification. This is the relevant material-handling concept for fixed-path limitation.",
@@ -336,10 +336,10 @@
           "id": "mh-agv-026",
           "question": "In a material-handling system, what is the appropriate understanding of charging strategy?",
           "options": [
-            "floor colour",
+            "warning devices, speed control, obstacle detection and pedestrian segregation",
             "duty cycle, battery capacity and vehicle availability",
-            "purchase price",
-            "uniform"
+            "laser or natural-feature navigation can support route changes",
+            "driverless vehicle using guidance or navigation to move materials"
           ],
           "answer": 1,
           "explanation": "Duty cycle, battery capacity and vehicle availability. This is the relevant material-handling concept for charging strategy.",
@@ -350,9 +350,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of AGV safety?",
           "options": [
             "warning devices, speed control, obstacle detection and pedestrian segregation",
-            "open access without warnings",
-            "remove emergency stops",
-            "blind-zone standing"
+            "laser or natural-feature navigation can support route changes",
+            "driverless vehicle using guidance or navigation to move materials",
+            "automates repetitive transport and reduces manual movement"
           ],
           "answer": 0,
           "explanation": "Warning devices, speed control, obstacle detection and pedestrian segregation. This is the relevant material-handling concept for AGV safety.",
@@ -362,9 +362,9 @@
           "id": "mh-agv-028",
           "question": "In a material-handling system, what is the appropriate understanding of overloaded AGV task?",
           "options": [
-            "increase speed",
-            "disable load sensors",
-            "proceed for short route",
+            "laser or natural-feature navigation can support route changes",
+            "driverless vehicle using guidance or navigation to move materials",
+            "automates repetitive transport and reduces manual movement",
             "system should reject or prevent unsafe assignment"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-agv-029",
           "question": "In a material-handling system, what is the appropriate understanding of flexible navigation?",
           "options": [
-            "fixed gravity chute",
+            "driverless vehicle using guidance or navigation to move materials",
             "laser or natural-feature navigation can support route changes",
-            "screw conveyor",
-            "unswitched monorail"
+            "automates repetitive transport and reduces manual movement",
+            "stop or execute an approved safe response"
           ],
           "answer": 1,
           "explanation": "Laser or natural-feature navigation can support route changes. This is the relevant material-handling concept for flexible navigation.",
@@ -388,10 +388,10 @@
           "id": "mh-agv-030",
           "question": "In a material-handling system, what is the appropriate understanding of AGV versus AMR?",
           "options": [
-            "AGVs carry people only",
-            "AGVs are fixed conveyors",
+            "driverless vehicle using guidance or navigation to move materials",
+            "automates repetitive transport and reduces manual movement",
             "AGVs traditionally follow defined routes; AMRs navigate more autonomously",
-            "there is no navigation distinction"
+            "stop or execute an approved safe response"
           ],
           "answer": 2,
           "explanation": "AGVs traditionally follow defined routes; AMRs navigate more autonomously. This is the relevant material-handling concept for AGV versus AMR.",
