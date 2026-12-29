@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-ved-analysis",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-ved-001",
+          "question": "VED analysis classifies inventory according to:",
+          "options": [
+            "Criticality of an item's absence to operations or service",
+            "Annual consumption value",
+            "Unit purchase price",
+            "Rate of material movement"
+          ],
+          "answer": 0,
+          "explanation": "VED assesses how essential an item is and the consequences if it is unavailable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-002",
+          "question": "In VED classification, V stands for:",
+          "options": [
+            "Variable",
+            "Very costly",
+            "Vital",
+            "Verified"
+          ],
+          "answer": 2,
+          "explanation": "Vital items are those whose absence can seriously disrupt operations or create unacceptable risk.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-003",
+          "question": "An item whose absence may seriously stop production or compromise safety is classified as:",
+          "options": [
+            "Essential",
+            "Vital",
+            "Desirable",
+            "Non-moving"
+          ],
+          "answer": 1,
+          "explanation": "Vital items have severe consequences if unavailable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-004",
+          "question": "An item whose shortage can cause substantial inconvenience but may be managed temporarily is most likely:",
+          "options": [
+            "Vital",
+            "Desirable",
+            "Obsolete",
+            "Essential"
+          ],
+          "answer": 3,
+          "explanation": "Essential items are important, but a short-term shortage may be manageable with some operational impact.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-005",
+          "question": "An item whose temporary absence has relatively minor consequences and can be tolerated is:",
+          "options": [
+            "Vital",
+            "Essential",
+            "Desirable",
+            "Critical spare"
+          ],
+          "answer": 2,
+          "explanation": "Desirable items have comparatively low criticality and can often be managed with less stringent protection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-006",
+          "question": "Which item should normally receive the strongest availability protection under VED?",
+          "options": [
+            "A unique control relay whose failure shuts down the plant",
+            "A standard stationery item available locally",
+            "A low-impact office consumable",
+            "A decorative spare cover"
+          ],
+          "answer": 0,
+          "explanation": "The critical relay is vital because its absence stops the plant.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-007",
+          "question": "VED analysis is especially useful for:",
+          "options": [
+            "Items ranked only by annual monetary value",
+            "Items grouped by movement frequency only",
+            "Items classified by unit price only",
+            "Critical spares and items whose shortage has operational or safety consequences"
+          ],
+          "answer": 3,
+          "explanation": "VED focuses on criticality and is particularly useful for spares and service-critical items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-008",
+          "question": "Which is the key limitation of using ABC alone for critical spares?",
+          "options": [
+            "ABC cannot calculate annual usage value",
+            "A low-value item may still be vital if its absence stops operations",
+            "ABC always identifies obsolete items",
+            "ABC is based on supplier lead time"
+          ],
+          "answer": 1,
+          "explanation": "ABC does not measure the consequence of shortage, so a low-value but critical spare may be overlooked.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-009",
+          "question": "A low-cost fuse is required for a safety interlock; without it, the equipment cannot operate safely. Under VED it may be:",
+          "options": [
+            "Vital",
+            "Desirable",
+            "Non-moving",
+            "Low value only"
+          ],
+          "answer": 0,
+          "explanation": "The consequence of absence, not the purchase price, determines VED criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-010",
+          "question": "A machine can operate at reduced capacity for several days without a particular accessory. It is most likely:",
+          "options": [
+            "Vital",
+            "Desirable",
+            "Essential",
+            "Non-stock"
+          ],
+          "answer": 2,
+          "explanation": "An item whose absence causes material inconvenience but not complete stoppage may be essential.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-011",
+          "question": "Which data are most relevant when assigning VED classes?",
+          "options": [
+            "Annual purchase value only",
+            "Effect of non-availability on operation, safety and service",
+            "Unit weight and volume only",
+            "Order processing cost only"
+          ],
+          "answer": 1,
+          "explanation": "Criticality assessment needs operational consequences, substitution options and safety/service implications.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-012",
+          "question": "A vital spare has long supplier lead time. Which policy is most defensible?",
+          "options": [
+            "Apply the same low buffer as a readily available non-critical item",
+            "Do not hold it because it is expensive",
+            "Order only after the equipment fails",
+            "Ensure adequate protection and monitor replenishment closely"
+          ],
+          "answer": 3,
+          "explanation": "High criticality combined with long lead time strengthens the case for close control and protective stock.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-013",
+          "question": "Which statement about VED and ABC is correct?",
+          "options": [
+            "VED measures unit price; ABC measures criticality",
+            "VED measures criticality; ABC measures annual consumption value",
+            "Both classifications use movement frequency",
+            "Both classifications use the same ranking basis"
+          ],
+          "answer": 1,
+          "explanation": "They classify different dimensions and can complement one another.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-014",
+          "question": "Which VED class generally permits the least stringent availability policy, subject to operational context?",
+          "options": [
+            "Desirable",
+            "Vital",
+            "Essential",
+            "All require identical protection"
+          ],
+          "answer": 0,
+          "explanation": "Desirable items have lower consequences of shortage and can usually receive less stringent control.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-015",
+          "question": "A component shortage causes a complete plant shutdown, but the component costs only ₹20. Which classification best captures this risk?",
+          "options": [
+            "ABC only",
+            "HML only",
+            "VED",
+            "FSN only"
+          ],
+          "answer": 2,
+          "explanation": "VED captures criticality irrespective of the item's low monetary value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-016",
+          "question": "Why should VED classification involve production, maintenance or safety personnel?",
+          "options": [
+            "They determine the item's annual market price",
+            "They replace purchase records",
+            "They calculate stock turnover only",
+            "They understand the consequences of item non-availability"
+          ],
+          "answer": 3,
+          "explanation": "Operational users can assess whether a shortage causes stoppage, safety risk or manageable inconvenience.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-017",
+          "question": "A desirable item has no stock and can be temporarily substituted without disrupting output. The likely VED response is:",
+          "options": [
+            "Lower priority than vital and essential items",
+            "Highest stock priority in all conditions",
+            "Automatic emergency air freight",
+            "Immediate plant shutdown"
+          ],
+          "answer": 0,
+          "explanation": "Desirable items have relatively low shortage consequences, so protection can be less intensive.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-018",
+          "question": "Which situation may justify classifying an item as vital even when an alternative exists?",
+          "options": [
+            "The alternative is cheaper",
+            "The alternative cannot be used within the required response time or safety standard",
+            "The item has a high annual consumption value",
+            "The item is stored in a large bin"
+          ],
+          "answer": 1,
+          "explanation": "A substitute that is not timely or acceptable may not reduce the criticality of the original item.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-019",
+          "question": "VED analysis is based primarily on:",
+          "options": [
+            "Annual demand multiplied by price",
+            "Total stock value at year end",
+            "Frequency of issue",
+            "Consequences of non-availability"
+          ],
+          "answer": 3,
+          "explanation": "The criticality of an item is determined by the impact of its absence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-020",
+          "question": "A critical spare is vital, and its demand is irregular. Which control implication is reasonable?",
+          "options": [
+            "Classify it as desirable because demand is irregular",
+            "Ignore lead time because demand is low",
+            "Review stock and replenishment risk individually rather than rely only on average usage",
+            "Use only annual value to set service priority"
+          ],
+          "answer": 2,
+          "explanation": "Irregular demand does not remove criticality; individual risk assessment is appropriate.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-021",
+          "question": "What does VED stand for in inventory classification?",
+          "options": [
+            "Value, Economic, Demand",
+            "Vital, Essential, Desirable",
+            "Variable, Estimated, Determined",
+            "Verified, Evaluated, Dispatched"
+          ],
+          "answer": 1,
+          "explanation": "VED denotes Vital, Essential and Desirable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-022",
+          "question": "A plant may keep a higher service level for vital items because:",
+          "options": [
+            "Their absence has severe operational or safety consequences",
+            "They always have the highest unit prices",
+            "They are always fast-moving",
+            "They are necessarily finished goods"
+          ],
+          "answer": 0,
+          "explanation": "Availability policy should reflect the impact of a stockout.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-023",
+          "question": "Which item is most likely to be classed as essential rather than vital?",
+          "options": [
+            "A safety interlock relay whose absence makes operation unsafe",
+            "The only bearing for a critical compressor",
+            "A standard component whose absence delays one non-critical line but does not stop the plant",
+            "A unique spare needed to prevent a plant-wide shutdown"
+          ],
+          "answer": 2,
+          "explanation": "The first item creates a significant but manageable disruption, whereas the others imply severe stoppage or safety risk.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-024",
+          "question": "Which is a common application of VED analysis in a hospital?",
+          "options": [
+            "Ranking supplies only by annual rupee consumption",
+            "Classifying items by warehouse movement rate",
+            "Selecting suppliers by unit price alone",
+            "Prioritising availability of life-saving and critical medical supplies"
+          ],
+          "answer": 3,
+          "explanation": "VED can prioritise medical supplies according to the consequences of their absence.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-025",
+          "question": "A vital item has a low annual value but a high shortage consequence. Under a combined ABC-VED view, it should:",
+          "options": [
+            "Be treated as non-critical because its ABC value is low",
+            "Be excluded from stock records",
+            "Receive attention because of its V classification despite its low ABC value",
+            "Be controlled only by HML"
+          ],
+          "answer": 2,
+          "explanation": "The VED dimension complements ABC by highlighting the consequence of non-availability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-026",
+          "question": "Which statement about VED percentages is correct?",
+          "options": [
+            "Every organisation must have exactly 10% vital items",
+            "Class proportions depend on the organisation and item portfolio; no universal fixed split applies",
+            "Vital items are always 70% of annual value",
+            "VED class is fixed by unit price"
+          ],
+          "answer": 1,
+          "explanation": "VED grouping is based on criticality judgements, not a universal percentage distribution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-027",
+          "question": "Which is a possible consequence of incorrectly classifying a vital item as desirable?",
+          "options": [
+            "Insufficient protection may cause serious operational interruption",
+            "Annual purchase value automatically rises",
+            "The supplier lead time becomes zero",
+            "Stock turnover necessarily improves"
+          ],
+          "answer": 0,
+          "explanation": "Understating criticality can lead to inadequate stocking and severe consequences when the item is needed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-028",
+          "question": "Which approach is best for deciding whether a component is vital?",
+          "options": [
+            "Compare only its purchase price with other items",
+            "Count its warehouse bin size",
+            "Review only its last issue date",
+            "Evaluate downtime, safety, service and availability of acceptable substitutes"
+          ],
+          "answer": 3,
+          "explanation": "Criticality is determined by operational consequences and realistic substitution options.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-029",
+          "question": "A component's absence causes only minor inconvenience and can be purchased locally within one day. It is most likely:",
+          "options": [
+            "Vital",
+            "Desirable",
+            "Essential",
+            "Strategic"
+          ],
+          "answer": 1,
+          "explanation": "Minor consequences and easy replacement are consistent with the desirable class.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-ved-030",
+          "question": "Which classification should be used when the control objective is to distinguish items by operational criticality rather than monetary value?",
+          "options": [
+            "ABC",
+            "HML",
+            "VED",
+            "FSN"
+          ],
+          "answer": 2,
+          "explanation": "VED directly classifies items according to criticality.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
