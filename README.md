@@ -24,7 +24,7 @@ Home, Back and clickable breadcrumbs are available throughout the learning flow.
 
 - Every subtopic is independently selectable and owns its own question bank.
 - Subtopic practice never mixes questions from other subtopics.
-- A practice set contains **30 questions by default**. This is not a maximum; additional sets and questions can be added without a fixed limit.
+- A practice set targets **30 questions by default**, but 30 is neither a minimum nor a forced count. Never repeat or lightly reword questions to reach the target; publish only the number of distinct, syllabus-relevant questions the subtopic supports. Additional sets can be added when genuinely new coverage is available.
 - Verified Previous-Year Questions are stored separately in `pyq_sets`. Newly authored practice questions must not be labelled as PYQs.
 - Unit-level and full-syllabus mock tests should only be exposed when curated mixed sets and their complete test flow are implemented.
 - Each question has four options and a zero-based correct-answer index (0–3). Explanations and source/year details should be provided when verified.
@@ -91,8 +91,11 @@ Example:
 - **Chapter 3 — Inventory Control:** all 20 subtopics have one independent 30-question Practice Set 1, for **600 questions**. Calculation-focused topics include formula-based questions and worked explanations.
 - **Chapter 4 — Material Handling Systems:** all 13 syllabus subtopics have one independent 30-question Practice Set 1, for **390 questions**.
 - **Chapter 5 — Operations Research:** all 11 syllabus subtopics have one independent 30-question Practice Set 1, for **330 questions**. Coverage includes LP formulation, graphical method, simplex, Big-M, two-phase, duality, sensitivity, integer programming and dynamic programming.
-- Chapters 1–5 therefore contain **79 independent subtopic banks and 2,370 original practice questions**. Structural validation checked question counts, four unique options, answer-index ranges, explanations, source labels, bank ownership and empty PYQ collections. Answer positions are balanced across A–D within each set.
-- All questions in Chapters 1–5 are original practice questions, not verified previous-year questions. Their `pyq_sets` collections remain separate and empty until genuine PYQs are verified and added.
+- **Chapter 6 — Transportation Model:** all 10 syllabus subtopics have independent banks with 3 distinct starter questions each, for **30 questions**.
+- **Chapter 7 — Assignment Model:** all 7 syllabus subtopics have independent banks with 3 distinct starter questions each, for **21 questions**.
+- Chapters 1–7 therefore contain **96 independent subtopic banks and 2,421 original practice questions**. Structural validation checked question counts, four unique options, answer-index ranges, explanations, source labels, bank ownership and empty PYQ collections. Answer positions are balanced across A–D within each set.
+- Chapters 6 and 7 use intentionally short starter sets rather than padding each subtopic to 30; add more only when distinct coverage justifies it.
+- All questions in Chapters 1–7 are original practice questions, not verified previous-year questions. Their `pyq_sets` collections remain separate and empty until genuine PYQs are verified and added.
 - Chapters 4 and 5 are first-release practice banks. Structural validation has been completed; technical accuracy and distractor quality should continue to receive subject-expert review before treating these banks as fully calibrated exam material.
 - Unit mock tests are not shown until a curated, working unit mock flow is available.
 
