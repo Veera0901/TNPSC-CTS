@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes unit load?",
           "options": [
             "a group of items assembled and handled as one load",
-            "a single item always carried by hand",
-            "maximum crane capacity",
-            "annual production quantity"
+            "reduce individual handling and enable mechanised movement",
+            "forklift truck",
+            "reduced flexibility and difficulty handling partial quantities"
           ],
           "answer": 0,
           "explanation": "A group of items assembled and handled as one load. This is the relevant material-handling concept for unit load.",
@@ -24,10 +24,10 @@
           "id": "mh-unitload-002",
           "question": "Which statement correctly describes common unit-load device?",
           "options": [
-            "lathe chuck",
-            "vernier caliper",
+            "reduce individual handling and enable mechanised movement",
+            "forklift truck",
             "pallet",
-            "route card"
+            "reduced flexibility and difficulty handling partial quantities"
           ],
           "answer": 2,
           "explanation": "Pallet. This is the relevant material-handling concept for common unit-load device.",
@@ -37,10 +37,10 @@
           "id": "mh-unitload-003",
           "question": "Which statement correctly describes palletisation benefit?",
           "options": [
-            "increase separate lifts",
+            "forklift truck",
             "reduce individual handling and enable mechanised movement",
-            "eliminate load stability",
-            "increase unpacking damage"
+            "reduced flexibility and difficulty handling partial quantities",
+            "package compressive strength and stacking pattern"
           ],
           "answer": 1,
           "explanation": "Reduce individual handling and enable mechanised movement. This is the relevant material-handling concept for palletisation benefit.",
@@ -50,9 +50,9 @@
           "id": "mh-unitload-004",
           "question": "Which statement correctly describes stable pallet stacking?",
           "options": [
-            "place heaviest packages at the top",
-            "allow excessive overhang",
-            "leave packages unsecured",
+            "forklift truck",
+            "reduced flexibility and difficulty handling partial quantities",
+            "package compressive strength and stacking pattern",
             "distribute weight and maintain a stable centre of gravity"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-unitload-005",
           "question": "Which statement correctly describes pallet handling equipment?",
           "options": [
-            "screw conveyor",
-            "bucket elevator",
+            "reduced flexibility and difficulty handling partial quantities",
+            "package compressive strength and stacking pattern",
             "forklift truck",
-            "gravity chute"
+            "provide adequate fork openings and clearance"
           ],
           "answer": 2,
           "explanation": "Forklift truck. This is the relevant material-handling concept for pallet handling equipment.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes unit-load sizing?",
           "options": [
             "match load dimensions and mass to equipment and storage limits",
-            "exceed rated capacity",
-            "use unstable packages",
-            "block operator visibility"
+            "reduced flexibility and difficulty handling partial quantities",
+            "package compressive strength and stacking pattern",
+            "provide adequate fork openings and clearance"
           ],
           "answer": 0,
           "explanation": "Match load dimensions and mass to equipment and storage limits. This is the relevant material-handling concept for unit-load sizing.",
@@ -89,9 +89,9 @@
           "id": "mh-unitload-007",
           "question": "Which statement correctly describes oversized unit-load limitation?",
           "options": [
-            "automatic reduction in storage needs",
-            "elimination of equipment requirements",
-            "guaranteed lower damage",
+            "package compressive strength and stacking pattern",
+            "provide adequate fork openings and clearance",
+            "remove damaged pallets from service",
             "reduced flexibility and difficulty handling partial quantities"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-unitload-008",
           "question": "Which statement correctly describes warehouse benefit?",
           "options": [
-            "remove all aisle requirements",
+            "package compressive strength and stacking pattern",
             "faster loading, unloading and rack storage",
-            "make all goods identical",
-            "eliminate inventory records"
+            "provide adequate fork openings and clearance",
+            "remove damaged pallets from service"
           ],
           "answer": 1,
           "explanation": "Faster loading, unloading and rack storage. This is the relevant material-handling concept for warehouse benefit.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes stacking check?",
           "options": [
             "package compressive strength and stacking pattern",
-            "operator's age",
-            "supplier logo",
-            "invoice font"
+            "provide adequate fork openings and clearance",
+            "remove damaged pallets from service",
+            "improve compatibility with forks, racks and transport equipment"
           ],
           "answer": 0,
           "explanation": "Package compressive strength and stacking pattern. This is the relevant material-handling concept for stacking check.",
@@ -128,10 +128,10 @@
           "id": "mh-unitload-010",
           "question": "Which statement correctly describes stretch wrapping?",
           "options": [
-            "increase product mass",
-            "replace pallet deck",
+            "provide adequate fork openings and clearance",
+            "remove damaged pallets from service",
             "restrain packages and reduce load shifting",
-            "measure load centre"
+            "improve compatibility with forks, racks and transport equipment"
           ],
           "answer": 2,
           "explanation": "Restrain packages and reduce load shifting. This is the relevant material-handling concept for stretch wrapping.",
@@ -141,10 +141,10 @@
           "id": "mh-unitload-011",
           "question": "Which statement correctly describes fork entry?",
           "options": [
-            "seal all access openings",
+            "remove damaged pallets from service",
             "provide adequate fork openings and clearance",
-            "use an unsupported flexible deck",
-            "make the base uneven"
+            "improve compatibility with forks, racks and transport equipment",
+            "pallet"
           ],
           "answer": 1,
           "explanation": "Provide adequate fork openings and clearance. This is the relevant material-handling concept for fork entry.",
@@ -154,9 +154,9 @@
           "id": "mh-unitload-012",
           "question": "Which statement correctly describes load centre effect?",
           "options": [
-            "determine annual demand",
-            "determine pallet colour",
-            "determine purchase price",
+            "remove damaged pallets from service",
+            "improve compatibility with forks, racks and transport equipment",
+            "pallet",
             "influence forklift stability and rated capacity"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-unitload-013",
           "question": "Which statement correctly describes pallet inspection?",
           "options": [
-            "use cracked boards for heavy loads",
+            "improve compatibility with forks, racks and transport equipment",
             "remove damaged pallets from service",
-            "exceed rated capacity",
-            "ignore loose fasteners"
+            "pallet",
+            "distribute weight and maintain a stable centre of gravity"
           ],
           "answer": 1,
           "explanation": "Remove damaged pallets from service. This is the relevant material-handling concept for pallet inspection.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes unit-load suitability?",
           "options": [
             "repeated movement of compatible small packages",
-            "unique items handled once",
-            "goods that cannot be safely grouped",
-            "negligible handling volume"
+            "improve compatibility with forks, racks and transport equipment",
+            "pallet",
+            "distribute weight and maintain a stable centre of gravity"
           ],
           "answer": 0,
           "explanation": "Repeated movement of compatible small packages. This is the relevant material-handling concept for unit-load suitability.",
@@ -193,10 +193,10 @@
           "id": "mh-unitload-015",
           "question": "Which statement correctly describes pallet standardisation?",
           "options": [
-            "require different size for every item",
-            "remove load limits",
+            "pallet",
+            "distribute weight and maintain a stable centre of gravity",
             "improve compatibility with forks, racks and transport equipment",
-            "make rack dimensions irrelevant"
+            "match load dimensions and mass to equipment and storage limits"
           ],
           "answer": 2,
           "explanation": "Improve compatibility with forks, racks and transport equipment. This is the relevant material-handling concept for pallet standardisation.",
@@ -206,9 +206,9 @@
           "id": "mh-unitload-016",
           "question": "In a material-handling system, what is the appropriate understanding of unit load?",
           "options": [
-            "a single item always carried by hand",
-            "maximum crane capacity",
-            "annual production quantity",
+            "pallet",
+            "distribute weight and maintain a stable centre of gravity",
+            "match load dimensions and mass to equipment and storage limits",
             "a group of items assembled and handled as one load"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of common unit-load device?",
           "options": [
             "pallet",
-            "lathe chuck",
-            "vernier caliper",
-            "route card"
+            "distribute weight and maintain a stable centre of gravity",
+            "match load dimensions and mass to equipment and storage limits",
+            "faster loading, unloading and rack storage"
           ],
           "answer": 0,
           "explanation": "Pallet. This is the relevant material-handling concept for common unit-load device.",
@@ -232,10 +232,10 @@
           "id": "mh-unitload-018",
           "question": "In a material-handling system, what is the appropriate understanding of palletisation benefit?",
           "options": [
-            "increase separate lifts",
+            "distribute weight and maintain a stable centre of gravity",
             "reduce individual handling and enable mechanised movement",
-            "eliminate load stability",
-            "increase unpacking damage"
+            "match load dimensions and mass to equipment and storage limits",
+            "faster loading, unloading and rack storage"
           ],
           "answer": 1,
           "explanation": "Reduce individual handling and enable mechanised movement. This is the relevant material-handling concept for palletisation benefit.",
@@ -245,9 +245,9 @@
           "id": "mh-unitload-019",
           "question": "In a material-handling system, what is the appropriate understanding of stable pallet stacking?",
           "options": [
-            "place heaviest packages at the top",
-            "allow excessive overhang",
-            "leave packages unsecured",
+            "match load dimensions and mass to equipment and storage limits",
+            "faster loading, unloading and rack storage",
+            "restrain packages and reduce load shifting",
             "distribute weight and maintain a stable centre of gravity"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-unitload-020",
           "question": "In a material-handling system, what is the appropriate understanding of pallet handling equipment?",
           "options": [
-            "screw conveyor",
-            "bucket elevator",
+            "match load dimensions and mass to equipment and storage limits",
+            "faster loading, unloading and rack storage",
             "forklift truck",
-            "gravity chute"
+            "restrain packages and reduce load shifting"
           ],
           "answer": 2,
           "explanation": "Forklift truck. This is the relevant material-handling concept for pallet handling equipment.",
@@ -271,10 +271,10 @@
           "id": "mh-unitload-021",
           "question": "In a material-handling system, what is the appropriate understanding of unit-load sizing?",
           "options": [
-            "exceed rated capacity",
+            "faster loading, unloading and rack storage",
             "match load dimensions and mass to equipment and storage limits",
-            "use unstable packages",
-            "block operator visibility"
+            "restrain packages and reduce load shifting",
+            "influence forklift stability and rated capacity"
           ],
           "answer": 1,
           "explanation": "Match load dimensions and mass to equipment and storage limits. This is the relevant material-handling concept for unit-load sizing.",
@@ -285,9 +285,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of oversized unit-load limitation?",
           "options": [
             "reduced flexibility and difficulty handling partial quantities",
-            "automatic reduction in storage needs",
-            "elimination of equipment requirements",
-            "guaranteed lower damage"
+            "faster loading, unloading and rack storage",
+            "restrain packages and reduce load shifting",
+            "influence forklift stability and rated capacity"
           ],
           "answer": 0,
           "explanation": "Reduced flexibility and difficulty handling partial quantities. This is the relevant material-handling concept for oversized unit-load limitation.",
@@ -297,10 +297,10 @@
           "id": "mh-unitload-023",
           "question": "In a material-handling system, what is the appropriate understanding of warehouse benefit?",
           "options": [
-            "remove all aisle requirements",
-            "make all goods identical",
+            "restrain packages and reduce load shifting",
+            "influence forklift stability and rated capacity",
             "faster loading, unloading and rack storage",
-            "eliminate inventory records"
+            "repeated movement of compatible small packages"
           ],
           "answer": 2,
           "explanation": "Faster loading, unloading and rack storage. This is the relevant material-handling concept for warehouse benefit.",
@@ -310,9 +310,9 @@
           "id": "mh-unitload-024",
           "question": "In a material-handling system, what is the appropriate understanding of stacking check?",
           "options": [
-            "operator's age",
-            "supplier logo",
-            "invoice font",
+            "restrain packages and reduce load shifting",
+            "influence forklift stability and rated capacity",
+            "repeated movement of compatible small packages",
             "package compressive strength and stacking pattern"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-unitload-025",
           "question": "In a material-handling system, what is the appropriate understanding of stretch wrapping?",
           "options": [
-            "increase product mass",
-            "replace pallet deck",
+            "influence forklift stability and rated capacity",
+            "repeated movement of compatible small packages",
             "restrain packages and reduce load shifting",
-            "measure load centre"
+            "a group of items assembled and handled as one load"
           ],
           "answer": 2,
           "explanation": "Restrain packages and reduce load shifting. This is the relevant material-handling concept for stretch wrapping.",
@@ -336,10 +336,10 @@
           "id": "mh-unitload-026",
           "question": "In a material-handling system, what is the appropriate understanding of fork entry?",
           "options": [
-            "seal all access openings",
+            "influence forklift stability and rated capacity",
             "provide adequate fork openings and clearance",
-            "use an unsupported flexible deck",
-            "make the base uneven"
+            "repeated movement of compatible small packages",
+            "a group of items assembled and handled as one load"
           ],
           "answer": 1,
           "explanation": "Provide adequate fork openings and clearance. This is the relevant material-handling concept for fork entry.",
@@ -350,9 +350,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of load centre effect?",
           "options": [
             "influence forklift stability and rated capacity",
-            "determine annual demand",
-            "determine pallet colour",
-            "determine purchase price"
+            "repeated movement of compatible small packages",
+            "a group of items assembled and handled as one load",
+            "reduce individual handling and enable mechanised movement"
           ],
           "answer": 0,
           "explanation": "Influence forklift stability and rated capacity. This is the relevant material-handling concept for load centre effect.",
@@ -362,9 +362,9 @@
           "id": "mh-unitload-028",
           "question": "In a material-handling system, what is the appropriate understanding of pallet inspection?",
           "options": [
-            "use cracked boards for heavy loads",
-            "exceed rated capacity",
-            "ignore loose fasteners",
+            "repeated movement of compatible small packages",
+            "a group of items assembled and handled as one load",
+            "reduce individual handling and enable mechanised movement",
             "remove damaged pallets from service"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-unitload-029",
           "question": "In a material-handling system, what is the appropriate understanding of unit-load suitability?",
           "options": [
-            "unique items handled once",
+            "a group of items assembled and handled as one load",
             "repeated movement of compatible small packages",
-            "goods that cannot be safely grouped",
-            "negligible handling volume"
+            "reduce individual handling and enable mechanised movement",
+            "forklift truck"
           ],
           "answer": 1,
           "explanation": "Repeated movement of compatible small packages. This is the relevant material-handling concept for unit-load suitability.",
@@ -388,10 +388,10 @@
           "id": "mh-unitload-030",
           "question": "In a material-handling system, what is the appropriate understanding of pallet standardisation?",
           "options": [
-            "require different size for every item",
-            "remove load limits",
+            "a group of items assembled and handled as one load",
+            "reduce individual handling and enable mechanised movement",
             "improve compatibility with forks, racks and transport equipment",
-            "make rack dimensions irrelevant"
+            "forklift truck"
           ],
           "answer": 2,
           "explanation": "Improve compatibility with forks, racks and transport equipment. This is the relevant material-handling concept for pallet standardisation.",
