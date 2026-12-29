@@ -1,0 +1,405 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "work-study",
+  "subtopic_id": "work-study-normal-time-and-standard-time",
+  "sets": [
+    {
+      "title": "Practice Set 1 — Normal Time and Standard Time",
+      "duration_minutes": 30,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "ws-standard-001",
+          "question": "What is normal or basic time in time study?",
+          "options": [
+            "Observed time plus every delay",
+            "Observed time adjusted to the standard rate of working",
+            "The fastest recorded cycle",
+            "The total shift duration"
+          ],
+          "answer": 1,
+          "explanation": "Normal/basic time adjusts observed time to the defined standard performance level.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-002",
+          "question": "What is standard time?",
+          "options": [
+            "The shortest observed time",
+            "The total time including every avoidable delay",
+            "The time taken by the fastest worker",
+            "Basic time plus justified allowances for specified needs and delays"
+          ],
+          "answer": 3,
+          "explanation": "Standard time includes basic time and applicable allowances under the specified method and conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-003",
+          "question": "Which formula gives basic time when rating is expressed as a percentage?",
+          "options": [
+            "Basic time = Observed time × Rating ÷ 100",
+            "Basic time = Observed time + Rating",
+            "Basic time = Rating ÷ Observed time",
+            "Basic time = Observed time × 100 ÷ Rating"
+          ],
+          "answer": 0,
+          "explanation": "The rating factor converts observed time at the actual pace to time at standard performance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-004",
+          "question": "An observed time is 0.80 min and the performance rating is 125%. What is the basic time?",
+          "options": [
+            "0.64 min",
+            "0.80 min",
+            "1.00 min",
+            "1.25 min"
+          ],
+          "answer": 2,
+          "explanation": "Basic time = 0.80 × 125 ÷ 100 = 1.00 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-005",
+          "question": "An observed time is 1.20 min at a rating of 90%. What is the basic time?",
+          "options": [
+            "1.33 min",
+            "1.20 min",
+            "1.08 min",
+            "0.90 min"
+          ],
+          "answer": 2,
+          "explanation": "Basic time = 1.20 × 90 ÷ 100 = 1.08 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-006",
+          "question": "If basic time is 4 minutes and allowance is 10% of basic time, what is standard time?",
+          "options": [
+            "4.4 min",
+            "4.0 min",
+            "4.1 min",
+            "4.8 min"
+          ],
+          "answer": 0,
+          "explanation": "Allowance = 4 × 0.10 = 0.4 min; standard time = 4.4 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-007",
+          "question": "If basic time is 6 minutes and allowance is 15% of basic time, what is standard time?",
+          "options": [
+            "6.15 min",
+            "6.0 min",
+            "7.5 min",
+            "6.9 min"
+          ],
+          "answer": 3,
+          "explanation": "Allowance = 6 × 0.15 = 0.9 min; standard time = 6.9 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-008",
+          "question": "A job has observed time 0.50 min at 110% rating. Allowance is 20% of basic time. What is standard time?",
+          "options": [
+            "0.55 min",
+            "0.66 min",
+            "0.60 min",
+            "0.70 min"
+          ],
+          "answer": 1,
+          "explanation": "Basic time = 0.50 × 1.10 = 0.55 min. Allowance = 0.11 min. Standard time = 0.66 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-009",
+          "question": "Why is the fastest observed cycle not automatically the standard time?",
+          "options": [
+            "It may not represent standard performance and does not include justified allowances",
+            "It is always the most accurate average",
+            "It already includes every legitimate allowance",
+            "It is the theoretical basic work content"
+          ],
+          "answer": 0,
+          "explanation": "A single fastest cycle may reflect an atypical pace and is not a substitute for rated time and allowances.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-010",
+          "question": "What does a performance rating of 100% indicate?",
+          "options": [
+            "The worker is performing at half speed",
+            "The worker is performing twice as fast",
+            "The observed pace is assessed as the defined standard rate",
+            "The rating is not applicable"
+          ],
+          "answer": 2,
+          "explanation": "A 100% rating corresponds to the standard performance reference.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-011",
+          "question": "A task has basic time 2.0 min and standard time 2.3 min. If allowance is expressed as a percentage of basic time, what is the allowance percentage?",
+          "options": [
+            "10%",
+            "12%",
+            "20%",
+            "15%"
+          ],
+          "answer": 3,
+          "explanation": "Allowance = 2.3 − 2.0 = 0.3 min; 0.3 ÷ 2.0 × 100 = 15%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-012",
+          "question": "Which time value includes the allowance for personal needs and fatigue?",
+          "options": [
+            "Observed time only",
+            "Standard time",
+            "Basic time only",
+            "Raw stopwatch reading"
+          ],
+          "answer": 1,
+          "explanation": "Standard time is the value after applicable allowances are added to basic time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-013",
+          "question": "Which time value excludes allowances but is adjusted to standard performance?",
+          "options": [
+            "Standard time",
+            "Total shift time",
+            "Elapsed calendar time",
+            "Basic time"
+          ],
+          "answer": 3,
+          "explanation": "Basic time is observed time normalised by performance rating, before allowances.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-014",
+          "question": "A worker's observed time is 2.0 min at 80% rating. What is basic time?",
+          "options": [
+            "1.6 min",
+            "2.5 min",
+            "2.0 min",
+            "1.8 min"
+          ],
+          "answer": 0,
+          "explanation": "Basic time = 2.0 × 0.80 = 1.6 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-015",
+          "question": "If basic time is 1.6 min and allowance is 25% of basic time, what is standard time?",
+          "options": [
+            "1.8 min",
+            "1.6 min",
+            "2.0 min",
+            "2.4 min"
+          ],
+          "answer": 2,
+          "explanation": "Allowance = 1.6 × 0.25 = 0.4 min; standard time = 2.0 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-016",
+          "question": "Why should standard time be tied to a defined method?",
+          "options": [
+            "The method has no effect on time",
+            "A change in method can change the time required to perform the work",
+            "Standard time is fixed for all products",
+            "The worker can use any method without reference"
+          ],
+          "answer": 1,
+          "explanation": "A standard applies to specified work performed by the prescribed method and conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-017",
+          "question": "Which of the following is normally included in standard time but not basic time?",
+          "options": [
+            "The product's material composition",
+            "The machine's purchase price",
+            "Personal, fatigue and applicable unavoidable-delay allowances",
+            "The worker's annual leave entitlement"
+          ],
+          "answer": 2,
+          "explanation": "Allowances are added after basic time is calculated.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-018",
+          "question": "If observed time is 0.75 min and rating is 120%, what is normal time?",
+          "options": [
+            "0.90 min",
+            "0.625 min",
+            "0.75 min",
+            "1.20 min"
+          ],
+          "answer": 0,
+          "explanation": "Normal time = 0.75 × 1.20 = 0.90 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-019",
+          "question": "A standard time is 5.5 min and basic time is 5.0 min. What is the allowance as a percentage of basic time?",
+          "options": [
+            "5%",
+            "10%",
+            "15%",
+            "20%"
+          ],
+          "answer": 1,
+          "explanation": "Allowance = 0.5 min; 0.5 ÷ 5.0 × 100 = 10%.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-020",
+          "question": "Which statement best describes the relationship between observed time and normal time?",
+          "options": [
+            "Normal time is always less than observed time",
+            "Observed time already includes all allowances",
+            "Normal time is the same as shift duration",
+            "Normal time adjusts observed time using the performance rating"
+          ],
+          "answer": 3,
+          "explanation": "The rating adjusts actual observed time to the standard rate; depending on rating, normal time may be higher or lower.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-021",
+          "question": "A time standard is used to estimate the number of units produced in a shift. Which additional quantity is needed?",
+          "options": [
+            "Available working time in the shift",
+            "The colour of the product",
+            "The worker's age",
+            "The machine's purchase year"
+          ],
+          "answer": 0,
+          "explanation": "Expected output is estimated from available working time divided by standard time per unit.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-022",
+          "question": "A shift has 420 minutes of available production time and standard time is 7 minutes per unit. What is the theoretical standard output?",
+          "options": [
+            "49 units",
+            "70 units",
+            "420 units",
+            "60 units"
+          ],
+          "answer": 3,
+          "explanation": "Output = available time ÷ standard time = 420 ÷ 7 = 60 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-023",
+          "question": "Why is standard time not simply the average observed time?",
+          "options": [
+            "An average cannot be calculated",
+            "A standard has no relation to observed work",
+            "Observed times may reflect different performance levels and may exclude allowances",
+            "Average time always includes all delays"
+          ],
+          "answer": 2,
+          "explanation": "The average observed time needs rating and allowance treatment to establish a standard under defined conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-024",
+          "question": "If rating rises while observed time remains the same, what happens to basic time?",
+          "options": [
+            "It decreases",
+            "It increases",
+            "It remains unchanged",
+            "It becomes equal to allowance"
+          ],
+          "answer": 1,
+          "explanation": "Basic time is observed time multiplied by rating factor; a higher rating increases the adjusted time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-025",
+          "question": "If allowance is expressed as a percentage of basic time, which formula is correct?",
+          "options": [
+            "Standard time = Basic time × (1 − allowance fraction)",
+            "Standard time = Basic time × (1 + allowance fraction)",
+            "Standard time = Basic time ÷ rating",
+            "Standard time = Observed time − allowance"
+          ],
+          "answer": 1,
+          "explanation": "When allowance is defined as a percentage of basic time, the allowance fraction is added to basic time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-026",
+          "question": "A job has 3.2 min basic time and allowance of 12.5% of basic time. What is standard time?",
+          "options": [
+            "3.4 min",
+            "3.2 min",
+            "3.6 min",
+            "4.0 min"
+          ],
+          "answer": 2,
+          "explanation": "Allowance = 3.2 × 0.125 = 0.4 min; standard time = 3.6 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-027",
+          "question": "Which of the following is not part of basic time?",
+          "options": [
+            "An allowance for personal needs",
+            "Time required by a qualified worker at standard performance",
+            "Time for the defined work method",
+            "Time obtained after applying the performance rating"
+          ],
+          "answer": 0,
+          "explanation": "Basic time excludes allowances; they are added to derive standard time.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-028",
+          "question": "Which condition makes two standard times comparable?",
+          "options": [
+            "They are measured on different tasks with different product quality",
+            "They use different allowance bases without conversion",
+            "They refer to different work quantities",
+            "They refer to the same defined task scope, method and relevant working conditions"
+          ],
+          "answer": 3,
+          "explanation": "Comparable standards require consistent definitions and conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-029",
+          "question": "A standard time of 12 min includes an allowance of 20% of basic time. What is the basic time?",
+          "options": [
+            "9.6 min",
+            "11 min",
+            "10 min",
+            "14.4 min"
+          ],
+          "answer": 2,
+          "explanation": "Standard time = basic time × 1.20, so basic time = 12 ÷ 1.20 = 10 min.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-standard-030",
+          "question": "Which statement about normal time and standard time is correct?",
+          "options": [
+            "Normal time is adjusted for performance rating; standard time additionally includes applicable allowances",
+            "Normal time includes all personal allowances; standard time excludes them",
+            "Both are raw stopwatch readings",
+            "Standard time is always the fastest observed time"
+          ],
+          "answer": 0,
+          "explanation": "The two stages are distinct: performance adjustment first, allowance addition second.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
