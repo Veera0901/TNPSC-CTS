@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-monorails-and-overhead-handling-systems",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-overhead-001",
+          "question": "A monorail system uses:",
+          "options": [
+            "A single overhead track for suspended carriers or hoists",
+            "Two floor-level rails for forklifts",
+            "A screw inside a trough",
+            "A flat belt supported by rollers"
+          ],
+          "answer": 0,
+          "explanation": "A monorail carries loads along one overhead track.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-002",
+          "question": "A major advantage of overhead handling is:",
+          "options": [
+            "It eliminates all structural design requirements",
+            "It requires no maintenance",
+            "Floor space remains available for production and traffic",
+            "It can handle any load without capacity limits"
+          ],
+          "answer": 2,
+          "explanation": "Overhead systems use space above the floor and reduce floor-level congestion.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-003",
+          "question": "A powered overhead conveyor is useful for:",
+          "options": [
+            "Storing loose powders in bins",
+            "Moving suspended products through a defined processing route",
+            "Lifting pallets with a hand truck",
+            "Moving vehicles on public roads"
+          ],
+          "answer": 1,
+          "explanation": "Powered overhead conveyors move suspended loads along production routes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-004",
+          "question": "Which is a key design check for an overhead system?",
+          "options": [
+            "Only floor tile colour",
+            "Only product selling price",
+            "Only operator shoe size",
+            "Building structure and support loads"
+          ],
+          "answer": 3,
+          "explanation": "The building and supports must safely carry static and dynamic loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-005",
+          "question": "A monorail is less suitable when:",
+          "options": [
+            "A simple fixed route is needed",
+            "Floor space is constrained",
+            "Frequent branching and complex multi-route distribution are required without switches",
+            "Loads can be suspended safely"
+          ],
+          "answer": 2,
+          "explanation": "A single track is most effective for relatively simple routes; complex routing may need switches or other systems.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-006",
+          "question": "Which component carries a trolley along an overhead track?",
+          "options": [
+            "Track or runway beam",
+            "Pallet deck",
+            "Screw flight",
+            "Fork carriage"
+          ],
+          "answer": 0,
+          "explanation": "The track supports and guides the travelling trolley.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-007",
+          "question": "An overhead system can reduce:",
+          "options": [
+            "Need for structural checks",
+            "Load securing requirements",
+            "Inspection frequency",
+            "Floor traffic conflicts with forklifts"
+          ],
+          "answer": 3,
+          "explanation": "Moving loads overhead can reduce interaction with floor vehicles.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-008",
+          "question": "Which limitation must be considered for overhead handling?",
+          "options": [
+            "No floor space is available",
+            "Headroom and clearance restrictions",
+            "It cannot move suspended loads",
+            "It requires no support structure"
+          ],
+          "answer": 1,
+          "explanation": "Overhead systems need adequate headroom and clearance from buildings and services.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-009",
+          "question": "A powered monorail's carrier movement is commonly driven by:",
+          "options": [
+            "A chain or cable drive",
+            "A gravity chute only",
+            "A forklift mast",
+            "A screw jack beneath the floor"
+          ],
+          "answer": 0,
+          "explanation": "Power-and-free or simple monorail systems often use a driven chain or cable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-010",
+          "question": "Which operation commonly uses overhead conveyors?",
+          "options": [
+            "Open-pit excavation",
+            "Road freight transport",
+            "Paint shops and assembly lines",
+            "Bulk liquid pumping"
+          ],
+          "answer": 2,
+          "explanation": "Overhead conveyors are common in painting, finishing and assembly.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-011",
+          "question": "What is the purpose of a switch in an overhead conveyor?",
+          "options": [
+            "Increase the load's mass",
+            "Divert carriers from one track path to another",
+            "Change the building height",
+            "Replace the carrier hanger"
+          ],
+          "answer": 1,
+          "explanation": "Switches route carriers between track branches.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-012",
+          "question": "Which safety feature is important on overhead systems?",
+          "options": [
+            "Unsecured carriers",
+            "Uncontrolled passage over occupied areas",
+            "No inspection of track joints",
+            "Secure load hangers and protection against falling objects"
+          ],
+          "answer": 3,
+          "explanation": "Loads must be securely attached and falling-object risks controlled.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-013",
+          "question": "The maximum load on an overhead track depends on:",
+          "options": [
+            "Only the motor nameplate",
+            "Carrier load, carrier spacing, track and support capacity",
+            "Only conveyor colour",
+            "Only operator count"
+          ],
+          "answer": 1,
+          "explanation": "The complete structure and drive must support the distributed and moving loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-014",
+          "question": "Which statement about overhead handling is correct?",
+          "options": [
+            "It can separate material flow from floor-level operations",
+            "It eliminates all material handling costs",
+            "It can ignore fire protection systems",
+            "It requires no maintenance access"
+          ],
+          "answer": 0,
+          "explanation": "Overhead systems can free floor space but still require integration and maintenance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-015",
+          "question": "A monorail carries 10 carriers, each with a 50 kg load. Total payload is:",
+          "options": [
+            "50 kg",
+            "100 kg",
+            "500 kg",
+            "5,000 kg"
+          ],
+          "answer": 2,
+          "explanation": "Total payload=10×50=500 kg, excluding carrier mass.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-016",
+          "question": "Which factor affects carrier spacing on a powered overhead conveyor?",
+          "options": [
+            "Product colour",
+            "Employee leave schedule",
+            "Floor slab thickness only",
+            "Required throughput and safe clearance between loads"
+          ],
+          "answer": 3,
+          "explanation": "Carrier spacing determines flow rate and prevents load interference.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-017",
+          "question": "An overhead conveyor passes through a paint booth. Which design issue is important?",
+          "options": [
+            "Chemical and temperature compatibility of carriers and components",
+            "Only the colour of the chain",
+            "Only the length of the office corridor",
+            "Eliminate ventilation"
+          ],
+          "answer": 0,
+          "explanation": "Paint chemicals and curing temperatures can affect materials and components.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-018",
+          "question": "Which is an example of an overhead lifting system rather than a conveyor?",
+          "options": [
+            "A belt conveyor",
+            "A travelling hoist on a monorail beam",
+            "A screw conveyor",
+            "A gravity roller bed"
+          ],
+          "answer": 1,
+          "explanation": "A travelling hoist lifts and moves suspended loads on an overhead track.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-019",
+          "question": "Which condition may make overhead handling uneconomical?",
+          "options": [
+            "High repetitive flow and adequate headroom",
+            "Limited floor space",
+            "Stable route and compatible loads",
+            "Low movement volume and costly structural modifications"
+          ],
+          "answer": 3,
+          "explanation": "Low utilisation and major building work can make the investment unjustified.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-020",
+          "question": "Which inspection area is particularly important on an overhead conveyor?",
+          "options": [
+            "Only floor markings",
+            "Only pallet dimensions",
+            "Track joints, hangers, chain, switches and support structure",
+            "Only warehouse labels"
+          ],
+          "answer": 2,
+          "explanation": "Wear or damage in the track and suspension system can lead to failures.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-021",
+          "question": "A monorail track has a 20 m route and carriers move at 0.5 m/s. Travel time is:",
+          "options": [
+            "10 s",
+            "40 s",
+            "20 s",
+            "50 s"
+          ],
+          "answer": 1,
+          "explanation": "Time=distance/speed=20/0.5=40 s.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-022",
+          "question": "Which system offers more routing flexibility than a simple monorail?",
+          "options": [
+            "A power-and-free overhead conveyor with switches and accumulation",
+            "A fixed single-path monorail without switches",
+            "A straight gravity chute",
+            "A fixed roller conveyor"
+          ],
+          "answer": 0,
+          "explanation": "Power-and-free systems can provide routing, stopping and accumulation functions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-023",
+          "question": "Which factor should be considered when moving hot components overhead?",
+          "options": [
+            "Only the carrier paint colour",
+            "Only the component's selling price",
+            "Thermal rating and safe clearance from people and services",
+            "Only the shift start time"
+          ],
+          "answer": 2,
+          "explanation": "Hot loads require suitable materials and protection against heat exposure.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-024",
+          "question": "What is a key benefit of overhead storage?",
+          "options": [
+            "No need to check load capacity",
+            "Unlimited storage height",
+            "Elimination of access equipment",
+            "Use of vertical space while keeping floor area available"
+          ],
+          "answer": 3,
+          "explanation": "Overhead storage can use otherwise unused vertical space, subject to structural and access constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-025",
+          "question": "Which is a potential risk of overhead handling above workers?",
+          "options": [
+            "Reduced floor congestion",
+            "Less forklift traffic",
+            "Falling loads or suspended-load exposure",
+            "Improved material visibility"
+          ],
+          "answer": 2,
+          "explanation": "Suspended loads create a falling-object hazard that needs exclusion and protection.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-026",
+          "question": "A monorail system should be selected after assessing:",
+          "options": [
+            "Only the lowest supplier quote",
+            "Load characteristics, route, throughput, headroom and structure",
+            "Only the carrier colour",
+            "Only the number of operators"
+          ],
+          "answer": 1,
+          "explanation": "Selection requires matching the system to loads, route and building constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-027",
+          "question": "Which overhead system can permit independent carrier movement and accumulation?",
+          "options": [
+            "Power-and-free conveyor",
+            "Simple fixed-speed monorail only",
+            "Gravity chute",
+            "Screw conveyor"
+          ],
+          "answer": 0,
+          "explanation": "Power-and-free designs allow carriers to stop or accumulate independently of the power chain.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-028",
+          "question": "Why is access for maintenance important in overhead system design?",
+          "options": [
+            "It changes product unit price",
+            "It eliminates need for inspections",
+            "It increases carrier capacity",
+            "Components may be elevated and difficult to reach safely"
+          ],
+          "answer": 3,
+          "explanation": "Safe access provisions reduce maintenance risk and downtime.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-029",
+          "question": "Which application best fits a simple monorail?",
+          "options": [
+            "Random delivery to many changing floor locations",
+            "Repeated movement of a suspended load between fixed stations",
+            "Moving bulk grain vertically",
+            "Handling individual pallets in narrow racks"
+          ],
+          "answer": 1,
+          "explanation": "A simple monorail suits repetitive point-to-point overhead movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-overhead-030",
+          "question": "The main purpose of an overhead handling system is to:",
+          "options": [
+            "Replace all warehouse records",
+            "Measure annual inventory value",
+            "Move or store loads above floor level using a supported track or structure",
+            "Control machine cutting speed"
+          ],
+          "answer": 2,
+          "explanation": "Overhead systems use elevated tracks and supports to transport or position loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
