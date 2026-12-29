@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "production-planning-control",
+  "subtopic_id": "production-planning-control-scheduling-and-sequencing",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "ppc-scheduling-001",
+          "question": "Scheduling in PPC determines:",
+          "options": [
+            "When jobs or operations should start and finish",
+            "The operation path only",
+            "The product's material composition",
+            "The supplier's credit period"
+          ],
+          "answer": 0,
+          "explanation": "Scheduling allocates time to jobs and operations, establishing planned start and completion times.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-002",
+          "question": "Sequencing is concerned with:",
+          "options": [
+            "The number of operators hired per year",
+            "The product's selling price",
+            "The order in which jobs are processed on a resource",
+            "The annual maintenance budget"
+          ],
+          "answer": 2,
+          "explanation": "Sequencing determines the processing order among waiting jobs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-003",
+          "question": "Forward scheduling starts from:",
+          "options": [
+            "The required due date and works backward",
+            "The current or earliest available start time and moves forward",
+            "The date of the last inspection only",
+            "The supplier's invoice date"
+          ],
+          "answer": 1,
+          "explanation": "Forward scheduling begins at an available start date and calculates planned completion from processing and waiting times.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-004",
+          "question": "Backward scheduling determines start times by working:",
+          "options": [
+            "Forward from the earliest release date",
+            "From the centre of the shift",
+            "Without considering operation durations",
+            "Backward from the required completion or due date"
+          ],
+          "answer": 3,
+          "explanation": "Backward scheduling starts with the due date and subtracts operation and lead times to establish latest start times.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-005",
+          "question": "A job has a processing time of 5 days and is scheduled to start on Monday, with no interruptions. Its completion is determined primarily by:",
+          "options": [
+            "Its due date alone",
+            "The start time plus the planned processing duration",
+            "The machine's depreciation",
+            "The inventory valuation method"
+          ],
+          "answer": 1,
+          "explanation": "A schedule uses start time and operation duration to estimate completion, subject to the working calendar.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-006",
+          "question": "A production schedule must consider which combination to be feasible?",
+          "options": [
+            "Due dates, operation precedence and resource availability",
+            "Only the order numbers",
+            "Only selling prices and discounts",
+            "Only the number of departments"
+          ],
+          "answer": 0,
+          "explanation": "A feasible schedule must respect due dates, technological precedence and capacity constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-007",
+          "question": "A master production schedule (MPS) primarily specifies:",
+          "options": [
+            "The detailed payroll of each machine operator",
+            "Every tool-room transaction",
+            "The sequence of all inventory audits",
+            "The timing and quantities of end items to be produced"
+          ],
+          "answer": 3,
+          "explanation": "The MPS states which end items are to be produced, in what quantities and when.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-008",
+          "question": "Which statement best distinguishes scheduling from dispatching?",
+          "options": [
+            "Scheduling inspects quality; dispatching designs products",
+            "Scheduling selects vendors; dispatching values stock",
+            "Scheduling plans timing; dispatching releases and authorises work",
+            "They are identical functions"
+          ],
+          "answer": 2,
+          "explanation": "Scheduling prepares the time plan, while dispatching initiates execution through orders and instructions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-009",
+          "question": "A job is assigned to start at 10:00 after the preceding operation is completed at 09:30 and a 30-minute transfer is required. The scheduled start is:",
+          "options": [
+            "10:00",
+            "09:30",
+            "10:30",
+            "11:00"
+          ],
+          "answer": 0,
+          "explanation": "The start time follows completion of the preceding operation plus the transfer interval: 09:30 + 0.5 h = 10:00.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-010",
+          "question": "Which condition most strongly favours backward scheduling?",
+          "options": [
+            "No completion target and unlimited capacity",
+            "A strict customer due date with a known processing sequence",
+            "An operation with no defined duration",
+            "A product with no required delivery period"
+          ],
+          "answer": 1,
+          "explanation": "Backward scheduling is useful when a required completion date is fixed and latest feasible start times are needed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-011",
+          "question": "A schedule that starts every operation as early as possible is most closely associated with:",
+          "options": [
+            "Backward scheduling",
+            "VED classification",
+            "Forward scheduling",
+            "Economic order quantity"
+          ],
+          "answer": 2,
+          "explanation": "Forward scheduling starts from the earliest feasible release and moves through the operations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-012",
+          "question": "Why can a schedule become infeasible even if all operation times are known?",
+          "options": [
+            "Operation time is always equal to calendar time",
+            "A due date removes precedence constraints",
+            "Scheduling does not use capacity",
+            "Resource availability or job priorities may change"
+          ],
+          "answer": 3,
+          "explanation": "Breakdowns, absences, material shortages and changing priorities can invalidate a previously feasible schedule.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-013",
+          "question": "In a flow-shop environment, jobs generally:",
+          "options": [
+            "Have completely unrelated operation routes",
+            "Remain permanently at one site",
+            "Visit machines in the same general order",
+            "Use no processing sequence"
+          ],
+          "answer": 2,
+          "explanation": "Flow shops process jobs through a common sequence of stages, although processing times can differ by job.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-014",
+          "question": "In a job-shop environment, jobs generally:",
+          "options": [
+            "Have different operation routes depending on job requirements",
+            "Follow one common linear route",
+            "Are produced only in continuous flow",
+            "Do not require resource scheduling"
+          ],
+          "answer": 0,
+          "explanation": "Job shops handle varied jobs that may visit work centres in different sequences.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-015",
+          "question": "A schedule includes time for machine setup before processing. Why is this important?",
+          "options": [
+            "Setup is not part of production time",
+            "Setup consumes resource capacity and affects start and completion times",
+            "Setup is always performed after inspection",
+            "Setup determines the annual demand"
+          ],
+          "answer": 1,
+          "explanation": "Setup time occupies the resource and must be considered for realistic loading and scheduling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-016",
+          "question": "A job's scheduled completion is later than its due date. This indicates:",
+          "options": [
+            "Guaranteed early delivery",
+            "A routing error in every case",
+            "That no capacity is required",
+            "A planned tardiness unless the schedule is revised"
+          ],
+          "answer": 3,
+          "explanation": "A completion date beyond the due date means the current plan misses the required date.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-017",
+          "question": "Which scheduling approach is more likely to minimise maximum lateness when due dates are the primary concern in a single-machine setting?",
+          "options": [
+            "Longest processing time first",
+            "Earliest due date first",
+            "Random order",
+            "Highest material price first"
+          ],
+          "answer": 1,
+          "explanation": "EDD is a common single-machine priority rule for minimising maximum lateness under standard assumptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-018",
+          "question": "What is a principal purpose of a detailed shop schedule?",
+          "options": [
+            "To determine national product standards",
+            "To replace operation routing",
+            "To communicate planned job timing to work centres",
+            "To calculate depreciation rates"
+          ],
+          "answer": 2,
+          "explanation": "A shop schedule communicates the timing and sequence expected at production resources.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-019",
+          "question": "A job requires operations A then B. The machine for B is idle, but A is incomplete. Why can B not start?",
+          "options": [
+            "Operation precedence has not been satisfied",
+            "Backward scheduling is prohibited",
+            "The job must be classified as batch production",
+            "B must always be scheduled first"
+          ],
+          "answer": 0,
+          "explanation": "A successor operation cannot begin before required predecessor work is complete and the part is available.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-020",
+          "question": "A firm schedules all work as early as possible. What risk can arise?",
+          "options": [
+            "Every job will necessarily finish late",
+            "Machine capacity will become unlimited",
+            "Material lead times will fall to zero",
+            "Work may enter the shop too early and increase work-in-process"
+          ],
+          "answer": 3,
+          "explanation": "Early release can build queues and WIP if downstream resources or demand dates are not aligned.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-021",
+          "question": "Which input is most directly required to estimate a job's completion time?",
+          "options": [
+            "Annual inventory value alone",
+            "Operator age and seniority",
+            "Processing and setup durations with the planned start and calendar",
+            "Customer payment history"
+          ],
+          "answer": 2,
+          "explanation": "Completion time depends on duration, start time and the working calendar, including relevant setup and waiting assumptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-022",
+          "question": "A job begins at 08:00 and requires 6 processing hours in an 8-hour shift, with no break during the processing window. Its planned finish is:",
+          "options": [
+            "12:00",
+            "14:00",
+            "13:00",
+            "15:00"
+          ],
+          "answer": 1,
+          "explanation": "Six elapsed working hours after 08:00 gives 14:00 under the stated no-break assumption.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-023",
+          "question": "Which factor creates the need for rescheduling?",
+          "options": [
+            "A route sheet is printed in a different font",
+            "The product catalogue is updated",
+            "The inventory ledger is archived",
+            "A priority order is introduced and competes for the same machine"
+          ],
+          "answer": 3,
+          "explanation": "A new urgent order can change resource priorities and require existing jobs to be rescheduled.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-024",
+          "question": "Which statement about operation sequencing is correct?",
+          "options": [
+            "It should respect technological precedence and the selected dispatching rule",
+            "It is independent of processing time",
+            "It is identical for every type of production",
+            "It is determined solely by inventory carrying cost"
+          ],
+          "answer": 0,
+          "explanation": "Sequencing rules choose among eligible jobs, while precedence constraints restrict which jobs can be processed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-025",
+          "question": "A schedule is prepared using unlimited machine capacity. What is the main limitation?",
+          "options": [
+            "It always minimises total completion time",
+            "It automatically accounts for breakdowns",
+            "It may assign overlapping work to a resource and prove infeasible",
+            "It removes the need for loading"
+          ],
+          "answer": 2,
+          "explanation": "A schedule that ignores resource limits may place more work in a period than a machine can perform.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-026",
+          "question": "A production planner wants jobs to finish as close as possible to customer due dates without excessive early completion. Which approach is relevant?",
+          "options": [
+            "ABC inventory analysis",
+            "Backward scheduling",
+            "VED classification",
+            "Two-bin control"
+          ],
+          "answer": 1,
+          "explanation": "Backward scheduling from due dates can help determine latest feasible start times and reduce premature completion/WIP.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-027",
+          "question": "Which performance measure is calculated as completion time minus due date?",
+          "options": [
+            "Lateness",
+            "Flow time",
+            "Processing time",
+            "Setup ratio"
+          ],
+          "answer": 0,
+          "explanation": "Lateness is completion time minus due date; a negative value indicates earliness and a positive value indicates tardiness.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-028",
+          "question": "If a job is completed 3 days before its due date, its lateness is:",
+          "options": [
+            "+3 days",
+            "0 days",
+            "−6 days",
+            "−3 days"
+          ],
+          "answer": 3,
+          "explanation": "Lateness = completion − due date; finishing 3 days early gives −3 days.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-029",
+          "question": "A production schedule is best treated as:",
+          "options": [
+            "A permanent instruction that cannot be altered",
+            "A plan that must be monitored and revised when conditions change",
+            "A substitute for quality requirements",
+            "A record only of completed jobs"
+          ],
+          "answer": 1,
+          "explanation": "Schedules are control tools and should be revised when new information changes feasibility or priorities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ppc-scheduling-030",
+          "question": "Which statement about scheduling and sequencing is most accurate?",
+          "options": [
+            "Scheduling selects suppliers, while sequencing sets stock levels",
+            "Both are independent of capacity",
+            "Scheduling assigns timing, while sequencing selects the order of jobs",
+            "Sequencing is performed only after final inspection"
+          ],
+          "answer": 2,
+          "explanation": "Scheduling allocates start/finish times; sequencing decides which eligible job is processed next.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
