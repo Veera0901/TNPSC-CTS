@@ -12,9 +12,9 @@
           "question": "Which statement correctly describes first selection step?",
           "options": [
             "analyse material properties, flow rate, route and operating needs",
-            "purchase the highest-capacity machine",
-            "choose equipment by colour",
-            "estimate only operator count"
+            "continuous conveyor system",
+            "capital, labour, energy, maintenance and downtime",
+            "map material flow to reveal backtracking and crossing"
           ],
           "answer": 0,
           "explanation": "Analyse material properties, flow rate, route and operating needs. This is the relevant material-handling concept for first selection step.",
@@ -24,10 +24,10 @@
           "id": "mh-selection-002",
           "question": "Which statement correctly describes fragile materials?",
           "options": [
-            "maximum impact speed",
-            "unrestricted dropping",
+            "continuous conveyor system",
+            "capital, labour, energy, maintenance and downtime",
             "controlled acceleration, cushioning and stable support",
-            "frequent transfers"
+            "map material flow to reveal backtracking and crossing"
           ],
           "answer": 2,
           "explanation": "Controlled acceleration, cushioning and stable support. This is the relevant material-handling concept for fragile materials.",
@@ -37,10 +37,10 @@
           "id": "mh-selection-003",
           "question": "Which statement correctly describes fixed high-volume route?",
           "options": [
-            "hand trolley for every item",
+            "capital, labour, energy, maintenance and downtime",
             "continuous conveyor system",
-            "mobile crane for each transfer",
-            "manual carrying"
+            "map material flow to reveal backtracking and crossing",
+            "choose equipment adaptable to changing products and destinations"
           ],
           "answer": 1,
           "explanation": "Continuous conveyor system. This is the relevant material-handling concept for fixed high-volume route.",
@@ -50,9 +50,9 @@
           "id": "mh-selection-004",
           "question": "Which statement correctly describes variable low-volume route?",
           "options": [
-            "fixed belt conveyor",
-            "fixed screw conveyor",
-            "permanent gravity chute",
+            "capital, labour, energy, maintenance and downtime",
+            "map material flow to reveal backtracking and crossing",
+            "choose equipment adaptable to changing products and destinations",
             "industrial truck with flexible routing"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-selection-005",
           "question": "Which statement correctly describes life-cycle comparison?",
           "options": [
-            "purchase price alone",
-            "rated speed alone",
+            "map material flow to reveal backtracking and crossing",
+            "choose equipment adaptable to changing products and destinations",
             "capital, labour, energy, maintenance and downtime",
-            "equipment colour"
+            "stable repetitive movement along a defined route"
           ],
           "answer": 2,
           "explanation": "Capital, labour, energy, maintenance and downtime. This is the relevant material-handling concept for life-cycle comparison.",
@@ -77,9 +77,9 @@
           "question": "Which statement correctly describes capacity selection?",
           "options": [
             "match throughput to required flow and realistic peak demand",
-            "select the largest available machine",
-            "match capacity to floor colour",
-            "ignore peak demand"
+            "map material flow to reveal backtracking and crossing",
+            "choose equipment adaptable to changing products and destinations",
+            "stable repetitive movement along a defined route"
           ],
           "answer": 0,
           "explanation": "Match throughput to required flow and realistic peak demand. This is the relevant material-handling concept for capacity selection.",
@@ -89,9 +89,9 @@
           "id": "mh-selection-007",
           "question": "Which statement correctly describes route analysis?",
           "options": [
-            "calculate annual depreciation only",
-            "classify inventory by unit price",
-            "measure employee attendance",
+            "choose equipment adaptable to changing products and destinations",
+            "stable repetitive movement along a defined route",
+            "include scrap, rework and replacement losses in evaluation",
             "map material flow to reveal backtracking and crossing"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-selection-008",
           "question": "Which statement correctly describes corrosive materials?",
           "options": [
-            "consider only speed",
+            "choose equipment adaptable to changing products and destinations",
             "select compatible construction materials and protective measures",
-            "consider only aisle width",
-            "ignore chemical contact"
+            "stable repetitive movement along a defined route",
+            "include scrap, rework and replacement losses in evaluation"
           ],
           "answer": 1,
           "explanation": "Select compatible construction materials and protective measures. This is the relevant material-handling concept for corrosive materials.",
@@ -116,9 +116,9 @@
           "question": "Which statement correctly describes flexible production?",
           "options": [
             "choose equipment adaptable to changing products and destinations",
-            "choose a permanently fixed route",
-            "choose maximum conveyor length",
-            "avoid control systems"
+            "stable repetitive movement along a defined route",
+            "include scrap, rework and replacement losses in evaluation",
+            "quantity moved per unit time on the required route"
           ],
           "answer": 0,
           "explanation": "Choose equipment adaptable to changing products and destinations. This is the relevant material-handling concept for flexible production.",
@@ -128,10 +128,10 @@
           "id": "mh-selection-010",
           "question": "Which statement correctly describes bottleneck analysis?",
           "options": [
-            "increase every conveyor speed immediately",
-            "ignore arrival patterns",
+            "stable repetitive movement along a defined route",
+            "include scrap, rework and replacement losses in evaluation",
             "measure flow and queueing at the constrained transfer point",
-            "remove safety guards"
+            "quantity moved per unit time on the required route"
           ],
           "answer": 2,
           "explanation": "Measure flow and queueing at the constrained transfer point. This is the relevant material-handling concept for bottleneck analysis.",
@@ -141,10 +141,10 @@
           "id": "mh-selection-011",
           "question": "Which statement correctly describes conveyor suitability?",
           "options": [
-            "frequent route changes",
+            "include scrap, rework and replacement losses in evaluation",
             "stable repetitive movement along a defined route",
-            "many isolated destinations",
-            "very low intermittent demand"
+            "quantity moved per unit time on the required route",
+            "controlled acceleration, cushioning and stable support"
           ],
           "answer": 1,
           "explanation": "Stable repetitive movement along a defined route. This is the relevant material-handling concept for conveyor suitability.",
@@ -154,9 +154,9 @@
           "id": "mh-selection-012",
           "question": "Which statement correctly describes crane selection?",
           "options": [
-            "annual advertising budget",
-            "product brand",
-            "office seating plan",
+            "include scrap, rework and replacement losses in evaluation",
+            "quantity moved per unit time on the required route",
+            "controlled acceleration, cushioning and stable support",
             "load, span, lift height and duty cycle"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-selection-013",
           "question": "Which statement correctly describes damage cost?",
           "options": [
-            "include only purchase cost",
+            "quantity moved per unit time on the required route",
             "include scrap, rework and replacement losses in evaluation",
-            "ignore quality loss",
-            "count only operator travel"
+            "controlled acceleration, cushioning and stable support",
+            "industrial truck with flexible routing"
           ],
           "answer": 1,
           "explanation": "Include scrap, rework and replacement losses in evaluation. This is the relevant material-handling concept for damage cost.",
@@ -181,9 +181,9 @@
           "question": "Which statement correctly describes system analysis purpose?",
           "options": [
             "identify delays, excess movement and capacity constraints",
-            "increase paperwork only",
-            "remove all storage regardless of need",
-            "replace product inspection"
+            "quantity moved per unit time on the required route",
+            "controlled acceleration, cushioning and stable support",
+            "industrial truck with flexible routing"
           ],
           "answer": 0,
           "explanation": "Identify delays, excess movement and capacity constraints. This is the relevant material-handling concept for system analysis purpose.",
@@ -193,10 +193,10 @@
           "id": "mh-selection-015",
           "question": "Which statement correctly describes material flow rate?",
           "options": [
-            "number of employees in the office",
-            "annual supplier count",
+            "controlled acceleration, cushioning and stable support",
+            "industrial truck with flexible routing",
             "quantity moved per unit time on the required route",
-            "equipment paint thickness"
+            "match throughput to required flow and realistic peak demand"
           ],
           "answer": 2,
           "explanation": "Quantity moved per unit time on the required route. This is the relevant material-handling concept for material flow rate.",
@@ -206,9 +206,9 @@
           "id": "mh-selection-016",
           "question": "In a material-handling system, what is the appropriate understanding of first selection step?",
           "options": [
-            "purchase the highest-capacity machine",
-            "choose equipment by colour",
-            "estimate only operator count",
+            "controlled acceleration, cushioning and stable support",
+            "industrial truck with flexible routing",
+            "match throughput to required flow and realistic peak demand",
             "analyse material properties, flow rate, route and operating needs"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of fragile materials?",
           "options": [
             "controlled acceleration, cushioning and stable support",
-            "maximum impact speed",
-            "unrestricted dropping",
-            "frequent transfers"
+            "industrial truck with flexible routing",
+            "match throughput to required flow and realistic peak demand",
+            "select compatible construction materials and protective measures"
           ],
           "answer": 0,
           "explanation": "Controlled acceleration, cushioning and stable support. This is the relevant material-handling concept for fragile materials.",
@@ -232,10 +232,10 @@
           "id": "mh-selection-018",
           "question": "In a material-handling system, what is the appropriate understanding of fixed high-volume route?",
           "options": [
-            "hand trolley for every item",
+            "industrial truck with flexible routing",
             "continuous conveyor system",
-            "mobile crane for each transfer",
-            "manual carrying"
+            "match throughput to required flow and realistic peak demand",
+            "select compatible construction materials and protective measures"
           ],
           "answer": 1,
           "explanation": "Continuous conveyor system. This is the relevant material-handling concept for fixed high-volume route.",
@@ -245,9 +245,9 @@
           "id": "mh-selection-019",
           "question": "In a material-handling system, what is the appropriate understanding of variable low-volume route?",
           "options": [
-            "fixed belt conveyor",
-            "fixed screw conveyor",
-            "permanent gravity chute",
+            "match throughput to required flow and realistic peak demand",
+            "select compatible construction materials and protective measures",
+            "measure flow and queueing at the constrained transfer point",
             "industrial truck with flexible routing"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-selection-020",
           "question": "In a material-handling system, what is the appropriate understanding of life-cycle comparison?",
           "options": [
-            "purchase price alone",
-            "rated speed alone",
+            "match throughput to required flow and realistic peak demand",
+            "select compatible construction materials and protective measures",
             "capital, labour, energy, maintenance and downtime",
-            "equipment colour"
+            "measure flow and queueing at the constrained transfer point"
           ],
           "answer": 2,
           "explanation": "Capital, labour, energy, maintenance and downtime. This is the relevant material-handling concept for life-cycle comparison.",
@@ -271,10 +271,10 @@
           "id": "mh-selection-021",
           "question": "In a material-handling system, what is the appropriate understanding of capacity selection?",
           "options": [
-            "select the largest available machine",
+            "select compatible construction materials and protective measures",
             "match throughput to required flow and realistic peak demand",
-            "match capacity to floor colour",
-            "ignore peak demand"
+            "measure flow and queueing at the constrained transfer point",
+            "load, span, lift height and duty cycle"
           ],
           "answer": 1,
           "explanation": "Match throughput to required flow and realistic peak demand. This is the relevant material-handling concept for capacity selection.",
@@ -285,9 +285,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of route analysis?",
           "options": [
             "map material flow to reveal backtracking and crossing",
-            "calculate annual depreciation only",
-            "classify inventory by unit price",
-            "measure employee attendance"
+            "select compatible construction materials and protective measures",
+            "measure flow and queueing at the constrained transfer point",
+            "load, span, lift height and duty cycle"
           ],
           "answer": 0,
           "explanation": "Map material flow to reveal backtracking and crossing. This is the relevant material-handling concept for route analysis.",
@@ -297,10 +297,10 @@
           "id": "mh-selection-023",
           "question": "In a material-handling system, what is the appropriate understanding of corrosive materials?",
           "options": [
-            "consider only speed",
-            "consider only aisle width",
+            "measure flow and queueing at the constrained transfer point",
+            "load, span, lift height and duty cycle",
             "select compatible construction materials and protective measures",
-            "ignore chemical contact"
+            "identify delays, excess movement and capacity constraints"
           ],
           "answer": 2,
           "explanation": "Select compatible construction materials and protective measures. This is the relevant material-handling concept for corrosive materials.",
@@ -310,9 +310,9 @@
           "id": "mh-selection-024",
           "question": "In a material-handling system, what is the appropriate understanding of flexible production?",
           "options": [
-            "choose a permanently fixed route",
-            "choose maximum conveyor length",
-            "avoid control systems",
+            "measure flow and queueing at the constrained transfer point",
+            "load, span, lift height and duty cycle",
+            "identify delays, excess movement and capacity constraints",
             "choose equipment adaptable to changing products and destinations"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-selection-025",
           "question": "In a material-handling system, what is the appropriate understanding of bottleneck analysis?",
           "options": [
-            "increase every conveyor speed immediately",
-            "ignore arrival patterns",
+            "load, span, lift height and duty cycle",
+            "identify delays, excess movement and capacity constraints",
             "measure flow and queueing at the constrained transfer point",
-            "remove safety guards"
+            "analyse material properties, flow rate, route and operating needs"
           ],
           "answer": 2,
           "explanation": "Measure flow and queueing at the constrained transfer point. This is the relevant material-handling concept for bottleneck analysis.",
@@ -336,10 +336,10 @@
           "id": "mh-selection-026",
           "question": "In a material-handling system, what is the appropriate understanding of conveyor suitability?",
           "options": [
-            "frequent route changes",
+            "load, span, lift height and duty cycle",
             "stable repetitive movement along a defined route",
-            "many isolated destinations",
-            "very low intermittent demand"
+            "identify delays, excess movement and capacity constraints",
+            "analyse material properties, flow rate, route and operating needs"
           ],
           "answer": 1,
           "explanation": "Stable repetitive movement along a defined route. This is the relevant material-handling concept for conveyor suitability.",
@@ -350,9 +350,9 @@
           "question": "In a material-handling system, what is the appropriate understanding of crane selection?",
           "options": [
             "load, span, lift height and duty cycle",
-            "annual advertising budget",
-            "product brand",
-            "office seating plan"
+            "identify delays, excess movement and capacity constraints",
+            "analyse material properties, flow rate, route and operating needs",
+            "continuous conveyor system"
           ],
           "answer": 0,
           "explanation": "Load, span, lift height and duty cycle. This is the relevant material-handling concept for crane selection.",
@@ -362,9 +362,9 @@
           "id": "mh-selection-028",
           "question": "In a material-handling system, what is the appropriate understanding of damage cost?",
           "options": [
-            "include only purchase cost",
-            "ignore quality loss",
-            "count only operator travel",
+            "identify delays, excess movement and capacity constraints",
+            "analyse material properties, flow rate, route and operating needs",
+            "continuous conveyor system",
             "include scrap, rework and replacement losses in evaluation"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-selection-029",
           "question": "In a material-handling system, what is the appropriate understanding of system analysis purpose?",
           "options": [
-            "increase paperwork only",
+            "analyse material properties, flow rate, route and operating needs",
             "identify delays, excess movement and capacity constraints",
-            "remove all storage regardless of need",
-            "replace product inspection"
+            "continuous conveyor system",
+            "capital, labour, energy, maintenance and downtime"
           ],
           "answer": 1,
           "explanation": "Identify delays, excess movement and capacity constraints. This is the relevant material-handling concept for system analysis purpose.",
@@ -388,10 +388,10 @@
           "id": "mh-selection-030",
           "question": "In a material-handling system, what is the appropriate understanding of material flow rate?",
           "options": [
-            "number of employees in the office",
-            "annual supplier count",
+            "analyse material properties, flow rate, route and operating needs",
+            "continuous conveyor system",
             "quantity moved per unit time on the required route",
-            "equipment paint thickness"
+            "capital, labour, energy, maintenance and downtime"
           ],
           "answer": 2,
           "explanation": "Quantity moved per unit time on the required route. This is the relevant material-handling concept for material flow rate.",
