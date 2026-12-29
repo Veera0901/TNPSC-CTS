@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "assignment-model",
+  "subtopic_id": "assignment-model-balanced-and-unbalanced-assignment-problems",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "am-balancedandunbal-001",
+          "question": "A balanced assignment matrix has:",
+          "options": [
+            "Equal numbers of agents and jobs",
+            "Equal cost entries",
+            "A zero in every row",
+            "Equal row totals"
+          ],
+          "answer": 0,
+          "explanation": "A square matrix represents equal numbers of agents and jobs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "am-balancedandunbal-002",
+          "question": "More jobs than agents is balanced by adding a:",
+          "options": [
+            "Dummy agent",
+            "Dummy job",
+            "Real agent",
+            "New destination"
+          ],
+          "answer": 0,
+          "explanation": "A dummy agent represents a job left unassigned.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "am-balancedandunbal-003",
+          "question": "More agents than jobs is balanced by adding a:",
+          "options": [
+            "Dummy agent",
+            "Dummy job",
+            "Real job",
+            "Penalty row"
+          ],
+          "answer": 1,
+          "explanation": "A dummy job represents an agent left unassigned.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
