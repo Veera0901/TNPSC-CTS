@@ -10,7 +10,8 @@ The entire platform uses one consistent structure for every unit:
 
 - Every unit contains syllabus-aligned chapters.
 - Every chapter is divided into individually selectable important subtopics.
-- Each subtopic opens its own dedicated MCQ practice set.
+- **Every subtopic has its own independent MCQ bank**; questions from two subtopics are never combined in subtopic practice.
+- Each subtopic has its own default 30-question practice set, additional sets, separate PYQ collection and independent progress tracking.
 - A practice set contains **30 questions by default**.
 - 30 is not a question-bank limit. More sets can be added to any subtopic and the total question bank is unlimited.
 - Keep PYQs separately identified from newly created practice questions.
