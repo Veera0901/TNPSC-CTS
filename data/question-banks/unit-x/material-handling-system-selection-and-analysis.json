@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-system-selection-and-analysis",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-selection-001",
+          "question": "The first step in selecting a handling system should normally be to:",
+          "options": [
+            "Analyse material, flow, quantity and operating requirements",
+            "Purchase the highest-capacity machine",
+            "Select equipment by colour",
+            "Fix the equipment before studying layout"
+          ],
+          "answer": 0,
+          "explanation": "Selection should begin with a clear analysis of materials, routes, volumes and constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-002",
+          "question": "Which factor is most relevant when choosing a conveyor?",
+          "options": [
+            "Employee designation",
+            "Product advertising budget",
+            "Required flow rate and material characteristics",
+            "Supplier invoice format"
+          ],
+          "answer": 2,
+          "explanation": "Conveyor choice depends on load type, capacity, distance, route and environment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-003",
+          "question": "A handling-system analysis should map:",
+          "options": [
+            "Only annual sales revenue",
+            "Origin, destination, route, quantity and frequency of movement",
+            "Only employee reporting lines",
+            "Only machine purchase dates"
+          ],
+          "answer": 1,
+          "explanation": "A from-to or flow analysis identifies where, how much and how often material moves.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-004",
+          "question": "Which chart is useful for recording movement between departments?",
+          "options": [
+            "Control chart",
+            "P-chart",
+            "Gantt chart",
+            "From-to chart"
+          ],
+          "answer": 3,
+          "explanation": "A from-to chart records flow quantities between locations or departments.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-005",
+          "question": "A high from-to flow between two departments suggests:",
+          "options": [
+            "They should always be placed at opposite ends",
+            "Their material should be stored permanently",
+            "They may benefit from proximity or a direct handling route",
+            "Their operations are unrelated"
+          ],
+          "answer": 2,
+          "explanation": "High interaction can justify closer placement to reduce travel and handling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-006",
+          "question": "Which factor favours a powered handling system over manual movement?",
+          "options": [
+            "High volume, long distance or heavy loads",
+            "Very low volume and short distance in every case",
+            "No available power and no economic justification",
+            "Fragile loads that cannot be supported"
+          ],
+          "answer": 0,
+          "explanation": "Mechanisation is often justified for heavy, frequent or long-distance movement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-007",
+          "question": "A handling system's capacity should be checked against:",
+          "options": [
+            "Only the average load weight",
+            "Only the purchase cost",
+            "The number of supervisors",
+            "Peak and expected material flow, including variation"
+          ],
+          "answer": 3,
+          "explanation": "Capacity must accommodate required throughput and realistic peaks without creating bottlenecks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-008",
+          "question": "Which is a key economic measure in system selection?",
+          "options": [
+            "Paint colour",
+            "Life-cycle cost",
+            "Number of catalogue pages",
+            "Supplier office location"
+          ],
+          "answer": 1,
+          "explanation": "Life-cycle cost includes purchase, installation, operation, maintenance and disposal.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-009",
+          "question": "Which condition may favour a flexible industrial truck rather than a fixed conveyor?",
+          "options": [
+            "Changing routes and variable destinations",
+            "A fixed, continuous high-volume route",
+            "A need for uninterrupted flow on one path",
+            "No need for route flexibility"
+          ],
+          "answer": 0,
+          "explanation": "Industrial trucks can adapt to changing paths and destinations.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-010",
+          "question": "Which condition generally favours a fixed conveyor?",
+          "options": [
+            "Highly variable routes with scattered destinations",
+            "Very occasional movement of unique loads",
+            "Stable, repetitive, high-volume movement along a defined route",
+            "Frequent relocation of the production line"
+          ],
+          "answer": 2,
+          "explanation": "Conveyors suit predictable flows and fixed routes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-011",
+          "question": "What is the purpose of a material-handling flow diagram?",
+          "options": [
+            "Show only machine power ratings",
+            "Show movement paths and identify unnecessary travel or crossings",
+            "Calculate employee wages",
+            "Record supplier discounts"
+          ],
+          "answer": 1,
+          "explanation": "A flow diagram makes routes and backtracking visible for improvement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-012",
+          "question": "Which factor should be considered for hazardous materials?",
+          "options": [
+            "Only maximum conveyor speed",
+            "Only packaging colour",
+            "Only annual demand value",
+            "Containment, compatibility, exposure control and emergency provisions"
+          ],
+          "answer": 3,
+          "explanation": "Hazardous materials require safe containment and compatible handling equipment and procedures.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-013",
+          "question": "A system has low purchase cost but high maintenance and energy costs. Which comparison is appropriate?",
+          "options": [
+            "Choose it automatically due to low initial price",
+            "Compare total life-cycle cost",
+            "Ignore operating cost",
+            "Compare only the equipment weight"
+          ],
+          "answer": 1,
+          "explanation": "Initial price alone can misrepresent long-term economic performance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-014",
+          "question": "Which analysis is most useful when deciding whether two departments should be adjacent?",
+          "options": [
+            "Material flow intensity and handling distance analysis",
+            "Employee age distribution",
+            "Supplier credit analysis",
+            "Product marketing analysis"
+          ],
+          "answer": 0,
+          "explanation": "Flow intensity and distance help assess the benefit of adjacency.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-015",
+          "question": "Which item is essential in a handling-system specification?",
+          "options": [
+            "Only the equipment brand",
+            "Only the expected resale value",
+            "Load dimensions, mass, throughput and operating environment",
+            "Only the operator's job title"
+          ],
+          "answer": 2,
+          "explanation": "A specification must describe the loads and service conditions the system must handle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-016",
+          "question": "A system is selected without considering future production growth. The likely risk is:",
+          "options": [
+            "Automatic reduction in energy use",
+            "Guaranteed higher flexibility",
+            "Lower installation cost in every case",
+            "Insufficient capacity or costly modification later"
+          ],
+          "answer": 3,
+          "explanation": "Capacity and scalability should be considered to avoid early obsolescence or expensive expansion.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-017",
+          "question": "Which method can quantify movement intensity between work areas?",
+          "options": [
+            "From-to chart with load-distance analysis",
+            "Pareto chart of defects only",
+            "Histogram of worker ages",
+            "Break-even chart for product price"
+          ],
+          "answer": 0,
+          "explanation": "A from-to chart paired with distance data helps estimate material travel effort.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-018",
+          "question": "In a load-distance analysis, a common measure is:",
+          "options": [
+            "Unit price divided by lead time",
+            "Flow quantity multiplied by travel distance",
+            "Machine speed plus operator age",
+            "Inventory value minus labour hours"
+          ],
+          "answer": 1,
+          "explanation": "Load-distance scores combine movement volume with distance to compare layout alternatives.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-019",
+          "question": "A layout change reduces average travel distance but doubles handling transfers. What should be done?",
+          "options": [
+            "Accept it automatically",
+            "Ignore transfer count",
+            "Assess only floor colour",
+            "Evaluate total handling effort, risk and cost rather than distance alone"
+          ],
+          "answer": 3,
+          "explanation": "Distance is one factor; transfers, equipment, labour, damage and safety also matter.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-020",
+          "question": "Which condition is a strong reason to use a specialised handling attachment?",
+          "options": [
+            "Every standard pallet load",
+            "A load with no special handling requirement",
+            "Irregular or delicate load geometry needing secure support",
+            "A need to increase manual lifting"
+          ],
+          "answer": 2,
+          "explanation": "Attachments can improve load engagement and stability for unusual shapes or fragile items.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-021",
+          "question": "Which factor determines whether a system is compatible with a plant layout?",
+          "options": [
+            "Product selling price",
+            "Aisle width, headroom, floor capacity and route geometry",
+            "Employee attendance rate",
+            "Supplier payment terms"
+          ],
+          "answer": 1,
+          "explanation": "Physical layout constraints determine whether equipment can travel and operate safely.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-022",
+          "question": "Which is a suitable method for analysing handling bottlenecks?",
+          "options": [
+            "Observe queues, utilisation, throughput and delay at transfer points",
+            "Count only office desks",
+            "Review annual leave records",
+            "Compare product logos"
+          ],
+          "answer": 0,
+          "explanation": "Bottleneck analysis examines capacity, queues, utilisation and waiting in the material flow.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-023",
+          "question": "Why is operator training part of system selection and implementation?",
+          "options": [
+            "Training determines the material's unit price",
+            "Training eliminates all maintenance",
+            "Safe and correct operation affects performance and risk",
+            "Training replaces equipment guarding"
+          ],
+          "answer": 2,
+          "explanation": "Equipment performance depends on competent operation and safe work practices.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-024",
+          "question": "A system handles a wide range of load sizes. Which design consideration is important?",
+          "options": [
+            "Fixed clearance for one load only",
+            "No provision for securing loads",
+            "Maximum speed regardless of stability",
+            "Adjustability and compatible load-support interfaces"
+          ],
+          "answer": 3,
+          "explanation": "Adjustable supports and interfaces allow safe handling across the required load range.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-025",
+          "question": "Which statement about automation is correct?",
+          "options": [
+            "Automation is always cheaper than manual handling",
+            "Automation removes the need for maintenance",
+            "Automation should be evaluated against volume, variability, reliability and total cost",
+            "Automation is suitable only for one-off movements"
+          ],
+          "answer": 2,
+          "explanation": "Automation benefits depend on operating conditions, integration and life-cycle economics.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-026",
+          "question": "Which document can help compare alternative equipment systematically?",
+          "options": [
+            "A supplier's advertisement alone",
+            "A weighted selection matrix using defined criteria",
+            "An employee attendance register",
+            "A product sales brochure without specifications"
+          ],
+          "answer": 1,
+          "explanation": "A decision matrix makes criteria and their relative importance explicit.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-027",
+          "question": "Which is a likely benefit of standardised containers?",
+          "options": [
+            "Improved compatibility with storage and handling equipment",
+            "Increased need for repacking",
+            "Reduced stack stability",
+            "More handling interfaces"
+          ],
+          "answer": 0,
+          "explanation": "Standard containers simplify storage, transfer and equipment interfaces.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-028",
+          "question": "A plant has highly seasonal material flow. Selection should account for:",
+          "options": [
+            "Only the lowest hourly demand",
+            "Only equipment paint",
+            "No variation in demand",
+            "Peak capacity, utilisation outside peaks and scalable arrangements"
+          ],
+          "answer": 3,
+          "explanation": "Seasonal peaks and low periods affect capacity and investment economics.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-029",
+          "question": "Which safety factor is important in selecting lifting equipment?",
+          "options": [
+            "Only maximum travel speed",
+            "Rated capacity, load stability and appropriate safety devices",
+            "Only initial purchase discount",
+            "Only colour coding"
+          ],
+          "answer": 1,
+          "explanation": "Lifting equipment must be rated and configured for safe load handling.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-selection-030",
+          "question": "The main purpose of system analysis before procurement is to:",
+          "options": [
+            "Maximise equipment count",
+            "Avoid measuring material movement",
+            "Match the handling solution to the actual flow and operating need",
+            "Select equipment before identifying loads"
+          ],
+          "answer": 2,
+          "explanation": "Analysis prevents unsuitable equipment choices and supports efficient integrated flow.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
