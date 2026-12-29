@@ -114,7 +114,7 @@
         },
         {
           "id": "ws-question-009",
-          "question": "An analyst asks, 'Why is this component inspected here?' Which category is being examined?",
+          "question": "An analyst asks, 'Where should this component be inspected?' Which category is being examined?",
           "options": [
             "Why is the inspection required?",
             "Where should the inspection be performed?",
@@ -140,7 +140,7 @@
         },
         {
           "id": "ws-question-011",
-          "question": "An analyst asks, 'Why is the material moved before the drilling operation?' Which category is being examined?",
+          "question": "An analyst asks, 'When should the material be moved relative to the drilling operation?' Which category is being examined?",
           "options": [
             "Why is the material moved before drilling?",
             "Where should the material be stored before drilling?",
