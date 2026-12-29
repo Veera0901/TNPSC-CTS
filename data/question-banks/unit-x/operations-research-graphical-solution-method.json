@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "operations-research",
+  "subtopic_id": "operations-research-graphical-solution-method",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "or-graph-001",
+          "question": "The graphical method is most practical for LP problems with:",
+          "options": [
+            "Two decision variables",
+            "More than ten decision variables",
+            "No decision variables",
+            "Only binary variables"
+          ],
+          "answer": 0,
+          "explanation": "Two-variable LPs can be visualised on a plane.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-002",
+          "question": "The boundary of a linear inequality in two variables is:",
+          "options": [
+            "A circle",
+            "A parabola",
+            "A straight line",
+            "A three-dimensional surface"
+          ],
+          "answer": 2,
+          "explanation": "The equality form of a linear constraint plots as a straight line.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-003",
+          "question": "To graph 2x+y≤8, first plot:",
+          "options": [
+            "The line 2x−y=8",
+            "The line 2x+y=8",
+            "The circle 2x+y=8",
+            "The curve y=8x²"
+          ],
+          "answer": 1,
+          "explanation": "The boundary line is obtained by replacing the inequality with equality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-004",
+          "question": "For 2x+y≤8, the origin (0,0) is:",
+          "options": [
+            "Always outside the feasible half-plane",
+            "The optimal point for every objective",
+            "A point on the boundary",
+            "A feasible test point for the inequality"
+          ],
+          "answer": 3,
+          "explanation": "Substitution gives 0≤8, so the origin satisfies the inequality.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-005",
+          "question": "The feasible region is found by:",
+          "options": [
+            "Taking the union of all violating regions",
+            "Plotting only the objective function",
+            "Intersecting the half-planes satisfying all constraints",
+            "Ignoring non-negativity"
+          ],
+          "answer": 2,
+          "explanation": "The feasible set is the common intersection of all constraint half-planes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-006",
+          "question": "The corner-point method relies on the fact that, for a bounded LP with an optimum, an optimum occurs:",
+          "options": [
+            "At at least one extreme point of the feasible region",
+            "Only at the origin",
+            "At the midpoint of every edge",
+            "Outside the feasible region"
+          ],
+          "answer": 0,
+          "explanation": "A linear objective over a bounded polygonal feasible region attains an optimum at an extreme point.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-007",
+          "question": "The intercepts of 2x+y=8 are:",
+          "options": [
+            "(8,0) and (0,4)",
+            "(2,0) and (0,8)",
+            "(4,4) only",
+            "(4,0) and (0,8)"
+          ],
+          "answer": 3,
+          "explanation": "Set y=0 gives x=4; set x=0 gives y=8.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-008",
+          "question": "For x+y≤6 with x,y≥0, the feasible region lies:",
+          "options": [
+            "Above the line in the first quadrant",
+            "On or below the line in the first quadrant",
+            "Only on the line",
+            "Outside the first quadrant"
+          ],
+          "answer": 1,
+          "explanation": "The inequality and non-negativity define the first-quadrant region below the boundary.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-009",
+          "question": "A test point is used to:",
+          "options": [
+            "Determine which side of a constraint line satisfies the inequality",
+            "Calculate the objective coefficient",
+            "Find the slope of every line",
+            "Remove redundant constraints"
+          ],
+          "answer": 0,
+          "explanation": "Substituting a test point identifies the feasible half-plane.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-010",
+          "question": "An objective line in the graphical method is:",
+          "options": [
+            "A constraint that must be an equality",
+            "Always vertical",
+            "A family of parallel lines for different objective values",
+            "Always horizontal"
+          ],
+          "answer": 2,
+          "explanation": "Changing the objective value shifts a parallel objective line.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-011",
+          "question": "For maximisation, the objective line is moved:",
+          "options": [
+            "Toward decreasing values",
+            "In the direction of increasing objective value until the last feasible contact",
+            "Outside the feasible region at the start",
+            "Only along the x-axis"
+          ],
+          "answer": 1,
+          "explanation": "The line moves in the improving direction while remaining in contact with the feasible set.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-012",
+          "question": "If the feasible region is empty, the LP is:",
+          "options": [
+            "Unbounded",
+            "Degenerate",
+            "Multiple-optimum",
+            "Infeasible"
+          ],
+          "answer": 3,
+          "explanation": "No point satisfies all constraints in an infeasible model.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-013",
+          "question": "If the objective can improve indefinitely over the feasible region, the LP is:",
+          "options": [
+            "Infeasible",
+            "Unbounded",
+            "Unique optimum",
+            "Redundant"
+          ],
+          "answer": 1,
+          "explanation": "An unbounded objective has no finite optimum in the improving direction.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-014",
+          "question": "If the objective line coincides with a feasible edge at optimum, there may be:",
+          "options": [
+            "Multiple optimal solutions",
+            "No feasible solution",
+            "No constraints",
+            "Only one feasible point"
+          ],
+          "answer": 0,
+          "explanation": "Every point on that edge can give the same optimal objective value.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-015",
+          "question": "A redundant constraint:",
+          "options": [
+            "Removes every feasible point",
+            "Defines the objective function",
+            "Does not change the feasible region",
+            "Must always be binding"
+          ],
+          "answer": 2,
+          "explanation": "A redundant constraint is already implied by the other constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-016",
+          "question": "For x+y=10, the intercepts are:",
+          "options": [
+            "(5,0) and (0,5)",
+            "(0,0) and (10,10)",
+            "(10,10) only",
+            "(10,0) and (0,10)"
+          ],
+          "answer": 3,
+          "explanation": "Set y=0 gives x=10; set x=0 gives y=10.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-017",
+          "question": "The slope of 2x+4y=12 is:",
+          "options": [
+            "−1/2",
+            "−2",
+            "1/2",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "Rearrange to y=3−(1/2)x; slope is −1/2.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-018",
+          "question": "For x+2y≤12, the point (4,3) gives:",
+          "options": [
+            "12>12, so it violates the constraint",
+            "10≤12, so it satisfies the constraint",
+            "14≤12, so it satisfies",
+            "7≤12, so it is on the boundary"
+          ],
+          "answer": 1,
+          "explanation": "4+2(3)=10, which is below the limit of 12.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-019",
+          "question": "For 3x+2y=12, the x-intercept is:",
+          "options": [
+            "6",
+            "8",
+            "12",
+            "4"
+          ],
+          "answer": 3,
+          "explanation": "Set y=0: 3x=12, so x=4.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-020",
+          "question": "For 3x+2y=12, the y-intercept is:",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "Set x=0: 2y=12, so y=6.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-021",
+          "question": "If a feasible polygon has vertices (0,0), (4,0), (2,3), the maximum of Z=3x+2y is:",
+          "options": [
+            "10",
+            "12",
+            "8",
+            "6"
+          ],
+          "answer": 1,
+          "explanation": "Z values are 0, 12 and 12; the maximum is 12 at (4,0) and (2,3), so there are multiple optima along the edge.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-022",
+          "question": "If objective values at all feasible corner points are calculated, the best value identifies:",
+          "options": [
+            "An optimal corner point or edge",
+            "The slope of each constraint",
+            "The model's units",
+            "The number of variables"
+          ],
+          "answer": 0,
+          "explanation": "The corner-point method evaluates the objective at feasible vertices.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-023",
+          "question": "A constraint line parallel to an objective line can indicate:",
+          "options": [
+            "Infeasibility in every case",
+            "Unboundedness in every case",
+            "Possibility of multiple optima if it supports a feasible edge",
+            "No feasible region"
+          ],
+          "answer": 2,
+          "explanation": "Parallelism can produce a constant objective value along an optimal boundary edge.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-024",
+          "question": "The non-negativity constraints x≥0 and y≥0 restrict the solution to:",
+          "options": [
+            "The third quadrant only",
+            "All four quadrants",
+            "The line y=x",
+            "The first quadrant including axes"
+          ],
+          "answer": 3,
+          "explanation": "Both coordinates must be non-negative.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-025",
+          "question": "For x≤5, the feasible side is:",
+          "options": [
+            "The half-plane to the right of x=5",
+            "Only the line y=5",
+            "The half-plane to the left of x=5",
+            "The region above y=5"
+          ],
+          "answer": 2,
+          "explanation": "x≤5 includes points with x-coordinate no greater than 5.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-026",
+          "question": "For y≥3, the feasible side is:",
+          "options": [
+            "The half-plane below y=3",
+            "The half-plane above y=3",
+            "Only the y-axis",
+            "The region right of x=3"
+          ],
+          "answer": 1,
+          "explanation": "The inequality requires y-coordinate at least 3.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-027",
+          "question": "The intersection of x+y≤8 and x≥2 is:",
+          "options": [
+            "The region satisfying both inequalities simultaneously",
+            "The region violating either constraint",
+            "Only the point (2,8)",
+            "The entire plane"
+          ],
+          "answer": 0,
+          "explanation": "The feasible set is the common area satisfying both constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-028",
+          "question": "Which statement about the graphical method is correct?",
+          "options": [
+            "It is the preferred direct method for hundreds of variables",
+            "It does not require constraints",
+            "It cannot identify infeasibility",
+            "It provides a visual solution but becomes impractical for many variables"
+          ],
+          "answer": 3,
+          "explanation": "Graphical analysis is intuitive for two variables but does not scale well.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-029",
+          "question": "A feasible solution that lies at the intersection of two active constraint boundaries is:",
+          "options": [
+            "Always infeasible",
+            "A corner point or extreme point",
+            "Always unbounded",
+            "A slack variable"
+          ],
+          "answer": 1,
+          "explanation": "Intersections of active boundaries commonly define vertices of the feasible polygon.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-graph-030",
+          "question": "For a maximisation LP, the optimum is found by:",
+          "options": [
+            "Choosing the point with the largest x only",
+            "Selecting any point on a constraint line",
+            "Evaluating the objective at feasible extreme points or examining the improving objective direction",
+            "Maximising the number of constraints"
+          ],
+          "answer": 2,
+          "explanation": "The objective is compared over the feasible region; for a bounded LP an extreme point is optimal.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
