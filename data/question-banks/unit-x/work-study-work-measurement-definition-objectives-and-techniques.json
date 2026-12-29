@@ -1,0 +1,405 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "work-study",
+  "subtopic_id": "work-study-work-measurement-definition-objectives-and-techniques",
+  "sets": [
+    {
+      "title": "Practice Set 1 — Work Measurement Fundamentals",
+      "duration_minutes": 30,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "ws-wm-001",
+          "question": "Which definition best describes work measurement?",
+          "options": [
+            "Recording only the number of products made",
+            "Examining the layout without measuring time",
+            "Applying techniques to establish the time required for a qualified worker at a defined performance level",
+            "Inspecting the quality of finished products"
+          ],
+          "answer": 2,
+          "explanation": "Work measurement establishes the time for a specified task by a qualified worker at a defined rate of working.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-002",
+          "question": "What is the main purpose of work measurement?",
+          "options": [
+            "To establish the time required for a specified task at a defined level of performance",
+            "To select the colour of equipment",
+            "To determine the selling price of a product",
+            "To record the organisation's hierarchy"
+          ],
+          "answer": 0,
+          "explanation": "It determines the time needed to perform defined work under specified conditions and a defined performance level.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-003",
+          "question": "Which technique is most directly concerned with improving the way work is done?",
+          "options": [
+            "Work measurement",
+            "Work sampling only",
+            "Time rating",
+            "Method study"
+          ],
+          "answer": 3,
+          "explanation": "Method study records and critically examines ways of working to improve them.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-004",
+          "question": "Which technique is principally used to determine how long a defined task should take?",
+          "options": [
+            "Method study",
+            "Work measurement",
+            "Product design",
+            "Layout planning"
+          ],
+          "answer": 1,
+          "explanation": "Work measurement establishes work content and time standards.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-005",
+          "question": "Why should method study normally precede setting a time standard for output?",
+          "options": [
+            "The standard should be based on the improved and specified method",
+            "The original method must always be retained",
+            "Work measurement cannot use a stopwatch",
+            "The worker's age must be known first"
+          ],
+          "answer": 0,
+          "explanation": "A time standard should refer to the defined method that is intended to be performed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-006",
+          "question": "Which of the following is a use of work measurement?",
+          "options": [
+            "Selecting a product logo",
+            "Determining a company's tax status",
+            "Production planning and estimating labour requirements",
+            "Measuring the factory's land boundary"
+          ],
+          "answer": 2,
+          "explanation": "Reliable time standards support planning, capacity estimation, scheduling and labour requirements.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-007",
+          "question": "Which technique determines task time by directly observing and timing work elements?",
+          "options": [
+            "String diagram",
+            "Time study",
+            "Operation process chart",
+            "Travel chart"
+          ],
+          "answer": 1,
+          "explanation": "Time study uses observations and timing to determine the time for defined work elements.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-008",
+          "question": "Which technique estimates the proportion of time spent in different activities using observations at random times?",
+          "options": [
+            "Stopwatch time study",
+            "Two-handed process chart",
+            "Therblig analysis",
+            "Work sampling"
+          ],
+          "answer": 3,
+          "explanation": "Work sampling uses random observations to estimate the proportion of time in selected states or activities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-009",
+          "question": "Which technique establishes times for basic human motions using previously determined data?",
+          "options": [
+            "Work sampling",
+            "Flow process charting",
+            "Quality inspection",
+            "Predetermined motion-time systems"
+          ],
+          "answer": 3,
+          "explanation": "Predetermined systems assign established time values to defined basic motions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-010",
+          "question": "Which is a purpose of establishing time standards?",
+          "options": [
+            "Choosing employee uniforms",
+            "Estimating production costs and planning resources",
+            "Determining product colour",
+            "Calculating the selling price independently of cost"
+          ],
+          "answer": 1,
+          "explanation": "Time standards can support production planning, costing, budgets and labour control.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-011",
+          "question": "What is meant by a qualified worker in work measurement?",
+          "options": [
+            "A worker possessing the necessary skill and knowledge to perform the task",
+            "Any person who has never performed the job",
+            "Only the fastest worker in the factory",
+            "A worker selected without regard to training"
+          ],
+          "answer": 0,
+          "explanation": "Work measurement refers to a qualified worker with the relevant skill and knowledge for the specified task.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-012",
+          "question": "Why must the method and working conditions be specified when establishing a time standard?",
+          "options": [
+            "A standard time applies to every method automatically",
+            "Working conditions do not affect task performance",
+            "Observed time is meaningful only for the defined task and conditions",
+            "The method can change without affecting the standard"
+          ],
+          "answer": 2,
+          "explanation": "The standard is tied to a defined method and specified conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-013",
+          "question": "Which of the following is not a work-measurement technique?",
+          "options": [
+            "Time study",
+            "Operation process chart",
+            "Work sampling",
+            "Predetermined motion-time system"
+          ],
+          "answer": 1,
+          "explanation": "An operation process chart is a method-study recording tool, not a direct work-measurement technique.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-014",
+          "question": "Which output is commonly produced by work measurement?",
+          "options": [
+            "A floor plan of the entire factory",
+            "A list of product colours",
+            "A material composition report",
+            "A time standard for a specified operation"
+          ],
+          "answer": 3,
+          "explanation": "Work measurement provides time values or standards for defined work.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-015",
+          "question": "Which statement distinguishes work measurement from production measurement?",
+          "options": [
+            "Work measurement records only output quantity",
+            "Production measurement establishes the worker's rating",
+            "Work measurement establishes time for a task; production measurement records output achieved",
+            "They are interchangeable terms"
+          ],
+          "answer": 2,
+          "explanation": "Work measurement is concerned with task time at a defined performance level, while production measures output.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-016",
+          "question": "A factory needs to estimate how many operators are required for a planned output. Which information is especially useful?",
+          "options": [
+            "Reliable standard times and available working time",
+            "The number of product designs only",
+            "The factory's land area",
+            "The colour of machines"
+          ],
+          "answer": 0,
+          "explanation": "Standard times and working time allow labour requirements to be estimated from the planned output.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-017",
+          "question": "Which of the following is a likely benefit of accurate work measurement?",
+          "options": [
+            "Automatic elimination of all defects",
+            "Guaranteed increase in market demand",
+            "More realistic production schedules and capacity plans",
+            "No need for maintenance"
+          ],
+          "answer": 2,
+          "explanation": "Reliable standards support planning and control, though they do not automatically eliminate other problems.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-018",
+          "question": "Which technique is suitable when the activity is long-cycle and continuous observation by stopwatch would be impractical?",
+          "options": [
+            "Two-handed process chart",
+            "Work sampling",
+            "Operation process chart",
+            "String diagram"
+          ],
+          "answer": 1,
+          "explanation": "Work sampling can estimate activity proportions through random observations without continuous timing.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-019",
+          "question": "Which technique may be suitable for a very short repetitive manual task where basic motions can be identified?",
+          "options": [
+            "Annual inventory review",
+            "Travel chart",
+            "Inspection sampling",
+            "Predetermined motion-time system"
+          ],
+          "answer": 3,
+          "explanation": "Predetermined systems are useful where the task can be analysed into defined basic motions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-020",
+          "question": "Which approach uses previously established elemental times to build up a time for a new task?",
+          "options": [
+            "Synthesis from standard data",
+            "Random work sampling",
+            "Critical examination alone",
+            "String diagramming"
+          ],
+          "answer": 0,
+          "explanation": "Synthesis combines stored time values for known elements to estimate the time for a new combination.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-021",
+          "question": "What is the main difference between work sampling and time study?",
+          "options": [
+            "Work sampling uses continuous stopwatch timing",
+            "Work sampling estimates activity proportions from random observations; time study times work elements",
+            "Time study counts random observations only",
+            "Both measure only travel distance"
+          ],
+          "answer": 1,
+          "explanation": "The methods differ in observation strategy and the type of time information obtained.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-022",
+          "question": "Why should work measurement be conducted only after the method is understood and specified?",
+          "options": [
+            "The stopwatch cannot be used otherwise",
+            "The worker must choose the method during timing",
+            "The chart symbols would be invalid",
+            "The time value must relate to a stable and defined method"
+          ],
+          "answer": 3,
+          "explanation": "Changing methods during the study makes the resulting times difficult to interpret and compare.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-023",
+          "question": "Which is an example of a work-measurement application in an office?",
+          "options": [
+            "Selecting office wall colour",
+            "Estimating the office's property value",
+            "Establishing the time required to process a defined form or transaction",
+            "Recording employee birthdays"
+          ],
+          "answer": 2,
+          "explanation": "Office and service tasks can also be measured when the work content and method are defined.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-024",
+          "question": "Which statement about time standards is correct?",
+          "options": [
+            "They provide a basis for comparing planned and actual performance under defined conditions",
+            "They guarantee that every worker takes exactly the same time",
+            "They are independent of the work method",
+            "They include all abnormal breakdown time automatically"
+          ],
+          "answer": 0,
+          "explanation": "Time standards are reference values under specified conditions, not a promise of identical actual times.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-025",
+          "question": "A company measures how much time its machines are idle through random observations. Which technique is most appropriate?",
+          "options": [
+            "Work sampling",
+            "Time study of a single manual element",
+            "Operation process chart",
+            "Motion economy chart"
+          ],
+          "answer": 0,
+          "explanation": "Work sampling is suited to estimating the proportion of time equipment is working or idle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-026",
+          "question": "Which factor is essential when interpreting a work-measurement result?",
+          "options": [
+            "Only the operator's name",
+            "Only the product selling price",
+            "Only the drawing number",
+            "The defined task, method, performance level and working conditions"
+          ],
+          "answer": 3,
+          "explanation": "A time standard must be understood in the context of the method and conditions for which it was established.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-027",
+          "question": "Which statement best describes the relation between method study and work measurement?",
+          "options": [
+            "Work measurement chooses the layout; method study sets wages",
+            "Method study seeks a better method; work measurement determines its time",
+            "Both techniques only inspect finished goods",
+            "Method study is a form of random sampling"
+          ],
+          "answer": 1,
+          "explanation": "The techniques are complementary: method study reduces work content, and work measurement sets time for the defined method.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-028",
+          "question": "A manager wants to compare the time required by two alternative production methods. Which step should be taken first?",
+          "options": [
+            "Measure one method without defining it",
+            "Compare the workers' ages",
+            "Ensure both methods are clearly defined and comparable before measuring",
+            "Ignore differences in product quality"
+          ],
+          "answer": 2,
+          "explanation": "Comparable work measurement requires defined methods, task scope and conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-029",
+          "question": "Which of the following is a common output of a work-sampling study?",
+          "options": [
+            "Exact time for every individual work element",
+            "The detailed route length of all materials",
+            "The sequence of every hand motion",
+            "Estimated proportion of time spent in a selected activity"
+          ],
+          "answer": 3,
+          "explanation": "Work sampling estimates the proportion of observations in each activity or state.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "ws-wm-030",
+          "question": "Which statement about work measurement is most appropriate?",
+          "options": [
+            "It automatically discovers the best method without analysis",
+            "It supports planning and improvement but must be applied to a clearly defined task and method",
+            "It is used only to fix incentive wages",
+            "It can be performed without specifying performance level"
+          ],
+          "answer": 1,
+          "explanation": "Measurement is meaningful when work, method and performance level are clearly defined.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
