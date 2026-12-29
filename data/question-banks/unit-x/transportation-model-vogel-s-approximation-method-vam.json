@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-vogel-s-approximation-method-vam",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-ogelsapprox-001",
+          "question": "A VAM penalty is the difference between:",
+          "options": [
+            "Largest and smallest costs",
+            "Two smallest eligible costs",
+            "Two largest supplies",
+            "Row supply and column demand"
+          ],
+          "answer": 1,
+          "explanation": "The penalty estimates the opportunity cost of not using the cheapest route.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-ogelsapprox-002",
+          "question": "VAM selects the row or column with:",
+          "options": [
+            "Largest penalty",
+            "Smallest penalty",
+            "Largest number of cells",
+            "Highest total supply"
+          ],
+          "answer": 0,
+          "explanation": "The largest penalty is prioritised.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-ogelsapprox-003",
+          "question": "Within the selected row or column, allocation is made to:",
+          "options": [
+            "Highest-cost cell",
+            "Lowest-cost eligible cell",
+            "Middle cell",
+            "Cell with maximum index"
+          ],
+          "answer": 1,
+          "explanation": "VAM allocates as much as possible to its least-cost cell.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
