@@ -12,12 +12,12 @@
           "id": "tm-egeneracyand-001",
           "question": "A non-degenerate basic feasible solution has how many independent basic cells?",
           "options": [
-            "m+n−1",
-            "mn",
             "m+n",
-            "m−n"
+            "m−n",
+            "m+n−1",
+            "mn"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "A transportation basis contains m+n−1 independent basic variables.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-egeneracyand-002",
           "question": "Degeneracy occurs when the number of independent occupied cells is:",
           "options": [
+            "Always m+n",
             "Less than m+n−1",
             "Exactly mn",
-            "Greater than mn",
-            "Always m+n"
+            "Greater than mn"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Fewer than m+n−1 independent basic allocations indicates degeneracy.",
           "source": "Original practice question; not a verified previous-year question."
         },
