@@ -12,9 +12,9 @@
           "question": "An AS/RS is designed to:",
           "options": [
             "Automatically store and retrieve loads from defined storage locations",
-            "Move bulk material through a screw trough",
-            "Lift people between floors",
-            "Transport loads on public roads"
+            "High-density storage with improved inventory location control",
+            "Item identity, storage location and transaction status",
+            "Smaller containers, totes or cartons"
           ],
           "answer": 0,
           "explanation": "AS/RS automates storage and retrieval within a storage structure.",
@@ -24,10 +24,10 @@
           "id": "mh-asrs-002",
           "question": "A common AS/RS storage and retrieval machine is:",
           "options": [
-            "A forklift counterweight",
-            "A screw conveyor",
+            "High-density storage with improved inventory location control",
+            "Item identity, storage location and transaction status",
             "A stacker crane",
-            "A gravity chute"
+            "Smaller containers, totes or cartons"
           ],
           "answer": 2,
           "explanation": "Stacker cranes travel within aisles to place and retrieve loads.",
@@ -37,10 +37,10 @@
           "id": "mh-asrs-003",
           "question": "Which is a key advantage of AS/RS?",
           "options": [
-            "No need for inventory data",
+            "Item identity, storage location and transaction status",
             "High-density storage with improved inventory location control",
-            "Unlimited access without aisle design",
-            "No capital investment"
+            "Smaller containers, totes or cartons",
+            "Aisle count, machine speed, travel distance and transaction pattern"
           ],
           "answer": 1,
           "explanation": "AS/RS can use vertical space efficiently and track storage locations.",
@@ -50,9 +50,9 @@
           "id": "mh-asrs-004",
           "question": "AS/RS is particularly suitable when:",
           "options": [
-            "There are only a few irregular moves per year",
-            "Storage locations change randomly without control",
-            "No accurate item identification is possible",
+            "Item identity, storage location and transaction status",
+            "Smaller containers, totes or cartons",
+            "Aisle count, machine speed, travel distance and transaction pattern",
             "Many storage and retrieval transactions justify automation"
           ],
           "answer": 3,
@@ -63,10 +63,10 @@
           "id": "mh-asrs-005",
           "question": "Which information is essential for an AS/RS controller?",
           "options": [
-            "Only product colour",
-            "Only supplier bank details",
+            "Smaller containers, totes or cartons",
+            "Aisle count, machine speed, travel distance and transaction pattern",
             "Item identity, storage location and transaction status",
-            "Only employee attendance"
+            "It can reduce empty travel compared with separate single-command cycles"
           ],
           "answer": 2,
           "explanation": "The control system must know what is stored where and which movements are required.",
@@ -77,9 +77,9 @@
           "question": "A unit-load AS/RS commonly handles:",
           "options": [
             "Pallets or large standardised load carriers",
-            "Only loose liquid",
-            "Only people",
-            "Only very small screws without containers"
+            "Smaller containers, totes or cartons",
+            "Aisle count, machine speed, travel distance and transaction pattern",
+            "It can reduce empty travel compared with separate single-command cycles"
           ],
           "answer": 0,
           "explanation": "Unit-load systems handle pallet-sized or similar standard loads.",
@@ -89,9 +89,9 @@
           "id": "mh-asrs-007",
           "question": "A mini-load AS/RS is commonly used for:",
           "options": [
-            "Large outdoor steel coils only",
-            "Bulk grain in silos",
-            "Passenger transport",
+            "Aisle count, machine speed, travel distance and transaction pattern",
+            "It can reduce empty travel compared with separate single-command cycles",
+            "Standard dimensions, mass and stable load base",
             "Smaller containers, totes or cartons"
           ],
           "answer": 3,
@@ -102,10 +102,10 @@
           "id": "mh-asrs-008",
           "question": "Which is a common AS/RS interface with warehouse software?",
           "options": [
-            "Payroll attendance system only",
+            "Aisle count, machine speed, travel distance and transaction pattern",
             "Warehouse management system (WMS)",
-            "CAD drawing file only",
-            "Machine tool controller only"
+            "It can reduce empty travel compared with separate single-command cycles",
+            "Standard dimensions, mass and stable load base"
           ],
           "answer": 1,
           "explanation": "WMS manages inventory and requests storage or retrieval transactions.",
@@ -116,9 +116,9 @@
           "question": "Which factor affects AS/RS throughput?",
           "options": [
             "Aisle count, machine speed, travel distance and transaction pattern",
-            "Only building paint",
-            "Only rack colour",
-            "Only the number of suppliers"
+            "It can reduce empty travel compared with separate single-command cycles",
+            "Standard dimensions, mass and stable load base",
+            "Incorrect item or location data in the control system"
           ],
           "answer": 0,
           "explanation": "Throughput depends on travel and handling cycle times and system configuration.",
@@ -128,10 +128,10 @@
           "id": "mh-asrs-010",
           "question": "A dual-command cycle performs:",
           "options": [
-            "Two storage transactions only",
-            "Two retrieval transactions only",
+            "It can reduce empty travel compared with separate single-command cycles",
+            "Standard dimensions, mass and stable load base",
             "One storage and one retrieval transaction in the same cycle",
-            "No load movement"
+            "Incorrect item or location data in the control system"
           ],
           "answer": 2,
           "explanation": "A dual-command cycle combines a put-away and a retrieval to reduce empty travel.",
@@ -141,10 +141,10 @@
           "id": "mh-asrs-011",
           "question": "Which is an advantage of a dual-command cycle?",
           "options": [
-            "It eliminates the need for storage locations",
+            "Standard dimensions, mass and stable load base",
             "It can reduce empty travel compared with separate single-command cycles",
-            "It doubles load mass",
-            "It removes the need for a stacker crane"
+            "Incorrect item or location data in the control system",
+            "Barcode or RFID"
           ],
           "answer": 1,
           "explanation": "Combining storage and retrieval can reduce unproductive travel.",
@@ -154,9 +154,9 @@
           "id": "mh-asrs-012",
           "question": "Which safety provision is important in an AS/RS aisle?",
           "options": [
-            "Unrestricted pedestrian access during machine travel",
-            "No emergency stop",
-            "Manual entry while the crane is moving",
+            "Standard dimensions, mass and stable load base",
+            "Incorrect item or location data in the control system",
+            "Barcode or RFID",
             "Interlocked access and controlled maintenance entry"
           ],
           "answer": 3,
@@ -167,10 +167,10 @@
           "id": "mh-asrs-013",
           "question": "Which load characteristic is important for AS/RS compatibility?",
           "options": [
-            "Only the product brand",
+            "Incorrect item or location data in the control system",
             "Standard dimensions, mass and stable load base",
-            "Only the purchase price",
-            "Only the annual demand"
+            "Barcode or RFID",
+            "Aisle transactions may be delayed or blocked"
           ],
           "answer": 1,
           "explanation": "The system requires loads within its dimensional, weight and stability limits.",
@@ -181,9 +181,9 @@
           "question": "What is a common limitation of AS/RS?",
           "options": [
             "High initial investment and dependence on reliable controls",
-            "No need for maintenance",
-            "No requirement for accurate identification",
-            "Unlimited flexibility for any load shape"
+            "Incorrect item or location data in the control system",
+            "Barcode or RFID",
+            "Aisle transactions may be delayed or blocked"
           ],
           "answer": 0,
           "explanation": "AS/RS has significant capital and integration requirements.",
@@ -193,10 +193,10 @@
           "id": "mh-asrs-015",
           "question": "Which condition can cause a retrieval error?",
           "options": [
-            "Accurate barcode or RFID identification",
-            "Verified put-away transaction",
+            "Barcode or RFID",
+            "Aisle transactions may be delayed or blocked",
             "Incorrect item or location data in the control system",
-            "Correct load carrier dimensions"
+            "High-volume storage of standardised cartons or pallets"
           ],
           "answer": 2,
           "explanation": "Incorrect master data or transaction updates can cause location and item mismatches.",
@@ -206,9 +206,9 @@
           "id": "mh-asrs-016",
           "question": "A stacker crane travels 40 m at 2 m/s. Ignoring acceleration, one-way travel time is:",
           "options": [
-            "10 s",
-            "30 s",
-            "80 s",
+            "Barcode or RFID",
+            "Aisle transactions may be delayed or blocked",
+            "High-volume storage of standardised cartons or pallets",
             "20 s"
           ],
           "answer": 3,
@@ -220,9 +220,9 @@
           "question": "Which technology can identify load carriers automatically?",
           "options": [
             "Barcode or RFID",
-            "Thermocouple only",
-            "Pressure gauge only",
-            "Vernier caliper"
+            "Aisle transactions may be delayed or blocked",
+            "High-volume storage of standardised cartons or pallets",
+            "Inventory profile, peak transaction rate and future growth"
           ],
           "answer": 0,
           "explanation": "Barcode and RFID systems identify carriers and support inventory transactions.",
@@ -232,10 +232,10 @@
           "id": "mh-asrs-018",
           "question": "Which AS/RS configuration is designed for very high-density storage of deep lanes?",
           "options": [
-            "Open gravity chute",
+            "Aisle transactions may be delayed or blocked",
             "Deep-lane or multi-deep storage system",
-            "Floor-level pallet truck",
-            "Single belt conveyor"
+            "High-volume storage of standardised cartons or pallets",
+            "Inventory profile, peak transaction rate and future growth"
           ],
           "answer": 1,
           "explanation": "Deep-lane systems store multiple loads in depth to increase density.",
@@ -245,9 +245,9 @@
           "id": "mh-asrs-019",
           "question": "A retrieval machine is unavailable. Which risk arises?",
           "options": [
-            "Inventory accuracy automatically improves",
-            "Storage capacity doubles",
-            "Loads are retrieved faster",
+            "High-volume storage of standardised cartons or pallets",
+            "Inventory profile, peak transaction rate and future growth",
+            "Highly irregular loads with unpredictable dimensions",
             "Aisle transactions may be delayed or blocked"
           ],
           "answer": 3,
@@ -258,10 +258,10 @@
           "id": "mh-asrs-020",
           "question": "Which maintenance strategy is important for AS/RS?",
           "options": [
-            "No maintenance until failure",
-            "Only repainting the rack",
+            "High-volume storage of standardised cartons or pallets",
+            "Inventory profile, peak transaction rate and future growth",
             "Preventive inspection of drives, rails, sensors and safety systems",
-            "Disabling fault logs"
+            "Highly irregular loads with unpredictable dimensions"
           ],
           "answer": 2,
           "explanation": "Reliable automated operation depends on maintaining mechanical and control components.",
@@ -271,10 +271,10 @@
           "id": "mh-asrs-021",
           "question": "Which is a suitable AS/RS application?",
           "options": [
-            "Irregular outdoor movement across changing terrain",
+            "Inventory profile, peak transaction rate and future growth",
             "High-volume storage of standardised cartons or pallets",
-            "Manual handling of a single unique item",
-            "Continuous transfer of molten metal in open ladles"
+            "Highly irregular loads with unpredictable dimensions",
+            "Engage and transfer the load carrier to or from the rack"
           ],
           "answer": 1,
           "explanation": "Standardised loads and frequent transactions support AS/RS.",
@@ -285,9 +285,9 @@
           "question": "What is the purpose of a retrieval station?",
           "options": [
             "Provide a controlled point for loads to enter or leave the automated storage system",
-            "Increase rack height",
-            "Replace the stacker crane rails",
-            "Measure load temperature"
+            "Inventory profile, peak transaction rate and future growth",
+            "Highly irregular loads with unpredictable dimensions",
+            "Engage and transfer the load carrier to or from the rack"
           ],
           "answer": 0,
           "explanation": "Input/output stations interface the automated aisle with external handling.",
@@ -297,10 +297,10 @@
           "id": "mh-asrs-023",
           "question": "Which factor should be considered when sizing AS/RS capacity?",
           "options": [
-            "Only the building's wall colour",
-            "Only the current number of employees",
+            "Highly irregular loads with unpredictable dimensions",
+            "Engage and transfer the load carrier to or from the rack",
             "Inventory profile, peak transaction rate and future growth",
-            "Only the forklift brand"
+            "A failed or misplaced load may need safe controlled removal"
           ],
           "answer": 2,
           "explanation": "Storage positions and throughput should match stock profile and transaction demand.",
@@ -310,9 +310,9 @@
           "id": "mh-asrs-024",
           "question": "Which is a common benefit of AS/RS inventory control?",
           "options": [
-            "No need to identify items",
-            "Automatic elimination of stock discrepancies",
-            "No requirement for cycle counts",
+            "Highly irregular loads with unpredictable dimensions",
+            "Engage and transfer the load carrier to or from the rack",
+            "A failed or misplaced load may need safe controlled removal",
             "Real-time location and transaction visibility"
           ],
           "answer": 3,
@@ -323,10 +323,10 @@
           "id": "mh-asrs-025",
           "question": "Which condition may make AS/RS unsuitable?",
           "options": [
-            "Standard pallet sizes",
-            "High storage density requirement",
+            "Engage and transfer the load carrier to or from the rack",
+            "A failed or misplaced load may need safe controlled removal",
             "Highly irregular loads with unpredictable dimensions",
-            "Frequent controlled retrievals"
+            "Automatically store and retrieve loads from defined storage locations"
           ],
           "answer": 2,
           "explanation": "Highly variable loads can be difficult to handle with standard automated interfaces.",
@@ -336,10 +336,10 @@
           "id": "mh-asrs-026",
           "question": "A single-command cycle performs:",
           "options": [
-            "One put-away and one retrieval in sequence",
+            "Engage and transfer the load carrier to or from the rack",
             "One put-away or one retrieval transaction",
-            "Two retrievals at once",
-            "A full inventory audit"
+            "A failed or misplaced load may need safe controlled removal",
+            "Automatically store and retrieve loads from defined storage locations"
           ],
           "answer": 1,
           "explanation": "A single-command cycle carries out one storage or retrieval transaction.",
@@ -350,9 +350,9 @@
           "question": "Which is the role of a load-handling device on a stacker crane?",
           "options": [
             "Engage and transfer the load carrier to or from the rack",
-            "Guide the crane along the aisle",
-            "Support the building roof",
-            "Measure barcode contrast"
+            "A failed or misplaced load may need safe controlled removal",
+            "Automatically store and retrieve loads from defined storage locations",
+            "High-density storage with improved inventory location control"
           ],
           "answer": 0,
           "explanation": "The load-handling device transfers the unit load between crane and storage position.",
@@ -362,9 +362,9 @@
           "id": "mh-asrs-028",
           "question": "Which design factor affects AS/RS building requirements?",
           "options": [
-            "Only office furniture layout",
-            "Only the supplier's location",
-            "Only annual sales revenue",
+            "A failed or misplaced load may need safe controlled removal",
+            "Automatically store and retrieve loads from defined storage locations",
+            "High-density storage with improved inventory location control",
             "Rack height, aisle width, floor flatness and structural loading"
           ],
           "answer": 3,
@@ -375,10 +375,10 @@
           "id": "mh-asrs-029",
           "question": "Why is a recovery procedure important for AS/RS?",
           "options": [
-            "It increases the system's rated capacity",
+            "Automatically store and retrieve loads from defined storage locations",
             "A failed or misplaced load may need safe controlled removal",
-            "It replaces preventive maintenance",
-            "It removes all safety interlocks"
+            "High-density storage with improved inventory location control",
+            "Item identity, storage location and transaction status"
           ],
           "answer": 1,
           "explanation": "Recovery procedures allow faults to be handled safely without uncontrolled entry.",
@@ -388,10 +388,10 @@
           "id": "mh-asrs-030",
           "question": "The main purpose of AS/RS integration with production is to:",
           "options": [
-            "Increase manual searching",
-            "Separate inventory data from material movement",
+            "Automatically store and retrieve loads from defined storage locations",
+            "High-density storage with improved inventory location control",
             "Coordinate material availability with production and replenishment needs",
-            "Eliminate all scheduling"
+            "Item identity, storage location and transaction status"
           ],
           "answer": 2,
           "explanation": "Integration can synchronise storage and retrieval with production demand.",
