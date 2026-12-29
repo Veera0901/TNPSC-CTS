@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-automated-guided-vehicles-agvs",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-agv-001",
+          "question": "An AGV is:",
+          "options": [
+            "A driverless vehicle that follows a defined guidance or navigation system",
+            "A manually operated forklift only",
+            "A fixed belt conveyor",
+            "A vertical goods lift"
+          ],
+          "answer": 0,
+          "explanation": "AGVs transport materials without a continuously onboard human driver.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-002",
+          "question": "Which is a common AGV guidance method?",
+          "options": [
+            "Manual steering only",
+            "Gravity chute",
+            "Magnetic tape or wire guidance",
+            "Screw flight"
+          ],
+          "answer": 2,
+          "explanation": "AGVs may follow magnetic tape, embedded wire, optical markers or other navigation references.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-003",
+          "question": "A major advantage of AGVs is:",
+          "options": [
+            "Unlimited capacity without route planning",
+            "Repeatable material movement with reduced manual driving",
+            "No need for safety sensors",
+            "Operation without maintenance"
+          ],
+          "answer": 1,
+          "explanation": "AGVs can automate repetitive transport and improve consistency.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-004",
+          "question": "Which sensor function is essential for safe AGV operation?",
+          "options": [
+            "Measure annual inventory value",
+            "Set product selling price",
+            "Determine pallet moisture",
+            "Detect obstacles or people in the travel path"
+          ],
+          "answer": 3,
+          "explanation": "Obstacle detection and protective sensing help prevent collisions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-005",
+          "question": "AGVs are most suitable for:",
+          "options": [
+            "One-off transport across constantly changing routes with no mapping",
+            "Manual lifting of individual small parts",
+            "Repetitive transport along planned routes with sufficient volume",
+            "Continuous bulk powder elevation"
+          ],
+          "answer": 2,
+          "explanation": "AGVs are effective when transport demand and routes are sufficiently repeatable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-006",
+          "question": "Which system feature allows an AGV to select among alternative routes?",
+          "options": [
+            "Traffic management and route control software",
+            "A pallet collar",
+            "A screw conveyor flight",
+            "A manual chain block"
+          ],
+          "answer": 0,
+          "explanation": "Control software manages routes, traffic and vehicle dispatch.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-007",
+          "question": "A fleet of AGVs requires coordination mainly to:",
+          "options": [
+            "Increase the number of collisions",
+            "Remove all charging needs",
+            "Change the load's unit price",
+            "Avoid congestion, conflicts and deadlocks"
+          ],
+          "answer": 3,
+          "explanation": "Fleet management coordinates movement and traffic at shared intersections.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-008",
+          "question": "Which is a common AGV energy source?",
+          "options": [
+            "Compressed steam only",
+            "Rechargeable battery",
+            "Gravity alone",
+            "Diesel generator carried by each load"
+          ],
+          "answer": 1,
+          "explanation": "Battery-powered AGVs are common in indoor industrial environments.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-009",
+          "question": "An AGV's docking station is used to:",
+          "options": [
+            "Recharge or exchange batteries and/or interface with a load station",
+            "Measure product hardness",
+            "Increase warehouse ceiling height",
+            "Replace obstacle sensors"
+          ],
+          "answer": 0,
+          "explanation": "Docking stations support charging and automated transfer or parking.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-010",
+          "question": "Which factor should be assessed before AGV implementation?",
+          "options": [
+            "Only vehicle paint",
+            "Only employee age",
+            "Floor condition, route width, traffic and load transfer points",
+            "Only supplier invoice layout"
+          ],
+          "answer": 2,
+          "explanation": "AGV routes need suitable surfaces, clearances and safe interaction with people and equipment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-011",
+          "question": "Which is a limitation of AGVs compared with manual industrial trucks?",
+          "options": [
+            "No need for a route",
+            "Less flexibility when routes and tasks change frequently",
+            "Inability to transport any load",
+            "No requirement for safety controls"
+          ],
+          "answer": 1,
+          "explanation": "AGVs may need reprogramming or infrastructure changes when routes change.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-012",
+          "question": "Which feature helps an AGV stop safely when a person enters its path?",
+          "options": [
+            "A decorative beacon only",
+            "A larger payload rating",
+            "A pallet fork extension",
+            "Safety laser scanner or equivalent protective sensor"
+          ],
+          "answer": 3,
+          "explanation": "Protective scanners detect obstacles and trigger controlled stopping.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-013",
+          "question": "An AGV travels at 1.2 m/s for 50 s. Distance covered is:",
+          "options": [
+            "30 m",
+            "60 m",
+            "50 m",
+            "72 m"
+          ],
+          "answer": 1,
+          "explanation": "Distance=speed×time=1.2×50=60 m.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-014",
+          "question": "Which is a common AGV load-transfer interface?",
+          "options": [
+            "Conveyor top, lift deck or towing hitch",
+            "Crane runway beam only",
+            "Screw flight only",
+            "Passenger lift door"
+          ],
+          "answer": 0,
+          "explanation": "AGVs can carry, tow or interface with conveyors and lift decks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-015",
+          "question": "Which condition may reduce AGV system availability?",
+          "options": [
+            "Clear route markings",
+            "Reliable fleet dispatch",
+            "Insufficient charging capacity or poor battery management",
+            "Planned preventive maintenance"
+          ],
+          "answer": 2,
+          "explanation": "Charging bottlenecks and poor battery management reduce vehicle availability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-016",
+          "question": "A tugger AGV is designed mainly to:",
+          "options": [
+            "Lift pallets to high racks",
+            "Carry loose powder in buckets",
+            "Move cartons on a fixed gravity chute",
+            "Tow one or more carts or trailers"
+          ],
+          "answer": 3,
+          "explanation": "Tugger AGVs pull trains of carts along a route.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-017",
+          "question": "Which AGV type can carry a pallet directly on a lifting platform?",
+          "options": [
+            "Unit-load or fork-type AGV",
+            "Tugger-only AGV",
+            "Overhead monorail",
+            "Bucket elevator"
+          ],
+          "answer": 0,
+          "explanation": "Unit-load AGVs carry pallets or loads on an onboard platform or forks.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-018",
+          "question": "Which operating factor influences AGV fleet size?",
+          "options": [
+            "Only warehouse wall colour",
+            "Transport demand, trip cycle time and vehicle availability",
+            "Only pallet material",
+            "Only operator uniform"
+          ],
+          "answer": 1,
+          "explanation": "Fleet size depends on required moves and how much work each vehicle can complete.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-019",
+          "question": "Why should pedestrian crossings be controlled on AGV routes?",
+          "options": [
+            "To increase route congestion",
+            "To prevent the AGV from charging",
+            "To raise payload capacity",
+            "To reduce collision risk and maintain predictable traffic flow"
+          ],
+          "answer": 3,
+          "explanation": "Segregation, warning and controlled crossings improve safety.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-020",
+          "question": "An AGV completes 12 trips in 4 hours. Its average trip rate is:",
+          "options": [
+            "2 trips/hour",
+            "4 trips/hour",
+            "3 trips/hour",
+            "6 trips/hour"
+          ],
+          "answer": 2,
+          "explanation": "12/4=3 trips per hour.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-021",
+          "question": "Which is a benefit of integrating AGVs with a warehouse management system?",
+          "options": [
+            "It eliminates all inventory records",
+            "Dispatch tasks can be linked to inventory and order requirements",
+            "It removes battery limits",
+            "It increases the vehicle's rated capacity"
+          ],
+          "answer": 1,
+          "explanation": "Integration can coordinate transport tasks with warehouse transactions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-022",
+          "question": "Which navigation technology can support flexible route changes without fixed floor wires?",
+          "options": [
+            "Laser or natural-feature-based navigation",
+            "Fixed gravity rollers",
+            "Screw conveyor",
+            "Manual chain hoist"
+          ],
+          "answer": 0,
+          "explanation": "Laser and natural-feature navigation can allow route changes through software maps.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-023",
+          "question": "Which is a suitable response when an AGV repeatedly stops at one location?",
+          "options": [
+            "Disable the safety scanner permanently",
+            "Increase speed to pass the area",
+            "Investigate obstruction, sensor condition, route mapping and traffic logic",
+            "Ignore the stop history"
+          ],
+          "answer": 2,
+          "explanation": "Repeated stops may indicate a route, sensor or traffic-control problem.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-024",
+          "question": "AGV system productivity is affected by:",
+          "options": [
+            "Only the vehicle's colour",
+            "Only the annual product price",
+            "Only the operator's job title",
+            "Travel speed, load/unload time, route distance and waiting"
+          ],
+          "answer": 3,
+          "explanation": "Cycle time includes travel, handling and delays.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-025",
+          "question": "Which feature is commonly used to alert people to an approaching AGV?",
+          "options": [
+            "A pallet label only",
+            "A hidden control switch",
+            "Audible and visual warning devices",
+            "A non-reflective floor coating"
+          ],
+          "answer": 2,
+          "explanation": "Warning lights and audible alerts improve awareness around moving vehicles.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-026",
+          "question": "Which is a key consideration for AGV route design?",
+          "options": [
+            "Route every vehicle through one congested aisle",
+            "Avoid narrow conflict points and provide safe passing or waiting areas",
+            "Ignore pedestrian paths",
+            "Use abrupt turns at maximum speed"
+          ],
+          "answer": 1,
+          "explanation": "Route planning should minimise conflict and allow safe manoeuvring.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-027",
+          "question": "Which AGV application is most appropriate?",
+          "options": [
+            "Repeated delivery of components from stores to assembly stations",
+            "Random delivery to unknown locations without navigation",
+            "Lifting a building structure",
+            "Moving people in public traffic"
+          ],
+          "answer": 0,
+          "explanation": "Repeated, scheduled delivery routes are well suited to AGVs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-028",
+          "question": "What is the role of a fleet controller?",
+          "options": [
+            "Increase motor torque mechanically",
+            "Measure pallet dimensions only",
+            "Replace all vehicle sensors",
+            "Assign tasks and coordinate vehicle traffic"
+          ],
+          "answer": 3,
+          "explanation": "Fleet control allocates transport missions and manages shared routes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-029",
+          "question": "Which is a potential advantage of AGVs in a multi-shift operation?",
+          "options": [
+            "No charging or maintenance required",
+            "Consistent repeatable transport with reduced dependence on manual driving",
+            "Unlimited operation during power failure",
+            "No need for route safety"
+          ],
+          "answer": 1,
+          "explanation": "Automated vehicles can repeat planned tasks across shifts, subject to charging and maintenance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-agv-030",
+          "question": "Before restarting an AGV after an emergency stop, the operator should:",
+          "options": [
+            "Bypass the stop circuit",
+            "Increase speed setting",
+            "Identify and clear the cause and follow the reset procedure",
+            "Ignore the fault indicator"
+          ],
+          "answer": 2,
+          "explanation": "The cause of the stop must be resolved before safe reset.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
