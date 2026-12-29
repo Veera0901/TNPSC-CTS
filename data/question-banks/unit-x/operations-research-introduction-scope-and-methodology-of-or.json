@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "operations-research",
+  "subtopic_id": "operations-research-introduction-scope-and-methodology-of-or",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "or-intro-001",
+          "question": "Operations Research is primarily concerned with:",
+          "options": [
+            "Scientific analysis of decisions involving scarce resources",
+            "Replacing all managerial judgement with intuition",
+            "Recording financial transactions only",
+            "Designing machine components only"
+          ],
+          "answer": 0,
+          "explanation": "OR applies analytical methods to support decisions under constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-002",
+          "question": "Which is a typical characteristic of an OR problem?",
+          "options": [
+            "No decision variables",
+            "No constraints",
+            "Limited resources and competing objectives",
+            "A single obvious action with no trade-off"
+          ],
+          "answer": 2,
+          "explanation": "OR commonly addresses resource allocation and trade-offs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-003",
+          "question": "The first stage in a conventional OR study is:",
+          "options": [
+            "Immediately solve a mathematical model",
+            "Define and formulate the problem",
+            "Implement without validation",
+            "Ignore stakeholder objectives"
+          ],
+          "answer": 1,
+          "explanation": "A clear problem definition precedes model formulation and solution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-004",
+          "question": "A mathematical model is:",
+          "options": [
+            "A complete physical copy of the system",
+            "A list of opinions without structure",
+            "A production drawing only",
+            "A simplified representation of a real system using variables and relationships"
+          ],
+          "answer": 3,
+          "explanation": "Models abstract important features to make analysis manageable.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-005",
+          "question": "Which is an example of an OR application?",
+          "options": [
+            "Selecting a logo colour",
+            "Preparing a payroll slip",
+            "Allocating machines and labour to minimise production cost",
+            "Measuring surface roughness"
+          ],
+          "answer": 2,
+          "explanation": "OR methods support allocation, scheduling, routing and optimisation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-006",
+          "question": "An objective function represents:",
+          "options": [
+            "A measurable criterion to maximise or minimise",
+            "A restriction on variable values only",
+            "A list of raw data",
+            "A model assumption unrelated to decisions"
+          ],
+          "answer": 0,
+          "explanation": "The objective function expresses the goal, such as profit or cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-007",
+          "question": "A constraint in an OR model represents:",
+          "options": [
+            "The objective to be optimised",
+            "A random output",
+            "A model's title",
+            "A limitation or requirement that decisions must satisfy"
+          ],
+          "answer": 3,
+          "explanation": "Constraints represent resource limits, requirements or policy restrictions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-008",
+          "question": "Which stage follows solution of an OR model?",
+          "options": [
+            "Discard the model immediately",
+            "Validate and interpret the solution before implementation",
+            "Change the objective without review",
+            "Implement without checking assumptions"
+          ],
+          "answer": 1,
+          "explanation": "Solutions must be validated against the real system and assumptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-009",
+          "question": "A feasible solution is one that:",
+          "options": [
+            "Satisfies all model constraints",
+            "Always gives the highest objective value",
+            "Violates at least one constraint",
+            "Contains only integer variables"
+          ],
+          "answer": 0,
+          "explanation": "Feasibility means all constraints and variable restrictions are satisfied.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-010",
+          "question": "An optimal solution is:",
+          "options": [
+            "Any solution found first",
+            "A solution that violates one constraint",
+            "A feasible solution with the best objective value among feasible alternatives",
+            "A solution with the largest number of variables"
+          ],
+          "answer": 2,
+          "explanation": "Optimality is defined relative to the feasible region and objective.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-011",
+          "question": "Which is a deterministic OR model?",
+          "options": [
+            "A model with random demand represented probabilistically",
+            "A model with known, fixed input parameters",
+            "A model with unknown probability distributions",
+            "A model with no input data"
+          ],
+          "answer": 1,
+          "explanation": "Deterministic models treat parameters as known values.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-012",
+          "question": "A stochastic model explicitly considers:",
+          "options": [
+            "Only fixed and certain inputs",
+            "No probability information",
+            "Only geometric dimensions",
+            "Randomness or uncertainty in one or more variables"
+          ],
+          "answer": 3,
+          "explanation": "Stochastic models incorporate uncertain outcomes or probabilistic inputs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-013",
+          "question": "Which is a limitation of an OR model?",
+          "options": [
+            "It always represents reality perfectly",
+            "Its conclusions depend on assumptions and data quality",
+            "It removes all uncertainty",
+            "It guarantees implementation success"
+          ],
+          "answer": 1,
+          "explanation": "A model is a simplification and can mislead if assumptions or data are poor.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-014",
+          "question": "Sensitivity analysis examines:",
+          "options": [
+            "How changes in parameters affect a model's solution",
+            "The colour of the solution graph",
+            "Only the number of constraints",
+            "The spelling of variable names"
+          ],
+          "answer": 0,
+          "explanation": "Sensitivity analysis tests how parameter changes influence the optimal solution.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-015",
+          "question": "Which discipline commonly contributes methods to OR?",
+          "options": [
+            "Only mechanical drawing",
+            "Only marketing communication",
+            "Mathematics, statistics and computing",
+            "Only accounting law"
+          ],
+          "answer": 2,
+          "explanation": "OR integrates quantitative methods from several disciplines.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-016",
+          "question": "A company wants to minimise transport cost subject to delivery requirements. This is an example of:",
+          "options": [
+            "A descriptive drawing task",
+            "A pure accounting entry",
+            "A quality inspection chart",
+            "An optimisation problem"
+          ],
+          "answer": 3,
+          "explanation": "The decision seeks a best outcome subject to constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-017",
+          "question": "The term 'system approach' in OR means:",
+          "options": [
+            "Consider interactions and overall performance of the system",
+            "Optimise each department independently regardless of impact",
+            "Ignore external constraints",
+            "Study only one machine component"
+          ],
+          "answer": 0,
+          "explanation": "A systems view considers interactions and total organisational performance.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-018",
+          "question": "Which is a decision variable?",
+          "options": [
+            "Maximum available labour hours",
+            "Quantity of each product to manufacture",
+            "Unit contribution per product",
+            "Required minimum demand"
+          ],
+          "answer": 1,
+          "explanation": "Decision variables are controllable choices; other values may be parameters or constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-019",
+          "question": "Which is an OR technique?",
+          "options": [
+            "Surface plate inspection",
+            "Heat treatment",
+            "Welding procedure qualification",
+            "Linear programming"
+          ],
+          "answer": 3,
+          "explanation": "Linear programming is a major optimisation technique in OR.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-020",
+          "question": "Queueing theory is primarily concerned with:",
+          "options": [
+            "Inventory valuation only",
+            "Machine drawing standards",
+            "Waiting lines, service rates and delays",
+            "Product geometry"
+          ],
+          "answer": 2,
+          "explanation": "Queueing models study arrivals, service and waiting.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-021",
+          "question": "Simulation is useful when:",
+          "options": [
+            "All variables are known and a simple closed-form solution is available",
+            "A system is complex and analytical solutions are difficult or impractical",
+            "No system behaviour needs to be represented",
+            "The objective is to avoid data"
+          ],
+          "answer": 1,
+          "explanation": "Simulation imitates system behaviour to evaluate alternatives.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-022",
+          "question": "A model's boundary defines:",
+          "options": [
+            "Which parts and interactions are included in the study",
+            "The maximum objective value",
+            "The number of employees in the company",
+            "The font size of the report"
+          ],
+          "answer": 0,
+          "explanation": "A model boundary specifies the system scope and what is excluded.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-023",
+          "question": "Which action is part of implementation?",
+          "options": [
+            "Only solve the equations again",
+            "Ignore users affected by the change",
+            "Translate the recommended solution into operating procedures and monitor results",
+            "Remove all performance measures"
+          ],
+          "answer": 2,
+          "explanation": "Implementation converts the validated recommendation into practice.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-024",
+          "question": "Why is stakeholder involvement important in OR?",
+          "options": [
+            "It makes mathematical analysis unnecessary",
+            "It guarantees every stakeholder has identical goals",
+            "It removes the need for validation",
+            "It helps define practical objectives, constraints and acceptance criteria"
+          ],
+          "answer": 3,
+          "explanation": "Stakeholders provide operational knowledge and help ensure the model addresses the real decision.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-025",
+          "question": "Which statement about optimisation is correct?",
+          "options": [
+            "An optimum is always best for every unmodelled objective",
+            "Any feasible solution is automatically optimal",
+            "An optimum is relative to the stated objective, constraints and assumptions",
+            "A model has no need for assumptions"
+          ],
+          "answer": 2,
+          "explanation": "The solution is optimal only within the model's defined scope.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-026",
+          "question": "A linear programming model assumes relationships in the objective and constraints are:",
+          "options": [
+            "Always exponential",
+            "Linear in the decision variables",
+            "Always random",
+            "Only verbal"
+          ],
+          "answer": 1,
+          "explanation": "LP requires linear objective and constraint expressions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-027",
+          "question": "A model with no feasible solution is described as:",
+          "options": [
+            "Infeasible",
+            "Unbounded",
+            "Degenerate",
+            "Optimal"
+          ],
+          "answer": 0,
+          "explanation": "Infeasibility means no point satisfies all constraints simultaneously.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-028",
+          "question": "An unbounded maximisation model has:",
+          "options": [
+            "No feasible point",
+            "Exactly one feasible point",
+            "A unique finite optimum",
+            "No finite upper bound on the objective within the feasible region"
+          ],
+          "answer": 3,
+          "explanation": "Unboundedness means the objective can improve indefinitely under the model.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-029",
+          "question": "Which is a sound reason to revise an OR model?",
+          "options": [
+            "The solution is mathematically inconvenient",
+            "Validation shows that an important real-world restriction was omitted",
+            "A stakeholder dislikes the result without evidence",
+            "The model uses variables"
+          ],
+          "answer": 1,
+          "explanation": "Material omissions or invalid assumptions require model revision.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "or-intro-030",
+          "question": "The overall purpose of OR is to:",
+          "options": [
+            "Replace all managers",
+            "Guarantee a particular profit",
+            "Improve the quality of decisions through systematic quantitative analysis",
+            "Eliminate the need for judgement"
+          ],
+          "answer": 2,
+          "explanation": "OR supports, rather than replaces, informed managerial decision-making.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
