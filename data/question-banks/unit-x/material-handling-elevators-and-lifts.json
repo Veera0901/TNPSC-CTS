@@ -8,393 +8,393 @@
       "duration_minutes": 30,
       "questions": [
         {
-          "id": "mh-lift-001",
-          "question": "A goods lift is designed primarily to:",
+          "id": "mh-lifts-001",
+          "question": "Which statement correctly describes goods lift?",
           "options": [
-            "Transport materials or goods between levels",
-            "Move bulk material horizontally on a belt",
-            "Store pallets in racks",
-            "Tow trailers"
+            "moves materials vertically between levels",
+            "moves bulk solids horizontally in trough",
+            "floor conveyor movement",
+            "rack storage"
           ],
           "answer": 0,
-          "explanation": "Goods lifts provide vertical transport of materials.",
+          "explanation": "Moves materials vertically between levels. This is the relevant material-handling concept for goods lift.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-002",
-          "question": "Which feature distinguishes a goods lift from an ordinary passenger lift?",
+          "id": "mh-lifts-002",
+          "question": "Which statement correctly describes bucket elevator distinction?",
           "options": [
-            "It has no rated capacity",
-            "It cannot have doors",
-            "Design and controls suited to goods loading and rated load conditions",
-            "It is always manually powered"
+            "moves one pallet per trip in a car",
+            "carries passengers",
+            "continuously elevates bulk solids in buckets",
+            "uses fork carriage"
           ],
           "answer": 2,
-          "explanation": "Goods lifts are designed and protected for material transport and their specified duty.",
+          "explanation": "Continuously elevates bulk solids in buckets. This is the relevant material-handling concept for bucket elevator distinction.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-003",
-          "question": "The rated load of a lift must include:",
+          "id": "mh-lifts-003",
+          "question": "Which statement correctly describes goods-lift selection?",
           "options": [
-            "Only the goods' net mass if pallet is lifted too",
-            "The goods and any permitted load carrier or pallet",
-            "Only the operator's mass",
-            "Only the empty platform"
+            "advertising spend",
+            "rated load, travel height and duty cycle",
+            "product colour",
+            "purchase-order count"
           ],
           "answer": 1,
-          "explanation": "The platform carries the complete lifted load, including pallets or containers.",
+          "explanation": "Rated load, travel height and duty cycle. This is the relevant material-handling concept for goods-lift selection.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-004",
-          "question": "Which safety device prevents the lift car from moving beyond its permitted travel limits?",
+          "id": "mh-lifts-004",
+          "question": "Which statement correctly describes rated load?",
           "options": [
-            "Belt scraper",
-            "Pallet stop",
-            "Screw flight",
-            "Limit switch"
+            "may be exceeded off-peak",
+            "based on visual estimate",
+            "ignored for distributed loads",
+            "must not be exceeded"
           ],
           "answer": 3,
-          "explanation": "Limit switches stop travel at defined upper and lower limits.",
+          "explanation": "Must not be exceeded. This is the relevant material-handling concept for rated load.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-005",
-          "question": "The primary purpose of an interlocked landing door is to:",
+          "id": "mh-lifts-005",
+          "question": "Which statement correctly describes lift safety?",
           "options": [
-            "Increase lift speed",
-            "Increase platform capacity",
-            "Prevent access to the shaft when the car is not safely at the landing",
-            "Reduce motor power"
+            "roller conveyor",
+            "pallet wrapper",
+            "suitable safety gear and braking arrangement",
+            "screw flight"
           ],
           "answer": 2,
-          "explanation": "Door interlocks prevent unsafe access to the lift shaft.",
+          "explanation": "Suitable safety gear and braking arrangement. This is the relevant material-handling concept for lift safety.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-006",
-          "question": "Which factor determines lift selection?",
+          "id": "mh-lifts-006",
+          "question": "Which statement correctly describes bucket elevator application?",
           "options": [
-            "Rated capacity, travel height, speed, duty and loading pattern",
-            "Only the building paint",
-            "Only the operator count",
-            "Only annual sales"
+            "grain and free-flowing bulk material",
+            "individual cars",
+            "large machine tools",
+            "office passengers"
           ],
           "answer": 0,
-          "explanation": "Lift selection must match load, vertical travel and throughput requirements.",
+          "explanation": "Grain and free-flowing bulk material. This is the relevant material-handling concept for bucket elevator application.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-007",
-          "question": "A hydraulic goods lift is commonly suited to:",
+          "id": "mh-lifts-007",
+          "question": "Which statement correctly describes goods lift limitation?",
           "options": [
-            "Very high-speed passenger transport in tall towers only",
-            "Continuous horizontal conveying",
-            "Moving loose powder in a pipe",
-            "Moderate travel heights and lifting duties where its characteristics fit"
+            "cannot move vertically",
+            "requires no landing space",
+            "has no load limit",
+            "batch trips with a cycle time"
           ],
           "answer": 3,
-          "explanation": "Hydraulic lifts are often used for goods platforms and moderate vertical travel.",
+          "explanation": "Batch trips with a cycle time. This is the relevant material-handling concept for goods lift limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-008",
-          "question": "Which component supports and guides a conventional lift car?",
+          "id": "mh-lifts-008",
+          "question": "Which statement correctly describes platform loading?",
           "options": [
-            "Conveyor idlers",
-            "Guide rails",
-            "Fork carriage",
-            "Pallet collar"
+            "place load outside platform",
+            "distribute load within rated capacity and platform limits",
+            "concentrate on unsupported edge",
+            "obstruct gate"
           ],
           "answer": 1,
-          "explanation": "Guide rails constrain the car's vertical path.",
+          "explanation": "Distribute load within rated capacity and platform limits. This is the relevant material-handling concept for platform loading.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-009",
-          "question": "A lift's overload protection is intended to:",
+          "id": "mh-lifts-009",
+          "question": "Which statement correctly describes landing-door protection?",
           "options": [
-            "Prevent operation when the load exceeds the permitted limit",
-            "Increase speed with heavier loads",
-            "Replace landing-door interlocks",
-            "Measure material hardness"
+            "door interlock",
+            "belt scraper",
+            "stretch film",
+            "forklift backrest"
           ],
           "answer": 0,
-          "explanation": "Overload devices prevent operation above the rated load.",
+          "explanation": "Door interlock. This is the relevant material-handling concept for landing-door protection.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-010",
-          "question": "Which practice is essential during goods-lift loading?",
+          "id": "mh-lifts-010",
+          "question": "Which statement correctly describes repeated overloading?",
           "options": [
-            "Concentrate all mass at one edge",
-            "Block the doors with goods",
-            "Distribute the load within the platform and secure it against movement",
-            "Exceed rated capacity for short trips"
+            "increase speed",
+            "disable overload device",
+            "stop unsafe practice and enforce rated-load limits",
+            "continue if trip is short"
           ],
           "answer": 2,
-          "explanation": "Even loading and securing reduce instability and damage.",
+          "explanation": "Stop unsafe practice and enforce rated-load limits. This is the relevant material-handling concept for repeated overloading.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-011",
-          "question": "A lift travels 12 m in 24 s. Its average vertical speed is:",
+          "id": "mh-lifts-011",
+          "question": "Which statement correctly describes factory goods-lift use?",
           "options": [
-            "0.25 m/s",
-            "0.5 m/s",
-            "1.0 m/s",
-            "2.0 m/s"
+            "feed powder horizontally",
+            "move pallets and components between production floors",
+            "move cartons on gravity rollers",
+            "tow trailers"
           ],
           "answer": 1,
-          "explanation": "Speed=12/24=0.5 m/s.",
+          "explanation": "Move pallets and components between production floors. This is the relevant material-handling concept for factory goods-lift use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-012",
-          "question": "Which is a common hazard around lift shafts?",
+          "id": "mh-lifts-012",
+          "question": "Which statement correctly describes lift maintenance?",
           "options": [
-            "Low belt tension",
-            "Roller conveyor noise",
-            "Forklift load centre",
-            "Falling into an unprotected shaft opening"
+            "office chair wheels",
+            "product labels",
+            "wall paint",
+            "brakes, ropes or chains, guides, doors and interlocks"
           ],
           "answer": 3,
-          "explanation": "Unprotected shaft openings present a serious fall hazard.",
+          "explanation": "Brakes, ropes or chains, guides, doors and interlocks. This is the relevant material-handling concept for lift maintenance.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-013",
-          "question": "Which maintenance activity is critical for a goods lift?",
+          "id": "mh-lifts-013",
+          "question": "Which statement correctly describes bucket elevator capacity?",
           "options": [
-            "Only cleaning the platform paint",
-            "Inspection of brakes, ropes or hydraulic system, doors and safety devices",
-            "Changing pallet dimensions",
-            "Checking the supplier's invoice"
+            "forklift tyre pressure",
+            "bucket size, spacing, speed and filling efficiency",
+            "office occupancy",
+            "pallet colour"
           ],
           "answer": 1,
-          "explanation": "Lifting and safety components require scheduled inspection and maintenance.",
+          "explanation": "Bucket size, spacing, speed and filling efficiency. This is the relevant material-handling concept for bucket elevator capacity.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-014",
-          "question": "Which condition may require a dedicated goods lift instead of a shared passenger lift?",
+          "id": "mh-lifts-014",
+          "question": "Which statement correctly describes safe loading practice?",
           "options": [
-            "Frequent heavy or bulky material movement",
-            "One small parcel per month",
-            "No vertical transport requirement",
-            "Only office staff movement"
+            "secure load and keep personnel clear of moving platform",
+            "allow riders on goods-only lift",
+            "defeat door interlocks",
+            "stand below platform"
           ],
           "answer": 0,
-          "explanation": "Frequent goods handling may need a lift designed for loading, protection and duty.",
+          "explanation": "Secure load and keep personnel clear of moving platform. This is the relevant material-handling concept for safe loading practice.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-015",
-          "question": "Which statement about lift capacity is correct?",
+          "id": "mh-lifts-015",
+          "question": "Which statement correctly describes vertical lift suitability?",
           "options": [
-            "It can be exceeded if the car is travelling downward",
-            "It applies only to the motor",
-            "It must not be exceeded even for a short journey",
-            "It excludes the load carrier"
+            "continuous high-volume horizontal flow",
+            "entirely horizontal route",
+            "compact vertical transfer where batch operation is acceptable",
+            "no floor opening"
           ],
           "answer": 2,
-          "explanation": "Rated capacity is a safety limit for every permitted operating condition.",
+          "explanation": "Compact vertical transfer where batch operation is acceptable. This is the relevant material-handling concept for vertical lift suitability.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-016",
-          "question": "A goods platform carries 900 kg and a pallet of 40 kg. The total load is:",
+          "id": "mh-lifts-016",
+          "question": "In a material-handling system, what is the appropriate understanding of goods lift?",
           "options": [
-            "860 kg",
-            "900 kg",
-            "1,000 kg",
-            "940 kg"
+            "moves bulk solids horizontally in trough",
+            "floor conveyor movement",
+            "rack storage",
+            "moves materials vertically between levels"
           ],
           "answer": 3,
-          "explanation": "Total mass=900+40=940 kg.",
+          "explanation": "Moves materials vertically between levels. This is the relevant material-handling concept for goods lift.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-017",
-          "question": "Which system can be used to prevent a lift car from free-falling in a rope lift?",
+          "id": "mh-lifts-017",
+          "question": "In a material-handling system, what is the appropriate understanding of bucket elevator distinction?",
           "options": [
-            "Safety gear acting on guide rails",
-            "Belt take-up",
-            "Roller brake on a conveyor",
-            "Forklift counterweight"
+            "continuously elevates bulk solids in buckets",
+            "moves one pallet per trip in a car",
+            "carries passengers",
+            "uses fork carriage"
           ],
           "answer": 0,
-          "explanation": "Safety gear can grip the guide rails if an overspeed or rope failure condition occurs.",
+          "explanation": "Continuously elevates bulk solids in buckets. This is the relevant material-handling concept for bucket elevator distinction.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-018",
-          "question": "The counterweight in a traction lift primarily:",
+          "id": "mh-lifts-018",
+          "question": "In a material-handling system, what is the appropriate understanding of goods-lift selection?",
           "options": [
-            "Increases the platform floor area",
-            "Balances part of the car and load to reduce drive effort",
-            "Replaces guide rails",
-            "Controls the landing doors"
+            "advertising spend",
+            "rated load, travel height and duty cycle",
+            "product colour",
+            "purchase-order count"
           ],
           "answer": 1,
-          "explanation": "The counterweight balances the car and a portion of its load.",
+          "explanation": "Rated load, travel height and duty cycle. This is the relevant material-handling concept for goods-lift selection.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-019",
-          "question": "Which is a suitable control for a goods lift landing?",
+          "id": "mh-lifts-019",
+          "question": "In a material-handling system, what is the appropriate understanding of rated load?",
           "options": [
-            "Unprotected open shaft",
-            "Storage in front of the doors",
-            "Uncontrolled access during travel",
-            "Clear loading zone and interlocked access"
+            "may be exceeded off-peak",
+            "based on visual estimate",
+            "ignored for distributed loads",
+            "must not be exceeded"
           ],
           "answer": 3,
-          "explanation": "A clear, protected landing area reduces collision and fall hazards.",
+          "explanation": "Must not be exceeded. This is the relevant material-handling concept for rated load.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-020",
-          "question": "Why should a lift platform be level with the landing before loading?",
+          "id": "mh-lifts-020",
+          "question": "In a material-handling system, what is the appropriate understanding of lift safety?",
           "options": [
-            "To increase motor temperature",
-            "To change the rated capacity",
-            "To reduce trip and load-transfer hazards",
-            "To reduce guide-rail strength"
+            "roller conveyor",
+            "pallet wrapper",
+            "suitable safety gear and braking arrangement",
+            "screw flight"
           ],
           "answer": 2,
-          "explanation": "Level access makes loading and unloading safer.",
+          "explanation": "Suitable safety gear and braking arrangement. This is the relevant material-handling concept for lift safety.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-021",
-          "question": "Which factor affects the throughput of a goods lift?",
+          "id": "mh-lifts-021",
+          "question": "In a material-handling system, what is the appropriate understanding of bucket elevator application?",
           "options": [
-            "Only car colour",
-            "Load capacity, travel time, door time and loading/unloading time",
-            "Only building floor area",
-            "Only supplier payment terms"
+            "individual cars",
+            "grain and free-flowing bulk material",
+            "large machine tools",
+            "office passengers"
           ],
           "answer": 1,
-          "explanation": "Cycle time includes travel and dwell time at landings.",
+          "explanation": "Grain and free-flowing bulk material. This is the relevant material-handling concept for bucket elevator application.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-022",
-          "question": "A lift completes one full cycle in 90 seconds. Its theoretical cycles per hour are:",
+          "id": "mh-lifts-022",
+          "question": "In a material-handling system, what is the appropriate understanding of goods lift limitation?",
           "options": [
-            "30",
-            "20",
-            "40",
-            "60"
+            "batch trips with a cycle time",
+            "cannot move vertically",
+            "requires no landing space",
+            "has no load limit"
           ],
           "answer": 0,
-          "explanation": "3600/90=40 cycles per hour.",
+          "explanation": "Batch trips with a cycle time. This is the relevant material-handling concept for goods lift limitation.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-023",
-          "question": "Which is a reason to interlock lift doors?",
+          "id": "mh-lifts-023",
+          "question": "In a material-handling system, what is the appropriate understanding of platform loading?",
           "options": [
-            "Allow entry during movement",
-            "Increase platform speed",
-            "Prevent a door opening when the car is absent or not safely positioned",
-            "Reduce load stability"
+            "place load outside platform",
+            "concentrate on unsupported edge",
+            "distribute load within rated capacity and platform limits",
+            "obstruct gate"
           ],
           "answer": 2,
-          "explanation": "Interlocks prevent access to an unsafe shaft or moving car.",
+          "explanation": "Distribute load within rated capacity and platform limits. This is the relevant material-handling concept for platform loading.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-024",
-          "question": "Which type of lift may be used for continuous vertical movement of bulk material?",
+          "id": "mh-lifts-024",
+          "question": "In a material-handling system, what is the appropriate understanding of landing-door protection?",
           "options": [
-            "Goods passenger lift",
-            "Hydraulic scissor platform",
-            "Freight platform lift",
-            "Bucket elevator"
+            "belt scraper",
+            "stretch film",
+            "forklift backrest",
+            "door interlock"
           ],
           "answer": 3,
-          "explanation": "Bucket elevators are continuous bulk-material lifting equipment.",
+          "explanation": "Door interlock. This is the relevant material-handling concept for landing-door protection.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-025",
-          "question": "A scissor lift raises a work platform using:",
+          "id": "mh-lifts-025",
+          "question": "In a material-handling system, what is the appropriate understanding of repeated overloading?",
           "options": [
-            "A bucket chain",
-            "A screw conveyor flight",
-            "A linked pantograph mechanism",
-            "An overhead monorail"
+            "increase speed",
+            "disable overload device",
+            "stop unsafe practice and enforce rated-load limits",
+            "continue if trip is short"
           ],
           "answer": 2,
-          "explanation": "Scissor lifts use linked arms that extend and fold to raise the platform.",
+          "explanation": "Stop unsafe practice and enforce rated-load limits. This is the relevant material-handling concept for repeated overloading.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-026",
-          "question": "Which is important when using a mobile elevating work platform?",
+          "id": "mh-lifts-026",
+          "question": "In a material-handling system, what is the appropriate understanding of factory goods-lift use?",
           "options": [
-            "Only tyre colour",
-            "Ground stability, safe working load and fall protection as required",
-            "Only platform paint",
-            "Ignoring wind and overhead hazards"
+            "feed powder horizontally",
+            "move pallets and components between production floors",
+            "move cartons on gravity rollers",
+            "tow trailers"
           ],
           "answer": 1,
-          "explanation": "MEWP use requires stable ground, capacity compliance and hazard controls.",
+          "explanation": "Move pallets and components between production floors. This is the relevant material-handling concept for factory goods-lift use.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-027",
-          "question": "Which action should be taken if a goods lift shows abnormal noise or jerky movement?",
+          "id": "mh-lifts-027",
+          "question": "In a material-handling system, what is the appropriate understanding of lift maintenance?",
           "options": [
-            "Stop use and report for competent inspection",
-            "Continue at reduced load without reporting",
-            "Disable the safety switch",
-            "Increase the load to stabilise it"
+            "brakes, ropes or chains, guides, doors and interlocks",
+            "office chair wheels",
+            "product labels",
+            "wall paint"
           ],
           "answer": 0,
-          "explanation": "Abnormal operation can indicate a safety-critical defect.",
+          "explanation": "Brakes, ropes or chains, guides, doors and interlocks. This is the relevant material-handling concept for lift maintenance.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-028",
-          "question": "Which is the main distinction between a lift and a conveyor?",
+          "id": "mh-lifts-028",
+          "question": "In a material-handling system, what is the appropriate understanding of bucket elevator capacity?",
           "options": [
-            "A lift only moves horizontally",
-            "A conveyor cannot move materials",
-            "Both are identical devices",
-            "A lift moves loads vertically between levels; a conveyor provides guided continuous or indexed movement along a route"
+            "forklift tyre pressure",
+            "office occupancy",
+            "pallet colour",
+            "bucket size, spacing, speed and filling efficiency"
           ],
           "answer": 3,
-          "explanation": "Lifts provide vertical transport, while conveyors move materials along a route.",
+          "explanation": "Bucket size, spacing, speed and filling efficiency. This is the relevant material-handling concept for bucket elevator capacity.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-029",
-          "question": "A goods lift rated at 1,000 kg carries goods of 850 kg and a container of 100 kg. Remaining capacity is:",
+          "id": "mh-lifts-029",
+          "question": "In a material-handling system, what is the appropriate understanding of safe loading practice?",
           "options": [
-            "25 kg",
-            "50 kg",
-            "100 kg",
-            "150 kg"
+            "allow riders on goods-only lift",
+            "secure load and keep personnel clear of moving platform",
+            "defeat door interlocks",
+            "stand below platform"
           ],
           "answer": 1,
-          "explanation": "Total load=950 kg; remaining capacity=1,000−950=50 kg.",
+          "explanation": "Secure load and keep personnel clear of moving platform. This is the relevant material-handling concept for safe loading practice.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
-          "id": "mh-lift-030",
-          "question": "The purpose of a lift maintenance log is to:",
+          "id": "mh-lifts-030",
+          "question": "In a material-handling system, what is the appropriate understanding of vertical lift suitability?",
           "options": [
-            "Calculate annual demand",
-            "Set production priorities",
-            "Record inspections, defects, repairs and statutory checks",
-            "Determine pallet size"
+            "continuous high-volume horizontal flow",
+            "entirely horizontal route",
+            "compact vertical transfer where batch operation is acceptable",
+            "no floor opening"
           ],
           "answer": 2,
-          "explanation": "A maintenance log provides traceability of inspections and repairs.",
+          "explanation": "Compact vertical transfer where batch operation is acceptable. This is the relevant material-handling concept for vertical lift suitability.",
           "source": "Original practice question; not a verified previous-year question."
         }
       ]
