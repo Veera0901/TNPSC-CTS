@@ -12,12 +12,12 @@
           "id": "tm-teppingstone-001",
           "question": "The stepping-stone method evaluates an empty cell using:",
           "options": [
-            "A closed loop through occupied cells",
-            "A shortest path between sources",
             "A diagonal assignment",
-            "A dummy row"
+            "A dummy row",
+            "A closed loop through occupied cells",
+            "A shortest path between sources"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "A closed path is formed by alternating horizontal and vertical moves.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-teppingstone-002",
           "question": "The signs in a stepping-stone loop are assigned:",
           "options": [
+            "By row order",
             "Alternately plus and minus, starting plus at the entering cell",
             "All plus",
-            "All minus",
-            "By row order"
+            "All minus"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Alternating signs calculate the net cost change for a unit shift.",
           "source": "Original practice question; not a verified previous-year question."
         },
