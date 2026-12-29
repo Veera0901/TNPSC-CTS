@@ -12,12 +12,12 @@
           "id": "am-travellingsalesma-001",
           "question": "A basic TSP tour must:",
           "options": [
+            "Maximise repeated visits",
             "Visit each city once and return to the start",
             "Visit only adjacent cities",
-            "Repeat the starting city before every stop",
-            "Maximise repeated visits"
+            "Repeat the starting city before every stop"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "The tour visits each city exactly once and returns to its origin.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "am-travellingsalesma-003",
           "question": "In a directed TSP model, xᵢⱼ=1 means:",
           "options": [
-            "The tour travels directly from city i to city j",
             "City i is visited twice",
             "The reverse arc is also selected",
-            "The total tour cost equals one"
+            "The total tour cost equals one",
+            "The tour travels directly from city i to city j"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "The binary variable indicates selection of directed arc i→j.",
           "source": "Original practice question; not a verified previous-year question."
         }
