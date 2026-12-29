@@ -101,7 +101,7 @@
         },
         {
           "id": "ws-prod-008",
-          "question": "Which situation clearly represents an improvement in productivity, assuming the output quality is maintained?",
+          "question": "With acceptable output quantity held constant, which change increases productivity?",
           "options": [
             "The same input produces more acceptable output",
             "Output and input increase by the same proportion",
