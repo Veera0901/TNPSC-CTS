@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "material-handling",
+  "subtopic_id": "material-handling-industrial-trucks-and-forklifts",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "mh-truck-001",
+          "question": "A forklift is primarily designed to:",
+          "options": [
+            "Lift and transport unit loads over short distances",
+            "Continuously convey fine powders",
+            "Lift people as a passenger elevator",
+            "Machine metal components"
+          ],
+          "answer": 0,
+          "explanation": "Forklifts lift, carry and place unit loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-002",
+          "question": "The load centre is measured from:",
+          "options": [
+            "The rear axle to the front tyre",
+            "The floor to the top of the mast",
+            "The vertical face of the fork carriage to the load's centre of gravity",
+            "The fork tip to the operator seat"
+          ],
+          "answer": 2,
+          "explanation": "Load centre is the horizontal distance from the fork face to the load centre of gravity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-003",
+          "question": "Increasing the load centre while keeping load mass constant generally:",
+          "options": [
+            "Decreases the overturning moment",
+            "Increases the overturning moment",
+            "Has no effect on stability",
+            "Increases rated capacity"
+          ],
+          "answer": 1,
+          "explanation": "A larger load centre increases the load moment and can reduce safe capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-004",
+          "question": "The data plate on a forklift provides:",
+          "options": [
+            "Annual fuel consumption only",
+            "The operator's licence number",
+            "The warehouse aisle plan",
+            "Rated capacity and operating limitations for specified configurations"
+          ],
+          "answer": 3,
+          "explanation": "The capacity plate states safe lifting limits and configuration conditions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-005",
+          "question": "Which factor can reduce forklift stability?",
+          "options": [
+            "Keeping the load low during travel",
+            "Using the specified attachment",
+            "Carrying a load with its centre of gravity too far forward",
+            "Travelling at a controlled speed"
+          ],
+          "answer": 2,
+          "explanation": "A forward load centre increases overturning moment.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-006",
+          "question": "During travel, a forklift load should generally be:",
+          "options": [
+            "Carried low with the mast tilted back as specified",
+            "Raised to maximum height",
+            "Tilted forward sharply",
+            "Allowed to swing freely"
+          ],
+          "answer": 0,
+          "explanation": "A low, stable load improves visibility and stability.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-007",
+          "question": "Which forklift component raises and lowers the carriage?",
+          "options": [
+            "Differential gear",
+            "Counterweight alone",
+            "Steering axle",
+            "Hydraulic lift cylinders and mast mechanism"
+          ],
+          "answer": 3,
+          "explanation": "Hydraulic cylinders operate the mast lifting mechanism.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-008",
+          "question": "The counterweight on a counterbalanced forklift:",
+          "options": [
+            "Increases tyre friction only",
+            "Balances part of the load moment about the front axle",
+            "Raises the mast",
+            "Replaces the braking system"
+          ],
+          "answer": 1,
+          "explanation": "The rear counterweight helps balance the load carried ahead of the front axle.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-009",
+          "question": "A reach truck is particularly suited to:",
+          "options": [
+            "Narrow-aisle warehouse storage and retrieval",
+            "Outdoor earthmoving",
+            "Vertical grain transfer",
+            "Continuous movement on a fixed belt"
+          ],
+          "answer": 0,
+          "explanation": "Reach trucks are designed for warehouse operations in relatively narrow aisles.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-010",
+          "question": "A pallet truck is generally used for:",
+          "options": [
+            "High-rise rack storage",
+            "Lifting loads to overhead crane height",
+            "Low-level movement of palletised loads",
+            "Moving loose powders vertically"
+          ],
+          "answer": 2,
+          "explanation": "Pallet trucks move pallets near floor level over short distances.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-011",
+          "question": "Which surface is most suitable for routine forklift travel?",
+          "options": [
+            "Loose unstable debris",
+            "Firm, level and adequately maintained flooring",
+            "Unprotected floor openings",
+            "Severely sloping uneven ground"
+          ],
+          "answer": 1,
+          "explanation": "Floor condition affects stability, traction and safe operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-012",
+          "question": "A forklift rated at 2,000 kg at a 500 mm load centre is asked to lift 2,000 kg at 700 mm. The operator should:",
+          "options": [
+            "Assume the same capacity applies",
+            "Increase travel speed",
+            "Add a rear passenger",
+            "Check the capacity plate or approved derating information before lifting"
+          ],
+          "answer": 3,
+          "explanation": "The larger load centre changes the load moment; safe capacity must be verified.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-013",
+          "question": "Which is a safe practice when approaching a blind intersection?",
+          "options": [
+            "Accelerate through the crossing",
+            "Slow down, sound the horn where required and proceed cautiously",
+            "Raise the load for visibility",
+            "Assume pedestrians will stop"
+          ],
+          "answer": 1,
+          "explanation": "Controlled speed, warning and visibility checks reduce collision risk.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-014",
+          "question": "Which condition requires the forklift to be removed from service?",
+          "options": [
+            "Defective brakes or steering",
+            "A clean battery compartment",
+            "A readable capacity plate",
+            "Correct tyre pressure"
+          ],
+          "answer": 0,
+          "explanation": "Brake or steering defects compromise safe control and require repair.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-015",
+          "question": "The stability triangle concept applies to:",
+          "options": [
+            "The shape of a pallet",
+            "The conveyor belt cross-section",
+            "The support polygon of a counterbalanced forklift",
+            "The crane runway"
+          ],
+          "answer": 2,
+          "explanation": "The stability triangle represents the support area formed by the front wheels and rear axle pivot.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-016",
+          "question": "A load weighs 1,200 kg and is carried 0.6 m from the fork face. Its load moment is:",
+          "options": [
+            "1,200 kg·m",
+            "2,000 kg·m",
+            "720 N·m",
+            "720 kg·m"
+          ],
+          "answer": 3,
+          "explanation": "Load moment=mass×load centre=1200×0.6=720 kg·m.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-017",
+          "question": "Which attachment can be used to handle rolls or drums?",
+          "options": [
+            "A purpose-designed clamp or drum attachment",
+            "Unsecured fork extensions",
+            "A passenger platform",
+            "A loose sling wrapped around the mast"
+          ],
+          "answer": 0,
+          "explanation": "Specialised attachments provide a secure grip for cylindrical loads.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-018",
+          "question": "Why must an attachment be included in forklift capacity assessment?",
+          "options": [
+            "It always increases rated capacity",
+            "It changes the effective load centre and reduces available capacity",
+            "It has no mass",
+            "It removes the need for a capacity plate"
+          ],
+          "answer": 1,
+          "explanation": "Attachment mass and geometry affect the truck's rated capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-019",
+          "question": "Which action is unsafe on a ramp?",
+          "options": [
+            "Travelling slowly with the load positioned as specified",
+            "Following the manufacturer's ramp guidance",
+            "Keeping the route clear",
+            "Turning across a steep slope with a raised load"
+          ],
+          "answer": 3,
+          "explanation": "Turning on a slope with a raised load increases tip-over risk.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-020",
+          "question": "Which forklift type is commonly used for very narrow aisles?",
+          "options": [
+            "Counterbalanced outdoor rough-terrain truck only",
+            "Hand trolley",
+            "Very-narrow-aisle turret or articulated truck",
+            "Tow tractor without lifting mast"
+          ],
+          "answer": 2,
+          "explanation": "Specialised VNA trucks access high-density storage aisles.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-021",
+          "question": "A forklift's rated capacity may be reduced by:",
+          "options": [
+            "A clean floor",
+            "A long load, attachment or increased load centre",
+            "A trained operator",
+            "A fully charged battery"
+          ],
+          "answer": 1,
+          "explanation": "Load geometry and attachments can reduce allowable capacity.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-022",
+          "question": "Which is the principal function of the mast?",
+          "options": [
+            "Guide and support vertical movement of the fork carriage",
+            "Provide rear counterbalance",
+            "Steer the rear axle",
+            "Drive the front wheels"
+          ],
+          "answer": 0,
+          "explanation": "The mast guides the carriage and forks during lifting and lowering.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-023",
+          "question": "Which vehicle is designed mainly to tow multiple trailers within a plant?",
+          "options": [
+            "Reach truck",
+            "Order picker",
+            "Tow tractor",
+            "Counterbalanced forklift"
+          ],
+          "answer": 2,
+          "explanation": "Tow tractors pull trains of trailers along internal routes.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-024",
+          "question": "An order picker is designed to:",
+          "options": [
+            "Lift bulk material in buckets",
+            "Move pallets only at floor level",
+            "Tow heavy trailers",
+            "Raise an operator to retrieve individual items from storage locations"
+          ],
+          "answer": 3,
+          "explanation": "Order pickers provide access to storage locations for piece picking.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-025",
+          "question": "Which is a suitable pre-use check?",
+          "options": [
+            "Check only the paint",
+            "Ignore fluid leaks",
+            "Inspect tyres, forks, mast, hydraulics, brakes and warning devices",
+            "Check the load after lifting only"
+          ],
+          "answer": 2,
+          "explanation": "A pre-use inspection identifies defects before operation.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-026",
+          "question": "Why should a forklift not be used to lift a person on ordinary forks?",
+          "options": [
+            "The forks are always too short",
+            "The arrangement lacks an approved personnel platform and safeguards",
+            "The load centre becomes zero",
+            "It reduces tyre wear"
+          ],
+          "answer": 1,
+          "explanation": "Personnel lifting requires approved equipment and safeguards, not an improvised fork arrangement.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-027",
+          "question": "Which factor is important when planning forklift routes?",
+          "options": [
+            "Pedestrian segregation, aisle width, turning radius and visibility",
+            "Only the floor colour",
+            "Only the distance to the office",
+            "Only the truck purchase year"
+          ],
+          "answer": 0,
+          "explanation": "Safe routes consider vehicle geometry and interaction with pedestrians.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-028",
+          "question": "A forklift travels 120 m in 30 s. Its average speed is:",
+          "options": [
+            "2 m/s",
+            "3 m/s",
+            "5 m/s",
+            "4 m/s"
+          ],
+          "answer": 3,
+          "explanation": "Speed=distance/time=120/30=4 m/s.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-029",
+          "question": "Which is a benefit of electric forklifts in indoor applications?",
+          "options": [
+            "No need for battery maintenance",
+            "Low local exhaust emissions and relatively quiet operation",
+            "Unlimited operating time without charging",
+            "Higher emissions than diesel trucks"
+          ],
+          "answer": 1,
+          "explanation": "Electric trucks avoid tailpipe exhaust at the point of use and are often quieter.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "mh-truck-030",
+          "question": "The main purpose of operator certification and training is to:",
+          "options": [
+            "Increase the forklift rated capacity",
+            "Replace daily inspection",
+            "Ensure competent, safe operation and awareness of truck limitations",
+            "Remove the need for traffic rules"
+          ],
+          "answer": 2,
+          "explanation": "Training builds competence in safe operation, stability and site procedures.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
