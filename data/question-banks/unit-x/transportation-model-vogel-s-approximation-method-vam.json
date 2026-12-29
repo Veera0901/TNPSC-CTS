@@ -12,12 +12,12 @@
           "id": "tm-ogelsapprox-001",
           "question": "A VAM penalty is the difference between:",
           "options": [
-            "Largest and smallest costs",
             "Two smallest eligible costs",
             "Two largest supplies",
-            "Row supply and column demand"
+            "Row supply and column demand",
+            "Largest and smallest costs"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "The penalty estimates the opportunity cost of not using the cheapest route.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -25,12 +25,12 @@
           "id": "tm-ogelsapprox-002",
           "question": "VAM selects the row or column with:",
           "options": [
-            "Largest penalty",
-            "Smallest penalty",
             "Largest number of cells",
-            "Highest total supply"
+            "Highest total supply",
+            "Largest penalty",
+            "Smallest penalty"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "The largest penalty is prioritised.",
           "source": "Original practice question; not a verified previous-year question."
         },
@@ -38,12 +38,12 @@
           "id": "tm-ogelsapprox-003",
           "question": "Within the selected row or column, allocation is made to:",
           "options": [
+            "Cell with maximum index",
             "Highest-cost cell",
             "Lowest-cost eligible cell",
-            "Middle cell",
-            "Cell with maximum index"
+            "Middle cell"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "VAM allocates as much as possible to its least-cost cell.",
           "source": "Original practice question; not a verified previous-year question."
         }
