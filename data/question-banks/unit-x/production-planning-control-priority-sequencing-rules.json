@@ -251,7 +251,7 @@
             "2.00"
           ],
           "answer": 2,
-          "explanation": "CR = 15/5 = 3.0.",
+          "explanation": "The critical ratio is time remaining until the due date divided by the remaining processing time.",
           "source": "Original practice question; not a verified previous-year question."
         },
         {
