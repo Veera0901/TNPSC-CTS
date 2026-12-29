@@ -1,0 +1,404 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "inventory-control",
+  "subtopic_id": "inventory-control-eoq-with-quantity-discounts",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "id": "inv-discount-001",
+          "question": "When quantity discounts are offered, the inventory decision should minimise:",
+          "options": [
+            "Total annual purchase, ordering and carrying cost",
+            "Only the annual ordering cost",
+            "Only the unit purchase price",
+            "Only average inventory"
+          ],
+          "answer": 0,
+          "explanation": "A valid comparison includes the discount-related purchase expenditure as well as ordering and holding costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-002",
+          "question": "Under an all-units quantity discount, a lower unit price applies to:",
+          "options": [
+            "Only units above the price-break quantity",
+            "Only the first unit",
+            "Every unit in the order once the break quantity is reached",
+            "Only the next order"
+          ],
+          "answer": 2,
+          "explanation": "An all-units discount applies the reduced price to the entire order when the threshold is met.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-003",
+          "question": "Under an incremental discount schedule, the reduced price applies to:",
+          "options": [
+            "All units in the order",
+            "Only units within the qualifying price-break interval",
+            "Only the first price-break quantity",
+            "The annual demand irrespective of order size"
+          ],
+          "answer": 1,
+          "explanation": "Incremental discounts apply different prices to successive quantity blocks rather than repricing all units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-004",
+          "question": "If unit price decreases at a higher order quantity, which cost component may increase?",
+          "options": [
+            "Annual purchase cost per unit",
+            "Ordering cost per order",
+            "Annual demand",
+            "Annual cycle-stock carrying cost"
+          ],
+          "answer": 3,
+          "explanation": "Larger order quantities increase average cycle stock and therefore carrying cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-005",
+          "question": "A quantity discount is economically worthwhile only when:",
+          "options": [
+            "The unit price is lower, regardless of stock level",
+            "The order quantity exceeds annual demand",
+            "The purchase saving exceeds any added relevant inventory cost",
+            "Ordering cost becomes zero"
+          ],
+          "answer": 2,
+          "explanation": "The lower price must offset any additional carrying cost and other costs from a larger lot.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-006",
+          "question": "In evaluating discount breaks, a common procedure is to:",
+          "options": [
+            "Compute feasible EOQs at price levels and compare total costs at candidate quantities",
+            "Choose the largest discount without calculation",
+            "Compare only annual ordering costs",
+            "Ignore carrying cost because price is reduced"
+          ],
+          "answer": 0,
+          "explanation": "Candidate quantities include feasible EOQs and price-break quantities; total annual costs are compared.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-007",
+          "question": "If the EOQ calculated at a discounted price is below the minimum quantity required for that discount, the firm should:",
+          "options": [
+            "Use the EOQ at the discounted price without change",
+            "Ignore the discount and choose the largest possible order",
+            "Assume the discount applies to smaller orders",
+            "Evaluate the price-break quantity as a candidate"
+          ],
+          "answer": 3,
+          "explanation": "The discounted unit price is not available below its threshold, so the feasible price-break quantity must be evaluated.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-008",
+          "question": "A supplier offers ₹98 per unit for orders of 1,000 or more, instead of ₹100. What is the direct purchase-cost saving for an order of 1,000 units?",
+          "options": [
+            "₹200",
+            "₹2,000",
+            "₹1,000",
+            "₹20,000"
+          ],
+          "answer": 1,
+          "explanation": "Saving = 1,000×(₹100−₹98)=₹2,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-009",
+          "question": "Which statement about quantity discounts is correct?",
+          "options": [
+            "They may reduce purchase cost but increase average stock and carrying cost",
+            "They always reduce total annual inventory cost",
+            "They have no effect on annual purchase expenditure",
+            "They always change annual demand"
+          ],
+          "answer": 0,
+          "explanation": "Discounts affect purchase cost; larger lots may increase holding cost, so total cost must be assessed.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-010",
+          "question": "If the holding-cost rate is expressed as a percentage of unit price, a discount that reduces unit price will generally:",
+          "options": [
+            "Increase holding cost per unit-year",
+            "Leave holding cost per unit-year unchanged",
+            "Reduce holding cost per unit-year",
+            "Make holding cost equal ordering cost"
+          ],
+          "answer": 2,
+          "explanation": "When H=iC, a lower unit price C lowers the annual holding cost per unit, all else equal.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-011",
+          "question": "Which quantity is a likely candidate in a total-cost comparison for an all-units discount?",
+          "options": [
+            "Only half the EOQ",
+            "The price-break minimum",
+            "The annual demand divided by lead time",
+            "The maximum warehouse capacity in every case"
+          ],
+          "answer": 1,
+          "explanation": "The price-break minimum must be evaluated because it is the smallest quantity that qualifies for the reduced price.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-012",
+          "question": "A firm calculates EOQ=600 units at the regular price, but a discount is available from 1,000 units. The regular-price EOQ is:",
+          "options": [
+            "Directly eligible for the discount",
+            "Automatically replaced by the annual demand",
+            "Equal to the reorder point",
+            "Not eligible unless the threshold is met"
+          ],
+          "answer": 3,
+          "explanation": "An order of 600 units does not meet the 1,000-unit threshold.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-013",
+          "question": "Why should purchase cost be included when comparing discount schedules?",
+          "options": [
+            "Purchase cost is always independent of order quantity",
+            "Different unit prices make annual purchase expenditure depend on order quantity or price tier",
+            "Purchase cost equals ordering cost",
+            "The EOQ formula already includes every discount automatically"
+          ],
+          "answer": 1,
+          "explanation": "With quantity-dependent prices, annual purchase cost is no longer constant across candidate order quantities.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-014",
+          "question": "A buyer orders 1,200 units at ₹95 each rather than 800 units at ₹100 each. The purchase cost per order is:",
+          "options": [
+            "₹1,14,000",
+            "₹1,20,000",
+            "₹95,000",
+            "₹80,000"
+          ],
+          "answer": 0,
+          "explanation": "1,200×₹95=₹1,14,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-015",
+          "question": "If average cycle stock increases from 400 to 600 units, the annual carrying cost per unit remains ₹5. The increase in annual carrying cost is:",
+          "options": [
+            "₹500",
+            "₹2,000",
+            "₹1,000",
+            "₹3,000"
+          ],
+          "answer": 2,
+          "explanation": "Increase = (600−400)×₹5=₹1,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-016",
+          "question": "Which statement distinguishes an all-units discount from an incremental discount?",
+          "options": [
+            "All-units applies only to extra units; incremental reprices the entire order",
+            "Both pricing systems always give identical purchase costs",
+            "Incremental pricing ignores quantity thresholds",
+            "All-units reprices the entire order; incremental pricing applies rates to separate quantity blocks"
+          ],
+          "answer": 3,
+          "explanation": "The pricing basis differs: all-units uses one qualifying price for the whole order; incremental discounts price quantity bands separately.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-017",
+          "question": "A discounted order quantity exceeds the storage limit. What is the appropriate decision?",
+          "options": [
+            "Include the capacity constraint and evaluate feasible alternatives",
+            "Accept the discount because purchase price is lower",
+            "Ignore the storage limit in the total-cost comparison",
+            "Increase stock beyond safe capacity"
+          ],
+          "answer": 0,
+          "explanation": "A theoretically cheaper order may be infeasible due to storage, handling or cash constraints.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-018",
+          "question": "Which input is needed to calculate annual purchase cost at a price break?",
+          "options": [
+            "Ordering cost and lead time only",
+            "Annual demand and applicable unit price",
+            "Maximum stock level only",
+            "Number of machines and operator rating"
+          ],
+          "answer": 1,
+          "explanation": "Annual purchase cost is annual demand multiplied by the unit price applicable to the chosen policy.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-019",
+          "question": "At a price break, the total annual cost may be lower even if:",
+          "options": [
+            "Unit purchase price rises",
+            "Demand becomes zero",
+            "Orders cannot be received",
+            "Annual carrying cost rises"
+          ],
+          "answer": 3,
+          "explanation": "A purchase discount may outweigh an increase in holding cost, but the full total must be compared.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-020",
+          "question": "Which mistake can lead to choosing an uneconomic discount quantity?",
+          "options": [
+            "Calculating annual purchase expenditure",
+            "Checking whether the threshold is met",
+            "Comparing unit prices without including average inventory carrying cost",
+            "Evaluating candidate order quantities"
+          ],
+          "answer": 2,
+          "explanation": "A lower unit price alone does not establish the lowest total annual cost.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-021",
+          "question": "If a discount lowers unit cost from ₹50 to ₹48 for all 2,000 units purchased annually, the annual purchase saving is:",
+          "options": [
+            "₹2,000",
+            "₹4,000",
+            "₹48,000",
+            "₹1,00,000"
+          ],
+          "answer": 1,
+          "explanation": "Annual saving = 2,000×₹2=₹4,000.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-022",
+          "question": "A quantity discount applies only at Q≥500. Which order quantity meets the condition?",
+          "options": [
+            "500 units",
+            "480 units",
+            "499 units",
+            "450 units"
+          ],
+          "answer": 0,
+          "explanation": "The threshold is inclusive at 500 units.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-023",
+          "question": "Which cost is most likely to be understated when large discount quantities are selected without analysis?",
+          "options": [
+            "Purchase cost",
+            "Annual demand",
+            "Carrying cost",
+            "Cost per order"
+          ],
+          "answer": 2,
+          "explanation": "Larger lots raise average stock and may increase space, insurance and capital costs.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-024",
+          "question": "If H is calculated as 20% of unit price, and unit price falls from ₹100 to ₹90, the annual H per unit changes from:",
+          "options": [
+            "₹10 to ₹9",
+            "₹5 to ₹4.5",
+            "₹100 to ₹90",
+            "₹20 to ₹18"
+          ],
+          "answer": 3,
+          "explanation": "H=0.20C: ₹20 at ₹100 and ₹18 at ₹90.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-025",
+          "question": "In a discount problem, why might the EOQ at a discounted price not be the final selected quantity?",
+          "options": [
+            "EOQ cannot use the holding-cost rate",
+            "The price tier is independent of quantity",
+            "The computed EOQ may not satisfy the minimum quantity for that price tier",
+            "All discount quantities must be rejected"
+          ],
+          "answer": 2,
+          "explanation": "The calculated EOQ may lie below the tier threshold, making it infeasible at that price.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-026",
+          "question": "A lower unit price applies only for orders of 2,000 units, but annual demand is 1,200 units. The buyer should:",
+          "options": [
+            "Automatically order 2,000 units",
+            "Compare the total cost and feasibility of holding more than one year's demand",
+            "Assume all 1,200 units receive the discount",
+            "Ignore the annual demand"
+          ],
+          "answer": 1,
+          "explanation": "The large order must be evaluated for total cost, storage, obsolescence and practical feasibility.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-027",
+          "question": "Which cost expression is suitable for comparing candidate order quantities when price varies by tier?",
+          "options": [
+            "DC + (D/Q)S + (Q/2)H",
+            "D/Q + S + H",
+            "DC − (D/Q)S − (Q/2)H",
+            "D+Q+S+H"
+          ],
+          "answer": 0,
+          "explanation": "Total annual relevant cost includes purchase, ordering and cycle-stock holding cost, subject to the model assumptions.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-028",
+          "question": "When a price discount is offered, the order quantity may increase beyond the basic EOQ because:",
+          "options": [
+            "The reorder point becomes zero",
+            "Demand no longer matters",
+            "The annual holding cost disappears",
+            "The purchase saving can justify a larger lot after total-cost comparison"
+          ],
+          "answer": 3,
+          "explanation": "A discount can make a larger candidate lot economic even though its cycle-stock carrying cost is higher.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-029",
+          "question": "Which decision rule is correct when comparing two feasible discount quantities?",
+          "options": [
+            "Choose the quantity with the lower ordering cost only",
+            "Choose the quantity with the lower total annual cost after applying its price tier",
+            "Choose the quantity with the lower average stock only",
+            "Choose the highest discount percentage automatically"
+          ],
+          "answer": 1,
+          "explanation": "The proper comparison is based on total annual cost, not a single cost component.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "inv-discount-030",
+          "question": "A company has a 5% unit-price discount but the larger lot doubles average cycle stock. What must be checked?",
+          "options": [
+            "Whether annual demand is eliminated",
+            "Whether order processing time becomes zero",
+            "Whether the purchase saving exceeds the additional holding and related cost",
+            "Whether cycle stock is excluded from inventory"
+          ],
+          "answer": 2,
+          "explanation": "The price saving must be compared with the extra carrying and other costs of the larger lot.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
