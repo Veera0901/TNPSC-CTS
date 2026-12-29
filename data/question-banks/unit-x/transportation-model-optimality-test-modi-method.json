@@ -1,0 +1,54 @@
+{
+  "unit_id": "unit-x",
+  "chapter_id": "transportation-model",
+  "subtopic_id": "transportation-model-optimality-test-modi-method",
+  "sets": [
+    {
+      "title": "Practice Set 1",
+      "duration_minutes": 6,
+      "instant_feedback": false,
+      "questions": [
+        {
+          "id": "tm-ptimalitytes-001",
+          "question": "For an occupied cell, MODI potentials satisfy:",
+          "options": [
+            "uᵢ+vⱼ=cᵢⱼ",
+            "uᵢ−vⱼ=cᵢⱼ",
+            "uᵢvⱼ=cᵢⱼ",
+            "uᵢ/vⱼ=cᵢⱼ"
+          ],
+          "answer": 0,
+          "explanation": "The MODI equations for basic cells are uᵢ+vⱼ=cᵢⱼ.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-ptimalitytes-002",
+          "question": "Using Δᵢⱼ=cᵢⱼ−uᵢ−vⱼ, a minimisation solution is optimal when all non-basic Δ values are:",
+          "options": [
+            "Non-negative",
+            "Negative",
+            "Equal to one",
+            "Undefined"
+          ],
+          "answer": 0,
+          "explanation": "With this reduced-cost convention, non-negative values indicate no improving entering cell.",
+          "source": "Original practice question; not a verified previous-year question."
+        },
+        {
+          "id": "tm-ptimalitytes-003",
+          "question": "Why is one potential initially assigned zero?",
+          "options": [
+            "To force a zero cost",
+            "To fix the arbitrary additive reference in the potential equations",
+            "To balance supply and demand",
+            "To remove a row"
+          ],
+          "answer": 1,
+          "explanation": "The potential equations have one degree of freedom, so one potential is fixed.",
+          "source": "Original practice question; not a verified previous-year question."
+        }
+      ]
+    }
+  ],
+  "pyq_sets": []
+}
